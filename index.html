@@ -154,6 +154,7 @@ section.go:nth-child(3){animation-delay:.24s,.4s}
 <ul id="ag"></ul>
 </section>
 </main>
+<script src="data.js"></script>
 <script>
 function trendInfo(C){const n=C.length,s0=Math.max(0,n-60);const H=C.map(c=>c[1]),Lo=C.map(c=>c[2]),O=C.map(c=>c[0]),Cl=C.map(c=>c[3]);
 const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(H[i]>=H[i-1]&&H[i]>=H[i+1]&&Cl[i+1]<O[i+1])tops.push(i);if(Lo[i]<=Lo[i-1]&&Lo[i]<=Lo[i+1]&&Cl[i+1]>O[i+1])bots.push(i);}
@@ -190,7 +191,7 @@ document.getElementById('a-scen').innerHTML=a.above?'<b>Scenario:</b> <b class="
  :'<b>Scenario:</b> <b class="dn">bearish</b> zolang de koers onder '+(a.r1!==undefined?usd(a.r1):'de weerstand')+' blijft.'+(a.s1!==undefined?' Eerste steun: '+usd(a.s1)+'.':'');}
 const b=analyseTxt(L,lastD);if(b&&b.r1!==undefined){document.getElementById('b-scen').innerHTML='<b>Scenario:</b> '+(b.above?'<b class="up">bullish</b> boven '+usd(b.r1)+'.':'<b class="dn">bearish</b> onder '+usd(b.r1)+'.');}
 }catch(e){}}
-const k=[[84.01,85.23,83.19,84.92],[84.09,86.60,82.57,83.08],[83.45,84.85,82.28,82.40],[82.55,87.09,82.29,86.41],[86.35,88.09,86.03,86.99],[87.44,87.54,84.14,84.36],[84.39,84.58,81.65,83.15],[83.37,84.86,81.18,81.59],[81.32,82.65,80.80,82.29],[82.27,83.34,81.56,82.01],[82.36,83.11,81.21,81.91],[81.32,81.32,75.68,77.20],[76.61,78.47,76.58,77.52],[77.52,78.05,76.08,76.08],[76.10,78.87,75.81,78.34],[78.69,82.05,78.59,81.51]];
+const k=DATA.candles.slice(-16).map(c=>[c.o,c.h,c.l,c.c]);
 const n=k.length,x=i=>7+i*(330.4/(n-1)),y=v=>15+(90-v)*20;
 let s='';
 [[88.09,'R 88,09'],[84.86,'R 84,86'],[82.28,'82,28'],[80.8,'80,80'],[75.68,'S 75,68'],[75,'S 75,00']].forEach(([v,t])=>s+=`<line x1="4" x2="346" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${v<76?'none':'5 4'}"/><text x="350" y="${y(v)+(v==75?9:v==75.68?0:4)}">${t}</text>`);
@@ -206,7 +207,7 @@ ensureAgenda();agenda();setInterval(agenda,60000);
 </script>
 <script>
 function view(n){[1,2].forEach(i=>{document.getElementById('v'+i).hidden=i!==n;document.getElementById('b'+i).setAttribute('aria-pressed',i===n)})}
-const L='93.58,96.54,91.25,92.60;93.53,94.74,88.78,89.38;89,91.96,88.58,90.42;90.40,93.68,88.79,92.87;93.46,93.51,88.06,91.11;91.77,91.88,88.74,89.43;89.27,90.05,86.86,89.44;89.96,90.98,87.96,88.28;89,93.20,88.77,91.49;91.29,92.17,90.01,91.85;91.83,94.36,89.61,93.74;93.21,95.11,91.70,94.14;94.75,96.06,93.97,95.09;94.04,96.74,92.46,96.50;96.14,99.34,95.29,99.02;99.04,99.71,96.72,98.54;98.24,101.37,95.25,97.82;98.19,100.40,96.26,97.15;97.78,100.17,97.72,99.47;99.10,103.92,98.84,103.27;102.61,103.13,100.33,101.76;101.50,102.82,99.90,99.90;102.78,104.12,102.00,102.39;102.39,102.75,95.15,96.46;96.30,98.82,93.59,96.09;96.81,97.15,87.13,88.12;88.05,91.32,86.65,90.52;91.20,92.53,89.07,90.83;90.83,91.42,85.02,86.85;86.43,86.92,83.89,86.34;85.24,87.38,84.65,85.43;85.29,88.11,84.05,87.69;87.75,88.49,86.80,87.29;87.42,88.21,83.77,84.47;83.90,85.97,83.41,84.65;84.50,84.77,81.20,82.31;81.85,83.91,81.66,82.44;83.10,84.07,80.78,83.41;83.67,83.95,79.87,80.17;80.36,82.13,79.07,82.05;81.68,84.27,80.13,83.68;84.01,85.23,83.19,84.92;84.09,86.60,82.57,83.08;83.45,84.85,82.28,82.40;82.55,87.09,82.29,86.41;86.35,88.09,86.03,86.99;87.44,87.54,84.14,84.36;84.39,84.58,81.65,83.15;83.37,84.86,81.18,81.59;81.32,82.65,80.80,82.29;82.27,83.34,81.56,82.01;82.36,83.11,81.21,81.91;81.32,81.32,75.68,77.20;76.61,78.47,76.58,77.52;77.52,78.05,76.08,76.08;76.10,78.87,75.81,78.34;78.69,82.05,78.59,81.51'.split(';').map(r=>r.split(',').map(Number));
+const L=DATA.candles.map(c=>[c.o,c.h,c.l,c.c]);
 const X=i=>7+i*5.9,Y=v=>15+(106-v)*10.6;let g='';
 [[104.99,'R 104,99'],[84.86,'84,86'],[79.07,'79,07'],[75.68,'S 75,68'],[75,'S 75,00']].forEach(([v,t])=>g+=`<line x1="4" x2="346" y1="${Y(v)}" y2="${Y(v)}" stroke="#93a2bb" stroke-width="${v==84.86?0.6:1}" stroke-dasharray="${v<76?'none':'5 4'}"/><text x="350" y="${Y(v)+(v==75?9:v==75.68?0:4)}">${t}</text>`);
 g+=`<rect x="4" y="${Y(88.49)}" width="342" height="${Y(88.09)-Y(88.49)}" fill="#93a2bb" opacity="0.35"/><text x="348" y="${Y(88.29)+3}" style="font-size:10px">88,09–88,49</text>`;
@@ -217,12 +218,8 @@ document.getElementById('c2').innerHTML=g;
 <script>
 (async()=>{
 const btn=document.getElementById('rf'),st=document.getElementById('st');
-if(!window.claude?.use){st.textContent='Verversen werkt alleen in de online versie.';return}
-const [sample,db]=await Promise.all([claude.use('sample'),claude.use('db')]);
-const lim=sample&&await sample.limits().catch(()=>null);
-if(!sample||!db||!lim?.webSearch){st.textContent='Verversen met websearch is hier niet beschikbaar.';return}
-const ref=db.doc('state/latest');
-let data={hist:[{t:'2026-12-12T20:39:00+01:00',score:34,brent:84.77,wti:77.20},{t:'2026-12-13T20:25:00+01:00',score:43,brent:84.77,wti:77.20},{t:'2026-12-14T07:06:00+01:00',score:41,brent:85.42,wti:77.71},{t:'2026-12-14T20:45:00+01:00',score:40,brent:85.47,wti:77.83},{t:'2026-12-15T07:39:00+01:00',score:38,brent:84.78,wti:77.52}],items:[],last:null};
+
+let data=DATA;
 const nl=t=>new Date(t).toLocaleString('nl-NL',{timeZone:'Europe/Amsterdam',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 const pct=(a,b)=>{const v=(a-b)/b*100;return(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1).replace('.',',')+'%'};
 const usd=v=>'$'+v.toFixed(2).replace('.',',');
@@ -251,42 +248,11 @@ function render(){
   const a=el(/^https:\/\//.test(x.url)?'a':'span',x.tekst+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
   li.append(a);ul.prepend(li)});
 }
-try{const snap=await ref.get();if(snap.exists){data=JSON.parse(snap.data().json);setTimeout(()=>{try{applyCandles();render();updateAnalysis()}catch(e){st.textContent='Weergave mislukt: '+e.message}},0)}btn.hidden=false}
-catch(e){st.textContent='Opgeslagen gegevens konden niet worden geladen. Herlaad de pagina.';return}
+btn.hidden=false;setTimeout(()=>{try{render();updateAnalysis()}catch(e){st.textContent='Weergave mislukt: '+e.message}},0);
 const BASE_LAST='2026-12-17';const CANDLES_DONE=new Set();
 function checkCandle(base,d,v){if(!/^\d{4}-\d{2}-\d{2}$/.test(d||''))return'ongeldige datum';if(d<=base)return'dag bestaat al';if(!Array.isArray(v)||v.length!==4||v.some(x=>typeof x!=='number'||!isFinite(x)))return'geen 4 geldige getallen';const[o,h,l,c]=v;if(!(l<=o&&o<=h&&l<=c&&c<=h))return'waarden kloppen niet';return null;}
 function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).forEach(c=>{if(CANDLES_DONE.has(c.d))return;CANDLES_DONE.add(c.d);k.push([c.o,c.h,c.l,c.c]);L.push([c.o,c.h,c.l,c.c]);});}
-btn.onclick=async()=>{
- btn.disabled=true;st.textContent='Zoeken en beoordelen, dit kan een minuut duren…';
- try{
-  const known=[...document.querySelectorAll('ul.tl li:not(.mut)')].map(x=>x.textContent).join('\n');
-  const r=await sample.json('Je bent olie-analist. Het is nu '+new Date().toISOString()+'. Zoek op het web de meest recente Brent- en WTI-koers, de laatste officiële slotkoersen van de vorige handelsdag en nieuw olienieuws dat NIET in de bekende lijst staat. Geef een sentimentscore van 0 (bearish) tot 100 (bullish). Vorige score: '+data.hist.at(-1).score+'; wijzig die alleen als nieuws of koers dat rechtvaardigt. Verzin niets. Bekende punten:\n'+known+'\nAntwoord uitsluitend met JSON: {"brent":getal,"wti":getal,"brentSlot":getal,"wtiSlot":getal,"koerstijd":"tijdstip en bron","score":geheel getal,"nieuws":[{"t":"ISO-datumtijd van publicatie","bull":true of false,"tekst":"één Nederlandse zin, onbevestigde claims als zodanig benoemd","url":"https-link van de bron"}]} met maximaal 4 nieuwsitems.',{webSearch:true,cache:false});
-  const ok=v=>typeof v==='number'&&v>20&&v<300;
-  if(!(ok(r.brent)&&ok(r.wti)&&ok(r.brentSlot)&&ok(r.wtiSlot)&&Number.isInteger(r.score)&&r.score>=0&&r.score<=100))throw{message:'onbetrouwbaar antwoord'};
-  let newCandles=data.candles||[],candleNote='';
-  try{const toS=t=>new Date(t).toISOString().slice(0,10);
-   const base0=(newCandles.at(-1)||{}).d||BASE_LAST;const ymdEnd=toS(Date.now()-864e5);
-   const days=[];let t=new Date(base0+'T00:00:00Z').getTime()+864e5;
-   while(toS(t)<=ymdEnd&&days.length<5){const wd=new Date(t).getUTCDay();if(wd!==0&&wd!==6)days.push(toS(t));t+=864e5;}
-   const notes=[];
-   if(!days.length)candleNote='Geen ontbrekende handelsdagen.';
-   else{
-    for(const day of days){
-     const cr=await sample.json('Zoek de officiële dagkoers van WTI-olie (front month) voor de handelsdag '+day+'. Antwoord uitsluitend met JSON: {"d":"YYYY-MM-DD","o":getal,"h":getal,"l":getal,"c":getal}. Verzin niets; als je niet alle vier waarden zeker weet, geef {"d":null}.',{webSearch:true,cache:false});
-     const base=(newCandles.at(-1)||{}).d||BASE_LAST;
-     const why=(cr&&cr.d===day)?checkCandle(base,day,[cr.o,cr.h,cr.l,cr.c]):'geen volledige dagkoers';
-     if(why){notes.push(day+': '+why);break;}
-     newCandles=[...newCandles,{d:day,o:cr.o,h:cr.h,l:cr.l,c:cr.c}];notes.push(day+' toegevoegd');
-    }
-    candleNote='Candles: '+notes.join('; ')+'.';
-   }
-  }catch(e){candleNote='Candles niet bijgewerkt (zoeken mislukt).';}
-  const t=new Date().toISOString(),next={candles:newCandles,hist:[...data.hist,{t,score:r.score,brent:r.brent,wti:r.wti}].slice(-30),
-   items:[...data.items,...(r.nieuws||[]).filter(n=>!isNaN(Date.parse(n.t))&&n.tekst).map(n=>({...n,ronde:t}))].slice(-30),last:r};
-  await ref.set({json:JSON.stringify(next)});const prev=data.last;const same=prev&&prev.brent===r.brent&&prev.wti===r.wti&&prev.score===r.score&&!(r.nieuws||[]).length;data=next;applyCandles();ensureAgenda();agenda();render();updateAnalysis();st.textContent=same?'Geen nieuwe data gevonden op '+new Date().toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'})+'. Koersen, score en nieuws zijn gelijk aan de vorige keer.':'';
- if(candleNote)st.textContent=(st.textContent?st.textContent+' ':'')+candleNote;
- }catch(e){st.textContent='Verversen mislukt ('+(e.code||e.message||'onbekend')+'). De oude cijfers blijven staan.'}
- btn.disabled=false};
+btn.onclick=()=>{st.textContent='Ververst…';location.reload()};
 })();
 </script>
 <script>
