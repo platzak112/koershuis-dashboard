@@ -18,6 +18,6 @@ jobs:
       - run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data.json
+          git add data.json data.js
           git commit -m "update data" || echo "geen wijziging"
           git push
