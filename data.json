@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-22T21:44+01:00",
+ "updated": "2026-12-22T21:57+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
    "score": 64,
    "brent": 91.42,
    "wti": 84.52
+  },
+  {
+   "t": "2026-12-22T21:57+01:00",
+   "score": 69,
+   "brent": 91.38,
+   "wti": 84.49
   }
  ],
  "candles": [
@@ -462,54 +468,76 @@
    "o": 81.79,
    "h": 85.08,
    "l": 81.18,
-   "c": 84.52
+   "c": 84.49
   }
  ],
  "last": {
-  "score": 64,
-  "brent": 91.42,
-  "wti": 84.52
+  "score": 69,
+  "brent": 91.38,
+  "wti": 84.49,
+  "brentSlot": 90.61,
+  "wtiSlot": 81.94
  },
  "items": [
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Current price of oil as of Dec. 22, 2026 - Fortune"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Current price of oil as of Dec. 22, 2026 - Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZ2t3MGlwYTdqZVFLMEpJUEZ2OGdaQjdBQmVGNE5TWXZiMDdoRFJXNDJ2YkhTNXA5a21ERjdlNUw3bXRtN3RHMEZYY0NuUnJoYVVqaEdxYUxORm1GLXdGdjZB?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices - Nasdaq"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices - Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZTJ4R2FuMUM3YVRSMko1eGN2TlJmOTZFMXkxZ3EzVnlwRGNibnFaclo3V0RuUW0yYk44bVlKcEtnOVhwYVB5NzNYeG1IS0FTYldTMjdhSDRNWUVZNnhEdWJvN29oSU4zWU9iR0JoTWQ5clVrZmM5S1p1ZXBIMmpMdUVkbXozZWY3cDgxV2g1Q2p2eEtaV1JOVzliUHY?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Oil prices jump 3% as escalating Middle East attacks renew supply concerns - Oil & Gas 360"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude - Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1ZXdFdPaE8tOWVrUXFKQndSRGRyVmlRVHZpVEpHaVpORkEzazVQdTdjblRhUjJtdUY0VXdRc2Nhd0pOUlQtbDBSRlJMWVdTMmktVUNieFRvMmliWV9Pc1Y4OS1TMkRqek40MUlacHR5V0k1cUhIR3JKbS0yc1Z5eVdWNWxuVGgyNWVvSjlROGUzWC1sT25RQW5aMVktS3IzN2xPcHN6RGdkeHhBdDJZYVFIZDZIdzhv0gG-AUFVX3lxTE1XMzJEckxQME1Balc0RGs1VlNqajRvN0FYSi1pOVRiNjZTcjhUQUFTN1NNR2VGc1l0VjF1QzdOMWdqU1N3SXUwd0NuZWlxTzVJR25GdmRHYmhDMGs4V2lBbk44SkVlMW5SZjdncGF6NGxMSUxyUWRhWWhLeFQ4U0d5SllBeXExQUtEY3BHc0t4Q3JvWVNNQ3lEM1YtY0JVYzBxV0I1aVBHangtdnRUb1Y5RW9MZ2Z5V3pqOVJjZkE?oc=5",
+   "bull": false
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Oil prices jump 3% as escalating Middle East attacks renew supply concerns - Oil & Gas 360",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZjEyVU1mYWEwTXVpMFI2NkNhSE5DWGhhV2ZYNlZSWHBVcFZ0ZTYyeUlrNTJtOEVGMDRtR012RjVFRHhHY1A3SGZ2MUxBbXRFRDhFZ1h6WXNlZXJscVZUTFlwMVo2RXNnOHhhQ1dOSElMR3RaU09MMHBFdW5kZmlOTU0zZTY1dXVLSS1mRE5RTEhFeGRiNmgwbmp2eFp0UGhZLVRQVWRR?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Oil Executives Predict Future WTI Oil Prices - Rigzone"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude - Crude Oil Prices Today | OilPrice.com"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Oil Executives Predict Future WTI Oil Prices - Rigzone",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTRTN2Z4V2RlbjdTb3l5cVN1SjFsYXBMS1JjbW5mVVVNak10a2tiZWVLaUt3T3NIZjhicVdzZmpnZ2NwUzlRVWl5Z0hlU2l5RkRLLV9OcDJXQ19VLVlOSzRKTHNOR000SkRKNWdHUy01Ty14WlZiSGhIYVJ3eFB6T2M2ZUp6S1NnNE43NENSc0NuakVZVVZMX3g5VWxXbDgtSnVR?oc=5",
+   "bull": true
   },
   {
-   "t": "2026-12-22T21:44+01:00",
-   "title": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East - Barchart.com"
+   "t": "2026-12-22T21:57+01:00",
+   "tekst": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East - Barchart.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEZvdTluZ3hQLWk4Sjh0dm5ONDk5Z3dfRzJET2tITUpSb3BfbFJhdUJpVG5FTXlmNWdVVENjQlB2Tk0xamhfRjVuN3dLWVhzMUx5LTZsQS02NzJJQUw5ZEduTDdIVlBrZWtyT25IOXBGNzdwREZxN0w2X29YVVFmWjlfVUpWa3BMV0owVGV3TFhhbVphQ25YOEFDNWI0LWxYNDJOMFNUQkV1SUkwR2tqQg?oc=5",
+   "bull": true
   }
  ]
 }
