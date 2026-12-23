@@ -242,7 +242,7 @@ function render(){
  const big=sec.querySelector('.big');big.textContent=d.score+' / 100';
  sec.querySelector('.bar i').style.left=d.score+'%';
  const diff=prev?now.score-prev.score:0;
- const chg=big.nextElementSibling;chg.className='';if(prev){chg.textContent='Sinds 0:00: ';const val=el('b',(diff>0?'+':diff<0?'−':'')+Math.abs(diff)+' punten ('+pct(now.score,prev.score)+')',diff<0?'dn':diff>0?'up':'');chg.appendChild(val);}else{chg.textContent='Geen meting van vóór vandaag om mee te vergelijken.';}
+ const chg=big.nextElementSibling;chg.className='';if(prev){chg.textContent='Laatste 24 uur: ';const val=el('b',(diff>0?'+':diff<0?'−':'')+Math.abs(diff)+' punten ('+pct(now.score,prev.score)+')',diff<0?'dn':diff>0?'up':'');chg.appendChild(val);}else{chg.textContent='Geen meting van vóór vandaag om mee te vergelijken.';}
  const vs=[...document.querySelectorAll('h2')].find(x=>x.textContent==='Sentiment vs prijs').parentElement;
  const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Score gemeten</th><th>Score</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);data.hist.slice(-5).reverse().forEach(x=>{const r=t.insertRow(),q=data.hist.indexOf(x),p=data.hist[q-1];r.insertCell().textContent=nl(x.t);r.insertCell().textContent=x.score;r.insertCell().textContent=p?pct(x.brent,p.brent):'–';r.insertCell().textContent=p?pct(x.wti,p.wti):'–'});
  vs.querySelector('.mut').textContent='';
