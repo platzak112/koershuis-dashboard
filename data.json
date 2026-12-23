@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:46+01:00",
+ "updated": "2026-12-23T20:53+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -24,6 +24,12 @@
    "score": 41,
    "brent": 88.14,
    "wti": 81.12
+  },
+  {
+   "t": "2026-12-23T20:53+01:00",
+   "score": 33,
+   "brent": 88.48,
+   "wti": 81.31
   }
  ],
  "candles": [
@@ -479,77 +485,78 @@
    "d": "2026-12-23",
    "o": 84.38,
    "h": 84.49,
-   "l": 81.1,
-   "c": 81.12
+   "l": 80.63,
+   "c": 81.31
   }
  ],
  "last": {
-  "score": 41,
-  "brent": 88.14,
-  "wti": 81.12,
+  "score": 33,
+  "brent": 88.48,
+  "wti": 81.31,
   "brentSlot": 93.9,
   "wtiSlot": 84.34
  },
  "items": [
   {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
+   "t": "2026-12-23T17:18+01:00",
+   "tekst": "U.S. Crude Oil Supplies Post Weekly Increase - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-23T18:28+01:00",
+   "tekst": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
    "bull": false
   },
   {
-   "t": "2026-12-23T15:46+01:00",
+   "t": "2026-12-23T13:15+01:00",
    "tekst": "Current price of oil as of Dec. 23, 2026 - Fortune",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVlhObXd5Ykl4NFdGQ1BSUEpucVltbkJ1MFVfZjZJU2lfSkZJUGRCSk0ySzFrN0ZzV3dSNk1WV1pkdXJwa1JVQmdrQkdYQXBPcWlHbzRsYnVyRG82b3BzZmdB?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+   "t": "2026-12-23T19:32+01:00",
+   "tekst": "EIA: US crude oil inventories up 800,000 bbl - Oil & Gas Journal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-23T19:20+01:00",
+   "tekst": "Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
    "bull": false
   },
   {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+   "t": "2026-12-23T19:00+01:00",
+   "tekst": "Crude Oil Prices Retreat as Middle East Tensions Ease - Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSE4yZWt3bTYwV0l1X19QNVBGMEtDVXVraDRLcjg3VHlucWR5TDlYbkdXcnRnNmpPV2Zkc1VmVkw1WVZObW9pYlNkN09IX18wdTZEaGJmVE8yWWpDTjR1dzZPRC1rb080T3pTdm8tZkdPUWJFTVBxNTBRcVBycTNvT2FJRVVBT3VwdVZPdA?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "Diesel prices fall again but rise in shipping attacks adds to uncertainty - FleetOwner",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUwtbUR2b3A2bWt3aE1TQnRvcURNZThLcFBkQ3dfVmJHdi1QdWhkZWxyVkJZQ0VkY0NEZW81MVpOWEQ0RG5kX0Fpd1RKMXBBV1R6eXJMYU5DNVFGYVhId2JOOWlQSVJjTF85aHFvY2piT3hRdVVEcFAxOEtnVnlod1RSWTBRZlpmUkdPeW9IclRRY2djdUNjUjhjWXNiNHZockNiZ3owVmpLc3cyYmZ0djZ3?oc=5",
-   "bull": true
-  },
-  {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "Brent crude oil price on Dec 24, 2026 at 5:00 PM EST - Robinhood",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaEo3XzNqT1lOQk1Xd3NUWkV6RGNhcmh5dVVkU1UtdDJkTU9BNVE5N0ZpYzI0N0pPTXVmS1U3cmFtNm5JbENkZVY2TnJOdmt5cndVWHFYTTE5MG4zYy1ZM0ZlVEcwek1SNTFFRHlza1gxUEtoWFVXSzRxR3RITHZaaEs4R0g5ZWFPenVhbkx3ZUtCeVF1WENERXItbURGTEJlbGlmSFhpZWUzQWpWX1p0VS1qUmNhMkpETjdUeE1uOTA0VTV4ZjNVdjhwRGtxbUpxbXNlN2N3?oc=5",
-   "bull": true
-  },
-  {
-   "t": "2026-12-23T15:46+01:00",
+   "t": "2026-12-23T15:00+01:00",
    "tekst": "Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xfRTZJRi1CUzhLTnNHZ0FiREYxS0VNLTJCQ19jamxlYmdXa0h4Z0pEaU1Ub3hKTUFuUDJxTzMxa2lqc2hPZElVeEJ4SERCODJHOWczVnducS12RkdDcDhOak1iTW00cF9JV0xFMlZacTdpLUN0QUUzMl91QzJpcU1zb0xJQnpSVkRhZzI5V1Q4eWY0a1Fna203WS15VmpGOXYwVG5tX1gxaU3SAbABQVVfeXFMUHhYOTlTVTRaR0JOWklRdHc0a2RBQk5xeDQwT01oWlNKMEUzekpIV2gwWVJzTXRfdWNwSUp0bjJ3NXljNkxqaXRjMmtraUN1RWxlTGtXRW1aOFpwZlg4ZThOdmliZHk0bnBMLUNYWjZVWU1kblZrYmVOVzU2M204WFFtWHlseXhEOF84R3IwNG1tc2REM1FPSm9BTFplVk5VZnlRTG1UYkx5LTVzSmI1U0c?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOHlYMTlkWEpwMU5pSEtKaV9rNml4V05PWjZKbXpmMzFRQ2M2d3l0dlVIVWM2V1V6dFJTdnNCOC05Si1FT1kzcmhyUTdURGpuMXA4Y25IaXctWEV5aGM2LWFqSTAzSFF4RmtZQQ?oc=5",
-   "bull": false
-  },
-  {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
+   "t": "2026-12-23T10:06+01:00",
+   "tekst": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-23T15:46+01:00",
-   "tekst": "Oil prices fall slightly after Trump says no Iran attack plan - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PblBBdUhlT3FDUFIxT0tXa3h0dVhYQ3VPa3BnZUtwWmM4anIyNmhDZHlZdnMyRVFjUldWTU4wd2YzejhVNkpBSlNDMHhIQmFxbENmdE5QWEJqQ19RTXJOS2NER0dyR2NxSkh3ZEdqYmgtYmNMZEU2c9IBfkFVX3lxTE5mdnVHMTRmeE00Y3R0RFlQMUZPY0JqSENnVWZwQ3d2Z05fUHAzZmZkQnF0b0U3cEg0QXY2Rm04aVlBLVRvendqTkpPWmYwMHR3b19odGtSNkpmZmNQcUlZWkZJdUxWNE5heHF1ZVpmM0JycVRoWDZFdG91YWFlQQ?oc=5",
-   "bull": false
+   "t": "2026-12-23T14:48+01:00",
+   "tekst": "Diesel prices fall again but rise in shipping attacks adds to uncertainty - FleetOwner",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUwtbUR2b3A2bWt3aE1TQnRvcURNZThLcFBkQ3dfVmJHdi1QdWhkZWxyVkJZQ0VkY0NEZW81MVpOWEQ0RG5kX0Fpd1RKMXBBV1R6eXJMYU5DNVFGYVhId2JOOWlQSVJjTF85aHFvY2piT3hRdVVEcFAxOEtnVnlod1RSWTBRZlpmUkdPeW9IclRRY2djdUNjUjhjWXNiNHZockNiZ3owVmpLc3cyYmZ0djZ3?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-23T12:44+01:00",
+   "tekst": "How Soybean Oil Prices Came to Follow Crude Instead of Grain - www.stonex.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDJQLXJRcF8tTEJlVmN6U0p3ZVhyUjVBa0xkU0JaSkg4N2tkckN5MW1wY3JBdFBNSEpFSVZUdWhud19VMm1rWnhwRElYV1lvVHdoMVptZDVRYnpRM2txYkZmZlozYU42LTgyc0VNdy1CUUNmcTdmbk1VNGhHbkNFWVNhOElFczJWOUFZdTNtV1V6MkJRQmhTNnhtT3hESHg4?oc=5",
+   "bull": true
   }
- ]
+ ],
+ "interp": null
 }
