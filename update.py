@@ -8,12 +8,24 @@ MODEL = "gemini-flash-latest"
 GURL = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent?key="
 
 def gemini(prompt, want_json=True):
+    import time
     cfg = {"responseMimeType": "application/json"} if want_json else {}
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}).encode()
-    req = urllib.request.Request(GURL + GEMINI_KEY, data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=90) as r:
-        resp = json.loads(r.read())
-    return json.loads(resp["candidates"][0]["content"]["parts"][0]["text"])
+    last = None
+    for poging, wacht in enumerate([0, 20, 60]):
+        if wacht:
+            time.sleep(wacht)
+        try:
+            req = urllib.request.Request(GURL + GEMINI_KEY, data=body, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                resp = json.loads(r.read())
+            return json.loads(resp["candidates"][0]["content"]["parts"][0]["text"])
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code not in (429, 500, 503):
+                raise
+            print("Gemini tijdelijk niet beschikbaar, poging", poging + 1, "code", e.code)
+    raise last
 
 def candles(ticker):
     df = yf.download(ticker, period="3mo", interval="1d", progress=False, auto_adjust=False)

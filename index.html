@@ -244,7 +244,7 @@ function render(){
   const seen=(()=>{try{return localStorage.getItem('seenRonde')}catch(e){return null}})();const li=el('li','',(x.ronde===now.t&&seen!==now.t)?'live nieuw':'live');
   li.append(el('b',nl(x.t)+'  : '),el('b',x.bull?'Bullish':'Bearish',x.bull?'up':'dn'),el('br'));
   const a=el(/^https:\/\//.test(x.url)?'a':'span',x.tekst+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
-  li.append(a);if(x.bron){const src=el('span',' '+x.bron,'mut');src.style.fontSize='0.8em';li.append(src)}ul.prepend(li)});
+  li.append(a);ul.prepend(li)});
 try{localStorage.setItem('seenRonde',now.t)}catch(e){}
 }
 btn.hidden=false;setTimeout(()=>{try{render()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;setTimeout(()=>li.classList.add('go'),60*i);});},0);
