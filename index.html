@@ -168,18 +168,19 @@ return{brk:(above?lastD+' sloot WTI op ':lastD+' sloot WTI op ')+usd(last[3])+(r
 recent:'vorige candle sloot op '+usd(prev[3])+', laatste op '+usd(last[3])+' met een hoogste koers van '+usd(last[1])+'.',
 weer:res.length?res.slice(0,2).map(usd).join(', ')+'.':'Geen weerstand boven de laatste slotkoers.',
 above,r1,s1};}
+function colorWords(t){return String(t).replace(/\bneerwaarts\b/gi,m=>'<b class="dn">'+m+'</b>').replace(/\bopwaarts\b/gi,m=>'<b class="up">'+m+'</b>').replace(/\bbearish\b/gi,m=>'<b class="dn">'+m+'</b>').replace(/\bbullish\b/gi,m=>'<b class="up">'+m+'</b>');}
 function buildUl(C,lastD,pre){const a=analyseTxt(C,lastD);if(!a)return '';const ip=(DATA.interp&&DATA.interp.for===lastD)?DATA.interp:null;const T=trendInfo(C);const first=C[0],last=C[C.length-1];
 const pctN=(last[3]-first[3])/first[3]*100;const pct=Math.abs(pctN).toFixed(1).replace('.',',');
 const ma=C.slice(-10).reduce((x,c)=>x+c[3],0)/Math.min(10,C.length);
 const trend=(T.down&&T.down.chain.length>1)?'neerwaarts':((T.up&&T.up.chain.length>1)?'opwaarts':'zijwaarts');
 const cls=trend==='neerwaarts'?'dn':(trend==='opwaarts'?'up':'');
-let h=ip&&ip[pre+'_trend']?'<li><b>Trend:</b> '+ip[pre+'_trend']+'</li>':'<li><b>Trend:</b> <b class="'+cls+'">'+trend+'</b>. Sinds de eerste candle ('+usd(first[0])+') staat de koers '+pct+'% '+(pctN<0?'lager':'hoger')+'.</li>';
+let h=ip&&ip[pre+'_trend']?'<li><b>Trend:</b> '+colorWords(ip[pre+'_trend'])+'</li>':'<li><b>Trend:</b> <b class="'+cls+'">'+trend+'</b>. Sinds de eerste candle ('+usd(first[0])+') staat de koers '+pct+'% '+(pctN<0?'lager':'hoger')+'.</li>';
 h+='<li><b>Gemiddelde:</b> 10-daags gemiddelde '+usd(ma)+'.</li>';
 h+='<li><b>Uitbraak:</b> '+a.brk+'</li>';
 h+='<li><b>Recent:</b> '+a.recent+'</li>';
 h+='<li><b>Steun:</b> '+(a.s1!==undefined?usd(a.s1)+'.':'geen steun onder de laatste slotkoers.')+'</li>';
 h+='<li><b>Weerstand:</b> '+a.weer+'</li>';
-if(ip&&ip[pre+'_scenario']){h+='<li><b>Scenario:</b> '+ip[pre+'_scenario']+'</li>';}else h+=a.above?'<li><b>Scenario:</b> <b class="up">bullish</b> zolang de koers boven '+usd(a.r1)+' sluit. Een slot daaronder brengt het bearish scenario terug.</li>'
+if(ip&&ip[pre+'_scenario']){h+='<li><b>Scenario:</b> '+colorWords(ip[pre+'_scenario'])+'</li>';}else h+=a.above?'<li><b>Scenario:</b> <b class="up">bullish</b> zolang de koers boven '+usd(a.r1)+' sluit. Een slot daaronder brengt het bearish scenario terug.</li>'
  :'<li><b>Scenario:</b> <b class="dn">bearish</b> zolang de koers onder '+(a.r1!==undefined?usd(a.r1):'de weerstand')+' blijft.'+(a.s1!==undefined?' Eerste steun: '+usd(a.s1)+'.':'')+'</li>';
 return h;}
 function updateAnalysis(){try{const lastD=((DATA.candles||[]).at(-1)||{}).d||BASE_LAST;
@@ -242,7 +243,7 @@ function render(){
  ul.querySelectorAll('li:not(.mut)').forEach(x=>{const m=x.textContent.match(/(\d+) dec/);if(m&&Date.now()-new Date(2026,11,+m[1])>4*864e5)x.remove()});
  data.items.filter(x=>Date.now()-new Date(x.t)<2*864e5).sort((a,b)=>new Date(a.t)-new Date(b.t)).forEach(x=>{
   const seen=(()=>{try{return localStorage.getItem('seenRonde')}catch(e){return null}})();const li=el('li','',(x.ronde===now.t&&seen!==now.t)?'live nieuw':'live');
-  li.append(el('b',nl(x.t)+'  : '),el('b',x.bull?'Bullish':'Bearish',x.bull?'up':'dn'),el('br'));
+  li.append(el('b',nl(x.t)+'  : '),el('b',x.bull?'opwaarts':'neerwaarts',x.bull?'up':'dn'),el('br'));
   const a=el(/^https:\/\//.test(x.url)?'a':'span',x.tekst+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
   li.append(a);ul.prepend(li)});
 try{localStorage.setItem('seenRonde',now.t)}catch(e){}
