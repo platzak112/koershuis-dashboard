@@ -64,6 +64,13 @@ section.go:nth-child(2){animation-delay:.12s,.3s}
 section.go:nth-child(3){animation-delay:.24s,.4s}
 .tl li.go,ul.tl li.go{animation:blokIn .5s ease both}
 .big.tel{transition:color .3s}
+</style><style>
+.tag{display:inline-block;padding:1px 7px;border-radius:3px;text-transform:uppercase;letter-spacing:.02em;font-size:.78em;font-weight:700;line-height:1.5;vertical-align:1px;margin-right:4px}
+.tag.up{background:rgba(67,214,160,.16);color:#43d6a0}
+.tag.dn{background:rgba(255,102,120,.16);color:#ff6678}
+.kl{font-weight:700}
+.kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
+ul.tl li{color:#edf2fb}
 </style></head>
 <body><main>
 <header><div class="merk"><span class="merk-de">het</span><span class="merk-koers">koershuis.</span></div><div class="eyebrow">Marktmonitor · Olie</div><div class="titelrij"><h1>Dashboard Crude - WTI</h1><div class="actions"><span id="st" class="mut" role="status"></span><button id="rf" hidden>Vernieuwen</button></div></div></header>
@@ -164,7 +171,7 @@ function analyseTxt(C,lastD){const n=C.length;if(n<3)return null;const last=C[n-
 const res=[...new Set(T.tops.map(i=>C[i][1]).filter(v=>v>last[3]))].sort((a,b)=>a-b);
 const sup=[...new Set(T.bots.map(i=>C[i][2]).filter(v=>v<last[3]))].sort((a,b)=>b-a);
 const r1=res[0],s1=sup[0];const above=r1!==undefined&&last[3]>r1;
-return{brk:(above?lastD+' sloot WTI op ':lastD+' sloot WTI op ')+usd(last[3])+(r1!==undefined?(above?', boven':', onder')+' de weerstand van '+usd(r1)+'.':'.'),
+return{brk:(above?dl(lastD)+' sloot WTI op ':dl(lastD)+' sloot WTI op ')+usd(last[3])+(r1!==undefined?(above?', boven':', onder')+' de weerstand van '+usd(r1)+'.':'.'),
 recent:'vorige candle sloot op '+usd(prev[3])+', laatste op '+usd(last[3])+' met een hoogste koers van '+usd(last[1])+'.',
 weer:res.length?res.slice(0,2).map(usd).join(', ')+'.':'Geen weerstand boven de laatste slotkoers.',
 above,r1,s1};}
@@ -173,16 +180,18 @@ function buildUl(C,lastD,pre){const a=analyseTxt(C,lastD);if(!a)return '';const 
 const pctN=(last[3]-first[3])/first[3]*100;const pct=Math.abs(pctN).toFixed(1).replace('.',',');
 const ma=C.slice(-10).reduce((x,c)=>x+c[3],0)/Math.min(10,C.length);
 const trend=(T.down&&T.down.chain.length>1)?'neerwaarts':((T.up&&T.up.chain.length>1)?'opwaarts':'zijwaarts');
-const cls=trend==='neerwaarts'?'dn':(trend==='opwaarts'?'up':'');
-let h=ip&&ip[pre+'_trend']?'<li><b>Trend:</b> '+colorWords(ip[pre+'_trend'])+'</li>':'<li><b>Trend:</b> <b class="'+cls+'">'+trend+'</b>. Sinds de eerste candle ('+usd(first[0])+') staat de koers '+pct+'% '+(pctN<0?'lager':'hoger')+'.</li>';
+const nl2=t=>String(t).replace(/bullish/gi,'opwaarts').replace(/bearish/gi,'neerwaarts');const lc=t=>t.charAt(0).toLowerCase()+t.slice(1);
+const W=w=>{const k=w==='opwaarts'?'up':(w==='neerwaarts'?'dn':'zij');return '<span class="kl '+k+'">'+w+'</span>';};
+let h='<li><b>Trend:</b> '+W(trend)+(ip&&ip[pre+'_trend']?', '+lc(nl2(ip[pre+'_trend'])):', sinds de eerste candle ('+usd(first[0])+') staat de koers '+pct+'% '+(pctN<0?'lager':'hoger')+'.')+'</li>';
 h+='<li><b>Gemiddelde:</b> 10-daags gemiddelde '+usd(ma)+'.</li>';
 h+='<li><b>Uitbraak:</b> '+a.brk+'</li>';
 h+='<li><b>Recent:</b> '+a.recent+'</li>';
 h+='<li><b>Steun:</b> '+(a.s1!==undefined?usd(a.s1)+'.':'geen steun onder de laatste slotkoers.')+'</li>';
 h+='<li><b>Weerstand:</b> '+a.weer+'</li>';
-if(ip&&ip[pre+'_scenario']){h+='<li><b>Scenario:</b> '+colorWords(ip[pre+'_scenario'])+'</li>';}else h+=a.above?'<li><b>Scenario:</b> <b class="up">bullish</b> zolang de koers boven '+usd(a.r1)+' sluit. Een slot daaronder brengt het bearish scenario terug.</li>'
- :'<li><b>Scenario:</b> <b class="dn">bearish</b> zolang de koers onder '+(a.r1!==undefined?usd(a.r1):'de weerstand')+' blijft.'+(a.s1!==undefined?' Eerste steun: '+usd(a.s1)+'.':'')+'</li>';
+const sc=a.above?'opwaarts':'neerwaarts';
+h+='<li><b>Scenario:</b> '+W(sc)+(ip&&ip[pre+'_scenario']?', '+lc(nl2(ip[pre+'_scenario'])):(a.above?', zolang de koers boven '+usd(a.r1)+' sluit. Een slot daaronder brengt het neerwaartse scenario terug.':', zolang de koers onder '+(a.r1!==undefined?usd(a.r1):'de weerstand')+' blijft.'+(a.s1!==undefined?' Eerste steun: '+usd(a.s1)+'.':'')))+'</li>';
 return h;}
+
 function updateAnalysis(){try{const lastD=((DATA.candles||[]).at(-1)||{}).d||BASE_LAST;
 document.getElementById('tech-cap').textContent='Koersen t/m slot '+new Date(lastD+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})+'.';
 document.getElementById('ul-kort').innerHTML=buildUl(k,lastD,'kort');
@@ -243,7 +252,7 @@ function render(){
  ul.querySelectorAll('li:not(.mut)').forEach(x=>{const m=x.textContent.match(/(\d+) dec/);if(m&&Date.now()-new Date(2026,11,+m[1])>4*864e5)x.remove()});
  data.items.filter(x=>Date.now()-new Date(x.t)<2*864e5).sort((a,b)=>new Date(a.t)-new Date(b.t)).forEach(x=>{
   const seen=(()=>{try{return localStorage.getItem('seenRonde')}catch(e){return null}})();const li=el('li','',(x.ronde===now.t&&seen!==now.t)?'live nieuw':'live');
-  li.append(el('b',nl(x.t)+'  : '),el('b',x.bull?'opwaarts':'neerwaarts',x.bull?'up':'dn'),el('br'));
+  li.append(el('b',nl(x.t)+' '),(()=>{const t=el('span',x.bull?'bullish':'bearish');t.className='tag '+(x.bull?'up':'dn');return t;})(),el('br'));
   const a=el(/^https:\/\//.test(x.url)?'a':'span',x.tekst+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
   li.append(a);ul.prepend(li)});
 try{localStorage.setItem('seenRonde',now.t)}catch(e){}
