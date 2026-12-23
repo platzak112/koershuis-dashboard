@@ -124,7 +124,7 @@ for h in headlines:
         ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(datetime.timezone(datetime.timedelta(hours=1))).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
-    items.append({"t": ts, "tekst": tr.get(h["title"], h["title"]), "url": h["link"], "bull": b >= s})
+    items.append({"t": ts, "ronde": now_iso, "tekst": tr.get(h["title"], h["title"]), "url": h["link"], "bull": b >= s})
 items = items[:10]
 
 data = {
