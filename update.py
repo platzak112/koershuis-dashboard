@@ -31,7 +31,12 @@ def news():
         root = ET.fromstring(r.read())
     out = []
     for i in root.iter("item"):
-        out.append({"title": i.findtext("title", ""), "link": i.findtext("link", ""), "pub": i.findtext("pubDate", "")})
+        full = i.findtext("title", "")
+        if " - " in full:
+            head, src = full.rsplit(" - ", 1)
+        else:
+            head, src = full, ""
+        out.append({"title": head, "bron": src, "link": i.findtext("link", ""), "pub": i.findtext("pubDate", "")})
     return out[:30]
 
 BULL = ["rally", "surge", "jump", "rise", "gain", "climb", "rebound", "tight", "cut", "draw"]
@@ -124,7 +129,7 @@ for h in headlines:
         ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(datetime.timezone(datetime.timedelta(hours=1))).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
-    items.append({"t": ts, "ronde": now_iso, "tekst": tr.get(h["title"], h["title"]), "url": h["link"], "bull": b >= s})
+    items.append({"t": ts, "ronde": now_iso, "tekst": tr.get(h["title"], h["title"]), "bron": h["bron"], "url": h["link"], "bull": b >= s})
 items = items[:10]
 
 data = {
