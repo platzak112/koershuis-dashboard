@@ -1,30 +1,19 @@
-import json, datetime, urllib.request, re, email.utils
+import json, datetime, urllib.request, re, email.utils, os
 import xml.etree.ElementTree as ET
 import yfinance as yf
 
-
-try:
-    from deep_translator import GoogleTranslator
-except Exception:
-    import subprocess, sys
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "deep-translator"], check=False)
-    try:
-        from deep_translator import GoogleTranslator
-    except Exception:
-        GoogleTranslator = None
-
-print("vertaler beschikbaar:", GoogleTranslator is not None)
-
-def to_dutch(text):
-    if GoogleTranslator is None or not text:
-        return text
-    try:
-        return GoogleTranslator(source="en", target="nl").translate(text) or text
-    except Exception as e:
-        print("VERTALING MISLUKT:", repr(e))
-        return text
-
 NOW = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1)))
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
+MODEL = "gemini-flash-latest"
+GURL = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent?key="
+
+def gemini(prompt, want_json=True):
+    cfg = {"responseMimeType": "application/json"} if want_json else {}
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}).encode()
+    req = urllib.request.Request(GURL + GEMINI_KEY, data=body, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        resp = json.loads(r.read())
+    return json.loads(resp["candidates"][0]["content"]["parts"][0]["text"])
 
 def candles(ticker):
     df = yf.download(ticker, period="3mo", interval="1d", progress=False, auto_adjust=False)
@@ -63,18 +52,25 @@ def score(items):
         return 50
     return max(0, min(100, round(50 + 50 * (b - s) / (b + s))))
 
-def load_old():
+def translate_missing(titles, cache):
+    """Vertaal alleen koppen die nog niet in de cache staan, in één verzoek."""
+    todo = [t for t in titles if t and t not in cache]
+    if not todo or not GEMINI_KEY:
+        return cache
+    prompt = ("Vertaal de volgende nieuwskoppen naar het Nederlands. Antwoord uitsluitend als JSON-array van strings, "
+              "in exact dezelfde volgorde en met hetzelfde aantal items. Geen uitleg.\n" + json.dumps(todo, ensure_ascii=False))
     try:
-        with open("data.json", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return {"hist": [], "items": []}
-
-
-GEMINI_KEY = __import__("os").environ.get("GEMINI_API_KEY", "")
+        out = gemini(prompt)
+        if isinstance(out, list) and len(out) == len(todo):
+            for en, nl in zip(todo, out):
+                cache[en] = str(nl)
+        else:
+            print("vertaling: onverwacht formaat", len(out) if isinstance(out, list) else type(out))
+    except Exception as e:
+        print("VERTALING MISLUKT:", repr(e))
+    return cache
 
 def interpret(wti_candles, prev):
-    """Laat Gemini de koersdata duiden. Alleen opnieuw als er een nieuwe candle is."""
     if not GEMINI_KEY or not wti_candles:
         return prev
     last_d = wti_candles[-1]["d"]
@@ -89,20 +85,20 @@ def interpret(wti_candles, prev):
               "kort = laatste 16 candles, lang = alle candles. "
               "Trend: een of twee zinnen. Scenario: een of twee zinnen met een concreet prijsniveau en wat het betekent. "
               "Noem geen advies. Verzin geen cijfers die niet in de data staan.\n\n" + table)
-    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
-                       "generationConfig": {"responseMimeType": "application/json"}}).encode()
-    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + GEMINI_KEY
     try:
-        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            resp = json.loads(r.read())
-        txt = resp["candidates"][0]["content"]["parts"][0]["text"]
-        out = json.loads(txt)
+        out = gemini(prompt)
         out["for"] = last_d
         return out
     except Exception as e:
-        print("interpretatie mislukt:", e)
+        print("interpretatie mislukt:", repr(e))
         return prev
+
+def load_old():
+    try:
+        with open("data.json", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {"hist": [], "items": [], "tr": {}}
 
 old = load_old()
 wti = candles("CL=F")
@@ -119,6 +115,8 @@ hist = old.get("hist", [])
 hist.append({"t": now_iso, "score": sc, "brent": last_brent, "wti": last_wti})
 hist = hist[-200:]
 
+tr = translate_missing([h["title"] for h in headlines], old.get("tr", {}))
+
 items = []
 for h in headlines:
     b, s = sentiment(h["title"])
@@ -126,7 +124,7 @@ for h in headlines:
         ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(datetime.timezone(datetime.timedelta(hours=1))).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
-    items.append({"t": ts, "tekst": to_dutch(h["title"]), "url": h["link"], "bull": b >= s})
+    items.append({"t": ts, "tekst": tr.get(h["title"], h["title"]), "url": h["link"], "bull": b >= s})
 items = items[:10]
 
 data = {
@@ -137,9 +135,10 @@ data = {
              "brentSlot": brent_slot, "wtiSlot": wti_slot},
     "items": items,
     "interp": interpret(wti, old.get("interp")),
+    "tr": tr,
 }
 with open("data.json", "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
 with open("data.js", "w", encoding="utf-8") as f:
     f.write("window.DATA = " + json.dumps(data, ensure_ascii=False) + ";")
-print("ok", sc, last_wti, last_brent)
+print("ok", sc, last_wti, last_brent, "koppen vertaald:", sum(1 for h in headlines if h["title"] in tr))
