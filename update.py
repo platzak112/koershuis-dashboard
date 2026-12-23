@@ -1,6 +1,25 @@
-import json, datetime, urllib.request, re
+import json, datetime, urllib.request, re, email.utils
 import xml.etree.ElementTree as ET
 import yfinance as yf
+
+
+try:
+    from deep_translator import GoogleTranslator
+except Exception:
+    import subprocess, sys
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "deep-translator"], check=False)
+    try:
+        from deep_translator import GoogleTranslator
+    except Exception:
+        GoogleTranslator = None
+
+def to_dutch(text):
+    if GoogleTranslator is None or not text:
+        return text
+    try:
+        return GoogleTranslator(source="en", target="nl").translate(text) or text
+    except Exception:
+        return text
 
 NOW = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1)))
 
@@ -48,6 +67,40 @@ def load_old():
     except Exception:
         return {"hist": [], "items": []}
 
+
+GEMINI_KEY = __import__("os").environ.get("GEMINI_API_KEY", "")
+
+def interpret(wti_candles, prev):
+    """Laat Gemini de koersdata duiden. Alleen opnieuw als er een nieuwe candle is."""
+    if not GEMINI_KEY or not wti_candles:
+        return prev
+    last_d = wti_candles[-1]["d"]
+    if prev and prev.get("for") == last_d:
+        return prev
+    rows = wti_candles[-40:]
+    table = "\n".join(f'{r["d"]} O{r["o"]} H{r["h"]} L{r["l"]} C{r["c"]}' for r in rows)
+    prompt = ("Je bent olie-analist. Hieronder staan dagcandles van WTI (datum, open, hoog, laag, slot). "
+              "Geef een korte interpretatie in het Nederlands, alleen op basis van deze data. "
+              "Antwoord uitsluitend als JSON met precies deze sleutels: "
+              "kort_trend, kort_scenario, lang_trend, lang_scenario. "
+              "kort = laatste 16 candles, lang = alle candles. "
+              "Trend: een of twee zinnen. Scenario: een of twee zinnen met een concreet prijsniveau en wat het betekent. "
+              "Noem geen advies. Verzin geen cijfers die niet in de data staan.\n\n" + table)
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"responseMimeType": "application/json"}}).encode()
+    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + GEMINI_KEY
+    try:
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            resp = json.loads(r.read())
+        txt = resp["candidates"][0]["content"]["parts"][0]["text"]
+        out = json.loads(txt)
+        out["for"] = last_d
+        return out
+    except Exception as e:
+        print("interpretatie mislukt:", e)
+        return prev
+
 old = load_old()
 wti = candles("CL=F")
 brent = candles("BZ=F")
@@ -66,7 +119,11 @@ hist = hist[-200:]
 items = []
 for h in headlines:
     b, s = sentiment(h["title"])
-    items.append({"t": now_iso, "tekst": h["title"], "url": h["link"], "bull": b >= s})
+    try:
+        ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(datetime.timezone(datetime.timedelta(hours=1))).isoformat(timespec="minutes")
+    except Exception:
+        ts = now_iso
+    items.append({"t": ts, "tekst": to_dutch(h["title"]), "url": h["link"], "bull": b >= s})
 items = items[:10]
 
 data = {
@@ -76,6 +133,7 @@ data = {
     "last": {"score": sc, "brent": last_brent, "wti": last_wti,
              "brentSlot": brent_slot, "wtiSlot": wti_slot},
     "items": items,
+    "interp": interpret(wti, old.get("interp")),
 }
 with open("data.json", "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=1)

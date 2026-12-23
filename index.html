@@ -120,30 +120,16 @@ section.go:nth-child(3){animation-delay:.24s,.4s}
 </section>
 <section>
 <h2>Technische analyse WTI</h2>
-<div class="mut">Koersen t/m slot ma 14 december.</div>
+<div class="mut" id="tech-cap"></div>
 <div class="tabs"><button id="b1" aria-pressed="true" onclick="view(1)">Kort: 2 weken</button><button id="b2" aria-pressed="false" onclick="view(2)">Lang: sinds 28 sep</button></div>
 <div class="views"><div class="view" id="v1"><h3 class="vt">Kort: 2 weken</h3>
 <svg id="c" viewBox="0 0 400 370" role="img" aria-label="WTI dagcandles 26 november tot 11 december met steun, weerstand en dalende trendlijn"></svg>
-<ul>
-<li><b>Trend:</b> <b class="dn">neerwaarts</b>, maar de laatste candle breekt omhoog. WTI staat 26,8% lager dan drie maanden geleden en onder het 5-daags (80,19) en 10-daags gemiddelde (82,34).</li>
-<li id="a-brk"><b>Uitbraak:</b> 17 dec sloot WTI op $81,51, boven de weerstand van $80,80. Dat maakt de eerdere dalende scenario's ongeldig.</li>
-<li id="a-recent"><b>Recent:</b> 16 dec sloot op $78,34, 17 dec op $81,51 met een hoogste koers van $82,05.</li>
-<li><b>Steun:</b> $75,68 (laagste van vrijdag). Daaronder is $75 het eerstvolgende ronde niveau.</li>
-<li id="a-weer"><b>Weerstand:</b> $84,86, dan $88,09.</li>
-<li id="a-scen"><b>Scenario:</b> <b class="up">bullish</b> zolang de koers boven $80,80 sluit. Een slot daaronder brengt het bearish scenario terug.</li>
-</ul>
+<ul id="ul-kort"></ul>
 <div class="mut">Dagcandles (groen omhoog, rood omlaag). S = steun, R = weerstand, stippellijnen 82,28 en 80,80 = gebroken steun, gekleurde schuine lijn = dalende trend. Data: Investing.com; slot 11 dec is de officiële slotprijs, de dagtop van die dag is gelijkgesteld aan de opening omdat de bron daar niet klopt. Candle 14 dec: open en laagste uit een tussentijdse stand, dagtop uit ochtenddata, slot is de officiële slotprijs; controleer op je platform.</div>
 </div>
 <div class="view" id="v2" hidden><h3 class="vt">Lang: sinds 28 sep</h3>
 <svg id="c2" viewBox="0 0 400 370" role="img" aria-label="WTI dagcandles 28 september tot 11 december met steun, weerstand en dalende trendlijn"></svg>
-<ul>
-<li><b>Trend:</b> <b class="dn">neerwaarts</b>. Sinds de top van $104,99 (30 okt) zijn de grote toppen steeds lager: $88,49, $88,09 en $84,86.</li>
-<li><b>Uitbraak:</b> het slot van $77,20 ligt onder $79,07, de bodem van 24 november. Vrijdag was het laagste punt van deze hele periode.</li>
-<li><b>Maandag:</b> slot $77,52, nog onder $79,07 en dus geen terugkeer boven de uitgebroken bodem.</li>
-<li><b>Steun:</b> $75,68, daaronder $75,00. Binnen deze grafiek ligt er geen lagere historische steun.</li>
-<li><b>Weerstand:</b> $79,07, dan de zone $88,09 tot $88,49, waar de koers meermaals is gedraaid.</li>
-<li id="b-scen"><b>Scenario:</b> de dalende lijn is doorbroken door de slotkoers van 17 dec ($81,51). Onder $79,07 wordt het bearish scenario weer relevant. De grote trend draait pas boven $88,49.</li>
-</ul>
+<ul id="ul-lang"></ul>
 <div class="mut">Van 28 t/m 30 oktober alleen slotkoersen (streepjes). De reeks loopt over een contractwissel en komt uit momentopnames van Investing.com; controleer niveaus op je handelsplatform.</div>
 </div>
 </div>
@@ -182,21 +168,32 @@ return{brk:(above?lastD+' sloot WTI op ':lastD+' sloot WTI op ')+usd(last[3])+(r
 recent:'vorige candle sloot op '+usd(prev[3])+', laatste op '+usd(last[3])+' met een hoogste koers van '+usd(last[1])+'.',
 weer:res.length?res.slice(0,2).map(usd).join(', ')+'.':'Geen weerstand boven de laatste slotkoers.',
 above,r1,s1};}
+function buildUl(C,lastD,pre){const a=analyseTxt(C,lastD);if(!a)return '';const ip=(data.interp&&data.interp.for===lastD)?data.interp:null;const T=trendInfo(C);const first=C[0],last=C[C.length-1];
+const pctN=(last[3]-first[3])/first[3]*100;const pct=Math.abs(pctN).toFixed(1).replace('.',',');
+const ma=C.slice(-10).reduce((x,c)=>x+c[3],0)/Math.min(10,C.length);
+const trend=(T.down&&T.down.chain.length>1)?'neerwaarts':((T.up&&T.up.chain.length>1)?'opwaarts':'zijwaarts');
+const cls=trend==='neerwaarts'?'dn':(trend==='opwaarts'?'up':'');
+let h=ip&&ip[pre+'_trend']?'<li><b>Trend:</b> '+ip[pre+'_trend']+'</li>':'<li><b>Trend:</b> <b class="'+cls+'">'+trend+'</b>. Sinds de eerste candle ('+usd(first[0])+') staat de koers '+pct+'% '+(pctN<0?'lager':'hoger')+'.</li>';
+h+='<li><b>Gemiddelde:</b> 10-daags gemiddelde '+usd(ma)+'.</li>';
+h+='<li><b>Uitbraak:</b> '+a.brk+'</li>';
+h+='<li><b>Recent:</b> '+a.recent+'</li>';
+h+='<li><b>Steun:</b> '+(a.s1!==undefined?usd(a.s1)+'.':'geen steun onder de laatste slotkoers.')+'</li>';
+h+='<li><b>Weerstand:</b> '+a.weer+'</li>';
+if(ip&&ip[pre+'_scenario']){h+='<li><b>Scenario:</b> '+ip[pre+'_scenario']+'</li>';}else h+=a.above?'<li><b>Scenario:</b> <b class="up">bullish</b> zolang de koers boven '+usd(a.r1)+' sluit. Een slot daaronder brengt het bearish scenario terug.</li>'
+ :'<li><b>Scenario:</b> <b class="dn">bearish</b> zolang de koers onder '+(a.r1!==undefined?usd(a.r1):'de weerstand')+' blijft.'+(a.s1!==undefined?' Eerste steun: '+usd(a.s1)+'.':'')+'</li>';
+return h;}
 function updateAnalysis(){try{const lastD=((data.candles||[]).at(-1)||{}).d||BASE_LAST;
-const a=analyseTxt(k,lastD);if(a){
-document.getElementById('a-brk').innerHTML='<b>Uitbraak:</b> '+a.brk;
-document.getElementById('a-recent').innerHTML='<b>Recent:</b> '+a.recent;
-document.getElementById('a-weer').innerHTML='<b>Weerstand:</b> '+a.weer;
-document.getElementById('a-scen').innerHTML=a.above?'<b>Scenario:</b> <b class="up">bullish</b> zolang de koers boven '+usd(a.r1)+' sluit. Een slot daaronder brengt het bearish scenario terug.'
- :'<b>Scenario:</b> <b class="dn">bearish</b> zolang de koers onder '+(a.r1!==undefined?usd(a.r1):'de weerstand')+' blijft.'+(a.s1!==undefined?' Eerste steun: '+usd(a.s1)+'.':'');}
-const b=analyseTxt(L,lastD);if(b&&b.r1!==undefined){document.getElementById('b-scen').innerHTML='<b>Scenario:</b> '+(b.above?'<b class="up">bullish</b> boven '+usd(b.r1)+'.':'<b class="dn">bearish</b> onder '+usd(b.r1)+'.');}
+document.getElementById('tech-cap').textContent='Koersen t/m slot '+new Date(lastD+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})+'.';
+document.getElementById('ul-kort').innerHTML=buildUl(k,lastD,'kort');
+document.getElementById('ul-lang').innerHTML=buildUl(L,lastD,'lang');
 }catch(e){}}
+function dl(d){return new Date(d+'T12:00:00').toLocaleDateString('nl-NL',{day:'numeric',month:'short'}).replace('.','');}
 const k=DATA.candles.slice(-16).map(c=>[c.o,c.h,c.l,c.c]);
 const n=k.length,x=i=>7+i*(330.4/(n-1)),y=v=>15+(90-v)*20;
 let s='';
 [[88.09,'R 88,09'],[84.86,'R 84,86'],[82.28,'82,28'],[80.8,'80,80'],[75.68,'S 75,68'],[75,'S 75,00']].forEach(([v,t])=>s+=`<line x1="4" x2="346" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${v<76?'none':'5 4'}"/><text x="350" y="${y(v)+(v==75?9:v==75.68?0:4)}">${t}</text>`);
 k.forEach(([o,h,l,c],i)=>{const f=c>=o?'#43d6a0':'#ff6678';s+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(h)}" y2="${y(l)}" stroke="${f}" stroke-width="2"/><rect x="${x(i)-8}" y="${y(Math.max(o,c))}" width="16" height="${Math.max(2,Math.abs(o-c)*20)}" fill="${f}"/>`});
-const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">26 nov</text><text x="300" y="364">15 dec</text>`;
+const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">${dl(DATA.candles.slice(-16)[0].d)}</text><text x="300" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
 document.getElementById('c').innerHTML=s;
 </script>
 <script>
@@ -212,7 +209,7 @@ const X=i=>7+i*5.9,Y=v=>15+(106-v)*10.6;let g='';
 [[104.99,'R 104,99'],[84.86,'84,86'],[79.07,'79,07'],[75.68,'S 75,68'],[75,'S 75,00']].forEach(([v,t])=>g+=`<line x1="4" x2="346" y1="${Y(v)}" y2="${Y(v)}" stroke="#93a2bb" stroke-width="${v==84.86?0.6:1}" stroke-dasharray="${v<76?'none':'5 4'}"/><text x="350" y="${Y(v)+(v==75?9:v==75.68?0:4)}">${t}</text>`);
 g+=`<rect x="4" y="${Y(88.49)}" width="342" height="${Y(88.09)-Y(88.49)}" fill="#93a2bb" opacity="0.35"/><text x="348" y="${Y(88.29)+3}" style="font-size:10px">88,09–88,49</text>`;
 L.forEach((r,i)=>{if(r.length<4){g+=`<line x1="${X(i)-2.5}" x2="${X(i)+2.5}" y1="${Y(r[0])}" y2="${Y(r[0])}" stroke="#edf2fb" stroke-width="2"/>`;return}const[o,h,l,c]=r,f=c>=o?'#43d6a0':'#ff6678';g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${Y(h)}" y2="${Y(l)}" stroke="${f}"/><rect x="${X(i)-2.2}" y="${Y(Math.max(o,c))}" width="4.4" height="${Math.max(1.5,Math.abs(o-c)*10.6)}" fill="${f}"/>`});
-const T2=trendInfo(L);g+=`${lineSvg(T2,L,X,Y)}<text x="4" y="364">28 sep</text><text x="300" y="364">15 dec</text>`;
+const T2=trendInfo(L);g+=`${lineSvg(T2,L,X,Y)}<text x="4" y="364">${dl(DATA.candles[0].d)}</text><text x="300" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
 document.getElementById('c2').innerHTML=g;
 </script>
 <script>
@@ -244,7 +241,7 @@ function render(){
  ul.querySelectorAll('li:not(.mut)').forEach(x=>{const m=x.textContent.match(/(\d+) dec/);if(m&&Date.now()-new Date(2026,11,+m[1])>4*864e5)x.remove()});
  data.items.filter(x=>Date.now()-new Date(x.t)<2*864e5).sort((a,b)=>new Date(a.t)-new Date(b.t)).forEach(x=>{
   const li=el('li','',x.ronde===now.t?'live nieuw':'live');
-  li.append(el('b',nl(x.t)+' (bericht): '),el('b',x.bull?'Bullish':'Bearish',x.bull?'up':'dn'),el('br'));
+  li.append(el('b',nl(x.t)+'  : '),el('b',x.bull?'Bullish':'Bearish',x.bull?'up':'dn'),el('br'));
   const a=el(/^https:\/\//.test(x.url)?'a':'span',x.tekst+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
   li.append(a);ul.prepend(li)});
 }
