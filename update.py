@@ -13,12 +13,15 @@ except Exception:
     except Exception:
         GoogleTranslator = None
 
+print("vertaler beschikbaar:", GoogleTranslator is not None)
+
 def to_dutch(text):
     if GoogleTranslator is None or not text:
         return text
     try:
         return GoogleTranslator(source="en", target="nl").translate(text) or text
-    except Exception:
+    except Exception as e:
+        print("VERTALING MISLUKT:", repr(e))
         return text
 
 NOW = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1)))
