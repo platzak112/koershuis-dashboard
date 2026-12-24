@@ -69,23 +69,43 @@ def score(items):
         return 50
     return max(0, min(100, round(50 + 50 * (b - s) / (b + s))))
 
-def translate_missing(titles, cache):
-    """Vertaal alleen koppen die nog niet in de cache staan, in één verzoek."""
+def classify_missing(titles, cache):
+    """Vertaal en bepaal de richting van koppen die nog niet in de cache staan, in één verzoek."""
     todo = [t for t in titles if t and t not in cache]
     if not todo or not GEMINI_KEY:
         return cache
-    prompt = ("Vertaal de volgende nieuwskoppen naar het Nederlands. Antwoord uitsluitend als JSON-array van strings, "
-              "in exact dezelfde volgorde en met hetzelfde aantal items. Geen uitleg.\n" + json.dumps(todo, ensure_ascii=False))
+    prompt = ("Hieronder staan Engelse nieuwskoppen over olie (WTI/Brent). Geef per kop: "
+              "de Nederlandse vertaling in 'nl', en de verwachte richting van de olieprijs in 'r': "
+              "'opwaarts' als het nieuws de olieprijs waarschijnlijk omhoog duwt, 'neerwaarts' als het hem omlaag duwt, "
+              "'neutraal' als het niet duidelijk is. Antwoord uitsluitend als JSON-array met objecten {\"nl\":..., \"r\":...}, "
+              "in dezelfde volgorde en met hetzelfde aantal items.\n" + json.dumps(todo, ensure_ascii=False))
     try:
         out = gemini(prompt)
         if isinstance(out, list) and len(out) == len(todo):
-            for en, nl in zip(todo, out):
-                cache[en] = str(nl)
+            for en, obj in zip(todo, out):
+                if isinstance(obj, dict) and obj.get("r") in ("opwaarts", "neerwaarts", "neutraal"):
+                    cache[en] = {"nl": str(obj.get("nl", en)), "r": obj["r"]}
         else:
-            print("vertaling: onverwacht formaat", len(out) if isinstance(out, list) else type(out))
+            print("classificatie: onverwacht formaat")
     except Exception as e:
-        print("VERTALING MISLUKT:", repr(e))
+        print("CLASSIFICATIE MISLUKT:", repr(e))
     return cache
+
+def dedupe(headlines):
+    """Verwijder koppen die bijna dezelfde tekst hebben als een eerdere kop."""
+    import difflib
+    keep = []
+    for h in headlines:
+        t = re.sub(r"[^a-z0-9 ]", "", h["title"].lower())
+        dup = False
+        for k in keep:
+            kt = re.sub(r"[^a-z0-9 ]", "", k["title"].lower())
+            if difflib.SequenceMatcher(None, t, kt).ratio() > 0.6:
+                dup = True
+                break
+        if not dup:
+            keep.append(h)
+    return keep
 
 def interpret(wti_candles, prev):
     if not GEMINI_KEY or not wti_candles:
@@ -121,28 +141,66 @@ old = load_old()
 wti = candles("CL=F")
 brent = candles("BZ=F")
 headlines = news()
-sc = score(headlines)
 now_iso = NOW.isoformat(timespec="minutes")
 last_wti = wti[-1]["c"] if wti else None
 last_brent = brent[-1]["c"] if brent else None
 wti_slot = wti[-2]["c"] if len(wti) > 1 else last_wti
 brent_slot = brent[-2]["c"] if len(brent) > 1 else last_brent
 
-hist = old.get("hist", [])
-hist.append({"t": now_iso, "score": sc, "brent": last_brent, "wti": last_wti})
-hist = hist[-200:]
 
-tr = translate_missing([h["title"] for h in headlines], old.get("tr", {}))
-
+headlines = dedupe(headlines)
+tr2 = classify_missing([h["title"] for h in headlines], old.get("tr2", {}))
 items = []
 for h in headlines:
-    b, s = sentiment(h["title"])
+    info = tr2.get(h["title"])
+    if not info or info["r"] == "neutraal":
+        continue
+    b = info["r"] == "opwaarts"
     try:
         ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(datetime.timezone(datetime.timedelta(hours=1))).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
-    items.append({"t": ts, "ronde": now_iso, "tekst": tr.get(h["title"], h["title"]), "bron": h["bron"], "url": h["link"], "bull": b >= s})
+    items.append({"t": ts, "ronde": now_iso, "tekst": info["nl"], "bron": h["bron"], "url": h["link"], "bull": b})
 items = items[:10]
+
+archive = old.get("archief", [])
+known = set(a.get("url") for a in archive)
+for it in items:
+    if it["url"] not in known:
+        archive.append(it)
+        known.add(it["url"])
+cutoff = NOW - datetime.timedelta(days=7)
+def recent(a):
+    try:
+        return datetime.datetime.fromisoformat(a["t"]) >= cutoff
+    except Exception:
+        return False
+archive = sorted([a for a in archive if recent(a)], key=lambda a: a["t"])
+GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
+def bronweging(a):
+    b = (a.get("bron") or "").lower()
+    return 1.0 if any(g in b for g in GROTE_BRONNEN) else 0.6
+def tijdweging(a):
+    try:
+        age = (NOW - datetime.datetime.fromisoformat(a["t"])).total_seconds() / 86400
+    except Exception:
+        age = 7
+    return 0.5 ** (max(0, age) / 2)
+if archive:
+    tot = plus = 0.0
+    for a in archive:
+        w = bronweging(a) * tijdweging(a)
+        tot += w
+        plus += w if a["bull"] else -w
+    sc = round(50 + 50 * plus / tot) if tot else old.get("last", {}).get("score", 50)
+else:
+    sc = old.get("last", {}).get("score", 50)
+items = archive
+
+hist = old.get("hist", [])
+hist.append({"t": now_iso, "score": sc, "brent": last_brent, "wti": last_wti})
+hist = hist[-200:]
+
 
 data = {
     "updated": now_iso,
@@ -151,11 +209,12 @@ data = {
     "last": {"score": sc, "brent": last_brent, "wti": last_wti,
              "brentSlot": brent_slot, "wtiSlot": wti_slot},
     "items": items,
+    "archief": archive,
     "interp": interpret(wti, old.get("interp")),
-    "tr": tr,
+    "tr2": tr2,
 }
 with open("data.json", "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
 with open("data.js", "w", encoding="utf-8") as f:
     f.write("window.DATA = " + json.dumps(data, ensure_ascii=False) + ";")
-print("ok", sc, last_wti, last_brent, "koppen vertaald:", sum(1 for h in headlines if h["title"] in tr))
+print("ok", sc, last_wti, last_brent, "items:", len(items))
