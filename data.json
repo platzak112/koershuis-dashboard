@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:43+01:00",
+ "updated": "2026-12-24T21:19+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -102,16 +102,15 @@
    "score": 50,
    "brent": 87.78,
    "wti": 80.58
+  },
+  {
+   "t": "2026-12-24T21:19+01:00",
+   "score": 42,
+   "brent": 88.22,
+   "wti": 80.93
   }
  ],
  "candles": [
-  {
-   "d": "2026-09-24",
-   "o": 92.72,
-   "h": 96.78,
-   "l": 91.23,
-   "c": 94.61
-  },
   {
    "d": "2026-09-25",
    "o": 94.75,
@@ -558,104 +557,104 @@
    "o": 81.18,
    "h": 81.43,
    "l": 80.24,
-   "c": 80.58
+   "c": 80.93
   }
  ],
  "last": {
-  "score": 50,
-  "brent": 87.78,
-  "wti": 80.58,
+  "score": 42,
+  "brent": 88.22,
+  "wti": 80.93,
   "brentSlot": 90.65,
   "wtiSlot": 81.29
  },
  "items": [
   {
    "t": "2026-12-24T13:00+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "Current price of oil as of December 24, 2026",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Huidige olieprijs per 24 december 2026",
    "bron": "Fortune",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRN0REaUhZMV9DaVBueDdLYnp6R1JjNnBrX09Cc01DM0pWLUdjRFNiaFdFaHpRYTg1NnY5TU5tSy16NzdYUjFCc3d4N2tPTWp4MFN3bS1DZ3RHSW1VUEQ0U3lB?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-24T13:11+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+   "t": "2026-12-24T17:37+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Olieprijs daalt nu Trump zorgen over Iran verzacht, maar stevent af op grote jaarwinst",
    "bron": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-24T15:21+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
-   "bron": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOGdRbXdVUU1nUFZtTk1BV1pFbnpJUEsxVVVBdE5UZkQxU2V4R3JTRmJHWHV3OTNBWDk5UVV0b3ptMC1HeWcxMUVVbWJHU2NYZDlUSERxeUZLV1RiTzdpOFJaejNuM0pDUEthVU9hRlZCbFE1aVlVUTBTWGVlNlItd1hlNFpXWWxMZThDU05aOExLOU9OTGNIclZrLTNQelBqTVljY3B4Y0stY0JJYVlOaTdLa01pV3NFaEV4dncxWkI?oc=5",
+   "t": "2026-12-24T20:08+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Prijzen van ruwe olie onder druk nu aanvoer door het Midden-Oosten stroomt",
+   "bron": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkc4eFpNeS1ERXJJUTRlUGtsaXR3LS14Snh6dDcwNjh5cHRPZG92S09hSGVweHpwRG1KbkdKUE9aV1ZKVzZySE9FOXJ2NGFSU0Y2TVV6a09Cd2JDUUpPVUJFYnhZNjU4NGY3Rms1WjdDREdSeGhxeHRBa2QwV3VYc2prNEFFWE5BVHFfRWVLREdQYnExa2JR?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-24T15:21+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
-   "bron": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkpYcmtuU29HRmRubk9kX0t3MmVpWkw2R3Rxa2NENVFyUDNEbUNQTUtOX0lJOTZiakdMOEtkUVg5X29IR2hfS3d4ZzNIQ05PYmQtWkJuR05RTEVrX1paUTdUR2dlOHFONmdacEhTTXhsWENGUXQ4QzRTb2RtTHFjZC1HMjVJb292cjBkZnpmRWI?oc=5",
-   "bull": true
-  },
-  {
-   "t": "2026-12-24T12:28+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff as Middle East Supply Risks Persist",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelNGTGlLazlIalRhVnVSUnUzTlp0QlNoWHZPcW5aWDhkMTdRQlFsa0ZhTmI3MW9wUGdDT2dTWUNidEpJMkJnT2Z4TUpRQnBoZlBBTnJRYjh3Z0duNTRTdG9Tb0ZfSFB3UWk2NE5GV3hrWENnWUIyN3RKQW5iS3d0NDZzMmpnM0htY0hqY2JyT3ZsaklyRVJwS0JiNjlpNE9JNVpKV2FQbDRNY0hNcU9zRHpROG5kczlaMDZ2T0RpOWhvbFZ0anhVSXVwSjFZeU84eW9WVngwYlBBTF80TGl4TFNzWGdkX25FX1FmV2lR?oc=5",
-   "bull": false
-  },
-  {
-   "t": "2026-12-24T00:21+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "WTI Crude Oil futures fall 3.8%, snapping 5-day rally.",
-   "bron": "CME Group",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUlFuQVlROVc0TVQwczBtRHZoREt2UTIyRjR0ZjRSd1A3MXZoWW8xSHptMWcwTGI4YUwtSGdXUFlNRy1EaXpONTN6d1F0amVrTWFPWnpLRU5wYkk2NUhTZXhUbFFuZXVTOW1iQTllUm1yZ3g4NzF4eGZpN2NfVENEdDFvWkdZX0t0WERGRFBwbFZYRldTam14elhlZTF2RG5UUjJtVHlfTmtySUk1ODRVY0VNd3JTeVRfYnVON0xkREJqSHJvZXFR?oc=5",
-   "bull": true
-  },
-  {
-   "t": "2026-12-24T13:59+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "Oil Extends Losses as Middle East Supply Concerns Ease",
+   "t": "2026-12-24T20:21+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Oliefutures sluiten verdeeld in aanloop naar het feestdagenweekend",
    "bron": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-23T19:32+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "EIA: Amerikaanse voorraden ruwe olie stijgen met 800.000 vaten",
-   "bron": "Oil & Gas Journal",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+   "t": "2026-12-24T12:27+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "GERANGSCHIKT: De grootste producenten van ruwe olie in 2025 – Visual Capitalist – Bekijk hoe landen scoren",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-24T14:03+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
+   "t": "2026-12-24T20:54+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
    "tekst": "Olie stabiliseert met focus op aanvallen op scheepvaart in Midden-Oosten",
    "bron": "Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-24T08:35+01:00",
-   "ronde": "2026-12-24T15:43+01:00",
-   "tekst": "US crude oil inventories up 0.2% in week ending Dec. 18",
-   "bron": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0V0WkdzdTM1UVdmcC04eFlvSFFoelF4T2RHVFM1UkFaS1ZndlhEQ0FLdVFCVjVjY3ZCMklJOUthLVJkeEJna0V6WUtlamREWlVINHN0M2hWUjJsSGpQNVcxdV8zeG9oai1YT0tDMm1fUHhkampNNHRZS1lMWnMwQVlvbVZMbUNBWVlURU5pX2JMNm9ZN1JWdTRn?oc=5",
+   "t": "2026-12-24T20:43+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Afnemende zorgen over aanbod drukken prijzen van ruwe olie omlaag",
+   "bron": "Barchart.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFNnZFMwVjlsc081VlNzVnJJbVVkY256b25EbWdxMU5mc28taUtXSTIyZlkxcnB4N3NCSmhWVE9KTjdxTjZYRmpqTDI4d0ZHTVltQUhXcDJ3TE1Za2s1ZWVjcU15eHc0OTExeDl6UWVxc1pVS21sdlJpVUhlMU1iWjE5c3kzRlhUaDNsNVJsanR2c19jQnFCcC1EMA?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-24T18:54+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Olieprijs daalt door hogere Amerikaanse voorraden en afnemende risico's in het Midden-Oosten",
+   "bron": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHA1MC02Zl9sa0hFbk94YUNFNVJVcFM1MjVndlItQVA4YUQxUzlFc1V4VlVkb1JJeGxUSXN4OG5tRHRHQmhXaUNUOE5VZWJkMHFtb1BYMEhGdFRiZTBZbC1vRGtwMHM0M1NpSkpmUWkyQnptdDZSN2ZLY2E5dHpIOF9oWXduOUJJQTJkRzVIbmQ0d1VNb09tU05BZUZBTGhLLWVhZFVpU0ozUkhiWUwzVXdDdTFZNlRXQVptTQ?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-24T15:21+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Prijzen van ruwe olie vandaag: wat drijft WTI en waar beleggers nu op moeten letten",
+   "bron": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaE1NcTg4MjZma2FOWDN2cjh1RW5UeXhEZGxxczFJR3Rpb29Ia0duY2hiQnY2OUxRVWJCUmIyQXQtVXBUbElSLVRta0FpUXRvS3RHU3oyYzhUQlZMd2syb25EUFhwSXdralM4LUJkQkNvTE9yTlBENG5kT2lGUzRKZ2F3S3RnVldHYU43N19MWDQxRko0ZXBWamE5VjQ4czhhZkdIM1BSMDBFWVhNWUVJUGhpakRwTFk4SUpMU29yTzJ6UHBrN3EzN1RtejNMYzdvWl9zS1V4dkJwX0Z6T0RuSDFsc2ZaZ1Vnc1JnQno4RQ?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-24T15:36+01:00",
+   "ronde": "2026-12-24T21:19+01:00",
+   "tekst": "Eigenaar van Journey Financial legt de golfbewegingen uit van ruwe olieprijzen die economie en benzineprijzen aansturen",
+   "bron": "Raccoon Valley Radio",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRVRjOHMwR1VBaWxnQzJBaVIwWTQ3TmxaZkxuRkNDc3ZiQi01Nm1OQ1ZmUFpmNWlxbWktQzhQVDNaNHVzWUlGUTRuN0JabGFHNm1pOGYtMEFNMEw5R09EaE5zOHdnMEF4U3JGUFZtMFRjWFRLbUtYWHBBSzh5WnVGU0ljQUxsZE5ZVF9pQkFhZVdCUC1rakNkOEg4d2pXVm01YUg5Zkx0YmVDeFRTLUp3S1lic3VBTW5EM0VsWGR0WUFmY25qQ0ZqZ1hCS3JtZFU3aG5QOUpqaGF2cXFyUlpKemVHcw?oc=5",
    "bull": true
   }
  ],
  "interp": {
-  "kort_trend": "Over de laatste 16 candles is na een daling tot 75.57 een opwaarts herstel opgetreden richting 85.08, waarna de koers recent weer is teruggevallen tot 81.47.",
-  "kort_scenario": "Een daling onder 75.57 betekent een hervatting van de verkoopdruk op korte termijn, terwijl een uitbraak boven 85.08 wijst op verdere ruimte voor opwaarts herstel.",
-  "lang_trend": "Over de gehele meetperiode bevindt de markt zich in een duidelijke neerwaartse trend vanaf het hoogste punt van 104.99 naar het huidige niveau rond 81.47.",
-  "lang_scenario": "Een doorbraak onder het absolute dieptepunt van 75.57 bevestigt de voortzetting van de langetermijndaling, terwijl een stijging tot boven 104.99 vereist is om de heersende neerwaartse structuur ongedaan te maken.",
-  "for": "2026-12-23"
+  "kort_trend": "Over de laatste zestien sessies beweegt de markt na een scherpe daling en daaropvolgend herstel per saldo zijwaarts. Na een piek op 85.08 is de koers weer teruggevallen naar 80.93.",
+  "kort_scenario": "Een slotstand onder het recente dieptepunt van 75.57 bevestigt dat de verkoopdruk aanhoudt. Een uitbraak boven 85.08 wijst daarentegen op verdere ruimte voor opwaarts herstel.",
+  "lang_trend": "Over de gehele periode bevindt de olieprijs zich in een uitgesproken neerwaartse trend, gedaald vanaf de top op 104.99. Tussentijdse oplevingen zijn telkens gestrand op lagere toppen.",
+  "lang_scenario": "Een doorbraak onder het absolute dieptepunt van 75.57 betekent een voortzetting van de langetermijndaling. Een herstel boven de eerdere weerstand van 88.09 signaleert een mogelijke verzwakking van de dalende trend.",
+  "for": "2026-12-24"
  },
  "tr": {
   "U.S. Crude Oil Supplies Post Weekly Increase - WSJ": "Amerikaanse voorraden ruwe olie laten wekelijkse stijging zien - WSJ",
@@ -728,6 +727,28 @@
   "US Mars, Thunder Horse oil pipe flows skid amid storm output shut-ins": "Amerikaanse oliestromen via Mars en Thunder Horse dalen door stormgerelateerde productiestops",
   "Oil prices up more than 3% on escalating Middle East attacks": "Olieprijzen ruim 3% hoger door escalerende aanvallen in het Midden-Oosten",
   "Iraq's oil exports continue despite tanker attacks, oil ministry says": "Olie-export Irak gaat door ondanks aanvallen op tankers, aldus ministerie van Olie",
-  "Oil futures: Crude retreats as Trump rules out immediate strikes on Iran": "Oliefutures: Ruwe olie daalt nu Trump onmiddellijke aanvallen op Iran uitsluit"
+  "Oil futures: Crude retreats as Trump rules out immediate strikes on Iran": "Oliefutures: Ruwe olie daalt nu Trump onmiddellijke aanvallen op Iran uitsluit",
+  "Current price of oil as of December 24, 2026": "Huidige olieprijs per 24 december 2026",
+  "Oil slips as Trump eases Iran fears, but set for big annual gain": "Olieprijs daalt nu Trump zorgen over Iran verzacht, maar stevent af op grote jaarwinst",
+  "Crude Oil Prices Pressured as Supplies Flow Through the Middle East": "Prijzen van ruwe olie onder druk nu aanvoer door het Midden-Oosten stroomt",
+  "Oil Futures End Mixed Ahead of Holiday Weekend": "Oliefutures sluiten verdeeld in aanloop naar het feestdagenweekend",
+  "Easing Supply Concerns Knock Crude Oil Prices Lower": "Afnemende zorgen over aanbod drukken prijzen van ruwe olie omlaag",
+  "Oil Falls On Higher U.S. Inventories, Risks Easing In The Middle East": "Olieprijs daalt door hogere Amerikaanse voorraden en afnemende risico's in het Midden-Oosten",
+  "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next": "Prijzen van ruwe olie vandaag: wat drijft WTI en waar beleggers nu op moeten letten",
+  "Journey Financial Owner Explains the Ebbs and Flows of Crude Oil Prices Driving Economy and Gas Prices": "Eigenaar van Journey Financial legt de golfbewegingen uit van ruwe olieprijzen die economie en benzineprijzen aansturen",
+  "WTI Crude Oil futures fall 3.8%, snapping 5-day rally.": "WTI-futures voor ruwe olie dalen met 3,8% en doorbreken vijfdaagse rally",
+  "US crude oil inventories rise against market expectations": "Amerikaanse voorraden ruwe olie stijgen tegen marktverwachtingen in",
+  "Oil Gives Back War Premium After Tanker Attacks Spark Rally": "Olieprijs levert oorlogspremie in nadat tankeraanvallen rally ontketenden",
+  "Dollar Falls on Stock Strength and Crude Oil Weakness": "Dollar daalt door sterke aandelenmarkten en zwakte van ruwe olie",
+  "Crude Oil Dips Amid Easing Supply Concerns, U.S. Inventory Increase": "Ruwe olie daalt licht te midden van afnemende aanbodzorgen en stijging Amerikaanse voorraden",
+  "Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff as Middle East Supply Risks Persist": "Olieprijzen stabiliseren in handel op kerstavond na scherpe verkoopgolf, terwijl aanbodrisico's in Midden-Oosten aanhouden",
+  "Crude Oil Edges Lower; XPLR Infrastructure Shares Jump": "Ruwe olie daalt licht; aandelen XPLR Infrastructure schieten omhoog",
+  "US crude oil inventories up 0.2% in week ending Dec. 18": "Amerikaanse voorraden ruwe olie met 0,2% gestegen in week eindigend op 18 dec.",
+  "EU Adopts Broad 22nd Sanctions Package and Extends Validity of Sanctions Through 2029": "EU neemt breed 22e sanctiepakket aan en verlengt geldigheid van sancties tot en met 2029",
+  "EIA reports a build in US crude oil stocks": "EIA meldt toename van Amerikaanse voorraden ruwe olie",
+  "FILE PHOTO: A drone view shows oil tankers loading crude oil at the Basra Oil Terminal in Iraqi territorial waters, off the coast of Basra": "ARCHIEFFOTO: Een dronebeeld toont olietankers die ruwe olie laden bij de Basra Oil Terminal in de Iraakse territoriale wateren, voor de kust van Basra",
+  "Energy & Utilities Roundup: Market Talk": "Overzicht energie en nutsbedrijven: Market Talk",
+  "Brent Crude Oil vs. Dubai Crude Oil (Platts) BALMO Futures (Jan 27 D13) Trade Ideas — NYMEX:BDB13F2027": "Brent ruwe olie vs. Dubai ruwe olie (Platts) BALMO-futures (jan 27 D13) Handelsideeën — NYMEX:BDB13F2027",
+  "Western oil firms’ profits likely to top $200bn this year amid Iran war": "Winsten westerse oliemaatschappijen overstijgen dit jaar waarschijnlijk $ 200 mrd te midden van oorlog in Iran"
  }
 }
