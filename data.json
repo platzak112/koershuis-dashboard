@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:23+01:00",
+ "updated": "2026-12-24T01:44+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -84,6 +84,12 @@
    "score": 50,
    "brent": 88.39,
    "wti": 81.29
+  },
+  {
+   "t": "2026-12-24T01:44+01:00",
+   "score": 30,
+   "brent": 88.32,
+   "wti": 81.2
   }
  ],
  "candles": [
@@ -537,31 +543,31 @@
   },
   {
    "d": "2026-12-23",
-   "o": 84.38,
-   "h": 84.49,
-   "l": 80.63,
-   "c": 81.29
+   "o": 81.18,
+   "h": 81.29,
+   "l": 81.15,
+   "c": 81.2
   }
  ],
  "last": {
-  "score": 50,
-  "brent": 88.39,
-  "wti": 81.29,
+  "score": 30,
+  "brent": 88.32,
+  "wti": 81.2,
   "brentSlot": 93.9,
   "wtiSlot": 84.34
  },
  "items": [
   {
    "t": "2026-12-23T21:20+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
-   "tekst": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+   "ronde": "2026-12-24T01:44+01:00",
+   "tekst": "Olieprijzen sluiten 3% lager nadat Trump onmiddellijke militaire actie tegen Iran uitsluit",
    "bron": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
    "bull": true
   },
   {
    "t": "2026-12-23T17:18+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
    "tekst": "Amerikaanse voorraden ruwe olie laten wekelijkse stijging zien",
    "bron": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
@@ -569,7 +575,7 @@
   },
   {
    "t": "2026-12-23T13:15+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
    "tekst": "Huidige olieprijs per 23 december 2026",
    "bron": "Fortune",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVlhObXd5Ykl4NFdGQ1BSUEpucVltbkJ1MFVfZjZJU2lfSkZJUGRCSk0ySzFrN0ZzV3dSNk1WV1pkdXJwa1JVQmdrQkdYQXBPcWlHbzRsYnVyRG82b3BzZmdB?oc=5",
@@ -577,7 +583,7 @@
   },
   {
    "t": "2026-12-23T20:32+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
    "tekst": "Olieprijs daalt nadat Trump zegt geen directe plannen te hebben voor aanvallen op Iran",
    "bron": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
@@ -585,47 +591,47 @@
   },
   {
    "t": "2026-12-23T19:32+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
    "tekst": "EIA: Amerikaanse voorraden ruwe olie stijgen met 800.000 vaten",
    "bron": "Oil & Gas Journal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-23T19:00+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
-   "tekst": "Prijzen voor ruwe olie dalen naarmate spanningen in het Midden-Oosten afnemen",
+   "t": "2026-12-23T22:58+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
+   "tekst": "Afnemende spanningen in Midden-Oosten zetten prijzen van ruwe olie zwaar onder druk",
    "bron": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSE4yZWt3bTYwV0l1X19QNVBGMEtDVXVraDRLcjg3VHlucWR5TDlYbkdXcnRnNmpPV2Zkc1VmVkw1WVZObW9pYlNkN09IX18wdTZEaGJmVE8yWWpDTjR1dzZPRC1rb080T3pTdm8tZkdPUWJFTVBxNTBRcVBycTNvT2FJRVVBT3VwdVZPdA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbDFoMk1mVUYxR0duMzBVckh3cUYzNk9Cdm5pUE1aQl9MWEktaUtxOG1Id2d4cnhvcEJxNG9tOEl5ejNNOUJxZVJtMDlMejJ1Qk1jWkVlcmZCMEJZVm5pNTNNbWhOLVNjeE9peGRBcVp6d0RtcHcwOUtFdmp1YkctNkpib2trVnI3UW1F?oc=5",
    "bull": true
   },
   {
    "t": "2026-12-23T21:12+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
-   "tekst": "U.S. crude oil inventories increase by 0.8 million barrels",
+   "ronde": "2026-12-24T01:44+01:00",
+   "tekst": "Amerikaanse voorraden ruwe olie stijgen met 0,8 miljoen vaten",
    "bron": "Oil & Gas 360",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpc1lrc2hMRm1lZ3NmeUVIZjNMU0JvSERVcDBQNHA3ZVVwckxocUpJY2dBTUxVRTlZNl9VZm80aVc4RUgwMHFGN2VvdnNFbmM3ckJveEp5UHQ0NUMxdkJfamlEYw?oc=5",
    "bull": true
   },
   {
    "t": "2026-12-23T15:00+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
    "tekst": "Iraanse olieblokkade kan de oorlog opnieuw doen oplaaien, waarschuwt DBS",
    "bron": "Crude Oil Prices Today | OilPrice.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xfRTZJRi1CUzhLTnNHZ0FiREYxS0VNLTJCQ19jamxlYmdXa0h4Z0pEaU1Ub3hKTUFuUDJxTzMxa2lqc2hPZElVeEJ4SERCODJHOWczVnducS12RkdDcDhOak1iTW00cF9JV0xFMlZacTdpLUN0QUUzMl91QzJpcU1zb0xJQnpSVkRhZzI5V1Q4eWY0a1Fna203WS15VmpGOXYwVG5tX1gxaU3SAbABQVVfeXFMUHhYOTlTVTRaR0JOWklRdHc0a2RBQk5xeDQwT01oWlNKMEUzekpIV2gwWVJzTXRfdWNwSUp0bjJ3NXljNkxqaXRjMmtraUN1RWxlTGtXRW1aOFpwZlg4ZThOdmliZHk0bnBMLUNYWjZVWU1kblZrYmVOVzU2M204WFFtWHlseXhEOF84R3IwNG1tc2REM1FPSm9BTFplVk5VZnlRTG1UYkx5LTVzSmI1U0c?oc=5",
    "bull": true
   },
   {
-   "t": "2026-12-23T21:14+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
-   "tekst": "Afnemende spanningen in Midden-Oosten zetten prijzen van ruwe olie zwaar onder druk",
-   "bron": "Barchart.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVJodTVwRzVtQ1kyTkZmWHZlQVlJLUFjbFBOajFabGRIVFFzM3gyaU9yRUtJRGg2UG1tNUlqekJYZkU1OWRCMWpzNHk0dzhzUm4zODlFRlhUNFdFUWtTTHNxQVJFb2c1MGJSc29rYWZtb2tDUzhYNTFrX0lKc1VfNk43Z0dDSzZWS2xkaWg2MFFSVHRNOWwtaGFFbw?oc=5",
-   "bull": true
+   "t": "2026-12-24T01:02+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
+   "tekst": "Olie daalt ruim 3% op 23 december nu vrees voor aanvallen op Iran afneemt",
+   "bron": "Nation Thailand",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0OXZNdi1xcnM3UURtaDV6YWlzX254Yml6aTU0czdtWkN1Zkx5M3NGYUE1aUtFV3hpQzdDRlJ0em5jM3gtUzdBS1dpVjJES3ZjX2IxNW1jbW92Tnl3ZE1V?oc=5",
+   "bull": false
   },
   {
    "t": "2026-12-23T10:06+01:00",
-   "ronde": "2026-12-23T22:23+01:00",
+   "ronde": "2026-12-24T01:44+01:00",
    "tekst": "GERANGSCHIKT: De grootste producenten van ruwe olie in 2025 – Visual Capitalist – Bekijk hoe landen scoren",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
@@ -699,6 +705,17 @@
   "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains": "Europese aandelen trekken aan voor kerst. Ruwe olie levert winsten van gisteren weer in",
   "Energy briefs–oil falls over Trump statement while the U.S. issues new warnings to Iran": "Energie in het kort – olie daalt na uitspraak Trump terwijl de VS nieuwe waarschuwingen afgeeft aan Iran",
   "EIA Cushing Crude Oil Stocks Change (Dec/18) 1.218M (Prev. -0.257M)": "EIA Cushing mutatie ruwe olievoorraden (18 dec.) 1,218M (vorige -0,257M)",
-  "ProShares K-1 Free Crude Oil ETF declares monthly distribution of $4.4333": "ProShares K-1 Free Crude Oil ETF kondigt maandelijkse uitkering van $ 4,4333 aan"
+  "ProShares K-1 Free Crude Oil ETF declares monthly distribution of $4.4333": "ProShares K-1 Free Crude Oil ETF kondigt maandelijkse uitkering van $ 4,4333 aan",
+  "Oil prices settle 3% lower after Trump rules out immediate military action against Iran": "Olieprijzen sluiten 3% lager nadat Trump onmiddellijke militaire actie tegen Iran uitsluit",
+  "U.S. crude oil inventories increase by 0.8 million barrels": "Amerikaanse voorraden ruwe olie stijgen met 0,8 miljoen vaten",
+  "Oil falls over 3% on Dec 23 as fears of strikes on Iran ease": "Olie daalt ruim 3% op 23 december nu vrees voor aanvallen op Iran afneemt",
+  "California’s Long-Dormant Oil Patch Is Showing Signs of Life": "Californië's lang sluimerende oliegebied toont tekenen van leven",
+  "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils": "FUJAIRAH-DATA: Voorraden olieproducten dalen met 24%, aangevoerd door stookolie",
+  "Libya reopens crude oil pipeline after 53-day shutdown": "Libië heropent pijpleiding voor ruwe olie na sluiting van 53 dagen",
+  "Oil Steadies With Attacks on Middle Eastern Shipping in Focus": "Olie stabiliseert met focus op aanvallen op scheepvaart in Midden-Oosten",
+  "US Mars, Thunder Horse oil pipe flows skid amid storm output shut-ins": "Amerikaanse oliestromen via Mars en Thunder Horse dalen door stormgerelateerde productiestops",
+  "Oil prices up more than 3% on escalating Middle East attacks": "Olieprijzen ruim 3% hoger door escalerende aanvallen in het Midden-Oosten",
+  "Iraq's oil exports continue despite tanker attacks, oil ministry says": "Olie-export Irak gaat door ondanks aanvallen op tankers, aldus ministerie van Olie",
+  "Oil futures: Crude retreats as Trump rules out immediate strikes on Iran": "Oliefutures: Ruwe olie daalt nu Trump onmiddellijke aanvallen op Iran uitsluit"
  }
 }
