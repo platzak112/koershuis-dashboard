@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:35+01:00",
+ "updated": "2026-12-25T08:02+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -119,6 +119,12 @@
    "t": "2026-12-25T01:35+01:00",
    "score": 23,
    "brent": 88.22,
+   "wti": 80.93
+  },
+  {
+   "t": "2026-12-25T08:02+01:00",
+   "score": 20,
+   "brent": 90.8,
    "wti": 80.93
   }
  ],
@@ -573,14 +579,22 @@
   }
  ],
  "last": {
-  "score": 23,
-  "brent": 88.22,
+  "score": 20,
+  "brent": 90.8,
   "wti": 80.93,
   "brentSlot": 90.65,
   "wtiSlot": 81.29
  },
  "items": [
   {
+   "t": "2026-12-23T21:20+01:00",
+   "ronde": "2026-12-25T08:02+01:00",
+   "tekst": "Olieprijzen sluiten 3% lager nadat Trump onmiddellijke militaire actie tegen Iran uitsluit",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "bull": false
+  },
+  {
    "t": "2026-12-24T00:21+01:00",
    "ronde": "2026-12-24T21:36+01:00",
    "tekst": "WTI-futures voor ruwe olie dalen 3,8% en doorbreken 5-daagse rally.",
@@ -690,11 +704,27 @@
    "tekst": "Wall Street gokt op goedkopere olie in 2027. Iemand kan Teheran maar beter inlichten",
    "bron": "The Dark Side Of The Boom",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RsOHpXb2FyQm9nQ2k5U3NUM3RPM1o1SFdyekhRMEg5Z1JscU9vWkJGdTZUbUhFdjQ4bmRtTkl3WlRUczZrNjU2N2RNXzNtekc3blU4aXVOcEJOX3VZU0dqOWlYbEduTUZJdEJJRjFNMllJcUo2d2NGcWFocGNsX1FIdw?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-25T06:29+01:00",
+   "ronde": "2026-12-25T08:02+01:00",
+   "tekst": "WTI-prijsvoorspelling: Mislukte uitbraak verhoogt neerwaarts risico",
+   "bron": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemwxZ2d6VFNkMTJyYWhtbkdBbS1iV0ZrUDRuLXZTOTBtaGEzZDdyRlRWTzFHOVdLZ3lSd0N5OTAzRzhtRHpPUnpqTkt5Y29WLVMzQVIwcENCbldodndzMzVYMy1mWTQzcnFEMGZzMTNmZjlERENUMTRjREdfeEN2N1MwdzlfbHBFZjdoalJOSVY3LUFONU8weC1wSFdKeEJJeTgtWUFETmd1QQ?oc=5",
    "bull": false
   }
  ],
  "archief": [
   {
+   "t": "2026-12-23T21:20+01:00",
+   "ronde": "2026-12-25T08:02+01:00",
+   "tekst": "Olieprijzen sluiten 3% lager nadat Trump onmiddellijke militaire actie tegen Iran uitsluit",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "bull": false
+  },
+  {
    "t": "2026-12-24T00:21+01:00",
    "ronde": "2026-12-24T21:36+01:00",
    "tekst": "WTI-futures voor ruwe olie dalen 3,8% en doorbreken 5-daagse rally.",
@@ -804,6 +834,14 @@
    "tekst": "Wall Street gokt op goedkopere olie in 2027. Iemand kan Teheran maar beter inlichten",
    "bron": "The Dark Side Of The Boom",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RsOHpXb2FyQm9nQ2k5U3NUM3RPM1o1SFdyekhRMEg5Z1JscU9vWkJGdTZUbUhFdjQ4bmRtTkl3WlRUczZrNjU2N2RNXzNtekc3blU4aXVOcEJOX3VZU0dqOWlYbEduTUZJdEJJRjFNMllJcUo2d2NGcWFocGNsX1FIdw?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-25T06:29+01:00",
+   "ronde": "2026-12-25T08:02+01:00",
+   "tekst": "WTI-prijsvoorspelling: Mislukte uitbraak verhoogt neerwaarts risico",
+   "bron": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemwxZ2d6VFNkMTJyYWhtbkdBbS1iV0ZrUDRuLXZTOTBtaGEzZDdyRlRWTzFHOVdLZ3lSd0N5OTAzRzhtRHpPUnpqTkt5Y29WLVMzQVIwcENCbldodndzMzVYMy1mWTQzcnFEMGZzMTNmZjlERENUMTRjREdfeEN2N1MwdzlfbHBFZjdoalJOSVY3LUFONU8weC1wSFdKeEJJeTgtWUFETmd1QQ?oc=5",
    "bull": false
   }
  ],
