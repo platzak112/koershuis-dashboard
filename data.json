@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:02+01:00",
+ "updated": "2026-12-25T15:49+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -124,6 +124,12 @@
   {
    "t": "2026-12-25T08:02+01:00",
    "score": 20,
+   "brent": 90.8,
+   "wti": 80.93
+  },
+  {
+   "t": "2026-12-25T15:49+01:00",
+   "score": 19,
    "brent": 90.8,
    "wti": 80.93
   }
@@ -579,13 +585,29 @@
   }
  ],
  "last": {
-  "score": 20,
+  "score": 19,
   "brent": 90.8,
   "wti": 80.93,
   "brentSlot": 90.65,
   "wtiSlot": 81.29
  },
  "items": [
+  {
+   "t": "2026-12-23T17:18+01:00",
+   "ronde": "2026-12-25T15:49+01:00",
+   "tekst": "Amerikaanse voorraden ruwe olie laten wekelijkse stijging zien",
+   "bron": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-23T19:32+01:00",
+   "ronde": "2026-12-25T15:49+01:00",
+   "tekst": "EIA: Amerikaanse voorraden ruwe olie met 800.000 vaten gestegen",
+   "bron": "Oil & Gas Journal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+   "bull": false
+  },
   {
    "t": "2026-12-23T21:20+01:00",
    "ronde": "2026-12-25T08:02+01:00",
@@ -716,6 +738,22 @@
   }
  ],
  "archief": [
+  {
+   "t": "2026-12-23T17:18+01:00",
+   "ronde": "2026-12-25T15:49+01:00",
+   "tekst": "Amerikaanse voorraden ruwe olie laten wekelijkse stijging zien",
+   "bron": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-23T19:32+01:00",
+   "ronde": "2026-12-25T15:49+01:00",
+   "tekst": "EIA: Amerikaanse voorraden ruwe olie met 800.000 vaten gestegen",
+   "bron": "Oil & Gas Journal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+   "bull": false
+  },
   {
    "t": "2026-12-23T21:20+01:00",
    "ronde": "2026-12-25T08:02+01:00",
