@@ -94,7 +94,7 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
 :root[data-theme="light"] ul.tl li.nieuw{color:#1C4F3C;background:#FFEDE0}
 @keyframes flitsLicht{0%{box-shadow:0 0 0 0 rgba(227,215,199,0)}40%{box-shadow:0 0 0 6px #E3D7C7}100%{box-shadow:0 0 0 0 rgba(227,215,199,0)}}
 :root[data-theme="light"] section.go{animation-name:blokIn,flitsLicht}
-@media(min-width:900px){:root[data-theme="light"] #v1,:root[data-theme="light"] #v2{background:rgba(28,79,60,.12)}
+@media(min-width:900px){:root[data-theme="light"] #v1,:root[data-theme="light"] #v2{background:#FFEDE0}
 }:root[data-theme="light"] .tabs button{color:#1C4F3C}
 :root[data-theme="light"] .tabs button[aria-pressed="true"]{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
 :root[data-theme="light"] button#rf{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
@@ -264,6 +264,7 @@ const nl=t=>new Date(t).toLocaleString('nl-NL',{timeZone:'Europe/Amsterdam',week
 const pct=(a,b)=>{const v=(a-b)/b*100;return(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1).replace('.',',')+'%'};
 const usd=v=>'$'+v.toFixed(2).replace('.',',');
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+const STEMPELS=()=>{try{return JSON.parse(localStorage.getItem('stempels')||'[]')}catch(e){return[]}};
 function render(){
  const d=data.last;if(!d)return;
  const now=data.hist.at(-1);const ymd=new Date(now.t).toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});const mid=new Date(ymd+'T00:00:00+01:00');
@@ -276,8 +277,8 @@ function render(){
  const diff=prev?now.score-prev.score:0;
  const chg=big.nextElementSibling;chg.className='';if(prev){chg.textContent='Laatste 24 uur: ';const val=el('b',(diff>0?'+':diff<0?'−':'')+Math.abs(diff)+' punten ('+pct(now.score,prev.score)+')',diff<0?'dn':diff>0?'up':'');chg.appendChild(val);}else{chg.textContent='Geen meting van vóór vandaag om mee te vergelijken.';}
  const vs=[...document.querySelectorAll('h2')].find(x=>x.textContent==='Sentiment vs prijs').parentElement;
- const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Meting</th><th>Score</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);data.hist.slice(-5).reverse().forEach(x=>{const r=t.insertRow(),q=data.hist.indexOf(x),p=data.hist[q-1];r.insertCell().textContent=nl(x.t);r.insertCell().textContent=x.score;r.insertCell().textContent=p?pct(x.brent,p.brent):'–';r.insertCell().textContent=p?pct(x.wti,p.wti):'–'});
- vs.querySelector('.mut').textContent='Elke regel is een meting op dat moment, automatisch of doordat jij op Vernieuwen drukte. Nederlandse tijd.';
+ const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Meting</th><th>Score</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);const SH=STEMPELS();SH.slice(-5).reverse().forEach(x=>{const r=t.insertRow(),q=SH.indexOf(x),p=SH[q-1];r.insertCell().textContent=nl(x.t);r.insertCell().textContent=x.score;r.insertCell().textContent=p?pct(x.brent,p.brent):'–';r.insertCell().textContent=p?pct(x.wti,p.wti):'–'});
+ vs.querySelector('.mut').textContent='Elke regel is een stempel van jouw eigen verversing (op dit apparaat). Nederlandse tijd.';
  const ul=sec.querySelector('ul.tl');
  ul.querySelectorAll('li.nieuw').forEach(x=>x.classList.remove('nieuw'));
  ul.querySelectorAll('li.live').forEach(x=>x.remove());
@@ -296,25 +297,26 @@ function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).for
 var WORKER_URL='https://hetkoershuis.replay-et.workers.dev';
 btn.onclick=async function(){
  if(btn.disabled)return;
- btn.disabled=true;
- var vorige=(window.DATA&&window.DATA.updated)||null;
- st.innerHTML='Meting starten\u2026';
+ btn.disabled=true;st.innerHTML='Verversen\u2026';
+ var live=null,vers=null;
  try{
-  var r=await fetch(WORKER_URL,{method:'POST'});
-  var j=await r.json().catch(function(){return{}});
-  if(!r.ok||j.ok===false){st.innerHTML='Kon geen nieuwe meting starten. Probeer het zo nog eens.';btn.disabled=false;return;}
- }catch(e){st.innerHTML='Kon de verversserver niet bereiken.';btn.disabled=false;return;}
- st.innerHTML='Bezig met meten\u2026 (ca. 20-40 sec.)';
- var pogingen=0,max=24;
- var iv=setInterval(async function(){
-  pogingen++;
-  try{
-   var resp=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
-   var nw=await resp.json();
-   if(nw&&nw.updated&&nw.updated!==vorige){clearInterval(iv);st.innerHTML='';location.reload();return;}
-  }catch(e){}
-  if(pogingen>=max){clearInterval(iv);st.innerHTML='Dit duurt langer dan verwacht. Probeer het zo nog eens.';btn.disabled=false;}
- },5000);
+  var res=await Promise.all([
+   fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null}),
+   fetch(WORKER_URL,{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null})
+  ]);
+  vers=res[0];live=res[1];
+ }catch(e){}
+ if(vers&&vers.last&&vers.hist&&vers.items)data=Object.assign({},data,vers,{candles:data.candles});
+ var liveOk=live&&isFinite(live.brent)&&isFinite(live.wti)&&live.brent>0&&live.wti>0;
+ if(liveOk){data.last=Object.assign({},data.last,{brent:live.brent,wti:live.wti});}
+ try{
+  var sh=STEMPELS();
+  sh.push({t:new Date().toISOString(),score:data.last.score,brent:data.last.brent,wti:data.last.wti});
+  localStorage.setItem('stempels',JSON.stringify(sh.slice(-50)));
+ }catch(e){}
+ try{render()}catch(e){st.textContent='Weergave mislukt: '+e.message;btn.disabled=false;return;}
+ st.innerHTML=liveOk?'<span class="laatste-meting">Ververst: '+nl(new Date())+'</span>':'Koersen niet live op te halen; laatste bekende koersen getoond.';
+ btn.disabled=false;
 };
 })();
 </script>
