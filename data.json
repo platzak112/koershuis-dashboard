@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:07+01:00",
+ "updated": "2026-12-26T21:23+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -178,6 +178,12 @@
   {
    "t": "2026-12-26T20:07+01:00",
    "score": 39,
+   "brent": 90.8,
+   "wti": 80.93
+  },
+  {
+   "t": "2026-12-26T21:23+01:00",
+   "score": 42,
    "brent": 90.8,
    "wti": 80.93
   }
@@ -633,7 +639,7 @@
   }
  ],
  "last": {
-  "score": 39,
+  "score": 42,
   "brent": 90.8,
   "wti": 80.93,
   "brentSlot": 90.65,
@@ -1007,6 +1013,14 @@
    "bron": "IntelliNews",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREpZR1JNZzR2TWdVc0wxM1M1SEdUTy10SFVGcHlEUlZQSnp4VWZwakNNeV90RlNrbUgyeWhEUmJFU2o4VnhYRFd2aVg5S3MzcFR0RGN0RUxQYzBFSG4xX0NhYXQtM0hPanRaeDVLSDNZbjJUSExZblRQYTdHdE1iMTRxNmkyODlORVFtMVI4ZTQydjJhRHQ2MG83d2pkNmlXcWNKZWozb1QzdUVmWlE?oc=5",
    "bull": false
+  },
+  {
+   "t": "2026-12-26T17:00+01:00",
+   "ronde": "2026-12-26T21:23+01:00",
+   "tekst": "7 grondstoffen die de schone-energieboom kunnen verstikken",
+   "bron": "OilPrice.com",
+   "url": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
+   "bull": true
   },
   {
    "t": "2026-12-26T17:37+01:00",
@@ -1401,6 +1415,14 @@
    "bron": "IntelliNews",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREpZR1JNZzR2TWdVc0wxM1M1SEdUTy10SFVGcHlEUlZQSnp4VWZwakNNeV90RlNrbUgyeWhEUmJFU2o4VnhYRFd2aVg5S3MzcFR0RGN0RUxQYzBFSG4xX0NhYXQtM0hPanRaeDVLSDNZbjJUSExZblRQYTdHdE1iMTRxNmkyODlORVFtMVI4ZTQydjJhRHQ2MG83d2pkNmlXcWNKZWozb1QzdUVmWlE?oc=5",
    "bull": false
+  },
+  {
+   "t": "2026-12-26T17:00+01:00",
+   "ronde": "2026-12-26T21:23+01:00",
+   "tekst": "7 grondstoffen die de schone-energieboom kunnen verstikken",
+   "bron": "OilPrice.com",
+   "url": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
+   "bull": true
   },
   {
    "t": "2026-12-26T17:37+01:00",
@@ -1853,6 +1875,18 @@
   },
   "World's Largest Wind Farm Begins Operations in North Sea": {
    "nl": "Grootste windmolenpark ter wereld begint operaties in Noordzee",
+   "r": "neerwaarts"
+  },
+  "The Hidden Cost of the World’s Nuclear Revival": {
+   "nl": "De verborgen kosten van de wereldwijde nucleaire opleving",
+   "r": "neutraal"
+  },
+  "7 Commodities That Could Choke the Clean Energy Boom": {
+   "nl": "7 grondstoffen die de schone-energieboom kunnen verstikken",
+   "r": "opwaarts"
+  },
+  "World’s Largest Wind Farm Begins Operations in North Sea": {
+   "nl": "'s Werelds grootste windpark begint met operaties in de Noordzee",
    "r": "neerwaarts"
   }
  }
