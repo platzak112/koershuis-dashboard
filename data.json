@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:39+01:00",
+ "updated": "2026-12-27T00:53+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -202,6 +202,12 @@
   {
    "t": "2026-12-26T22:39+01:00",
    "score": 42,
+   "brent": 90.8,
+   "wti": 80.93
+  },
+  {
+   "t": "2026-12-27T00:53+01:00",
+   "score": 38,
    "brent": 90.8,
    "wti": 80.93
   }
@@ -811,7 +817,7 @@
   }
  ],
  "last": {
-  "score": 42,
+  "score": 38,
   "brent": 90.8,
   "wti": 80.93,
   "brentSlot": 90.65,
@@ -1043,6 +1049,14 @@
    "bull": false
   },
   {
+   "t": "2026-12-26T00:43+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Dollar daalt terwijl aandelen stijgen en olieprijzen dalen",
+   "bron": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVJTVHRQX2RSSGo4WVp1U2lHZlRGaFlLZmRnblI2TEhOdkZjZFExTGdTTFd1UDJmT3VrWG1ZYS1qUHJhdXRSalE5NzRrcGxTVTR1bUZETlVRRjF2Yk5CUjZpU0ctVmVudGhDM3VRUUpYSno3S0V1cDE5NVJWMXdWMzRtU2dhUQ?oc=5",
+   "bull": false
+  },
+  {
    "t": "2026-12-26T02:59+01:00",
    "ronde": "2026-12-26T14:46+01:00",
    "tekst": "Vooruitzichten voor ruwe olie en Nasdaq: geopolitieke en cyberrisico's in het vizier",
@@ -1083,6 +1097,30 @@
    "bull": false
   },
   {
+   "t": "2026-12-26T08:01+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Olie daalt door zwakkere vraagvooruitzichten en hogere Amerikaanse voorraden te midden van aanbodverstoringen",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVhqWXlVbE5vWlBsdGJHaVdhWmpLUkwyR19ERElPeFV2ZTNleVNibGFMZHlmWVo0V1NHa0hVNGk0dndETzRBa0tEMkVySGRoWHYzci12WThjamo5OUFZOTl1SGxpUXBhdmJZa2tpb2IxQ1hKdVVuR21IaVdkeng5blV1Z3YxaUxLc1JjTkI4d3dCQzZjSV9qb2k0LWVnQ0FpMU00YnhQZmJYUkhwY3c?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-26T08:16+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Aziatische import van ruwe olie en brandstof herstelt, maar blijft achter bij niveau van vóór de oorlog met Iran: Russell",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkFuWm9RVW9ZZkU3ck9mTmZ1S0xnWXY3SDhLWmhXbGlfekJEMWljNzZiS2d2bmJqT3pvYnh0RldVVTNsR0FuY2VGSVk0WTYtUDF6VFZuRTFpTFNxMHhOdDdEM0VIM2VHNExPcXoxaVNnWlpfX0N5amFIYXhBN2JBMU96UUIzUGFJZGswOE9DWnB5WFlEU0dqVzEyWDItX3RCam5maENCY0M0UQ?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-26T08:33+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Oliehandelaren zetten extra in op Iran-deal terwijl de kansen verslechteren: Bousso",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFdwWmp5R01OVXZkTVlxNThKZ0xzTEhza1JER0xzRnFRNW1XU1ppMXFCd2c2OWRJT21zMjRKa0QwdjRpaE4tRUd4akl3VGxxa0NpeVpoX045cW02WV9aaWkxeEkwRHZSVHdOcUNBR0Y2TmVOaGtnUnBKQ01YY292YnFHMWJRekJRamJKRDBRSi1sdGR1aXJZ?oc=5",
+   "bull": true
+  },
+  {
    "t": "2026-12-26T08:58+01:00",
    "ronde": "2026-12-26T20:07+01:00",
    "tekst": "Shafaq News..Basrah ruwe olie verliest bijna 3% in de loop van de week",
@@ -1113,6 +1151,14 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZW9ES25nSXgzZ0s3NnctU2Z4ZzlfOFVzSC1IUE5oT2V6bERpcDdBcUhkcm9FZ0ZWQUR1N3dRZ2pmM1dVZUpVU3o1UjJXQXQzaHZNekpGTUZfYjNXX3ZJVUdyaGRzQmpVMWI3YXBUVFJVOU1sTW00NHpGTDlkeDBXLXpaaF9rSkh0UU84RUpzTnZPdw?oc=5",
    "bull": true
+  },
+  {
+   "t": "2026-12-26T10:55+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Olieprijzen dalen doordat beleggers mogelijke Hormuz-deal tussen Iran en Golfstaten afwegen",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUVFbXlwMlkxTDJjOEZMcHFaNkNxamJzVFhhOUx2cEdQYzhVSVdKMHlmbzdfdUo5ZW1BRlhLXzR2bDVPU2FDYnAxSlpYMmVzYXBlYjVQeloyVXp2Rk1fTjJCcEpYMlYyeGRCSWRCSVVOeUw1UXZtbkxyWjZRSXB6Ym0tTllrTFBPMXZQaVR5STl0VTdGcGVaRkdwbWk0UVRxMW5qZnlFLWFDNERYNDZRSQ?oc=5",
+   "bull": false
   },
   {
    "t": "2026-12-26T11:07+01:00",
@@ -1187,6 +1233,14 @@
    "bull": false
   },
   {
+   "t": "2026-12-26T14:06+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Oezbekistan plant oliepijpleiding van 20 miljoen ton per jaar van het Russische Omsk naar Buchara",
+   "bron": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPanV4d1I2MXowMDIwcHpncjUtVGx1Nm42TWoxOEV5cUNWd25vMFBIUkZLWVJjVjZ1M2k3M2hDU2tiVVFORGg2c1JKdDJ5UzlwbDFncVpxUlVSU0J6dE5XZzBIczRaOGp1Q1pSMmYyYkpMQTNaY3RUamZ1MjNyX2gtbjVTemdZZTNlUlZRS0szMk8wQQ?oc=5",
+   "bull": false
+  },
+  {
    "t": "2026-12-26T15:29+01:00",
    "ronde": "2026-12-26T20:07+01:00",
    "tekst": "Libië heropent oliepijpleiding Hamada-Zawiya na verlies van meer dan 56,8 miljoen dollar aan productie",
@@ -1233,6 +1287,22 @@
    "bron": "FinanceFeeds",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45UHA1THdkemxJNmh2cV84X2EwYWdsQlhpNlVjQXhUbHZaLV9tMC12X1Y4UlV4V3FkZU5PMWxnTjF5Y0dJMldhNlBWS0RraDBZakQtamhFRzNmQ3UyeEJyTzh3ckh1Y2pHMnhKWQ?oc=5",
    "bull": true
+  },
+  {
+   "t": "2026-12-26T22:26+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Midden-Oosterse LNG-scheepvaart herstelt naar 50% van niveau van vóór de crisis",
+   "bron": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-26T23:00+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Hoe China's gok op een 'elektrostaat' een oliecrisis omzette in strategisch voordeel",
+   "bron": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckdfVDFhN1hwQU01c2x2eEpLdE1WXzI5b1QtQ3NiWllPc0J2VHpEdmZ5SjdaQXpXUnVUNldCTDVUNWFKazkzQUQtZGVta3IyUkQxNF9sV3NVVE9SUHZwY0FYRWhzOUFWTF9WVkJpTjFiTERvNUpyV3hDZkdwN1RFWHhzTFRpY0gxUWJ2Q3BiSE90RkJFT0J0UHJJQVlNNVRIRktIY3FzSEEyejBLRHFyMXZBTdIBuAFBVV95cUxQNDBPS1FLamFVMm9DbXQ2THBhbXZlbV9QN0tSZjRKa1NJQUd4TVVEaW44T2d3Nk94Z2Nibl9lSUVuOVQtb09fbkRnaGpFbXk3UjZPVTdoM3ljSUcxNEMyUnZMX1o2VzJZNnNJS1VjUmFtWm1qQm5ESkZaVHQ5Z283TURaRmdaU08yR1lxZ1BDQUVhUjVCam1WNmRXTEMybWozUDc3SHBuSk14Q3RrT3hHSmkwZ29WbmY3?oc=5",
+   "bull": false
   }
  ],
  "archief": [
@@ -1461,6 +1531,14 @@
    "bull": false
   },
   {
+   "t": "2026-12-26T00:43+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Dollar daalt terwijl aandelen stijgen en olieprijzen dalen",
+   "bron": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVJTVHRQX2RSSGo4WVp1U2lHZlRGaFlLZmRnblI2TEhOdkZjZFExTGdTTFd1UDJmT3VrWG1ZYS1qUHJhdXRSalE5NzRrcGxTVTR1bUZETlVRRjF2Yk5CUjZpU0ctVmVudGhDM3VRUUpYSno3S0V1cDE5NVJWMXdWMzRtU2dhUQ?oc=5",
+   "bull": false
+  },
+  {
    "t": "2026-12-26T02:59+01:00",
    "ronde": "2026-12-26T14:46+01:00",
    "tekst": "Vooruitzichten voor ruwe olie en Nasdaq: geopolitieke en cyberrisico's in het vizier",
@@ -1501,6 +1579,30 @@
    "bull": false
   },
   {
+   "t": "2026-12-26T08:01+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Olie daalt door zwakkere vraagvooruitzichten en hogere Amerikaanse voorraden te midden van aanbodverstoringen",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVhqWXlVbE5vWlBsdGJHaVdhWmpLUkwyR19ERElPeFV2ZTNleVNibGFMZHlmWVo0V1NHa0hVNGk0dndETzRBa0tEMkVySGRoWHYzci12WThjamo5OUFZOTl1SGxpUXBhdmJZa2tpb2IxQ1hKdVVuR21IaVdkeng5blV1Z3YxaUxLc1JjTkI4d3dCQzZjSV9qb2k0LWVnQ0FpMU00YnhQZmJYUkhwY3c?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-26T08:16+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Aziatische import van ruwe olie en brandstof herstelt, maar blijft achter bij niveau van vóór de oorlog met Iran: Russell",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkFuWm9RVW9ZZkU3ck9mTmZ1S0xnWXY3SDhLWmhXbGlfekJEMWljNzZiS2d2bmJqT3pvYnh0RldVVTNsR0FuY2VGSVk0WTYtUDF6VFZuRTFpTFNxMHhOdDdEM0VIM2VHNExPcXoxaVNnWlpfX0N5amFIYXhBN2JBMU96UUIzUGFJZGswOE9DWnB5WFlEU0dqVzEyWDItX3RCam5maENCY0M0UQ?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-26T08:33+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Oliehandelaren zetten extra in op Iran-deal terwijl de kansen verslechteren: Bousso",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFdwWmp5R01OVXZkTVlxNThKZ0xzTEhza1JER0xzRnFRNW1XU1ppMXFCd2c2OWRJT21zMjRKa0QwdjRpaE4tRUd4akl3VGxxa0NpeVpoX045cW02WV9aaWkxeEkwRHZSVHdOcUNBR0Y2TmVOaGtnUnBKQ01YY292YnFHMWJRekJRamJKRDBRSi1sdGR1aXJZ?oc=5",
+   "bull": true
+  },
+  {
    "t": "2026-12-26T08:58+01:00",
    "ronde": "2026-12-26T20:07+01:00",
    "tekst": "Shafaq News..Basrah ruwe olie verliest bijna 3% in de loop van de week",
@@ -1531,6 +1633,14 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZW9ES25nSXgzZ0s3NnctU2Z4ZzlfOFVzSC1IUE5oT2V6bERpcDdBcUhkcm9FZ0ZWQUR1N3dRZ2pmM1dVZUpVU3o1UjJXQXQzaHZNekpGTUZfYjNXX3ZJVUdyaGRzQmpVMWI3YXBUVFJVOU1sTW00NHpGTDlkeDBXLXpaaF9rSkh0UU84RUpzTnZPdw?oc=5",
    "bull": true
+  },
+  {
+   "t": "2026-12-26T10:55+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Olieprijzen dalen doordat beleggers mogelijke Hormuz-deal tussen Iran en Golfstaten afwegen",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUVFbXlwMlkxTDJjOEZMcHFaNkNxamJzVFhhOUx2cEdQYzhVSVdKMHlmbzdfdUo5ZW1BRlhLXzR2bDVPU2FDYnAxSlpYMmVzYXBlYjVQeloyVXp2Rk1fTjJCcEpYMlYyeGRCSWRCSVVOeUw1UXZtbkxyWjZRSXB6Ym0tTllrTFBPMXZQaVR5STl0VTdGcGVaRkdwbWk0UVRxMW5qZnlFLWFDNERYNDZRSQ?oc=5",
+   "bull": false
   },
   {
    "t": "2026-12-26T11:07+01:00",
@@ -1605,6 +1715,14 @@
    "bull": false
   },
   {
+   "t": "2026-12-26T14:06+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Oezbekistan plant oliepijpleiding van 20 miljoen ton per jaar van het Russische Omsk naar Buchara",
+   "bron": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPanV4d1I2MXowMDIwcHpncjUtVGx1Nm42TWoxOEV5cUNWd25vMFBIUkZLWVJjVjZ1M2k3M2hDU2tiVVFORGg2c1JKdDJ5UzlwbDFncVpxUlVSU0J6dE5XZzBIczRaOGp1Q1pSMmYyYkpMQTNaY3RUamZ1MjNyX2gtbjVTemdZZTNlUlZRS0szMk8wQQ?oc=5",
+   "bull": false
+  },
+  {
    "t": "2026-12-26T15:29+01:00",
    "ronde": "2026-12-26T20:07+01:00",
    "tekst": "Libië heropent oliepijpleiding Hamada-Zawiya na verlies van meer dan 56,8 miljoen dollar aan productie",
@@ -1651,6 +1769,22 @@
    "bron": "FinanceFeeds",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45UHA1THdkemxJNmh2cV84X2EwYWdsQlhpNlVjQXhUbHZaLV9tMC12X1Y4UlV4V3FkZU5PMWxnTjF5Y0dJMldhNlBWS0RraDBZakQtamhFRzNmQ3UyeEJyTzh3ckh1Y2pHMnhKWQ?oc=5",
    "bull": true
+  },
+  {
+   "t": "2026-12-26T22:26+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Midden-Oosterse LNG-scheepvaart herstelt naar 50% van niveau van vóór de crisis",
+   "bron": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-26T23:00+01:00",
+   "ronde": "2026-12-27T00:53+01:00",
+   "tekst": "Hoe China's gok op een 'elektrostaat' een oliecrisis omzette in strategisch voordeel",
+   "bron": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckdfVDFhN1hwQU01c2x2eEpLdE1WXzI5b1QtQ3NiWllPc0J2VHpEdmZ5SjdaQXpXUnVUNldCTDVUNWFKazkzQUQtZGVta3IyUkQxNF9sV3NVVE9SUHZwY0FYRWhzOUFWTF9WVkJpTjFiTERvNUpyV3hDZkdwN1RFWHhzTFRpY0gxUWJ2Q3BiSE90RkJFT0J0UHJJQVlNNVRIRktIY3FzSEEyejBLRHFyMXZBTdIBuAFBVV95cUxQNDBPS1FLamFVMm9DbXQ2THBhbXZlbV9QN0tSZjRKa1NJQUd4TVVEaW44T2d3Nk94Z2Nibl9lSUVuOVQtb09fbkRnaGpFbXk3UjZPVTdoM3ljSUcxNEMyUnZMX1o2VzJZNnNJS1VjUmFtWm1qQm5ESkZaVHQ5Z283TURaRmdaU08yR1lxZ1BDQUVhUjVCam1WNmRXTEMybWozUDc3SHBuSk14Q3RrT3hHSmkwZ29WbmY3?oc=5",
+   "bull": false
   }
  ],
  "interp": {
@@ -2108,6 +2242,42 @@
   "PBBM suspends excise tax on LPG, kerosene for 3 months": {
    "nl": "PBBM schort accijns op lpg en kerosine voor 3 maanden op",
    "r": "neutraal"
+  },
+  "How China's Electrostate Gamble Turned an Oil Crisis Into Leverage": {
+   "nl": "Hoe China's gok op een 'elektrostaat' een oliecrisis omzette in strategisch voordeel",
+   "r": "neerwaarts"
+  },
+  "EDITORIAL: Oil and gas key to Canada’s prosperity": {
+   "nl": "REDACTIONEEL: Olie en gas essentieel voor de welvaart van Canada",
+   "r": "neutraal"
+  },
+  "Middle East LNG shipping recovers to 50% of precrisis level": {
+   "nl": "Midden-Oosterse LNG-scheepvaart herstelt naar 50% van niveau van vóór de crisis",
+   "r": "neerwaarts"
+  },
+  "Uzbekistan plans 20mn-tonne-a-year oil pipeline from Russia's Omsk to Bukhara": {
+   "nl": "Oezbekistan plant oliepijpleiding van 20 miljoen ton per jaar van het Russische Omsk naar Buchara",
+   "r": "neerwaarts"
+  },
+  "Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States": {
+   "nl": "Olieprijzen dalen doordat beleggers mogelijke Hormuz-deal tussen Iran en Golfstaten afwegen",
+   "r": "neerwaarts"
+  },
+  "Oil Traders Double Down on Iran Deal Bet as Odds Worsen: Bousso": {
+   "nl": "Oliehandelaren zetten extra in op Iran-deal terwijl de kansen verslechteren: Bousso",
+   "r": "opwaarts"
+  },
+  "Asia Crude and Fuel Imports Recover, Still Shy of Pre-Iran War Levels: Russell": {
+   "nl": "Aziatische import van ruwe olie en brandstof herstelt, maar blijft achter bij niveau van vóór de oorlog met Iran: Russell",
+   "r": "opwaarts"
+  },
+  "Oil Slips on Weaker Demand Outlook and Higher US stocks Amid Supply Disruptions": {
+   "nl": "Olie daalt door zwakkere vraagvooruitzichten en hogere Amerikaanse voorraden te midden van aanbodverstoringen",
+   "r": "neerwaarts"
+  },
+  "Dollar Slips as Stocks Rally and Crude Prices Fall": {
+   "nl": "Dollar daalt terwijl aandelen stijgen en olieprijzen dalen",
+   "r": "neerwaarts"
   }
  }
 }
