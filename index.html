@@ -84,7 +84,9 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
 :root[data-theme="light"] h1,:root[data-theme="light"] h2,:root[data-theme="light"] .vt,:root[data-theme="light"] table td,:root[data-theme="light"] .sent .mut,:root[data-theme="light"] ul.tl li{color:#1C4F3C}
 :root[data-theme="light"] th{color:#4A5A52}
 :root[data-theme="light"] .bar{background:linear-gradient(90deg,var(--red) 0 33.3%,#E07B1F 33.3% 66.6%,var(--green) 66.6% 100%)}
-:root[data-theme="light"] ul.tl li.nieuw{color:#1C4F3C;background:rgba(28,79,60,.12)}
+:root[data-theme="light"] ul.tl li.nieuw{color:#1C4F3C;background:#FFEDE0}
+@keyframes flitsLicht{0%{box-shadow:0 0 0 0 rgba(227,215,199,0)}40%{box-shadow:0 0 0 6px #E3D7C7}100%{box-shadow:0 0 0 0 rgba(227,215,199,0)}}
+:root[data-theme="light"] section.go{animation-name:blokIn,flitsLicht}
 @media(min-width:900px){:root[data-theme="light"] #v1,:root[data-theme="light"] #v2{background:rgba(28,79,60,.12)}
 }:root[data-theme="light"] .tabs button{color:#1C4F3C}
 :root[data-theme="light"] .tabs button[aria-pressed="true"]{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
