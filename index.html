@@ -293,7 +293,7 @@ btn.hidden=false;setTimeout(()=>{try{render()}catch(e){st.textContent='Weergave 
 const BASE_LAST='2026-12-17';const CANDLES_DONE=new Set();
 function checkCandle(base,d,v){if(!/^\d{4}-\d{2}-\d{2}$/.test(d||''))return'ongeldige datum';if(d<=base)return'dag bestaat al';if(!Array.isArray(v)||v.length!==4||v.some(x=>typeof x!=='number'||!isFinite(x)))return'geen 4 geldige getallen';const[o,h,l,c]=v;if(!(l<=o&&o<=h&&l<=c&&c<=h))return'waarden kloppen niet';return null;}
 function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).forEach(c=>{if(CANDLES_DONE.has(c.d))return;CANDLES_DONE.add(c.d);k.push([c.o,c.h,c.l,c.c]);L.push([c.o,c.h,c.l,c.c]);});}
-var WORKER_URL='https://VERVANG-MET-JOUW-WORKER.workers.dev';
+var WORKER_URL='https://hetkoershuis.replay-et.workers.dev';
 btn.onclick=async function(){
  if(btn.disabled)return;
  btn.disabled=true;
