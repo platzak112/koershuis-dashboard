@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="nl">
 <head>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dashboard Crude - WTI</title>
@@ -19,7 +22,7 @@ h1{font-size:16px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
 .titelrij h1{min-width:0}
 .actions{flex-shrink:0}
 .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-.actions{display:flex;align-items:center;gap:12px;margin-left:auto;flex-shrink:0}#st{text-align:right;max-width:340px}@media(max-width:700px){.titelrij{flex-wrap:wrap}.actions{display:contents}#rf{order:1}#st{order:2;max-width:none;flex-basis:100%;text-align:left;margin-top:8px}}
+.actions{display:flex;align-items:center;gap:12px;margin-left:auto;flex-shrink:0}#st{text-align:right;max-width:340px}@media(max-width:700px){.titelrij{flex-wrap:wrap}.actions{display:contents}#rf{order:1}#st{order:2;max-width:none;flex-basis:100%;text-align:left;margin-top:8px}.laatste-meting{display:none}}
 button#rf{font-size:14px}
 h2{font-size:16px;font-weight:700;margin:0 0 8px;color:#edf2fb;letter-spacing:.07em;text-transform:uppercase}
 section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
@@ -132,7 +135,7 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
 <section class="sent">
 <h2>Sentiment vs prijs</h2>
 <table>
-<tr><th>Automatische meting</th><th>Score</th><th>Brent</th><th>WTI</th></tr>
+<tr><th>Meting</th><th>Score</th><th>Brent</th><th>WTI</th></tr>
 </table>
 <div class="mut"></div>
 </section>
@@ -213,7 +216,7 @@ document.getElementById('b1').textContent='Kort: '+k.length+' handelsdagen';docu
 document.querySelector('#v1 .vt').textContent='Kort: '+k.length+' handelsdagen';document.querySelector('#v2 .vt').textContent='Lang: sinds '+begin;
 const uitleg=' Groen: slot hoger dan de opening, rood: lager. R = weerstand (eerdere top boven de koers), S = steun (eerdere bodem eronder). Schuine lijnen verbinden lagere toppen of hogere bodems.';
 const bron=' Bron: Yahoo Finance, WTI-future.'+(lastD===vandaag()?' De laatste candle is van vandaag en kan nog veranderen.':'');
-document.getElementById('noot-kort').textContent='Dagcandles van '+dl(DATA.candles.slice(-16)[0].d)+' t/m '+dl(lastD)+'.'+uitleg+bron;
+document.getElementById('noot-kort').textContent='Dagcandles van '+dl(DATA.candles.slice(-21)[0].d)+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('noot-lang').textContent='Dagcandles van '+begin+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('tech-cap').textContent=(lastD===vandaag()?'Koersen t/m vandaag, ':'Koersen t/m slot ')+new Date(lastD+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})+'.';
 document.getElementById('ul-kort').innerHTML=buildUl(k,lastD,'kort');
@@ -229,12 +232,12 @@ const hi=Math.max(...C.map(c=>c[1]),...N.res),lo=Math.min(...C.map(c=>c[2]),...N
 function niveauLijnen(C,y){const N=niveaus(C);let g='',vorige=-99;
 [...N.res.map(v=>[v,'R']),...N.sup.map(v=>[v,'S'])].sort((a,b)=>b[0]-a[0]).forEach(([v,t])=>{let ty=Math.max(y(v)+4,vorige+12);vorige=ty;
 g+=`<line x1="4" x2="346" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${t==='S'?'none':'5 4'}"/><text x="350" y="${ty}">${t} ${v.toFixed(2).replace('.',',')}</text>`});return g;}
-const k=DATA.candles.slice(-16).map(c=>[c.o,c.h,c.l,c.c]);
+const k=DATA.candles.slice(-21).map(c=>[c.o,c.h,c.l,c.c]);
 const n=k.length,x=i=>7+i*(330.4/(n-1)),y=schaal(k);
 let s='';
 s+=niveauLijnen(k,y);
 k.forEach(([o,h,l,c],i)=>{const f=c>=o?'#43d6a0':'#ff6678';s+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(h)}" y2="${y(l)}" stroke="${f}" stroke-width="2"/><rect x="${x(i)-8}" y="${y(Math.max(o,c))}" width="16" height="${Math.max(2,Math.abs(y(o)-y(c)))}" fill="${f}"/>`});
-const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">${dl(DATA.candles.slice(-16)[0].d)}</text><text x="300" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
+const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">${dl(DATA.candles.slice(-21)[0].d)}</text><text x="300" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
 document.getElementById('c').innerHTML=s;
 </script>
 <script>
@@ -273,8 +276,8 @@ function render(){
  const diff=prev?now.score-prev.score:0;
  const chg=big.nextElementSibling;chg.className='';if(prev){chg.textContent='Laatste 24 uur: ';const val=el('b',(diff>0?'+':diff<0?'−':'')+Math.abs(diff)+' punten ('+pct(now.score,prev.score)+')',diff<0?'dn':diff>0?'up':'');chg.appendChild(val);}else{chg.textContent='Geen meting van vóór vandaag om mee te vergelijken.';}
  const vs=[...document.querySelectorAll('h2')].find(x=>x.textContent==='Sentiment vs prijs').parentElement;
- const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Automatische meting</th><th>Score</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);data.hist.slice(-5).reverse().forEach(x=>{const r=t.insertRow(),q=data.hist.indexOf(x),p=data.hist[q-1];r.insertCell().textContent=nl(x.t);r.insertCell().textContent=x.score;r.insertCell().textContent=p?pct(x.brent,p.brent):'–';r.insertCell().textContent=p?pct(x.wti,p.wti):'–'});
- vs.querySelector('.mut').textContent='Elke regel is een automatische meting, niet je eigen verversing. Nederlandse tijd.';
+ const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Meting</th><th>Score</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);data.hist.slice(-5).reverse().forEach(x=>{const r=t.insertRow(),q=data.hist.indexOf(x),p=data.hist[q-1];r.insertCell().textContent=nl(x.t);r.insertCell().textContent=x.score;r.insertCell().textContent=p?pct(x.brent,p.brent):'–';r.insertCell().textContent=p?pct(x.wti,p.wti):'–'});
+ vs.querySelector('.mut').textContent='Elke regel is een meting op dat moment, automatisch of doordat jij op Vernieuwen drukte. Nederlandse tijd.';
  const ul=sec.querySelector('ul.tl');
  ul.querySelectorAll('li.nieuw').forEach(x=>x.classList.remove('nieuw'));
  ul.querySelectorAll('li.live').forEach(x=>x.remove());
@@ -286,11 +289,33 @@ function render(){
   li.append(a);ul.prepend(li)});
 try{localStorage.setItem('seenRonde',now.t)}catch(e){}
 }
-btn.hidden=false;setTimeout(()=>{try{render()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.textContent='Laatste meting: '+nl(data.updated);document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;setTimeout(()=>li.classList.add('go'),60*i);});},0);
+btn.hidden=false;setTimeout(()=>{try{render()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.innerHTML='<span class="laatste-meting">Laatste meting: '+nl(data.updated)+'</span>';document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;setTimeout(()=>li.classList.add('go'),60*i);});},0);
 const BASE_LAST='2026-12-17';const CANDLES_DONE=new Set();
 function checkCandle(base,d,v){if(!/^\d{4}-\d{2}-\d{2}$/.test(d||''))return'ongeldige datum';if(d<=base)return'dag bestaat al';if(!Array.isArray(v)||v.length!==4||v.some(x=>typeof x!=='number'||!isFinite(x)))return'geen 4 geldige getallen';const[o,h,l,c]=v;if(!(l<=o&&o<=h&&l<=c&&c<=h))return'waarden kloppen niet';return null;}
 function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).forEach(c=>{if(CANDLES_DONE.has(c.d))return;CANDLES_DONE.add(c.d);k.push([c.o,c.h,c.l,c.c]);L.push([c.o,c.h,c.l,c.c]);});}
-btn.onclick=()=>{st.textContent='Ververst…';location.reload()};
+var WORKER_URL='https://VERVANG-MET-JOUW-WORKER.workers.dev';
+btn.onclick=async function(){
+ if(btn.disabled)return;
+ btn.disabled=true;
+ var vorige=(window.DATA&&window.DATA.updated)||null;
+ st.innerHTML='Meting starten\u2026';
+ try{
+  var r=await fetch(WORKER_URL,{method:'POST'});
+  var j=await r.json().catch(function(){return{}});
+  if(!r.ok||j.ok===false){st.innerHTML='Kon geen nieuwe meting starten. Probeer het zo nog eens.';btn.disabled=false;return;}
+ }catch(e){st.innerHTML='Kon de verversserver niet bereiken.';btn.disabled=false;return;}
+ st.innerHTML='Bezig met meten\u2026 (ca. 20-40 sec.)';
+ var pogingen=0,max=24;
+ var iv=setInterval(async function(){
+  pogingen++;
+  try{
+   var resp=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
+   var nw=await resp.json();
+   if(nw&&nw.updated&&nw.updated!==vorige){clearInterval(iv);st.innerHTML='';location.reload();return;}
+  }catch(e){}
+  if(pogingen>=max){clearInterval(iv);st.innerHTML='Dit duurt langer dan verwacht. Probeer het zo nog eens.';btn.disabled=false;}
+ },5000);
+};
 })();
 </script>
 <script>

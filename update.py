@@ -40,24 +40,47 @@ def candles(ticker):
                     "l": round(float(row["Low"]), 2), "c": round(float(row["Close"]), 2)})
     return out
 
-def news():
-    url = "https://news.google.com/rss/search?q=crude+oil+when:2d&hl=en-US&gl=US&ceid=US:en"
-    with urllib.request.urlopen(url, timeout=20) as r:
+FEEDS = [
+    ("Google News", "https://news.google.com/rss/search?q=crude+oil+when:2d&hl=en-US&gl=US&ceid=US:en", ""),
+    ("Bing News", "https://www.bing.com/news/search?q=crude+oil+price&format=rss", ""),
+    ("OilPrice", "https://oilprice.com/rss/main", "OilPrice.com"),
+]
+
+def moment(h):
+    try:
+        return email.utils.parsedate_to_datetime(h["pub"]).timestamp()
+    except Exception:
+        return 0
+
+def lees_feed(url, vaste_bron):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; koershuis/1.0)"})
+    with urllib.request.urlopen(req, timeout=20) as r:
         root = ET.fromstring(r.read())
     out = []
     for i in root.iter("item"):
-        full = i.findtext("title", "")
-        if " - " in full:
-            head, src = full.rsplit(" - ", 1)
-        else:
-            head, src = full, ""
-        out.append({"title": head, "bron": src, "link": i.findtext("link", ""), "pub": i.findtext("pubDate", "")})
-    def moment(h):
+        kop = (i.findtext("title", "") or "").strip()
+        bron = vaste_bron
+        for el in i:
+            if el.tag.split("}")[-1].lower() == "source" and el.text:
+                bron = el.text.strip()
+        if "news.google" in url and " - " in kop:
+            kop, bron = kop.rsplit(" - ", 1)
+        out.append({"title": kop, "bron": bron, "link": i.findtext("link", ""), "pub": i.findtext("pubDate", "")})
+    return out
+
+def news():
+    """Google News eerst; lukt dat niet, dan de andere bronnen. Geen nieuws is geen fout."""
+    grens = NOW.timestamp() - 2 * 86400
+    out = []
+    for naam, url, vaste_bron in FEEDS:
         try:
-            return email.utils.parsedate_to_datetime(h["pub"]).timestamp()
-        except Exception:
-            return 0
-    out = [h for h in out if geschikt(h["title"], h["bron"])]
+            gevonden = [h for h in lees_feed(url, vaste_bron) if moment(h) >= grens and geschikt(h["title"], h["bron"])]
+            print("nieuwsbron", naam, "->", len(gevonden), "koppen")
+            out += gevonden
+        except Exception as e:
+            print("nieuwsbron", naam, "niet bereikbaar:", repr(e))
+        if naam == "Google News" and out:
+            break
     out.sort(key=moment, reverse=True)
     return out[:40]
 
@@ -138,7 +161,7 @@ def interpret(wti_candles, prev):
               "Geef een korte interpretatie in het Nederlands, alleen op basis van deze data. "
               "Antwoord uitsluitend als JSON met precies deze sleutels: "
               "kort_trend, kort_scenario, lang_trend, lang_scenario. "
-              "kort = laatste 16 candles, lang = alle candles. "
+              "kort = laatste 14 candles, lang = alle candles. "
               "Trend: een of twee zinnen. Scenario: een of twee zinnen met een concreet prijsniveau en wat het betekent. "
               "Noem geen advies. Verzin geen cijfers die niet in de data staan.\n\n" + table)
     try:
@@ -159,6 +182,9 @@ def load_old():
 old = load_old()
 wti = candles("CL=F")
 brent = candles("BZ=F")
+if not wti or not brent:
+    print("Geen koersen ontvangen; de vorige gegevens blijven staan.")
+    raise SystemExit(0)
 headlines = news()
 now_iso = NOW.isoformat(timespec="minutes")
 last_wti = wti[-1]["c"] if wti else None
