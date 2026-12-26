@@ -240,7 +240,7 @@ document.getElementById('b1').textContent='Kort: '+k.length+' handelsdagen';docu
 document.querySelector('#v1 .vt').textContent='Kort: '+k.length+' handelsdagen';document.querySelector('#v2 .vt').textContent='Lang: sinds '+begin;
 const uitleg=' Groen: slot hoger dan de opening, rood: lager. R = weerstand (eerdere top boven de koers), S = steun (eerdere bodem eronder). Schuine lijnen verbinden lagere toppen of hogere bodems.';
 const bron=' Bron: Yahoo Finance, WTI-future.'+(lastD===vandaag()?' De laatste candle is van vandaag en kan nog veranderen.':'');
-document.getElementById('noot-kort').textContent='Dagcandles van '+dl(DATA.candles.slice(-21)[0].d)+' t/m '+dl(lastD)+'.'+uitleg+bron;
+document.getElementById('noot-kort').textContent='Dagcandles van '+dl(KORT[0].d)+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('noot-lang').textContent='Dagcandles van '+begin+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('tech-cap').textContent=(lastD===vandaag()?'Koersen t/m vandaag, ':'Koersen t/m slot ')+new Date(lastD+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})+'.';
 document.getElementById('ul-kort').innerHTML=buildUl(k,lastD,'kort');
@@ -257,13 +257,14 @@ var VW=400;
 function niveauLijnen(C,y){const N=niveaus(C);let g='',vorige=-99;
 [...N.res.map(v=>[v,'R']),...N.sup.map(v=>[v,'S'])].sort((a,b)=>b[0]-a[0]).forEach(([v,t])=>{let ty=Math.max(y(v)+4,vorige+12);vorige=ty;
 g+=`<line x1="4" x2="${VW-54}" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${t==='S'?'none':'5 4'}"/><text x="${VW-50}" y="${ty}">${t} ${v.toFixed(2).replace('.',',')}</text>`});return g;}
-const k=DATA.candles.slice(-21).map(c=>[c.o,c.h,c.l,c.c]);
+const KORT=(()=>{const[y0,m0,d0]=vandaag().split('-').map(Number);let t=new Date(Date.UTC(y0,m0-2,d0));if(t.getUTCDate()!==d0)t=new Date(Date.UTC(y0,m0-1,0));const van=t.toISOString().slice(0,10);const r=DATA.candles.filter(c=>c.d>=van);return r.length>=5?r:DATA.candles.slice(-21)})();
+const k=KORT.map(c=>[c.o,c.h,c.l,c.c]);
 function tekenKort(){
 const n=k.length,x0=7*VW/400,x=i=>x0+i*((VW-62.6-x0)/(n-1)),y=schaal(k);const bw1=Math.min(16*VW/400,(VW-62.6-x0)/(n-1)*0.65);
 let s='';
 s+=niveauLijnen(k,y);
 k.forEach(([o,h,l,c],i)=>{const f=c>=o?'#43d6a0':'#ff6678';s+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(h)}" y2="${y(l)}" stroke="${f}" stroke-width="2"/><rect x="${x(i)-bw1/2}" y="${y(Math.max(o,c))}" width="${bw1}" height="${Math.max(2,Math.abs(y(o)-y(c)))}" fill="${f}"/>`});
-const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">${dl(DATA.candles.slice(-21)[0].d)}</text><text x="${VW-100}" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
+const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">${dl(KORT[0].d)}</text><text x="${VW-100}" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
 document.getElementById('c').innerHTML=s;
 }
 tekenKort();
