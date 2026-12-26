@@ -139,6 +139,8 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
  #v1,#v2{background:none!important;padding:0!important;border-radius:0!important}
 }
 :root[data-theme="light"] ul.tl li.nieuw{font-weight:700}
+#tech-cap{display:none}
+button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;padding:6px 11px!important;border-radius:9px}
 </style>
 </head>
 <body><main>
@@ -150,8 +152,8 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
 <section>
 <h2>Technische analyse WTI</h2>
 <div class="mut" id="tech-cap"></div>
-<div class="tabs"><button id="b1" aria-pressed="true" onclick="view(1)">Kort: 2 weken</button><button id="b2" aria-pressed="false" onclick="view(2)">Lang: sinds 28 sep</button></div>
-<div class="views"><div class="view" id="v1"><h3 class="vt">Kort: 2 weken</h3>
+<div class="tabs"><button id="b1" aria-pressed="true" onclick="view(1)">Kort: 21 handelsdagen</button><button id="b2" aria-pressed="false" onclick="view(2)">Lang: sinds 28 sep</button></div>
+<div class="views"><div class="view" id="v1"><h3 class="vt">Kort: 21 handelsdagen</h3>
 <svg id="c" viewBox="0 0 400 370" role="img" aria-label="WTI dagcandles 26 november tot 11 december met steun, weerstand en dalende trendlijn"></svg>
 <ul id="ul-kort"></ul>
 <div class="mut" id="noot-kort"></div>
