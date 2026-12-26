@@ -47,7 +47,7 @@ ul.tl li a{color:inherit}
 .tabs button[aria-pressed="true"]{background:#315fbb;border-color:#4778d5}
 button#rf{background:#315fbb;border-color:#4778d5}
 button:disabled{opacity:.6;cursor:default}
-.view svg{width:auto;height:340px;max-width:100%;display:block;margin:0 auto}
+.view svg{width:100%;height:auto;display:block;margin:0 auto}
 .views{display:grid;grid-template-columns:1fr;gap:14px}
 @media(min-width:900px){.views{grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.mut:has(+ .tabs){margin-bottom:6px}.tabs{display:none}#v1,#v2{display:block!important;background:rgba(121,169,255,.13);border-radius:14px;padding:16px 18px}.vt{display:block;font-size:16px;font-weight:700;margin:0 0 10px;color:#edf2fb;letter-spacing:.07em;text-transform:uppercase}}svg text{fill:var(--muted);font-size:12px}
 table{width:100%;border-collapse:collapse;margin:6px 0}
@@ -255,16 +255,20 @@ return{res:[...new Set(T.tops.map(i=>C[i][1]).filter(v=>v>slot))].sort((a,b)=>a-
 top:T.tops.length?C[T.tops[T.tops.length-1]][1]:undefined,bodem:T.bots.length?C[T.bots[T.bots.length-1]][2]:undefined};}
 function schaal(C){const N=niveaus(C),T=trendInfo(C),eind=[];[[T.down,1],[T.up,-1]].forEach(([i,f])=>{if(i&&i.chain.length>1)eind.push(f*(i.W[i.a]+i.sl*(C.length-1-i.a)))});
 const hi=Math.max(...C.map(c=>c[1]),...N.res),lo=Math.min(...C.map(c=>c[2]),...N.sup),m=(hi-lo)*0.05||1;return v=>15+(hi+m-v)*320/(hi-lo+2*m);}
+var VW=400;
 function niveauLijnen(C,y){const N=niveaus(C);let g='',vorige=-99;
 [...N.res.map(v=>[v,'R']),...N.sup.map(v=>[v,'S'])].sort((a,b)=>b[0]-a[0]).forEach(([v,t])=>{let ty=Math.max(y(v)+4,vorige+12);vorige=ty;
-g+=`<line x1="4" x2="346" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${t==='S'?'none':'5 4'}"/><text x="350" y="${ty}">${t} ${v.toFixed(2).replace('.',',')}</text>`});return g;}
+g+=`<line x1="4" x2="${VW-54}" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${t==='S'?'none':'5 4'}"/><text x="${VW-50}" y="${ty}">${t} ${v.toFixed(2).replace('.',',')}</text>`});return g;}
 const k=DATA.candles.slice(-21).map(c=>[c.o,c.h,c.l,c.c]);
-const n=k.length,x=i=>7+i*(330.4/(n-1)),y=schaal(k);const bw1=Math.min(16,330.4/(n-1)*0.6);
+function tekenKort(){
+const n=k.length,x0=7*VW/400,x=i=>x0+i*((VW-62.6-x0)/(n-1)),y=schaal(k);const bw1=Math.min(16*VW/400,(VW-62.6-x0)/(n-1)*0.6);
 let s='';
 s+=niveauLijnen(k,y);
 k.forEach(([o,h,l,c],i)=>{const f=c>=o?'#43d6a0':'#ff6678';s+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(h)}" y2="${y(l)}" stroke="${f}" stroke-width="2"/><rect x="${x(i)-bw1/2}" y="${y(Math.max(o,c))}" width="${bw1}" height="${Math.max(2,Math.abs(y(o)-y(c)))}" fill="${f}"/>`});
-const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">${dl(DATA.candles.slice(-21)[0].d)}</text><text x="300" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
+const T1=trendInfo(k);s+=`${lineSvg(T1,k,x,y)}<text x="4" y="364">${dl(DATA.candles.slice(-21)[0].d)}</text><text x="${VW-100}" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
 document.getElementById('c').innerHTML=s;
+}
+tekenKort();
 </script>
 <script>
 const ev=[];const amsOff=t=>{const p=new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Amsterdam',timeZoneName:'longOffset'}).formatToParts(new Date(t+':00Z')).find(x=>x.type==='timeZoneName').value;return p.replace('GMT','')||'+00:00';};
@@ -273,13 +277,35 @@ function agenda(){const li=ev.map(([t,w,n])=>{const m=Math.floor((new Date(t+':0
 ensureAgenda();agenda();setInterval(agenda,60000);
 </script>
 <script>
-function view(n){[1,2].forEach(i=>{document.getElementById('v'+i).hidden=i!==n;document.getElementById('b'+i).setAttribute('aria-pressed',i===n)})}
+function view(n){[1,2].forEach(i=>{document.getElementById('v'+i).hidden=i!==n;document.getElementById('b'+i).setAttribute('aria-pressed',i===n)});if(window.herteken)herteken()}
 const L=DATA.candles.map(c=>[c.o,c.h,c.l,c.c]);
-const X=i=>7+i*(336/Math.max(1,L.length-1)),Y=schaal(L);const bw=Math.min(4.4,336/L.length*0.7);let g='';
+function tekenLang(){
+const X0=7*VW/400,X=i=>X0+i*((VW-57-X0)/Math.max(1,L.length-1)),Y=schaal(L);const bw=Math.min(4.4*VW/400,(VW-57-X0)/L.length*0.7);let g='';
 g+=niveauLijnen(L,Y);
 L.forEach((r,i)=>{if(r.length<4){g+=`<line x1="${X(i)-2.5}" x2="${X(i)+2.5}" y1="${Y(r[0])}" y2="${Y(r[0])}" stroke="#edf2fb" stroke-width="2"/>`;return}const[o,h,l,c]=r,f=c>=o?'#43d6a0':'#ff6678';g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${Y(h)}" y2="${Y(l)}" stroke="${f}"/><rect x="${X(i)-bw/2}" y="${Y(Math.max(o,c))}" width="${bw}" height="${Math.max(1.5,Math.abs(Y(o)-Y(c)))}" fill="${f}"/>`});
-const T2=trendInfo(L);g+=`${lineSvg(T2,L,X,Y)}<text x="4" y="364">${dl(DATA.candles[0].d)}</text><text x="300" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
+const T2=trendInfo(L);g+=`${lineSvg(T2,L,X,Y)}<text x="4" y="364">${dl(DATA.candles[0].d)}</text><text x="${VW-100}" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
 document.getElementById('c2').innerHTML=g;
+}
+tekenLang();
+</script>
+<script>
+function herteken(){
+ var views=document.querySelector('.views');if(!views)return;
+ var zicht=[document.getElementById('v1'),document.getElementById('v2')].find(function(v){return v&&!v.hidden});
+ if(!zicht)return;
+ var cs=getComputedStyle(zicht);
+ var w=zicht.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+ if(!(w>0))return;
+ var nieuwVW=Math.max(400,Math.round(w*370/340));
+ if(nieuwVW===VW)return;
+ VW=nieuwVW;
+ ['c','c2'].forEach(function(id){document.getElementById(id).setAttribute('viewBox','0 0 '+VW+' 370')});
+ tekenKort();tekenLang();
+}
+function hertekenNaLayout(){requestAnimationFrame(herteken)}
+window.addEventListener('resize',hertekenNaLayout);
+if(window.ResizeObserver){new ResizeObserver(hertekenNaLayout).observe(document.querySelector('.views'))}
+hertekenNaLayout();
 </script>
 <script>
 (async()=>{
