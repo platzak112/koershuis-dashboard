@@ -204,8 +204,6 @@ const pr=(info,dir)=>{if(!info||info.chain.length<2)return;const W=info.W;const 
  g+=`<line x1="${X(info.a)}" y1="${Y(ya)}" x2="${X(N)}" y2="${Y(ye)}" stroke="${col}" stroke-width="2"/>`;
  if(info.broken!==null)g+=`<circle cx="${X(info.broken)}" cy="${Y(C[info.broken][3])}" r="6" fill="none" stroke="#ff6678" stroke-width="2"/>`;};
 pr(T.down,-1);pr(T.up,1);
-T.tops.forEach(i=>{g+=`<circle cx="${X(i)}" cy="${Y(C[i][1])}" r="3" fill="#edf2fb"/>`});
-T.bots.forEach(i=>{g+=`<circle cx="${X(i)}" cy="${Y(C[i][2])}" r="3" fill="#79a9ff"/>`});
 return g;}
 const vandaag=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});
 function analyseTxt(C,lastD){if(C.length<3)return null;const last=C[C.length-1],prev=C[C.length-2],N=niveaus(C),live=lastD===vandaag();
@@ -261,7 +259,7 @@ function niveauLijnen(C,y){const N=niveaus(C);let g='',vorige=-99;
 g+=`<line x1="4" x2="${VW-54}" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${t==='S'?'none':'5 4'}"/><text x="${VW-50}" y="${ty}">${t} ${v.toFixed(2).replace('.',',')}</text>`});return g;}
 const k=DATA.candles.slice(-21).map(c=>[c.o,c.h,c.l,c.c]);
 function tekenKort(){
-const n=k.length,x0=7*VW/400,x=i=>x0+i*((VW-62.6-x0)/(n-1)),y=schaal(k);const bw1=Math.min(16*VW/400,(VW-62.6-x0)/(n-1)*0.6);
+const n=k.length,x0=7*VW/400,x=i=>x0+i*((VW-62.6-x0)/(n-1)),y=schaal(k);const bw1=Math.min(16*VW/400,(VW-62.6-x0)/(n-1)*0.65);
 let s='';
 s+=niveauLijnen(k,y);
 k.forEach(([o,h,l,c],i)=>{const f=c>=o?'#43d6a0':'#ff6678';s+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(h)}" y2="${y(l)}" stroke="${f}" stroke-width="2"/><rect x="${x(i)-bw1/2}" y="${y(Math.max(o,c))}" width="${bw1}" height="${Math.max(2,Math.abs(y(o)-y(c)))}" fill="${f}"/>`});
