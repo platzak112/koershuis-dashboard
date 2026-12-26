@@ -30,7 +30,7 @@ def gemini(prompt, want_json=True):
     raise last
 
 def candles(ticker):
-    df = yf.download(ticker, period="3mo", interval="1d", progress=False, auto_adjust=False)
+    df = yf.download(ticker, period="4mo", interval="1d", progress=False, auto_adjust=False)
     df.columns = [c[0] if isinstance(c, tuple) else c for c in df.columns]
     df = df.dropna(subset=["Open", "High", "Low", "Close"])
     out = []

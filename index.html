@@ -152,13 +152,13 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 <section>
 <h2>Technische analyse WTI</h2>
 <div class="mut" id="tech-cap"></div>
-<div class="tabs"><button id="b1" aria-pressed="true" onclick="view(1)">Kort: 21 handelsdagen</button><button id="b2" aria-pressed="false" onclick="view(2)">Lang: sinds 28 sep</button></div>
-<div class="views"><div class="view" id="v1"><h3 class="vt">Kort: 21 handelsdagen</h3>
+<div class="tabs"><button id="b1" aria-pressed="true" onclick="view(1)">Laatste handelsmaand</button><button id="b2" aria-pressed="false" onclick="view(2)">Laatste 3 handelsmaanden</button></div>
+<div class="views"><div class="view" id="v1"><h3 class="vt">Laatste handelsmaand</h3>
 <svg id="c" viewBox="0 0 400 370" role="img" aria-label="WTI dagcandles 26 november tot 11 december met steun, weerstand en dalende trendlijn"></svg>
 <ul id="ul-kort"></ul>
 <div class="mut" id="noot-kort"></div>
 </div>
-<div class="view" id="v2" hidden><h3 class="vt">Lang: sinds 28 sep</h3>
+<div class="view" id="v2" hidden><h3 class="vt">Laatste 3 handelsmaanden</h3>
 <svg id="c2" viewBox="0 0 400 370" role="img" aria-label="WTI dagcandles 28 september tot 11 december met steun, weerstand en dalende trendlijn"></svg>
 <ul id="ul-lang"></ul>
 <div class="mut" id="noot-lang"></div>
@@ -235,9 +235,9 @@ h+='<li><b>Steun:</b> '+a.steun+'</li><li><b>Weerstand:</b> '+a.weer+'</li>';
 h+='<li><b>Scenario:</b> '+W(a.richting)+', '+(st||a.sc)+'</li>';return h;}
 function updateAnalysis(){try{const lastD=((DATA.candles||[]).at(-1)||{}).d||BASE_LAST;
 
-const begin=dl(DATA.candles[0].d);
-document.getElementById('b1').textContent='Kort: '+k.length+' handelsdagen';document.getElementById('b2').textContent='Lang: sinds '+begin;
-document.querySelector('#v1 .vt').textContent='Kort: '+k.length+' handelsdagen';document.querySelector('#v2 .vt').textContent='Lang: sinds '+begin;
+const begin=dl(LANG[0].d);
+document.getElementById('b1').textContent='Laatste handelsmaand';document.getElementById('b2').textContent='Laatste 3 handelsmaanden';
+document.querySelector('#v1 .vt').textContent='Laatste handelsmaand';document.querySelector('#v2 .vt').textContent='Laatste 3 handelsmaanden';
 const uitleg=' Groen: slot hoger dan de opening, rood: lager. R = weerstand (eerdere top boven de koers), S = steun (eerdere bodem eronder). Schuine lijnen verbinden lagere toppen of hogere bodems.';
 const bron=' Bron: Yahoo Finance, WTI-future.'+(lastD===vandaag()?' De laatste candle is van vandaag en kan nog veranderen.':'');
 document.getElementById('noot-kort').textContent='Dagcandles van '+dl(KORT[0].d)+' t/m '+dl(lastD)+'.'+uitleg+bron;
@@ -257,7 +257,9 @@ var VW=400;
 function niveauLijnen(C,y){const N=niveaus(C);let g='',vorige=-99;
 [...N.res.map(v=>[v,'R']),...N.sup.map(v=>[v,'S'])].sort((a,b)=>b[0]-a[0]).forEach(([v,t])=>{let ty=Math.max(y(v)+4,vorige+12);vorige=ty;
 g+=`<line x1="4" x2="${VW-54}" y1="${y(v)}" y2="${y(v)}" stroke="#93a2bb" stroke-width="1" stroke-dasharray="${t==='S'?'none':'5 4'}"/><text x="${VW-50}" y="${ty}">${t} ${v.toFixed(2).replace('.',',')}</text>`});return g;}
-const KORT=(()=>{const[y0,m0,d0]=vandaag().split('-').map(Number);let t=new Date(Date.UTC(y0,m0-2,d0));if(t.getUTCDate()!==d0)t=new Date(Date.UTC(y0,m0-1,0));const van=t.toISOString().slice(0,10);const r=DATA.candles.filter(c=>c.d>=van);return r.length>=5?r:DATA.candles.slice(-21)})();
+function vanDatum(m){const[y0,m0,d0]=vandaag().split('-').map(Number);let t=new Date(Date.UTC(y0,m0-1-m,d0));if(t.getUTCDate()!==d0)t=new Date(Date.UTC(y0,m0-m,0));return t.toISOString().slice(0,10)}
+function periode(m,min,terug){const van=vanDatum(m),r=DATA.candles.filter(c=>c.d>=van);return r.length>=min?r:terug}
+const KORT=periode(1,5,DATA.candles.slice(-21));
 const k=KORT.map(c=>[c.o,c.h,c.l,c.c]);
 function tekenKort(){
 const n=k.length,x0=7*VW/400,x=i=>x0+i*((VW-62.6-x0)/(n-1)),y=schaal(k);const bw1=Math.min(16*VW/400,(VW-62.6-x0)/(n-1)*0.65);
@@ -277,12 +279,13 @@ ensureAgenda();agenda();setInterval(agenda,60000);
 </script>
 <script>
 function view(n){[1,2].forEach(i=>{document.getElementById('v'+i).hidden=i!==n;document.getElementById('b'+i).setAttribute('aria-pressed',i===n)});if(window.herteken)herteken()}
-const L=DATA.candles.map(c=>[c.o,c.h,c.l,c.c]);
+const LANG=periode(3,5,DATA.candles);
+const L=LANG.map(c=>[c.o,c.h,c.l,c.c]);
 function tekenLang(){
 const X0=7*VW/400,X=i=>X0+i*((VW-57-X0)/Math.max(1,L.length-1)),Y=schaal(L);const bw=Math.min(4.4*VW/400,(VW-57-X0)/L.length*0.7);let g='';
 g+=niveauLijnen(L,Y);
 L.forEach((r,i)=>{if(r.length<4){g+=`<line x1="${X(i)-2.5}" x2="${X(i)+2.5}" y1="${Y(r[0])}" y2="${Y(r[0])}" stroke="#edf2fb" stroke-width="2"/>`;return}const[o,h,l,c]=r,f=c>=o?'#43d6a0':'#ff6678';g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${Y(h)}" y2="${Y(l)}" stroke="${f}"/><rect x="${X(i)-bw/2}" y="${Y(Math.max(o,c))}" width="${bw}" height="${Math.max(1.5,Math.abs(Y(o)-Y(c)))}" fill="${f}"/>`});
-const T2=trendInfo(L);g+=`${lineSvg(T2,L,X,Y)}<text x="4" y="364">${dl(DATA.candles[0].d)}</text><text x="${VW-100}" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
+const T2=trendInfo(L);g+=`${lineSvg(T2,L,X,Y)}<text x="4" y="364">${dl(LANG[0].d)}</text><text x="${VW-100}" y="364">${dl(DATA.candles.at(-1).d)}</text>`;
 document.getElementById('c2').innerHTML=g;
 }
 tekenLang();
