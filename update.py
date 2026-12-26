@@ -1,8 +1,11 @@
 import json, datetime, urllib.request, re, email.utils, os
 import xml.etree.ElementTree as ET
 import yfinance as yf
+from zoneinfo import ZoneInfo
 
-NOW = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1)))
+TZ = ZoneInfo("Europe/Amsterdam")
+
+NOW = datetime.datetime.now(TZ)
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
 MODEL = "gemini-flash-latest"
 GURL = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent?key="
@@ -12,24 +15,24 @@ def gemini(prompt, want_json=True):
     cfg = {"responseMimeType": "application/json"} if want_json else {}
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}).encode()
     last = None
-    for poging, wacht in enumerate([0, 20, 60]):
+    for wacht, model in [(0, MODEL), (15, "gemini-flash-lite-latest"), (40, MODEL), (0, "gemini-flash-lite-latest")]:
         if wacht:
             time.sleep(wacht)
         try:
-            req = urllib.request.Request(GURL + GEMINI_KEY, data=body, headers={"Content-Type": "application/json"})
+            url = "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent?key=" + GEMINI_KEY
+            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=90) as r:
                 resp = json.loads(r.read())
             return json.loads(resp["candidates"][0]["content"]["parts"][0]["text"])
-        except urllib.error.HTTPError as e:
+        except Exception as e:
             last = e
-            if e.code not in (429, 500, 503):
-                raise
-            print("Gemini tijdelijk niet beschikbaar, poging", poging + 1, "code", e.code)
+            print("Gemini mislukt met", model, repr(e))
     raise last
 
 def candles(ticker):
     df = yf.download(ticker, period="3mo", interval="1d", progress=False, auto_adjust=False)
     df.columns = [c[0] if isinstance(c, tuple) else c for c in df.columns]
+    df = df.dropna(subset=["Open", "High", "Low", "Close"])
     out = []
     for idx, row in df.iterrows():
         out.append({"d": idx.strftime("%Y-%m-%d"),
@@ -49,7 +52,23 @@ def news():
         else:
             head, src = full, ""
         out.append({"title": head, "bron": src, "link": i.findtext("link", ""), "pub": i.findtext("pubDate", "")})
-    return out[:30]
+    def moment(h):
+        try:
+            return email.utils.parsedate_to_datetime(h["pub"]).timestamp()
+        except Exception:
+            return 0
+    out = [h for h in out if geschikt(h["title"], h["bron"])]
+    out.sort(key=moment, reverse=True)
+    return out[:40]
+
+GEEN_BRON = ["blog", "substack", "medium", "seeking alpha", "motley fool", "fool.com", "zerohedge"]
+
+def geschikt(kop, bron):
+    """Geen blogs en geen koppen die als vraag eindigen."""
+    k = (kop or "").strip().rstrip("\"'”’) ").strip()
+    if not k or k.endswith("?") or k.endswith("？") or "blog" in k.lower():
+        return False
+    return not any(g in (bron or "").lower() for g in GEEN_BRON)
 
 BULL = ["rally", "surge", "jump", "rise", "gain", "climb", "rebound", "tight", "cut", "draw"]
 BEAR = ["fall", "drop", "slump", "glut", "decline", "slide", "plunge", "selloff", "build", "weak"]
@@ -157,18 +176,23 @@ for h in headlines:
         continue
     b = info["r"] == "opwaarts"
     try:
-        ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(datetime.timezone(datetime.timedelta(hours=1))).isoformat(timespec="minutes")
+        ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(TZ).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
     items.append({"t": ts, "ronde": now_iso, "tekst": info["nl"], "bron": h["bron"], "url": h["link"], "bull": b})
-items = items[:10]
-
 archive = old.get("archief", [])
 known = set(a.get("url") for a in archive)
+import difflib
+def kaal(t):
+    return re.sub(r"[^a-z0-9 ]", "", (t or "").lower())
+archive = [a for a in archive if geschikt(a.get("tekst", ""), a.get("bron"))]
 for it in items:
-    if it["url"] not in known:
-        archive.append(it)
-        known.add(it["url"])
+    if it["url"] in known or not geschikt(it["tekst"], it["bron"]):
+        continue
+    if any(difflib.SequenceMatcher(None, kaal(it["tekst"]), kaal(a.get("tekst"))).ratio() > 0.7 for a in archive):
+        continue
+    archive.append(it)
+    known.add(it["url"])
 cutoff = NOW - datetime.timedelta(days=7)
 def recent(a):
     try:
