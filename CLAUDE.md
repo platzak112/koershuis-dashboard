@@ -10,6 +10,11 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 - `.github/workflows/update.yml`: draait `update.py` elke 5 minuten. Het secret `GEMINI_API_KEY` staat in de repository-instellingen.
 - `worker.js`: Cloudflare Worker (staat niet in GitHub, draait bij Cloudflare op `hetkoershuis.replay-et.workers.dev`). Geeft live koersen van Brent en WTI terug voor de Vernieuwen-knop. Geen GitHub-token nodig.
 
+- `bitcoin.html`: Bitcoin-dashboard, zelfde opbouw en stijl als `index.html`. Leest `bitcoin.js` / `bitcoin.json`, gemaakt door `update_btc.py` (BTC-USD en BTC-EUR). Live koersen bij Vernieuwen komen van Coinbase.
+- Menu linksboven (hamburger) op beide pagina's wisselt tussen de dashboards.
+
+**Een wijziging aan opmaak of werking van het ene dashboard geldt ook voor het andere**, tenzij de gebruiker er één noemt.
+
 ## Regels die altijd gelden
 
 1. **Verander alleen wat gevraagd wordt.** Geen "verbeteringen" die niemand vroeg. Er zijn eerder dingen kapotgegaan door meeveranderen.
@@ -43,7 +48,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 - accent, titels, knoppen `#1C4F3C` (tekst op accentkleur `#FFEADB`)
 - bullish groen `#1F8A5B`, bearish rood `#A8243A`, candles bearish `#8E1B2E`
 - oranje `#E07B1F`
-- highlight nieuwe sentimentitems `#FFEDE0`, en alleen in licht vetgedrukt
+- highlight nieuwe sentimentitems `#FBE4D4`, niet vetgedrukt
 - inactieve grafiekknop volledig transparant (in beide thema's)
 
 ## Dynamische onderdelen
