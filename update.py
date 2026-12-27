@@ -189,27 +189,27 @@ def classificeer(todo, cache):
 
 def selecteer(archive):
     """Strenge tweede selectie: alleen berichten die de markt echt kunnen bewegen, elke gebeurtenis één keer."""
-    todo = [a for a in archive if "zwaar" not in a]
+    todo = [a for a in archive if "keus" not in a]
     if not todo or not GEMINI_KEY:
         return
     for begin in range(0, len(todo), 60):
         deel = todo[begin:begin + 60]
-        al_gekozen = [a["tekst"] for a in archive if a.get("zwaar")][-80:]
-        prompt = ("Je bent een strenge eindredacteur voor een handelaar. Kies uit de nieuwe berichten alleen die de %s "
-                  "duidelijk kunnen bewegen, zoals: %s. "
-                  "Weiger: kleine of lokale gebeurtenissen, bedrijfsnieuws zonder marktbrede gevolgen, routinecijfers, "
-                  "plannen en intentieverklaringen, reacties en commentaar, duiding van eerder nieuws, andere markten "
-                  "(aandelen, losse fondsen) en kleine updates op een lopend verhaal. "
-                  "Elke gebeurtenis mag maar één keer: weiger een bericht als dezelfde gebeurtenis al in 'al_gekozen' "
-                  "staat of eerder in de nieuwe lijst is gekozen, ook als de woorden anders zijn. "
-                  "Is iets echt belangrijk, kies het dan; er is geen vast aantal. "
+        al_gekozen = [a["tekst"] for a in archive if a.get("keus")][-80:]
+        prompt = ("Je bent eindredacteur voor een handelaar. Kies uit de nieuwe berichten die de %s "
+                  "kunnen bewegen of die een handelaar echt moet weten, zoals: %s. "
+                  "Weiger alleen wat weinig toevoegt: kleine of lokale gebeurtenissen zonder gevolgen voor de markt, "
+                  "routinecijfers, losse meningen, duiding achteraf van eerder nieuws, andere markten "
+                  "(aandelen, losse fondsen, andere munten) en herhalingen. "
+                  "Herhaling: dezelfde gebeurtenis die al in 'al_gekozen' staat of eerder in de nieuwe lijst is gekozen, "
+                  "zonder wezenlijk nieuw feit. Een nieuwe ontwikkeling in een lopend verhaal mag wel. "
+                  "Bij twijfel over het belang: true. Er is geen vast aantal. "
                   "Antwoord uitsluitend als JSON-array met true of false, even lang en in dezelfde volgorde als 'nieuw'.\n"
                   % ('olieprijs', 'aanval of verstoring die productie of transport echt raakt, sancties, een besluit van OPEC+ of van een grote overheid, militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz, verrassende officiële voorraad- of productiecijfers, een grote koersbeweging met een concrete oorzaak')) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [a["tekst"] for a in deel]}, ensure_ascii=False)
         try:
             out = gemini(prompt)
             if isinstance(out, list) and len(out) == len(deel):
                 for a, keus in zip(deel, out):
-                    a["zwaar"] = keus is True
+                    a["keus"] = keus is True
             else:
                 print("selectie: onverwacht formaat")
         except Exception as e:
@@ -343,7 +343,7 @@ for a in archive:
 archive = uniek
 selecteer(archive)
 # getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
-gekozen = [a for a in archive if a.get("zwaar", True)]
+gekozen = [a for a in archive if a.get("keus", True)]
 print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
 def bronweging(a):
