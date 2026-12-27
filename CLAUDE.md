@@ -62,9 +62,9 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 ## Trendlijnen (afgesproken theorie)
 
 - Een top is pas bevestigd als de volgende candle omlaag sluit (slot onder open). Een bodem is pas bevestigd als de volgende candle omhoog sluit.
-- Een trendlijn mag door lonten, maar nooit door de body van een candle. De ankerpunten liggen op de uiterste lonten. Van de geldige lijnen (vanaf het eerste punt) telt die met het meest recente tweede punt; alleen een slot voorbij de lijn ná het tweede punt is een doorbraak.
-- Dalende lijn: vanaf de hoogste top door de daaropvolgende bevestigde, lagere toppen, doorgetrokken met dezelfde helling tot de laatste candle. Stijgende lijn is het spiegelbeeld met bodems.
-- Na een doorbraak (een slot voorbij de lijn) wordt er pas een nieuwe lijn getekend als er na de doorbraak een nieuwe bevestigde top of bodem is. Die lijn loopt vanaf het oorspronkelijke eerste punt, niet alleen door de twee nieuwste punten.
+- Een trendlijn mag door lonten, maar nooit door de body van een candle. De lijn loopt naar de laatste bevestigde top (of bodem) in de grafiek waarvoor dat kan, en begint zo ver mogelijk terug (op de hoogste top of een latere bevestigde top; bodems spiegelbeeld). Alleen een slot voorbij de lijn ná dat eindpunt is een doorbraak.
+- Dalende lijn: van een hogere naar een latere, lagere bevestigde top, doorgetrokken met dezelfde helling tot de laatste candle. Stijgende lijn is het spiegelbeeld met bodems.
+- Na een doorbraak krijgt de lijn een rood rondje; een nieuwe bevestigde top of bodem levert volgens dezelfde regel een nieuwe lijn op.
 - Staat er geen geldige lijn in de data, dan tekent de pagina er geen. Dat is bedoeld.
 
 ## Sentiment

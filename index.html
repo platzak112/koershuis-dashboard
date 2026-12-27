@@ -206,13 +206,15 @@ function trendInfo(C){const n=C.length,s0=Math.max(0,n-60);const H=C.map(c=>c[1]
 const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(H[i]>=H[i-1]&&H[i]>=H[i+1]&&Cl[i+1]<O[i+1])tops.push(i);if(Lo[i]<=Lo[i-1]&&Lo[i]<=Lo[i+1]&&Cl[i+1]>O[i+1])bots.push(i);}
 return{n,tops,bots,down:lineOf(H,C.map(c=>Math.max(c[0],c[3])),Cl,tops,s0,n),up:lineOf(Lo.map(v=>-v),C.map(c=>-Math.min(c[0],c[3])),Cl.map(v=>-v),bots,s0,n)};}
 // Een trendlijn mag wel door lonten, nooit door de body van een candle.
-// W = lont (ankerpunten), B = buitenkant van de body, Wc = slot. Van de geldige lijnen telt die met het meest recente tweede punt.
-function lineOf(W,B,Wc,piv,s0,n){let a=s0;for(let i=s0;i<n;i++)if(W[i]>W[a])a=i;
-let best={chain:[a],a,b:a,sl:0,broken:null,W};
-for(const b of piv){if(b<=a||W[b]>=W[a])continue;const sl=(W[b]-W[a])/(b-a);let geldig=true,broken=null;
+// W = lont (ankerpunten), B = buitenkant van de body, Wc = slot.
+// De lijn eindigt op de laatste bevestigde top (of bodem) waarvoor dat kan, en begint zo ver mogelijk terug.
+function lineOf(W,B,Wc,piv,s0,n){let top=s0;for(let i=s0;i<n;i++)if(W[i]>W[top])top=i;
+const start=[top,...piv.filter(p=>p>top)];
+for(let e=piv.length-1;e>=0;e--){const b=piv[e];
+for(const a of start){if(a>=b||W[b]>=W[a])continue;const sl=(W[b]-W[a])/(b-a);let geldig=true,broken=null;
 for(let i=a+1;i<n;i++){const v=W[a]+sl*(i-a)+1e-9;if(i>b&&Wc[i]>v){broken=i;break}if(B[i]>v){geldig=false;break}}
-if(geldig)best={chain:[a,b],a,b,sl,broken,W};}
-return best;}
+if(geldig)return{chain:[a,b],a,b,sl,broken,W};}}
+return{chain:[top],a:top,b:top,sl:0,broken:null,W};}
 function lineSvg(T,C,X,Y){const N=C.length-1;let g='';
 const pr=(info,dir)=>{if(!info||info.chain.length<2)return;const W=info.W;const real=v=>dir>0?-v:v;const col=dir>0?'#79a9ff':'#ffa640';
  const ya=real(W[info.a]),ye=real(W[info.a]+info.sl*(N-info.a));
