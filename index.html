@@ -53,9 +53,10 @@ button:disabled{opacity:.6;cursor:default}
 @media(min-width:900px){.views{grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.mut:has(+ .tabs){margin-bottom:6px}.tabs{display:none}#v1,#v2{display:block!important;background:rgba(121,169,255,.13);border-radius:14px;padding:16px 18px}.vt{display:block;font-size:16px;font-weight:700;margin:0 0 10px;color:#edf2fb;letter-spacing:.07em;text-transform:uppercase}}svg text{fill:var(--muted);font-size:12px}
 table{width:100%;border-collapse:collapse;margin:6px 0}
 table td{color:#edf2fb}
-th,td{text-align:right;padding:10px 6px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 6px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
 th{color:#aebbd0;font-size:14px;letter-spacing:.07em;text-transform:uppercase}
-th:first-child,td:first-child{text-align:left}
+:root[data-theme] table td.up{color:var(--green)}:root[data-theme] table td.dn{color:var(--red)}
+@media(max-width:899px){th,td{padding:10px 3px;white-space:nowrap}th{font-size:11px;letter-spacing:0}td{font-size:13px}}
 .sent{font-size:14px}.sent p{margin:6px 0}
 .sent .mut{color:#edf2fb}
 </style>
@@ -331,7 +332,7 @@ function render(){
  const chg=big.nextElementSibling;chg.className='';if(prev){chg.textContent='Laatste 24 uur: ';const val=el('b',(diff>0?'+':diff<0?'−':'')+Math.abs(diff)+' punten ('+pct(now.score,prev.score)+')',diff<0?'dn':diff>0?'up':'');chg.appendChild(val);}else{chg.textContent='Geen meting van vóór vandaag om mee te vergelijken.';}
  const vs=[...document.querySelectorAll('h2')].find(x=>x.textContent==='Sentiment vs prijs').parentElement;
  const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Datum</th><th>Score</th><th>Percentage</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);
- const dagen=Object.entries(data.dagen||{}).sort((a,b)=>b[0].localeCompare(a[0]));dagen.forEach(([k,x],i)=>{const r=t.insertRow();r.insertCell().textContent=new Date(k+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'');r.insertCell().textContent=x.score;const vorige=dagen[i+1];const pc=r.insertCell();if(vorige&&vorige[1].brent){const v=(x.brent-vorige[1].brent)/vorige[1].brent*100;pc.textContent=(v>=0?'▲ ':'▼ ')+Math.abs(v).toFixed(1).replace('.',',')+'%';pc.className=v>=0?'up':'dn'}else pc.textContent='–';r.insertCell().textContent=usd(x.brent);r.insertCell().textContent=usd(x.wti)});
+ const dagen=Object.entries(data.dagen||{}).sort((a,b)=>b[0].localeCompare(a[0]));dagen.forEach(([k,x],i)=>{const r=t.insertRow();r.insertCell().textContent=new Date(k+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'');r.insertCell().textContent=x.score;const vorige=dagen[i+1];const pc=r.insertCell();if(vorige&&vorige[1].brent&&x.brent.toFixed(2)!==vorige[1].brent.toFixed(2)){const op=x.brent>vorige[1].brent;pc.textContent=(op?'▲ ':'▼ ')+pct(x.brent,vorige[1].brent);pc.className=op?'up':'dn'}else pc.textContent='–';r.insertCell().textContent=usd(x.brent);r.insertCell().textContent=usd(x.wti)});
  vs.querySelector('.mut').textContent='Elke regel is één dag: de laatste meting van die dag. Nederlandse tijd.';
  const ul=sec.querySelector('ul.tl');
  ul.querySelectorAll('li.nieuw').forEach(x=>x.classList.remove('nieuw'));
