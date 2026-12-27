@@ -187,32 +187,38 @@ def classificeer(todo, cache):
     except Exception as e:
         print("CLASSIFICATIE MISLUKT:", repr(e))
 
+# Koersberichten ("Brent daalt 3,5%") zijn geen nieuws: de koers staat al bovenaan de pagina.
+KOERSBERICHT = re.compile(
+    r"(\b(brent|wti)\b|\bol[io]eprij(s|zen)\b|\bprij(s|zen) (van )?(de )?ruwe[- ]olie|^(ruwe[- ])?olie\b(?!-| export| productie| en ))"
+    r".{0,60}?(\b(daal[td]|dalen|stijgt|stijgen|zakt|zakken|klimt|klimmen|springt|keldert|kelderen|wint|verliest|"
+    r"levert winst|trekt zich terug|op weg naar|raakt|hoger|lager|slot|sluit)\b|\d+([.,]\d+)?\s?%)", re.I)
+
 def selecteer(archive):
     """Strenge tweede selectie: alleen berichten die de markt echt kunnen bewegen, elke gebeurtenis één keer."""
-    todo = [a for a in archive if "keus2" not in a]
+    todo = [a for a in archive if "keus3" not in a]
     if not todo or not GEMINI_KEY:
         return
     for begin in range(0, len(todo), 60):
         deel = todo[begin:begin + 60]
-        al_gekozen = [a["tekst"] for a in archive if a.get("keus2")][-80:]
-        prompt = ("Je bent eindredacteur voor een handelaar. Kies uit de nieuwe berichten die de %s "
-                  "kunnen bewegen of die een handelaar echt moet weten, zoals: %s. "
-                  "Weiger alleen wat weinig toevoegt: kleine of lokale gebeurtenissen zonder gevolgen voor de markt, "
-                  "routinecijfers, losse meningen, duiding achteraf van eerder nieuws, andere markten "
-                  "(aandelen, losse fondsen, andere munten) en herhalingen. "
-                  "Herhaling: dezelfde gebeurtenis die al in 'al_gekozen' staat of eerder in de nieuwe lijst is gekozen, "
-                  "zonder wezenlijk nieuw feit. Een nieuwe ontwikkeling in een lopend verhaal mag wel. "
-                  "Wees streng op herhaling: meerdere berichten over hetzelfde incident (dezelfde aanval, explosie, "
-                  "lekkage, uitspraak, cijfer of koersbeweging van die dag) tellen als één; kies alleen het duidelijkste. "
-                  "Weiger ook prognoses van banken die niets nieuws toevoegen, koersoverzichten en nieuws over kleine producenten. "
-                  "Bij twijfel over het belang: true. Er is geen vast aantal. "
+        al_gekozen = [a["tekst"] for a in archive if a.get("keus3")][-80:]
+        prompt = ("Je bent een strenge eindredacteur voor een oliehandelaar. Het is nu %s (Nederlandse tijd); "
+                  "de oliemarkt is in het weekend en op feestdagen dicht. "
+                  "Kies alleen echt nieuw, breaking nieuws: een concreet feit dat net is gebeurd of bekendgemaakt en de "
+                  "olieprijs direct kan bewegen, zoals een aanval of verstoring die productie of transport echt raakt, "
+                  "sancties, een besluit van OPEC+ of een grote overheid, of een militaire of diplomatieke wending rond "
+                  "grote olielanden of de Straat van Hormuz. "
+                  "Weiger altijd: koersberichten en beursoverzichten, analyses, duiding, vooruitblikken, prognoses, "
+                  "terugblikken en oud nieuws dat opnieuw wordt verteld, uitspraken zonder nieuw besluit, routinecijfers, "
+                  "kleine producenten, bedrijfsnieuws, fondsen en aandelen. "
+                  "Van elk incident of verhaal hooguit één bericht: hetzelfde als in 'al_gekozen' of eerder in de lijst "
+                  "is geweigerd, ook als de woorden anders zijn. Bij twijfel: false. Er is geen vast aantal. "
                   "Antwoord uitsluitend als JSON-array met true of false, even lang en in dezelfde volgorde als 'nieuw'.\n"
-                  % ('olieprijs', 'aanval of verstoring die productie of transport echt raakt, sancties, een besluit van OPEC+ of van een grote overheid, militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz, verrassende officiële voorraad- of productiecijfers, een grote koersbeweging met een concrete oorzaak')) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [a["tekst"] for a in deel]}, ensure_ascii=False)
+                  % NOW.strftime("%Y-%m-%d %H:%M")) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [{"tijd": a.get("t", "")[:16], "tekst": a["tekst"]} for a in deel]}, ensure_ascii=False)
         try:
             out = gemini(prompt)
             if isinstance(out, list) and len(out) == len(deel):
                 for a, keus in zip(deel, out):
-                    a["keus2"] = keus is True
+                    a["keus3"] = keus is True
             else:
                 print("selectie: onverwacht formaat")
         except Exception as e:
@@ -346,7 +352,7 @@ for a in archive:
 archive = uniek
 selecteer(archive)
 # getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
-gekozen = [a for a in archive if a.get("keus2", True)]
+gekozen = [a for a in archive if a.get("keus3", True) and not KOERSBERICHT.search(a.get("tekst", ""))]
 print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
 def bronweging(a):
