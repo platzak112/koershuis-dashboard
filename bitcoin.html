@@ -369,7 +369,7 @@ function render(){
  const d=data.last;if(!d)return;
  const now=data.hist.at(-1);const ymd=new Date(now.t).toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});const mid=new Date(ymd+'T00:00:00+01:00');
  const prev=[...data.hist].reverse().find(h=>new Date(h.t)<mid)||null;
- document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.eur:d.usd,b=i?d.eurSlot:d.usdSlot,x=c.children[2],geld=n=>(i?'€':'$')+Math.round(n).toLocaleString('nl-NL');c.children[1].textContent=geld(v);x.textContent=(v>=b?'▲ ':'▼ ')+geld(Math.abs(v-b))+' ('+pct(v,b)+')';x.className=v>=b?'up':'dn'});
+ document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.eur:d.usd,b=i?d.eurSlot:d.usdSlot,x=c.children[2],geld=n=>(i?'€':'$')+Math.round(n).toLocaleString('nl-NL');c.children[1].textContent=geld(v);x.textContent=(v>=b?'▲ ':'▼ ')+pct(v,b)+' ('+geld(Math.abs(v-b))+')';x.className=v>=b?'up':'dn'});
  const h=[...document.querySelectorAll('h2')].find(x=>x.textContent.startsWith('Sentiment:')),sec=h.parentElement;
  h.textContent='Sentiment: '+(d.score<45?'bearish':d.score>55?'bullish':'neutraal');
  const big=sec.querySelector('.big');big.textContent=d.score+' / 100';
