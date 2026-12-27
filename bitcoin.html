@@ -123,10 +123,10 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
 /* menu linksboven */
 header{z-index:30}
 .menu-wrap{position:absolute;top:-3px;left:0}
-.menu-knop{display:flex;align-items:center;justify-content:center;width:40px;height:32px;padding:0;border-radius:999px;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+.menu-knop{display:flex;align-items:center;width:40px;height:32px;padding:0;cursor:pointer;border:0;background:transparent;color:var(--text)}
 .menu{position:absolute;top:40px;left:0;display:grid;gap:6px;width:230px;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--panel);box-shadow:0 12px 30px rgba(0,0,0,.28)}
 .menu[hidden]{display:none}
-.menu a{display:block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-weight:700}
+.menu a{display:block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-weight:700}
 .menu a:hover{color:var(--text);border-color:var(--muted)}
 .menu a[aria-current="page"]{background:#315fbb;border-color:#4778d5;color:#fff}
 :root[data-theme="light"] .menu a[aria-current="page"]{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
@@ -205,13 +205,15 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 <script>
 function trendInfo(C){const n=C.length,s0=Math.max(0,n-60);const H=C.map(c=>c[1]),Lo=C.map(c=>c[2]),O=C.map(c=>c[0]),Cl=C.map(c=>c[3]);
 const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(H[i]>=H[i-1]&&H[i]>=H[i+1]&&Cl[i+1]<O[i+1])tops.push(i);if(Lo[i]<=Lo[i-1]&&Lo[i]<=Lo[i+1]&&Cl[i+1]>O[i+1])bots.push(i);}
-return{n,tops,bots,down:lineOf(H,Cl,tops,s0,n),up:lineOf(Lo.map(v=>-v),Cl.map(v=>-v),bots,s0,n)};}
-function lineOf(W,Wc,piv,s0,n){let a=s0;for(let i=s0;i<n;i++)if(W[i]>W[a])a=i;
-let chain=[a];for(const p of piv){if(p>a&&W[p]<W[chain[chain.length-1]])chain.push(p)}
-let b=chain[chain.length-1];let sl=b>a?(W[b]-W[a])/(b-a):0;
-let broken=null;for(let i=b+1;i<n;i++){if(Wc[i]>W[a]+sl*(i-a)){broken=i;break}}
-if(broken!==null){const after=piv.filter(p=>p>broken&&W[p]<W[a]);if(after.length){const nb=after[after.length-1];chain=[a,nb];b=nb;sl=(W[b]-W[a])/(b-a);broken=null}}
-return{chain,a,b,sl,broken,W};}
+return{n,tops,bots,down:lineOf(H,C.map(c=>Math.max(c[0],c[3])),Cl,tops,s0,n),up:lineOf(Lo.map(v=>-v),C.map(c=>-Math.min(c[0],c[3])),Cl.map(v=>-v),bots,s0,n)};}
+// Een trendlijn mag wel door lonten, nooit door de body van een candle.
+// W = lont (ankerpunten), B = buitenkant van de body, Wc = slot. Van de geldige lijnen telt die met het meest recente tweede punt.
+function lineOf(W,B,Wc,piv,s0,n){let a=s0;for(let i=s0;i<n;i++)if(W[i]>W[a])a=i;
+let best={chain:[a],a,b:a,sl:0,broken:null,W};
+for(const b of piv){if(b<=a||W[b]>=W[a])continue;const sl=(W[b]-W[a])/(b-a);let geldig=true,broken=null;
+for(let i=a+1;i<n;i++){const v=W[a]+sl*(i-a)+1e-9;if(i>b&&Wc[i]>v){broken=i;break}if(B[i]>v){geldig=false;break}}
+if(geldig)best={chain:[a,b],a,b,sl,broken,W};}
+return best;}
 function lineSvg(T,C,X,Y){const N=C.length-1;let g='';
 const pr=(info,dir)=>{if(!info||info.chain.length<2)return;const W=info.W;const real=v=>dir>0?-v:v;const col=dir>0?'#79a9ff':'#ffa640';
  const ya=real(W[info.a]),ye=real(W[info.a]+info.sl*(N-info.a));
