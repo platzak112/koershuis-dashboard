@@ -238,7 +238,7 @@ const trend=(T.down&&T.down.chain.length>1&&T.down.broken===null)?'neerwaarts':(
 const lc=t=>t.charAt(0).toLowerCase()+t.slice(1);
 const hi=Math.max(...C.map(c=>c[1]))*1.05,lo=Math.min(...C.map(c=>c[2]))*0.95;
 const klopt=(t,w)=>{if(!t)return null;t=String(t).replace(/bullish/gi,'opwaarts').replace(/bearish/gi,'neerwaarts');
-if(w!=='neerwaarts'&&/neerwaarts|dalende trend/i.test(t))return null;if(w!=='opwaarts'&&/opwaarts|stijgende trend/i.test(t))return null;
+if(w!=='zijwaarts'&&/zijwaarts/i.test(t))return null;if(w!=='neerwaarts'&&/neerwaarts|dalende trend/i.test(t))return null;if(w!=='opwaarts'&&/opwaarts|stijgende trend/i.test(t))return null;
 if((t.match(/\$\s?\d+([.,]\d+)*(\s?k\b)?/gi)||[]).some(p=>{const v=parseFloat(p.replace(/[$\sk]/gi,'').replace(/[.,](?=\d{3}(\D|$))/g,'').replace(',','.'))*(/k/i.test(p)?1000:1);return v<lo||v>hi}))return null;return lc(t);};
 const W=w=>'<span class="kl '+(w==='opwaarts'?'up':(w==='neerwaarts'?'dn':'zij'))+'">'+w+'</span>';
 const tt=klopt(ip&&ip[pre+'_trend'],trend),st=klopt(ip&&ip[pre+'_scenario'],a.richting);
