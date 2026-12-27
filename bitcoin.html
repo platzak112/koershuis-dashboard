@@ -205,17 +205,20 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 <script>
 function trendInfo(C){const n=C.length,s0=Math.max(0,n-60);const H=C.map(c=>c[1]),Lo=C.map(c=>c[2]),O=C.map(c=>c[0]),Cl=C.map(c=>c[3]);
 const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(H[i]>=H[i-1]&&H[i]>=H[i+1]&&Cl[i+1]<O[i+1])tops.push(i);if(Lo[i]<=Lo[i-1]&&Lo[i]<=Lo[i+1]&&Cl[i+1]>O[i+1])bots.push(i);}
-return{n,tops,bots,down:lineOf(H,C.map(c=>Math.max(c[0],c[3])),Cl,tops,s0,n),up:lineOf(Lo.map(v=>-v),C.map(c=>-Math.min(c[0],c[3])),Cl.map(v=>-v),bots,s0,n)};}
+const tol=C.slice(s0).reduce((t,c)=>t+c[1]-c[2],0)/(n-s0)/2;
+return{n,tops,bots,down:lineOf(H,C.map(c=>Math.max(c[0],c[3])),Cl,tops,s0,n,tol),up:lineOf(Lo.map(v=>-v),C.map(c=>-Math.min(c[0],c[3])),Cl.map(v=>-v),bots,s0,n,tol)};}
 // Een trendlijn mag wel door lonten, nooit door de body van een candle.
-// W = lont (ankerpunten), B = buitenkant van de body, Wc = slot.
-// De lijn eindigt op de laatste bevestigde top (of bodem) waarvoor dat kan, en begint op de hoogste top (laagste bodem) daarvoor.
-// Tussen die twee punten geen body door de lijn; erna telt alleen het slot.
-function lineOf(W,B,Wc,piv,s0,n){let top=s0;for(let i=s0;i<n;i++)if(W[i]>W[top])top=i;
+// W = lont (ankerpunten), B = buitenkant van de body, Wc = slot, tol = hoe dicht een top (bodem) bij de lijn moet komen om te tellen.
+// De lijn eindigt op de laatste bevestigde top (bodem) waarvoor dat kan. Als begin telt de top met de meeste raakpunten;
+// bij gelijke stand de hoogste. Tussen begin en eind geen body door de lijn; erna telt alleen het slot.
+function lineOf(W,B,Wc,piv,s0,n,tol){let top=s0;for(let i=s0;i<n;i++)if(W[i]>W[top])top=i;
 const start=[top,...piv.filter(p=>p>top)].sort((x,y)=>W[y]-W[x]);
-for(let e=piv.length-1;e>=0;e--){const b=piv[e];
+for(let e=piv.length-1;e>=0;e--){const b=piv[e];let best=null;
 for(const a of start){if(a>=b||W[b]>=W[a])continue;const sl=(W[b]-W[a])/(b-a);let geldig=true,broken=null;
 for(let i=a+1;i<n;i++){const v=W[a]+sl*(i-a)+1e-9;if(i>b){if(Wc[i]>v){broken=i;break}}else if(B[i]>v){geldig=false;break}}
-if(geldig)return{chain:[a,b],a,b,sl,broken,W};}}
+if(!geldig)continue;const raak=[a,...piv.filter(p=>p>a&&p<=b)].filter(p=>Math.abs(W[p]-(W[a]+sl*(p-a)))<=tol).length;
+if(!best||raak>best.raak)best={chain:[a,b],a,b,sl,broken,W,raak};}
+if(best)return best;}
 return{chain:[top],a:top,b:top,sl:0,broken:null,W};}
 function lineSvg(T,C,X,Y){const N=C.length-1;let g='';
 const pr=(info,dir)=>{if(!info||info.chain.length<2)return;const W=info.W;const real=v=>dir>0?-v:v;const col=dir>0?'#79a9ff':'#ffa640';
