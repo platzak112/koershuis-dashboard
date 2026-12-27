@@ -74,7 +74,7 @@ section.go:nth-child(3){animation-delay:.24s,.4s}
 .kl{font-weight:700}
 .kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
 ul.tl li{color:#edf2fb}
-</style><script>try{if(localStorage.getItem('thema')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script><style>
+</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='light'?'light':'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}</script><style>
 .tabs button:not([aria-pressed="true"]){background:transparent !important}
 header{position:relative}header .merk{display:block;width:100%;text-align:center}
 .thema-wrap{position:absolute;top:-3px;right:0}
