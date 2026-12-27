@@ -189,12 +189,12 @@ def classificeer(todo, cache):
 
 def selecteer(archive):
     """Strenge tweede selectie: alleen berichten die de markt echt kunnen bewegen, elke gebeurtenis één keer."""
-    todo = [a for a in archive if "keus" not in a]
+    todo = [a for a in archive if "keus2" not in a]
     if not todo or not GEMINI_KEY:
         return
     for begin in range(0, len(todo), 60):
         deel = todo[begin:begin + 60]
-        al_gekozen = [a["tekst"] for a in archive if a.get("keus")][-80:]
+        al_gekozen = [a["tekst"] for a in archive if a.get("keus2")][-80:]
         prompt = ("Je bent eindredacteur voor een handelaar. Kies uit de nieuwe berichten die de %s "
                   "kunnen bewegen of die een handelaar echt moet weten, zoals: %s. "
                   "Weiger alleen wat weinig toevoegt: kleine of lokale gebeurtenissen zonder gevolgen voor de markt, "
@@ -202,6 +202,9 @@ def selecteer(archive):
                   "(aandelen, losse fondsen, andere munten) en herhalingen. "
                   "Herhaling: dezelfde gebeurtenis die al in 'al_gekozen' staat of eerder in de nieuwe lijst is gekozen, "
                   "zonder wezenlijk nieuw feit. Een nieuwe ontwikkeling in een lopend verhaal mag wel. "
+                  "Wees streng op herhaling: meerdere berichten over hetzelfde incident (dezelfde aanval, explosie, "
+                  "lekkage, uitspraak, cijfer of koersbeweging van die dag) tellen als één; kies alleen het duidelijkste. "
+                  "Weiger ook prognoses van banken die niets nieuws toevoegen, koersoverzichten en nieuws over kleine producenten. "
                   "Bij twijfel over het belang: true. Er is geen vast aantal. "
                   "Antwoord uitsluitend als JSON-array met true of false, even lang en in dezelfde volgorde als 'nieuw'.\n"
                   % ('olieprijs', 'aanval of verstoring die productie of transport echt raakt, sancties, een besluit van OPEC+ of van een grote overheid, militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz, verrassende officiële voorraad- of productiecijfers, een grote koersbeweging met een concrete oorzaak')) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [a["tekst"] for a in deel]}, ensure_ascii=False)
@@ -209,7 +212,7 @@ def selecteer(archive):
             out = gemini(prompt)
             if isinstance(out, list) and len(out) == len(deel):
                 for a, keus in zip(deel, out):
-                    a["keus"] = keus is True
+                    a["keus2"] = keus is True
             else:
                 print("selectie: onverwacht formaat")
         except Exception as e:
@@ -343,7 +346,7 @@ for a in archive:
 archive = uniek
 selecteer(archive)
 # getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
-gekozen = [a for a in archive if a.get("keus", True)]
+gekozen = [a for a in archive if a.get("keus2", True)]
 print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
 def bronweging(a):
