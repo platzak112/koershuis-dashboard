@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:06+01:00",
+ "updated": "2026-12-27T15:43+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -250,6 +250,12 @@
   {
    "t": "2026-12-27T15:06+01:00",
    "score": 65,
+   "brent": 87.94,
+   "wti": 80.63
+  },
+  {
+   "t": "2026-12-27T15:43+01:00",
+   "score": 63,
    "brent": 87.94,
    "wti": 80.63
   }
@@ -845,7 +851,7 @@
   }
  ],
  "last": {
-  "score": 65,
+  "score": 63,
   "brent": 87.94,
   "wti": 80.63,
   "brentSlot": 90.65,
@@ -966,6 +972,15 @@
    "tekst": "LNG-scheepvaart Midden-Oosten herstelt tot 50% van het precrisisniveau",
    "bron": "Nikkei Asia",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-27T00:12+01:00",
+   "ronde": "2026-12-27T15:43+01:00",
+   "tekst": "Olieprijs vandaag: Brent daalt 3,5% tot $90,65 nu Trump Irans vrees koelt: Wat dit betekent voor de benzineprijzen",
+   "bron": "BBN Times",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmV1NWdsSy1UdVd2LUtPZEsydnljSTU0V2Q5a3czSjVpYnhwSlJVV3NMU3Y4NGkwZjV0TUR6Q1JaWExWRVA0Mm1wSmo3Mk1VMk9FWUdiLXRJWm9UbC1LdFc5SE50dE9UZTd5aUdWbGUyblZwR01MZ3A5MkZGU0wzT2tFLUk3bmRw?oc=5",
    "bull": false,
    "breaking": true
   },
@@ -1242,6 +1257,15 @@
    "breaking": true
   },
   {
+   "t": "2026-12-27T00:12+01:00",
+   "ronde": "2026-12-27T15:43+01:00",
+   "tekst": "Olieprijs vandaag: Brent daalt 3,5% tot $90,65 nu Trump Irans vrees koelt: Wat dit betekent voor de benzineprijzen",
+   "bron": "BBN Times",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmV1NWdsSy1UdVd2LUtPZEsydnljSTU0V2Q5a3czSjVpYnhwSlJVV3NMU3Y4NGkwZjV0TUR6Q1JaWExWRVA0Mm1wSmo3Mk1VMk9FWUdiLXRJWm9UbC1LdFc5SE50dE9UZTd5aUdWbGUyblZwR01MZ3A5MkZGU0wzT2tFLUk3bmRw?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-27T01:04+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "De Amerikaanse zeeblokkade wurgt de Iraanse economie en de begroting van Teheran gaat uit van nul olie-inkomsten",
@@ -1396,12 +1420,13 @@
   }
  ],
  "interp": {
-  "kort_trend": "De koers beweegt in de laatste 14 candles per saldo neerwaarts na een eerdere opleving, met een slot van 87,94 op 24-12-2024. Daarbij werd op 11-12-2024 een dieptepunt bereikt bij een laagste koers van 83,74.",
-  "kort_scenario": "Bij een doorbraak onder het recente dieptepunt van 83,74 kan de neerwaartse druk aanhouden richting het absolute laagniveau uit deze periode van 82,60. Indien de koers echter opveert boven de 90,65, kan een herstel optreden richting de eerdere top van 94,20.",
-  "lang_trend": "Over de gehele periode is sprake van een duidelijke daling vanaf een piek van 118,0 op 30-10-2026 naar een slot van 87,94 op 24-12-2026. De koers heeft in deze reeks consistent lagere toppen en bodems gevormd.",
-  "lang_scenario": "Wanneer de dalende trend aanhoudt en de koers zakt onder de laagste stand van 82,60, bevestigt dit de zwakte en kan verdere daling volgen. Mocht de koers herstellen boven de 94,20, dan duidt dit op een mogelijke trendomkeer richting de eerdere piek van 98,0.",
+  "kort_trend": "De korte trend toont een neerwaartse beweging, waarbij de koers na een piek afzakt naar lagere niveaus en moeite heeft om eerdere hoogtepunten vast te houden.",
+  "kort_scenario": "Bij een daling onder het niveau van 87.41 kan de neerwaartse druk aanhouden richting de 82.60. Indien de koers opveert en door het niveau van 94.20 breekt, wijst dit op herstel richting de 96.55.",
+  "lang_trend": "De langere trend laat een sterke daling zien vanaf de initiële piek van 118.00 naar lagere regionen rond de 87.94, gekenmerkt door opeenvolgende lagere toppen en dalen.",
+  "lang_scenario": "Wanneer de koers onder de steun van 82.60 zakt, bevestigt dit de voortzetting van de brede daling. Mocht de markt herstellen boven de weerstand van 98.00, dan ontstaat ruimte voor een sterkere opleving richting de 104.87.",
   "for": "2026-12-24",
-  "sym": "BZ=F"
+  "sym": "BZ=F",
+  "v": 2
  },
  "tr2": {
   "Oil steady as Iran fears ease; crude set for 40% annual gain": {
@@ -1779,8 +1804,9 @@
    "r": "neutraal"
   },
   "Indian OMCs face ₹1.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge": {
-   "nl": "Indiase OMCs staan voor financieringsbehoefte van 1,4 lakh crore roepie in FY27 te midden van volatiliteit olieprijzen: CareEdge",
-   "r": "neutraal"
+   "nl": "Indiase OMCs staan voor financieringsbehoefte van ₹1,4 lakh crore in FY27 te midden van volatiliteit in olieprijzen: CareEdge",
+   "r": "neutraal",
+   "breaking": false
   },
   "Petroecuador Halts Output at Key Refinery After El Niño Floods": {
    "nl": "Petroecuador legt productie stil bij belangrijke raffinaderij na overstromingen door El Niño",
@@ -2631,6 +2657,51 @@
    "nl": "Shafaq News..Derde olietanker geraakt door mijn ten oosten van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Four oil tankers struck by naval mines near Strait of Hormuz: Iran": {
+   "nl": "Vier olietankers getroffen door zeemijnen nabij Straat van Hormuz: Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "India paid 54% more for crude despite marginal 1.6% rise in imports: What drove up costs": {
+   "nl": "India betaalde 54% meer voor ruwe olie ondanks marginale stijging van de import met 1,6%: Wat dreef de kosten op",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Jordan’s Olive Oil Output Reaches About 33,000 Tons, Exceeding Domestic Needs": {
+   "nl": "Olijfolieproductie van Jordanië bereikt ongeveer 33.000 ton, overtreft binnenlandse behoefte",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Jumps 10% on Iran Conflict and Could Spike to $100 a Barrel, Analysts Say": {
+   "nl": "Olie maakt sprong van 10% door Iran-conflict en kan stijgen tot $100 per vat, zeggen analisten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Shafaq News..Iranian Navy reports two tanker fires near Strait of Hormuz": {
+   "nl": "Shafaq News..Iraanse marine meldt twee tankerbranden nabij Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Energy importers paid an estimated $680 billion more than expected for oil, gas and refined fuels in 2026.": {
+   "nl": "Energie-importeurs betaalden naar schatting 680 miljard dollar meer dan verwacht voor olie, gas en geraffineerde brandstoffen in 2026.",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices": {
+   "nl": "Olieprijs vandaag: Brent daalt 3,5% tot $90,65 nu Trump Irans vrees koelt: Wat dit betekent voor de benzineprijzen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Crude Oil Prices: Brent at $90.80, Petrol Prices Unchanged": {
+   "nl": "Prijzen van ruwe olie: Brent op $90,80, benzineprijzen ongewijzigd",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Sunshine Oilsands Ltd. (SUNYF.PK) | Stock Price & Latest News": {
+   "nl": "Sunshine Oilsands Ltd. (SUNYF.PK) | Aandelenkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -2660,7 +2731,7 @@
    "wti": 80.93
   },
   "2026-12-27": {
-   "score": 65,
+   "score": 63,
    "brent": 87.94,
    "wti": 80.63
   }
