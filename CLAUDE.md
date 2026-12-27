@@ -86,6 +86,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 ## Overig
 
+- Lettertype: Wix Madefor Text, broodtekst gewicht 450, vet maximaal 700.
 - Tijden altijd in Nederlandse tijd (Europe/Amsterdam, met zomer- en wintertijd).
 - Bij `data.js` een cache-buster in de URL (`?t=`), en `index.html` heeft meta-tags tegen cachen.
 - Op mobiel staat de regel "Laatste meting: …" niet in beeld (desktop wel).
