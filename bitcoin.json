@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:04+01:00",
+ "updated": "2026-12-27T19:06+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -30,6 +30,12 @@
    "score": 53,
    "usd": 50148.16,
    "eur": 46882.43
+  },
+  {
+   "t": "2026-12-27T19:06+01:00",
+   "score": 50,
+   "usd": 50095.92,
+   "eur": 46828.7
   }
  ],
  "candles": [
@@ -890,19 +896,100 @@
   {
    "d": "2026-12-27",
    "o": 49297.46,
-   "h": 50165.13,
+   "h": 50158.0,
    "l": 49126.22,
-   "c": 50148.16
+   "c": 50095.92
   }
  ],
  "last": {
-  "score": 53,
-  "usd": 50148.16,
-  "eur": 46882.43,
+  "score": 50,
+  "usd": 50095.92,
+  "eur": 46828.7,
   "usdSlot": 49297.64,
   "eurSlot": 46055.34
  },
  "items": [
+  {
+   "t": "2026-12-24T19:24+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "China escaleert harde aanpak van Bitcoin-mining",
+   "bron": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUIzRmQyZl9pZ2h1ekRmYjkyTHFkQ1NuRzVwemdGNjV1cjdySUpZUXdnYUVHLUpXUVFpaUZWZ3hsaEJLWHVXc0xKdGlaVzZ4U1ByaDJobTdtcXRqTXU4SUgtRHY3Tml3SUdXRjNab2JTNy1kTnMxZHpLTWQwS0lEOFQwVWk5ZTJ5SFBZNnZFRDUzZEJjYUx5czlROWlGa2s?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-24T22:30+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Bitcoin-miner Bitdeers winst van $66 miljoen verandert in verlies van $179 miljoen onder Amerikaanse boekhoudregels",
+   "bron": "CryptoSlate",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYm11enktcTBkellNUVdTMlZUdFFCdTVsMkhya0w1ZHEycURxczd1elJ1SWU5X0dWZUQ5Y2VlQXpzTHlZN0hPcjN5R0x3Vl94UVhFaXczeUd4cFZKMWFpUW11c3ZyUmZkN1FkeWZIdl9VYnA1VzRSam5xSTZsYzg5enRxdWR4V0FVREVmb25hQTk4SGJGOHBJWHV5RVVsZV9PZG9peEJBaHVrczlNbVhDUmdTcUViZDVWNFNBZWxB?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-24T23:30+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "70.725 slapende Bitcoins ter waarde van $3,3 miljard verplaatst in 12 maanden nu december de show steelt",
+   "bron": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2JrdE83TmpBWFZIVFRZVWxaNkJxRnk2YU0tTW93Zm5ZWVplNGtoZ1pYOUoxN0VvYzNMc1F1akdybmtvT0lKd2tzMVc5ckRPS1ctVzMyVmVSdVZJd1NKeGZMUU9sWUc4STZmalByaUZTelpJSjhWbEh6WkVfM2Q2ZGgxUXhQcUt6WHdEYXBvZ000TW1aUW9WNUk0SzJVb3VYNVNtOE55VVBoQWc2MC1qRlFWUnI?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-24T23:41+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Cryptomarkt vandaag, 24 dec: Bitcoin, Ethereum en Solana stijgen nu het optimisme van Wall Street overwaait naar crypto",
+   "bron": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T12:48+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "21Shares en ProShares sluiten acht Amerikaanse crypto-ETF's in januari omdat subschalige fondsen kosten niet dekken",
+   "bron": "HedgeCo.Net",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHpLYzE3Q3Q2LW4temRLSlczaVdDWTVxYnBXakRYMS1kbGVMUDR5ZlhBZWVXUGc5Yjg1SUhPbjQ3bkRoaHMyc2FRNmFQSkxwUUFzVmtHYjhraGJiOU9sTFF1QUxGal9mOF93YzFDcmQwLTFETThCNlhabDVfY0p0SVNUbV84aERreDN4UUxrS3l0dm5tMDMzNEMzOXYzenVMUGVrbTZKdWxRQWNyYW9OT3FDNWp1TUl0aDZQSy1mME11VUZwd1NXVXBVb3VvYnRyRkFaVQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T13:30+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Ruslands grootste bank opent bitcoin- en etherhandel voor alle klanten",
+   "bron": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:27+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "1D Netto Stroom: +2.187 $Bitcoin (+$108,77M)🟢 7D Netto Stroom: -1.732 $Bitcoin (-$86,14M)🔴",
+   "bron": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGtNM0w4RDB3bVJMMnZWVThzdERZRWdCNnF0UzgzMW9IVWhsNXdROEo1M1o1Q3lkb1FYZDl0MTZUd2oxbWZ6NGc3Nk5MeEZhSDM3V2FfLWVObUNnVDk4ajdEQnI1TkpXUTJLTk9OOGg3dGhQNDM3eWNDWVdUYk93WlRlN2c3S0cxMmcwZWNKVHBqUTlHWW9OWFBrb3dWTjZSdjZuV3oxSVQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T16:11+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Illegale cryptomining slurpt $1 miljard aan Maleisische stroom weg: ministerie",
+   "bron": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1U2SDFEQXE3dU16VVVpRW5oWkdhdFhZR0ZsUDBWc0ZrYUwyY1gyWGxBUTB2LTkxZF9OUGhxZGNyNFR3bzE5ODRCNnFzNTBHa3YydzJsZThCenZkZV9sd3Bvb056bF90NlJHSnZiUFB2dlhsR0dfZ0RCZnFrNTdCVU1IQzBta0w0Vm9qNXFn?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T19:08+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Waarom stijgt Bitcoin? ETF-uitstroom bereikt $6,5 miljard",
+   "bron": "Bitcoin Foundation",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVdvT0puT2pyUEJqTk9sNXIwREJzODZ2TTFQbUMzOGt5eFdJTzhabjc3T2dzYzdiNEpjcy1SSlBoTUhMN1NuVmlvVnAyNGZrb1FjM1dLSEx6eG5LeDJENmRJd1dQVDI2bEl3R0xtaEE4UjBUOGcwQVhHcTl2eUJwcWI1bXV6dGNvR2pCNTY3Z0F5X0RXUUgtM29TeGpadXB6WHBFSm5fT0FpTzRVUE4ybFZTaXI?oc=5",
+   "bull": false,
+   "breaking": true
+  },
   {
    "t": "2026-12-25T21:03+01:00",
    "ronde": "2026-12-27T19:04+01:00",
@@ -1121,6 +1208,87 @@
   }
  ],
  "archief": [
+  {
+   "t": "2026-12-24T19:24+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "China escaleert harde aanpak van Bitcoin-mining",
+   "bron": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUIzRmQyZl9pZ2h1ekRmYjkyTHFkQ1NuRzVwemdGNjV1cjdySUpZUXdnYUVHLUpXUVFpaUZWZ3hsaEJLWHVXc0xKdGlaVzZ4U1ByaDJobTdtcXRqTXU4SUgtRHY3Tml3SUdXRjNab2JTNy1kTnMxZHpLTWQwS0lEOFQwVWk5ZTJ5SFBZNnZFRDUzZEJjYUx5czlROWlGa2s?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-24T22:30+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Bitcoin-miner Bitdeers winst van $66 miljoen verandert in verlies van $179 miljoen onder Amerikaanse boekhoudregels",
+   "bron": "CryptoSlate",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYm11enktcTBkellNUVdTMlZUdFFCdTVsMkhya0w1ZHEycURxczd1elJ1SWU5X0dWZUQ5Y2VlQXpzTHlZN0hPcjN5R0x3Vl94UVhFaXczeUd4cFZKMWFpUW11c3ZyUmZkN1FkeWZIdl9VYnA1VzRSam5xSTZsYzg5enRxdWR4V0FVREVmb25hQTk4SGJGOHBJWHV5RVVsZV9PZG9peEJBaHVrczlNbVhDUmdTcUViZDVWNFNBZWxB?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-24T23:30+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "70.725 slapende Bitcoins ter waarde van $3,3 miljard verplaatst in 12 maanden nu december de show steelt",
+   "bron": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2JrdE83TmpBWFZIVFRZVWxaNkJxRnk2YU0tTW93Zm5ZWVplNGtoZ1pYOUoxN0VvYzNMc1F1akdybmtvT0lKd2tzMVc5ckRPS1ctVzMyVmVSdVZJd1NKeGZMUU9sWUc4STZmalByaUZTelpJSjhWbEh6WkVfM2Q2ZGgxUXhQcUt6WHdEYXBvZ000TW1aUW9WNUk0SzJVb3VYNVNtOE55VVBoQWc2MC1qRlFWUnI?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-24T23:41+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Cryptomarkt vandaag, 24 dec: Bitcoin, Ethereum en Solana stijgen nu het optimisme van Wall Street overwaait naar crypto",
+   "bron": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T12:48+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "21Shares en ProShares sluiten acht Amerikaanse crypto-ETF's in januari omdat subschalige fondsen kosten niet dekken",
+   "bron": "HedgeCo.Net",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHpLYzE3Q3Q2LW4temRLSlczaVdDWTVxYnBXakRYMS1kbGVMUDR5ZlhBZWVXUGc5Yjg1SUhPbjQ3bkRoaHMyc2FRNmFQSkxwUUFzVmtHYjhraGJiOU9sTFF1QUxGal9mOF93YzFDcmQwLTFETThCNlhabDVfY0p0SVNUbV84aERreDN4UUxrS3l0dm5tMDMzNEMzOXYzenVMUGVrbTZKdWxRQWNyYW9OT3FDNWp1TUl0aDZQSy1mME11VUZwd1NXVXBVb3VvYnRyRkFaVQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T13:30+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Ruslands grootste bank opent bitcoin- en etherhandel voor alle klanten",
+   "bron": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:27+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "1D Netto Stroom: +2.187 $Bitcoin (+$108,77M)🟢 7D Netto Stroom: -1.732 $Bitcoin (-$86,14M)🔴",
+   "bron": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGtNM0w4RDB3bVJMMnZWVThzdERZRWdCNnF0UzgzMW9IVWhsNXdROEo1M1o1Q3lkb1FYZDl0MTZUd2oxbWZ6NGc3Nk5MeEZhSDM3V2FfLWVObUNnVDk4ajdEQnI1TkpXUTJLTk9OOGg3dGhQNDM3eWNDWVdUYk93WlRlN2c3S0cxMmcwZWNKVHBqUTlHWW9OWFBrb3dWTjZSdjZuV3oxSVQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T16:11+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Illegale cryptomining slurpt $1 miljard aan Maleisische stroom weg: ministerie",
+   "bron": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1U2SDFEQXE3dU16VVVpRW5oWkdhdFhZR0ZsUDBWc0ZrYUwyY1gyWGxBUTB2LTkxZF9OUGhxZGNyNFR3bzE5ODRCNnFzNTBHa3YydzJsZThCenZkZV9sd3Bvb056bF90NlJHSnZiUFB2dlhsR0dfZ0RCZnFrNTdCVU1IQzBta0w0Vm9qNXFn?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T19:08+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "Waarom stijgt Bitcoin? ETF-uitstroom bereikt $6,5 miljard",
+   "bron": "Bitcoin Foundation",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVdvT0puT2pyUEJqTk9sNXIwREJzODZ2TTFQbUMzOGt5eFdJTzhabjc3T2dzYzdiNEpjcy1SSlBoTUhMN1NuVmlvVnAyNGZrb1FjM1dLSEx6eG5LeDJENmRJd1dQVDI2bEl3R0xtaEE4UjBUOGcwQVhHcTl2eUJwcWI1bXV6dGNvR2pCNTY3Z0F5X0RXUUgtM29TeGpadXB6WHBFSm5fT0FpTzRVUE4ybFZTaXI?oc=5",
+   "bull": false,
+   "breaking": true
+  },
   {
    "t": "2026-12-25T21:03+01:00",
    "ronde": "2026-12-27T19:04+01:00",
@@ -1347,11 +1515,17 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-10T08:48+01:00",
+  "aanpassing": "2027-01-10T08:55+01:00",
   "wijziging": -0.8,
-  "halving": "2028-04-13T21:34+02:00"
+  "halving": "2028-04-13T21:36+02:00"
  },
  "tr2": {
+  "BTC price at 2 PM EST on Dec 27, 2026": {
+   "nl": "BTC-prijs om 14:00 EST op 27 dec 2026",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap": {
    "nl": "Bitcoins rally vervaagt nu Amerikaanse inflatie 3,4% bereikt, Robinhood stelt kwantumverdedigingsdoel voor 2027 in, en meer – Wekelijks overzicht",
    "r": "neerwaarts",
@@ -1360,6 +1534,12 @@
   },
   "Satoshi Moving Bitcoin in 2026? Polymarket Says Under 1%": {
    "nl": "Beweegt Satoshi Bitcoin in 2026? Polymarket zegt minder dan 1%",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped": {
+   "nl": "Venice Token: Waarom deze crypto met 2.215% steeg in 2026 terwijl Bitcoin daalde",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -1374,12 +1554,6 @@
    "nl": "Amerikaanse strategische Bitcoin-reserve zorgt voor marktschok",
    "r": "opwaarts",
    "breaking": true,
-   "v": 2
-  },
-  "BTC price at 1 PM EST on Dec 27, 2026": {
-   "nl": "BTC-prijs om 13:00 uur EST op 27 december 2026",
-   "r": "neutraal",
-   "breaking": false,
    "v": 2
   },
   "BTC price range on Dec 27, 2026 at 1pm EST Crypto Prediction Market": {
@@ -1493,12 +1667,6 @@
   "Bitcoin Hashrate Slips Below 1 ZH/s as Miners Power Down and Pivot to AI": {
    "nl": "Bitcoin hashrate daalt onder 1 ZH/s nu miners uitschakelen en overstappen op AI",
    "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "79 Countries to Share Crypto Data With Tax Authorities From 2027": {
-   "nl": "79 landen gaan cryptodata delen met belastingautoriteiten vanaf 2027",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -1619,12 +1787,6 @@
   "Bitcoin Trading at Range Top as Market Eyes Bullish Momentum": {
    "nl": "Bitcoin handelt aan de top van de bandbreedte terwijl markt kijkt naar bullish momentum",
    "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "MSTR Stock: Strategy's 855,000 BTC Sit $22B Below Cost": {
-   "nl": "MSTR Aandeel: Strategy's 855.000 BTC staan $22B onder kostprijs",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -1754,12 +1916,6 @@
    "breaking": true,
    "v": 2
   },
-  "AI Advances Push Toward Bitcoin Battle": {
-   "nl": "AI-vooruitgang duwt richting Bitcoin-strijd",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Russia's upper house approves prison terms for unregistered Bitcoin miners, pending Putin's signature": {
    "nl": "Russisch hogehuis keurt gevangenisstraffen goed voor niet-geregistreerde Bitcoin-miners, in afwachting van Poetins handtekening",
    "r": "neerwaarts",
@@ -1828,6 +1984,258 @@
   },
   "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test": {
    "nl": "Bitcoins stap naar Wall Street stelt gedecentraliseerd ethos op de proef",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "All I Want for Christmas Is a Bitcoin Bottom — Week in Review": {
+   "nl": "Alles wat ik voor Kerst wil is een Bitcoin-bodem — Weekoverzicht",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap": {
+   "nl": "Bitcoins kerst-comeback, Coinbase-beveiligingsbreuk, XRP's kwantumpush: Wekelijks overzicht",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Why Is Bitcoin Going Up? ETF Outflows Hit $6.5B": {
+   "nl": "Waarom stijgt Bitcoin? ETF-uitstroom bereikt $6,5 miljard",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "US Crypto Industry Faces Congressional Roadblocks as Democratic Regulatory Hawks Cloud CLARITY Act": {
+   "nl": "Amerikaanse cryptosector stuit op obstakels in het Congres nu Democratische toezichthouders de CLARITY-wet vertragen",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company": {
+   "nl": "Binnen Venice, het particuliere AI-bedrijf van 1 miljard dollar van bitcoin-pionier Erik Voorhees",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin miners reach 1.5 GW of AI capacity as one customer dominates": {
+   "nl": "Bitcoin-miners bereiken 1,5 GW aan AI-capaciteit nu één klant domineert",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "US Crypto Regulation Hawks to Chair Key Senate Panels, Complicating Next Year's Legislation": {
+   "nl": "Amerikaanse cryptoregulering-haviken gaan belangrijke senaatscommissies leiden, wat wetgeving volgend jaar compliceert",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "3x Bitcoin ETF Overview (BITH)": {
+   "nl": "Overzicht van 3x Bitcoin ETF (BITH)",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings": {
+   "nl": "CZ passeert Satoshi Nakamoto, Tether's Devasini neemt tweede plaats in cryptorijkdom-ranglijst",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "10 Bitcoin Miners and Data Center Colocation Firms Commercialize 1.5 GW of AI Capacity, With CoreWeave Leading": {
+   "nl": "10 Bitcoin-miners en datacenter-colocatiebedrijven commercialiseren 1,5 GW aan AI-capaciteit, met CoreWeave voorop",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin ETFs Post First Losing Year As Fees And Brokerages Bite": {
+   "nl": "Bitcoin ETF's beleven eerste verliesjaar door kosten en brokers",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Polymarket's Bitcoin $52,500 Odds Jumped 9 Points in a Day: What Actually Moved the Market": {
+   "nl": "Polymarkets kansen voor Bitcoin op $52.500 stijgen 9 punten in een dag: Wat de markt daadwerkelijk bewoog",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "What $10,000 in Bitcoin and XRP Last Christmas Would Be Worth Today": {
+   "nl": "Wat $10.000 in Bitcoin en XRP vorig jaar met Kerst nu waard zou zijn",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque": {
+   "nl": "Strategy bloedt met Bitcoin terwijl beren roepen om instorting — ik kan niet stoppen met het kopen van de torque",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Illegal crypto mining drained $1b of Malaysian power: ministry": {
+   "nl": "Illegale cryptomining slurpt $1 miljard aan Maleisische stroom weg: ministerie",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Crypto DATs in 2026: A year of reckoning and changing business models": {
+   "nl": "Crypto DATs in 2026: Een jaar van afrekening en veranderende bedrijfsmodellen",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "1D NetFlow: +2,187 $Bitcoin (BTC.CC)$ (+$108.77M)🟢 7D NetFlow: -1,732 $Bitcoin (BTC.CC)$ (-$86.14M)🔴": {
+   "nl": "1D Netto Stroom: +2.187 $Bitcoin (+$108,77M)🟢 7D Netto Stroom: -1.732 $Bitcoin (-$86,14M)🔴",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "China proposes broader crypto mining machine restrictions: what to know": {
+   "nl": "China stelt bredere beperkingen voor op cryptominingapparatuur: wat je moet weten",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin miners face a revenue gap at the 2028 halving, long before Saylor’s 2140 scenario": {
+   "nl": "Bitcoin-miners krijgen te maken met een omzetgat bij de halving van 2028, lang voor Saylors scenario van 2140",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Take a $50 Shot at a Full Bitcoin Block Reward From Your Desk": {
+   "nl": "Waag een kans van $50 op een volledige Bitcoin-blokbeloning vanaf je bureau",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140": {
+   "nl": "Michael Saylors Bitcoin-beveiligingsvoorspelling staat voor een miljardenvraag lang voor 2140",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027": {
+   "nl": "Crypto's kerstverlanglijst: Wat de sector nodig heeft voor een comeback in 2027",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash": {
+   "nl": "Crypto's slechtste jaar ooit: Hacks, schandalen en Bitcoins crash",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto": {
+   "nl": "Tokenization Weekly: De SEC breekt de barrières tussen Wall Street en crypto af",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Starknet's STRK rallies as holders weigh paying Bitcoin miners to secure it": {
+   "nl": "Starknets STRK veert op terwijl houders overwegen Bitcoin-miners te betalen om het te beveiligen",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Oklahoma Bitcoin Mines Skip Safety Inspections, Report Finds": {
+   "nl": "Bitcoin-mijnen in Oklahoma slaan veiligheidsinspecties over, aldus rapport",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Could Zcash Become the Next Bitcoin? Here's What the Numbers Say": {
+   "nl": "Kan Zcash de volgende Bitcoin worden? Dit zeggen de cijfers",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Yearender 2026 | After a bruising 2026, crypto firms bet on regulation, trust and utility in 2027": {
+   "nl": "Jaaroverzicht 2026 | Na een pijnlijk 2026 zetten cryptobedrijven in op regulering, vertrouwen en nut in 2027",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Russia’s largest bank opens bitcoin and ether trading to all clients": {
+   "nl": "Ruslands grootste bank opent bitcoin- en etherhandel voor alle klanten",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Key facts: Starknet mining vote gets 88%; plans hash crypto, expects stablecoins by 2027": {
+   "nl": "Belangrijke feiten: Starknet-miningstemming krijgt 88%; plannen crypto-hash, verwachten stablecoins tegen 2027",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "21Shares and ProShares to Close Eight U.S. Crypto ETFs in January as Subscale Funds Fail to Cover Fees": {
+   "nl": "21Shares en ProShares sluiten acht Amerikaanse crypto-ETF's in januari omdat subschalige fondsen kosten niet dekken",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto": {
+   "nl": "Cryptomarkt vandaag, 24 dec: Bitcoin, Ethereum en Solana stijgen nu het optimisme van Wall Street overwaait naar crypto",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "70,725 Dormant Bitcoin Worth $3.3B Move in 12 Months as December Steals the Show": {
+   "nl": "70.725 slapende Bitcoins ter waarde van $3,3 miljard verplaatst in 12 maanden nu december de show steelt",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "IBIT ETF Price Forecast — IBIT ($28.02) $31.65 Upside Target on $58.7M Inflow and Bitcoin Near $50,000": {
+   "nl": "IBIT ETF-koersprognose — IBIT ($28,02) $31,65 opwaarts koersdoel bij $58,7M instroom en Bitcoin nabij $50.000",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules": {
+   "nl": "Bitcoin-miner Bitdeers winst van $66 miljoen verandert in verlies van $179 miljoen onder Amerikaanse boekhoudregels",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Bitcoin News: BTC Rallies 5% Despite $7.7 Billion in Annual ETF Outflows": {
+   "nl": "Bitcoin Nieuws: BTC stijgt 5% ondanks $7,7 miljard aan jaarlijkse ETF-uitstroom",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030": {
+   "nl": "Is 0,1 Bitcoin genoeg? Dit is wat een tiende van een BTC waard kan zijn in 2030",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin Tax Lot Choice Changes Gain or Loss on a $50,000 Sale": {
+   "nl": "Keuze uit Bitcoin-belastinglots wijzigt winst of verlies bij een verkoop van $50.000",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "The year in data: 5 charts that show how crypto changed in 2026": {
+   "nl": "Het jaar in data: 5 grafieken die laten zien hoe crypto veranderde in 2026",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin bear market persists despite institutional inflows: Seven themes from crypto in 2026": {
+   "nl": "Bitcoin bearmarkt houdt aan ondanks institutionele instroom: Zeven thema's uit crypto in 2026",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "China Escalates Bitcoin Mining Crackdown": {
+   "nl": "China escaleert harde aanpak van Bitcoin-mining",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Will Bitcoin Outperform Altcoins in 2026? Manifold Traders Split at 49%": {
+   "nl": "Zal Bitcoin altcoins outperformen in 2026? Manifold-handelaren verdeeld op 49%",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -1900,9 +2308,9 @@
    "eur": 46055.34
   },
   "2026-12-27": {
-   "score": 53,
-   "usd": 50148.16,
-   "eur": 46882.43
+   "score": 50,
+   "usd": 50095.92,
+   "eur": 46828.7
   }
  }
 }
