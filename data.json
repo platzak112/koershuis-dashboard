@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:17+01:00",
+ "updated": "2026-12-27T19:26+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -293,6 +293,12 @@
    "t": "2026-12-27T19:17+01:00",
    "score": 52,
    "brent": 87.94,
+   "wti": 80.63
+  },
+  {
+   "t": "2026-12-27T19:26+01:00",
+   "score": 51,
+   "brent": 88.22,
    "wti": 80.63
   }
  ],
@@ -883,12 +889,16 @@
    "o": 88.24,
    "h": 88.51,
    "l": 87.41,
-   "c": 87.94
+   "c": 88.22
   }
  ],
+ "correctie": {
+  "brent": 0.0,
+  "wti": 0.0
+ },
  "last": {
-  "score": 52,
-  "brent": 87.94,
+  "score": 51,
+  "brent": 88.22,
   "wti": 80.63,
   "brentSlot": 88.45,
   "wtiSlot": 81.29
@@ -1532,6 +1542,15 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFdNZEc0ZDZhREJzUl9jSjBuQ2tFY2tYcmdrNTZvY1o1Q2RVX3lXTUVYamlNbnNLUzNCdjBmTExmMm9YVDJfeExVbk5pNnQyRTlITkFNTmMydVJwRldHQWpqVXVCVzN1NHdLcEpSRjFta19uWVVwLUwwU21UWF9YajRrLTRvdWtnWDhhLWRtM3VmVXVLVGZSdE9Lei1hOEhhaEFycmM4aTZobUNiNkJ5Z1VJZ0tpX055Z3JIa2JaY1k?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2026-12-27T19:18+01:00",
+   "ronde": "2026-12-27T19:26+01:00",
+   "tekst": "Olievoorraden stijgen in Cushing en in de hele VS",
+   "bron": "Oklahoma Energy Today",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmp3TE9qcUNWRjlfcmtwM0p2T3JKOGY0b0pvaDVUMnd5RTBIbmpfRDRHSm94eVBIMkpTX09aY2xCZ3JhMmU2ZkVUQ3FvOWVmbS1rWDlnOTZ0cE4tcnlfLVBlYkZBdXZYX0dZSS0xTmMyY04xczhROVFrOWw1MU95bUMzWHdwbnhtUXpFM2J0WQ?oc=5",
+   "bull": false,
+   "breaking": true
   }
  ],
  "archief": [
@@ -2172,6 +2191,15 @@
    "bron": "ClashReport",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFdNZEc0ZDZhREJzUl9jSjBuQ2tFY2tYcmdrNTZvY1o1Q2RVX3lXTUVYamlNbnNLUzNCdjBmTExmMm9YVDJfeExVbk5pNnQyRTlITkFNTmMydVJwRldHQWpqVXVCVzN1NHdLcEpSRjFta19uWVVwLUwwU21UWF9YajRrLTRvdWtnWDhhLWRtM3VmVXVLVGZSdE9Lei1hOEhhaEFycmM4aTZobUNiNkJ5Z1VJZ0tpX055Z3JIa2JaY1k?oc=5",
    "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-27T19:18+01:00",
+   "ronde": "2026-12-27T19:26+01:00",
+   "tekst": "Olievoorraden stijgen in Cushing en in de hele VS",
+   "bron": "Oklahoma Energy Today",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmp3TE9qcUNWRjlfcmtwM0p2T3JKOGY0b0pvaDVUMnd5RTBIbmpfRDRHSm94eVBIMkpTX09aY2xCZ3JhMmU2ZkVUQ3FvOWVmbS1rWDlnOTZ0cE4tcnlfLVBlYkZBdXZYX0dZSS0xTmMyY04xczhROVFrOWw1MU95bUMzWHdwbnhtUXpFM2J0WQ?oc=5",
+   "bull": false,
    "breaking": true
   }
  ],
@@ -4065,6 +4093,16 @@
    "nl": "Twee tankers met Saoedische olie aangevallen in de Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil inventories climb at Cushing and across the U.S.": {
+   "nl": "Olievoorraden stijgen in Cushing en in de hele VS",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Why a Copper Crunch Could Hit Harder Than the 1970s Oil Shocks": {
+   "nl": "Waarom een kopercrisis harder kan toeslaan dan de olieschokken uit de jaren 70",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -4094,8 +4132,8 @@
    "wti": 80.93
   },
   "2026-12-27": {
-   "score": 52,
-   "brent": 87.94,
+   "score": 51,
+   "brent": 88.22,
    "wti": 80.63
   }
  }

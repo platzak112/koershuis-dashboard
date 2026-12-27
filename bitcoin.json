@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:18+01:00",
+ "updated": "2026-12-27T19:28+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -48,6 +48,12 @@
    "score": 55,
    "usd": 50222.24,
    "eur": 46956.78
+  },
+  {
+   "t": "2026-12-27T19:28+01:00",
+   "score": 55,
+   "usd": 50158.07,
+   "eur": 46883.79
   }
  ],
  "candles": [
@@ -908,15 +914,15 @@
   {
    "d": "2026-12-27",
    "o": 49297.46,
-   "h": 50226.6,
+   "h": 50240.78,
    "l": 49126.22,
-   "c": 50222.24
+   "c": 50158.07
   }
  ],
  "last": {
   "score": 55,
-  "usd": 50222.24,
-  "eur": 46956.78,
+  "usd": 50158.07,
+  "eur": 46883.79,
   "usdSlot": 49297.64,
   "eurSlot": 46055.34
  },
@@ -1797,25 +1803,31 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-10T07:41+01:00",
-  "wijziging": -0.4,
-  "halving": "2028-04-13T21:38+02:00"
+  "aanpassing": "2027-01-10T08:28+01:00",
+  "wijziging": -0.6,
+  "halving": "2028-04-13T21:48+02:00"
  },
  "tr2": {
-  "Bitcoin price on 27 Dec at 2:50 am ET Prediction & Odds - Bitcoin": {
-   "nl": "Bitcoin prijs op 27 dec om 02:50 uur ET Voorspelling & Odds - Bitcoin",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap": {
    "nl": "Bitcoins rally vervaagt nu Amerikaanse inflatie 3,4% bereikt, Robinhood stelt kwantumverdedigingsdoel voor 2027 in, en meer – Wekelijks overzicht",
    "r": "neerwaarts",
    "breaking": false,
    "v": 2
   },
+  "Bitcoin price on 27 Dec at 1:15 pm ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoin prijs op 27 dec om 13:15 uur ET Voorspelling & Kansen - Bitcoin",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "BTC price at 2 PM EST on Dec 27, 2026": {
    "nl": "BTC-prijs om 14:00 EST op 27 dec 2026",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Three red Bitcoin days in a row: is green due? 211 cases for COINBASE:BTCUSD by viprasol": {
+   "nl": "Drie rode Bitcoin-dagen op rij: is groen aan de beurt?",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -1848,12 +1860,6 @@
    "nl": "Amerikaanse strategische Bitcoin-reserve zorgt voor marktschok",
    "r": "opwaarts",
    "breaking": true,
-   "v": 2
-  },
-  "BTC price range on Dec 27, 2026 at 1pm EST Crypto Prediction Market": {
-   "nl": "BTC-prijsbereik op 27 december 2026 om 13:00 uur EST Crypto Voorspellingsmarkt",
-   "r": "neutraal",
-   "breaking": false,
    "v": 2
   },
   "Open-weight AI and crypto could converge as regulation tightens in 2027": {
@@ -1940,14 +1946,8 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin needs to close above $87,509 on New Year's eve to finish 2026 higher. Here's your year-end scoreca": {
-   "nl": "Bitcoin moet boven $87.509 sluiten op oudejaarsavond om 2026 hoger af te sluiten. Hier is je jaareindeoverzicht",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Does Bitcoin's Monday range hold the week? 156 weeks counted for COINBASE:BTCUSD by viprasol": {
-   "nl": "Houdt het maandagbereik van Bitcoin de week vast? 156 weken geteld voor COINBASE:BTCUSD door viprasol",
+  "XRP price at Dec 27, 2026 at 11am EST Crypto Prediction Market": {
+   "nl": "XRP prijs op 27 dec 2026 om 11:00 uur EST Crypto Voorspellingsmarkt",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2210,6 +2210,12 @@
    "breaking": false,
    "v": 2
   },
+  "166 Bitcoin breakouts counted: does confirmation help? for COINBASE:BTCUSD by viprasol": {
+   "nl": "166 Bitcoin uitbraken geteld: helpt bevestiging?",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate": {
    "nl": "Dragonfly-partner geeft $150K Bitcoin-blunder toe ondanks voorspellingshitrate van 75%",
    "r": "neutraal",
@@ -2429,6 +2435,12 @@
   "Bitcoin Trading at Range Top as Market Eyes Bullish Momentum": {
    "nl": "Bitcoin handelt aan de top van de bandbreedte terwijl markt kijkt naar bullish momentum",
    "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "MSTR Stock: Strategy's 855,000 BTC Sit $22B Below Cost": {
+   "nl": "MSTR Aandeel: Strategy's 855.000 BTC staat $22 miljard onder de kostprijs",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -3101,8 +3113,8 @@
   },
   "2026-12-27": {
    "score": 55,
-   "usd": 50222.24,
-   "eur": 46956.78
+   "usd": 50158.07,
+   "eur": 46883.79
   }
  }
 }
