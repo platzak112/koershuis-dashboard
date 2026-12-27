@@ -8,10 +8,10 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#FBE4D4;color:#1C4F3C;font:14px/1.45 "DM Sans",Inter,system-ui,sans-serif;padding:24px 16px 60px}
-.wrap{max-width:1000px;margin:0 auto}
+.wrap{max-width:1300px;margin:0 auto}
 h1{font-family:"Barlow Condensed",sans-serif;font-size:22px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 18px}
 .rij{display:grid;gap:16px;grid-template-columns:1fr;margin-bottom:16px}
-@media(min-width:800px){.rij{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.rij{grid-template-columns:1fr 1fr 1fr}}
 /* kleuren zoals in index.html */
 section{--panel:#FFEADB;--line:#D9C2B2;--text:#1C4F3C;--muted:#5C6B63;--up:#1F8A5B;--dn:#A8243A;--upbg:rgba(31,138,91,.16);--dnbg:rgba(168,36,58,.16);--nieuw:#FBE4D4;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
 section.donker{--panel:#121a2d;--line:#293650;--text:#edf2fb;--muted:#93a2bb;--up:#43d6a0;--dn:#ff6678;--upbg:rgba(67,214,160,.16);--dnbg:rgba(255,102,120,.16);--nieuw:rgba(121,169,255,.13)}
@@ -30,8 +30,8 @@ a:hover{text-decoration:underline}
 </head>
 <body><div class="wrap">
 <h1>Opbouw van een nieuwsitem</h1>
-<div class="rij"><section><h2>Nu</h2><ul data-v="oud"></ul></section><section><h2>Nieuw</h2><ul data-v="nieuw"></ul></section></div>
-<div class="rij"><section class="donker"><h2>Nu · donker</h2><ul data-v="oud"></ul></section><section class="donker"><h2>Nieuw · donker</h2><ul data-v="nieuw"></ul></section></div>
+<div class="rij"><section><h2>Nu</h2><ul data-v="oud"></ul></section><section><h2>Variant A</h2><ul data-v="nieuw"></ul></section><section><h2>Variant B</h2><ul data-v="om"></ul></section></div>
+<div class="rij"><section class="donker"><h2>Nu · donker</h2><ul data-v="oud"></ul></section><section class="donker"><h2>Variant A · donker</h2><ul data-v="nieuw"></ul></section><section class="donker"><h2>Variant B · donker</h2><ul data-v="om"></ul></section></div>
 </div>
 <script src="data.js"></script>
 <script>
@@ -43,6 +43,7 @@ document.querySelectorAll('ul').forEach(ul=>items.forEach((x,i)=>{
   const tag=el('span',x.bull?'bullish':'bearish','tag '+(x.bull?'up':'dn'));
   const a=el('a',x.tekst+' ↗');if(/^https:\/\//.test(x.url)){a.href=x.url;a.target='_blank';a.rel='noopener'}
   if(ul.dataset.v==='oud'){li.append(el('b',nl(x.t)+' '),tag,el('br'),a)}
+  else if(ul.dataset.v==='om'){li.append(tag,el('b',nl(x.t)),el('br'),a)}
   else{const m=el('div','','meta');m.append(tag,el('time',nl(x.t)));li.append(a,m)}
   ul.append(li);
 }));
