@@ -149,15 +149,15 @@ def dedupe(headlines):
             keep.append(h)
     return keep
 
-def interpret(wti_candles, prev):
-    if not GEMINI_KEY or not wti_candles:
+def interpret(brent_candles, prev):
+    if not GEMINI_KEY or not brent_candles:
         return prev
-    last_d = wti_candles[-1]["d"]
-    if prev and prev.get("for") == last_d:
+    last_d = brent_candles[-1]["d"]
+    if prev and prev.get("for") == last_d and prev.get("sym") == "BZ=F":
         return prev
-    rows = wti_candles[-40:]
+    rows = brent_candles[-40:]
     table = "\n".join(f'{r["d"]} O{r["o"]} H{r["h"]} L{r["l"]} C{r["c"]}' for r in rows)
-    prompt = ("Je bent olie-analist. Hieronder staan dagcandles van WTI (datum, open, hoog, laag, slot). "
+    prompt = ("Je bent olie-analist. Hieronder staan dagcandles van Brent (datum, open, hoog, laag, slot). "
               "Geef een korte interpretatie in het Nederlands, alleen op basis van deze data. "
               "Antwoord uitsluitend als JSON met precies deze sleutels: "
               "kort_trend, kort_scenario, lang_trend, lang_scenario. "
@@ -167,10 +167,11 @@ def interpret(wti_candles, prev):
     try:
         out = gemini(prompt)
         out["for"] = last_d
+        out["sym"] = "BZ=F"
         return out
     except Exception as e:
         print("interpretatie mislukt:", repr(e))
-        return prev
+        return prev if prev and prev.get("sym") == "BZ=F" else None
 
 def load_old():
     try:
@@ -255,12 +256,12 @@ hist = hist[-200:]
 data = {
     "updated": now_iso,
     "hist": hist,
-    "candles": wti,
+    "candles": brent,
     "last": {"score": sc, "brent": last_brent, "wti": last_wti,
              "brentSlot": brent_slot, "wtiSlot": wti_slot},
     "items": items,
     "archief": archive,
-    "interp": interpret(wti, old.get("interp")),
+    "interp": interpret(brent, old.get("interp")),
     "tr2": tr2,
 }
 with open("data.json", "w", encoding="utf-8") as f:

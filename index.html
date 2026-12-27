@@ -150,16 +150,16 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 <section><h2>WTI</h2><div class="big">–</div><div class="up"></div></section>
 </div>
 <section>
-<h2>Technische analyse WTI</h2>
+<h2>Technische analyse Brent</h2>
 <div class="mut" id="tech-cap"></div>
 <div class="tabs"><button id="b1" aria-pressed="true" onclick="view(1)">Laatste handelsmaand</button><button id="b2" aria-pressed="false" onclick="view(2)">Laatste 3 handelsmaanden</button></div>
 <div class="views"><div class="view" id="v1"><h3 class="vt">Laatste handelsmaand</h3>
-<svg id="c" viewBox="0 0 400 370" role="img" aria-label="WTI dagcandles 26 november tot 11 december met steun, weerstand en dalende trendlijn"></svg>
+<svg id="c" viewBox="0 0 400 370" role="img" aria-label="Brent dagcandles 26 november tot 11 december met steun, weerstand en dalende trendlijn"></svg>
 <ul id="ul-kort"></ul>
 <div class="mut" id="noot-kort"></div>
 </div>
 <div class="view" id="v2" hidden><h3 class="vt">Laatste 3 handelsmaanden</h3>
-<svg id="c2" viewBox="0 0 400 370" role="img" aria-label="WTI dagcandles 28 september tot 11 december met steun, weerstand en dalende trendlijn"></svg>
+<svg id="c2" viewBox="0 0 400 370" role="img" aria-label="Brent dagcandles 28 september tot 11 december met steun, weerstand en dalende trendlijn"></svg>
 <ul id="ul-lang"></ul>
 <div class="mut" id="noot-lang"></div>
 </div>
@@ -174,8 +174,8 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 </section>
 <section class="sent">
 <h2>Agenda marktmomenten</h2>
-<div class="mut">Nederlandse tijd. Vaste weekmomenten; rond feestdagen kan de dag afwijken.</div>
 <ul id="ag"></ul>
+<div class="mut">Nederlandse tijd. Vaste weekmomenten; rond feestdagen kan de dag afwijken.</div>
 </section></div>
 <div class="kol kol-r"><section class="sent">
 <h2>Sentiment: neutraal</h2>
@@ -208,7 +208,7 @@ return g;}
 const vandaag=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});
 function analyseTxt(C,lastD){if(C.length<3)return null;const last=C[C.length-1],prev=C[C.length-2],N=niveaus(C),live=lastD===vandaag();
 const richting=(N.top!==undefined&&last[3]>N.top)?'opwaarts':((N.bodem!==undefined&&last[3]<N.bodem)?'neerwaarts':'zijwaarts');
-let brk=dl(lastD)+(live?' staat WTI op ':' sloot WTI op ')+usd(last[3]);
+let brk=dl(lastD)+(live?' staat Brent op ':' sloot Brent op ')+usd(last[3]);
 if(richting==='opwaarts')brk+=', boven de laatste top van '+usd(N.top)+'.';
 else if(richting==='neerwaarts')brk+=', onder de laatste bodem van '+usd(N.bodem)+'.';
 else brk+=', geen uitbraak'+(N.top!==undefined?'; laatste top '+usd(N.top):'')+(N.bodem!==undefined?', laatste bodem '+usd(N.bodem):'')+'.';
@@ -239,7 +239,7 @@ const begin=dl(LANG[0].d);
 document.getElementById('b1').textContent='Laatste handelsmaand';document.getElementById('b2').textContent='Laatste 3 handelsmaanden';
 document.querySelector('#v1 .vt').textContent='Laatste handelsmaand';document.querySelector('#v2 .vt').textContent='Laatste 3 handelsmaanden';
 const uitleg=' Groen: slot hoger dan de opening, rood: lager. R = weerstand (eerdere top boven de koers), S = steun (eerdere bodem eronder). Schuine lijnen verbinden lagere toppen of hogere bodems.';
-const bron=' Bron: Yahoo Finance, WTI-future.'+(lastD===vandaag()?' De laatste candle is van vandaag en kan nog veranderen.':'');
+const bron=' Bron: Yahoo Finance, Brent-future.'+(lastD===vandaag()?' De laatste candle is van vandaag en kan nog veranderen.':'');
 document.getElementById('noot-kort').textContent='Dagcandles van '+dl(KORT[0].d)+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('noot-lang').textContent='Dagcandles van '+begin+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('tech-cap').textContent=(lastD===vandaag()?'Koersen t/m vandaag, ':'Koersen t/m slot ')+new Date(lastD+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})+'.';
