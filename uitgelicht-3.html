@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Het Koershuis - uitgelicht nieuws, tint op achtergrond (voorbeeld)</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FBE4D4;--panel:#FFEADB;--line:#D9C2B2;--muted:#5C6B63;--text:#1C4F3C;--up:#1F8A5B;--dn:#A8243A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 "DM Sans",Inter,system-ui,sans-serif;padding:24px 18px 60px}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:22px;letter-spacing:.06em;text-transform:uppercase;margin:0 auto 6px;max-width:1300px}
+.uitleg{max-width:1300px;margin:0 auto 22px;color:var(--muted)}
+.rij{max-width:1300px;margin:0 auto;display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:900px){.rij{grid-template-columns:1fr 1fr 1fr}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+h2{font-family:"Barlow Condensed",sans-serif;font-size:17px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin:0 0 4px;color:#1C4F3C}
+.label{font-size:13px;color:var(--muted);margin-bottom:10px}
+ul.tl{list-style:none;margin:0;padding:0}
+ul.tl li{color:var(--text);font-size:14px;border-top:1px solid var(--line);padding:9px 10px}
+ul.tl li:first-child{border-top:0}
+.b{font-weight:700;margin-right:6px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:2px 7px;border-radius:999px;margin-right:6px}
+.tag.up{background:rgba(31,138,91,.16);color:var(--up)}
+.tag.dn{background:rgba(168,36,58,.16);color:var(--dn)}
+.v1 li.nieuw{background:rgba(255,215,100,0.06);border-radius:0;padding:9px 10px}
+.v2 li.nieuw{background:rgba(255,215,100,0.1);border-radius:0;padding:9px 10px}
+.v3 li.nieuw{background:rgba(255,215,100,0.14);border-radius:0;padding:9px 10px}
+.v4 li.nieuw{background:rgba(255,215,100,0.18);border-radius:0;padding:9px 10px}
+.v5 li.nieuw{background:rgba(255,215,100,0.22);border-radius:0;padding:9px 10px}
+</style>
+</head>
+<body>
+<h1>Uitgelichte nieuwskoppen · tint op de achtergrond, voorbeeld</h1>
+<p class="uitleg">Elke variant is een doorzichtige geel-tint over het paneel (#FFEADB), net als het donkere thema dat met een doorzichtige blauwe tint werkt. Het eerste item is de nieuwe kop. Geen vetdruk op de tekst.</p>
+<div class="rij">
+  <section class="v1">
+    <h2>Variant 1 · geel 6%</h2>
+    <div class="label">Tint rgba(255,215,100,0.06) over #FFEADB = effectief #FFE9D4</div>
+    <ul class="tl">
+      <li class="nieuw"><span class="b">zo 27 dec, 10:58</span><span class="tag up">BULLISH</span><br>Twee olietankers exploderen vlakbij de Straat van Hormuz</li>
+      <li><span class="b">zo 27 dec, 10:39</span><span class="tag dn">BEARISH</span><br>Arabian Gulf Oil Company hervat operaties op Al-Hamada-veld</li>
+      <li><span class="b">zo 27 dec, 10:15</span><span class="tag up">BULLISH</span><br>Hormuz-mijnen: Iran claimt dat meer tankers zijn geraakt</li>
+    </ul>
+  </section>
+  <section class="v2">
+    <h2>Variant 2 · geel 10%</h2>
+    <div class="label">Tint rgba(255,215,100,0.1) over #FFEADB = effectief #FFE8CF</div>
+    <ul class="tl">
+      <li class="nieuw"><span class="b">zo 27 dec, 10:58</span><span class="tag up">BULLISH</span><br>Twee olietankers exploderen vlakbij de Straat van Hormuz</li>
+      <li><span class="b">zo 27 dec, 10:39</span><span class="tag dn">BEARISH</span><br>Arabian Gulf Oil Company hervat operaties op Al-Hamada-veld</li>
+      <li><span class="b">zo 27 dec, 10:15</span><span class="tag up">BULLISH</span><br>Hormuz-mijnen: Iran claimt dat meer tankers zijn geraakt</li>
+    </ul>
+  </section>
+  <section class="v3">
+    <h2>Variant 3 · geel 14%</h2>
+    <div class="label">Tint rgba(255,215,100,0.14) over #FFEADB = effectief #FFE7CA</div>
+    <ul class="tl">
+      <li class="nieuw"><span class="b">zo 27 dec, 10:58</span><span class="tag up">BULLISH</span><br>Twee olietankers exploderen vlakbij de Straat van Hormuz</li>
+      <li><span class="b">zo 27 dec, 10:39</span><span class="tag dn">BEARISH</span><br>Arabian Gulf Oil Company hervat operaties op Al-Hamada-veld</li>
+      <li><span class="b">zo 27 dec, 10:15</span><span class="tag up">BULLISH</span><br>Hormuz-mijnen: Iran claimt dat meer tankers zijn geraakt</li>
+    </ul>
+  </section>
+  <section class="v4">
+    <h2>Variant 4 · geel 18%</h2>
+    <div class="label">Tint rgba(255,215,100,0.18) over #FFEADB = effectief #FFE7C6</div>
+    <ul class="tl">
+      <li class="nieuw"><span class="b">zo 27 dec, 10:58</span><span class="tag up">BULLISH</span><br>Twee olietankers exploderen vlakbij de Straat van Hormuz</li>
+      <li><span class="b">zo 27 dec, 10:39</span><span class="tag dn">BEARISH</span><br>Arabian Gulf Oil Company hervat operaties op Al-Hamada-veld</li>
+      <li><span class="b">zo 27 dec, 10:15</span><span class="tag up">BULLISH</span><br>Hormuz-mijnen: Iran claimt dat meer tankers zijn geraakt</li>
+    </ul>
+  </section>
+  <section class="v5">
+    <h2>Variant 5 · geel 22%</h2>
+    <div class="label">Tint rgba(255,215,100,0.22) over #FFEADB = effectief #FFE6C1</div>
+    <ul class="tl">
+      <li class="nieuw"><span class="b">zo 27 dec, 10:58</span><span class="tag up">BULLISH</span><br>Twee olietankers exploderen vlakbij de Straat van Hormuz</li>
+      <li><span class="b">zo 27 dec, 10:39</span><span class="tag dn">BEARISH</span><br>Arabian Gulf Oil Company hervat operaties op Al-Hamada-veld</li>
+      <li><span class="b">zo 27 dec, 10:15</span><span class="tag up">BULLISH</span><br>Hormuz-mijnen: Iran claimt dat meer tankers zijn geraakt</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
