@@ -187,6 +187,34 @@ def classificeer(todo, cache):
     except Exception as e:
         print("CLASSIFICATIE MISLUKT:", repr(e))
 
+def selecteer(archive):
+    """Strenge tweede selectie: alleen berichten die de markt echt kunnen bewegen, elke gebeurtenis één keer."""
+    todo = [a for a in archive if "zwaar" not in a]
+    if not todo or not GEMINI_KEY:
+        return
+    for begin in range(0, len(todo), 60):
+        deel = todo[begin:begin + 60]
+        al_gekozen = [a["tekst"] for a in archive if a.get("zwaar")][-80:]
+        prompt = ("Je bent een strenge eindredacteur voor een handelaar. Kies uit de nieuwe berichten alleen die de %s "
+                  "duidelijk kunnen bewegen, zoals: %s. "
+                  "Weiger: kleine of lokale gebeurtenissen, bedrijfsnieuws zonder marktbrede gevolgen, routinecijfers, "
+                  "plannen en intentieverklaringen, reacties en commentaar, duiding van eerder nieuws, andere markten "
+                  "(aandelen, losse fondsen) en kleine updates op een lopend verhaal. "
+                  "Elke gebeurtenis mag maar één keer: weiger een bericht als dezelfde gebeurtenis al in 'al_gekozen' "
+                  "staat of eerder in de nieuwe lijst is gekozen, ook als de woorden anders zijn. "
+                  "Is iets echt belangrijk, kies het dan; er is geen vast aantal. "
+                  "Antwoord uitsluitend als JSON-array met true of false, even lang en in dezelfde volgorde als 'nieuw'.\n"
+                  % ('olieprijs', 'aanval of verstoring die productie of transport echt raakt, sancties, een besluit van OPEC+ of van een grote overheid, militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz, verrassende officiële voorraad- of productiecijfers, een grote koersbeweging met een concrete oorzaak')) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [a["tekst"] for a in deel]}, ensure_ascii=False)
+        try:
+            out = gemini(prompt)
+            if isinstance(out, list) and len(out) == len(deel):
+                for a, keus in zip(deel, out):
+                    a["zwaar"] = keus is True
+            else:
+                print("selectie: onverwacht formaat")
+        except Exception as e:
+            print("SELECTIE MISLUKT:", repr(e))
+
 STOP_WOORDEN = set("""oil price prices crude brent barrel barrels market markets says said could would after over amid from with that this their about into more than rise rises fall falls rose drop drops gain gains
 olie olieprijs prijs prijzen ruwe vaten markt zegt meldt stijgt daalt stijgen daling stijging over voor door naar meer tegen uit zijn wordt worden heeft hebben ook nieuwe nieuw komt""".split())
 
@@ -313,6 +341,10 @@ for a in archive:
     if not any(zelfde_gebeurtenis(a.get("tekst"), b.get("tekst")) for b in uniek):
         uniek.append(a)
 archive = uniek
+selecteer(archive)
+# getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
+gekozen = [a for a in archive if a.get("zwaar", True)]
+print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
 def bronweging(a):
     b = (a.get("bron") or "").lower()
@@ -323,16 +355,16 @@ def tijdweging(a):
     except Exception:
         age = 7
     return 0.5 ** (max(0, age) / 2)
-if archive:
+if gekozen:
     tot = plus = 0.0
-    for a in archive:
+    for a in gekozen:
         w = bronweging(a) * tijdweging(a)
         tot += w
         plus += w if a["bull"] else -w
     sc = round(50 + 50 * plus / tot) if tot else old.get("last", {}).get("score", 50)
 else:
     sc = old.get("last", {}).get("score", 50)
-items = archive
+items = gekozen
 
 hist = old.get("hist", [])
 hist.append({"t": now_iso, "score": sc, "brent": last_brent, "wti": last_wti})
