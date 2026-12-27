@@ -115,7 +115,13 @@ def news():
         except Exception as e:
             print("nieuwsbron", naam, "niet bereikbaar:", repr(e))
     out.sort(key=moment, reverse=True)
-    return out[:150]
+    # Per dag een maximum, anders vullen de koppen van vandaag alle plekken en vallen eerdere dagen weg.
+    per_dag = {}
+    for h in out:
+        lijst = per_dag.setdefault(datetime.datetime.fromtimestamp(moment(h), TZ).date(), [])
+        if len(lijst) < 60:
+            lijst.append(h)
+    return [h for lijst in per_dag.values() for h in lijst]
 
 GEEN_BRON = ["blog", "substack", "medium", "seeking alpha", "motley fool", "fool.com", "zerohedge"]
 
@@ -156,7 +162,7 @@ def classify_missing(titles, cache):
               "de Nederlandse vertaling in 'nl'; de verwachte richting van de olieprijs in 'r': "
               "'opwaarts' als het nieuws de olieprijs waarschijnlijk omhoog duwt, 'neerwaarts' als het hem omlaag duwt, "
               "'neutraal' als het niet duidelijk is; en 'breaking': true alleen als de kop een nieuw, concreet feit meldt "
-              "dat vandaag of gisteren is gebeurd en de olieprijs nu kan bewegen, zoals een aanval, sanctie, "
+              "dat in de afgelopen drie dagen is gebeurd en de olieprijs nu kan bewegen, zoals een aanval, sanctie, "
               "besluit van OPEC+, verrassend voorraadcijfer of een verstoring van productie of transport. "
               "Bij twijfel: false. Verwachtingen, opinies, samenvattingen en koppen met 'kan', 'zou' of 'mogelijk' zijn false. "
               "Zet 'breaking' op false voor analyses, jaaroverzichten, vooruitzichten, achtergrondverhalen, meningen, "

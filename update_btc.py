@@ -91,7 +91,13 @@ def news():
         except Exception as e:
             print("nieuwsbron", naam, "niet bereikbaar:", repr(e))
     out.sort(key=moment, reverse=True)
-    return out[:150]
+    # Per dag een maximum, anders vullen de koppen van vandaag alle plekken en vallen eerdere dagen weg.
+    per_dag = {}
+    for h in out:
+        lijst = per_dag.setdefault(datetime.datetime.fromtimestamp(moment(h), TZ).date(), [])
+        if len(lijst) < 60:
+            lijst.append(h)
+    return [h for lijst in per_dag.values() for h in lijst]
 
 GEEN_BRON = ["blog", "substack", "medium", "seeking alpha", "motley fool", "fool.com", "zerohedge"]
 
@@ -125,7 +131,7 @@ RUIS = re.compile(r"jaaroverzicht|vooruitblik|vooruitzicht|outlook|kijkje|achter
 
 def classify_missing(titles, cache):
     """Vertaal en bepaal de richting van koppen die nog niet in de cache staan, in één verzoek."""
-    todo = [t for t in titles if t and (t not in cache or "breaking" not in cache[t])]
+    todo = [t for t in titles if t and (t not in cache or cache[t].get("v") != 2)]
     if not todo or not GEMINI_KEY:
         return cache
     todo = todo[:80]  # nieuwste eerst; de rest volgt bij de volgende run
@@ -133,7 +139,7 @@ def classify_missing(titles, cache):
               "de Nederlandse vertaling in 'nl'; de verwachte richting van de Bitcoinprijs in 'r': "
               "'opwaarts' als het nieuws de Bitcoinprijs waarschijnlijk omhoog duwt, 'neerwaarts' als het hem omlaag duwt, "
               "'neutraal' als het niet duidelijk is of niet over de Bitcoinmarkt gaat; en 'breaking': true alleen als de kop "
-              "een nieuw, concreet feit meldt dat vandaag of gisteren is gebeurd en de Bitcoinprijs nu kan bewegen, zoals "
+              "een nieuw, concreet feit meldt dat in de afgelopen drie dagen is gebeurd en de Bitcoinprijs nu kan bewegen, zoals "
               "ETF-instroom of -uitstroom, een besluit van toezichthouder, overheid of centrale bank, een grote aankoop of "
               "verkoop, een hack of faillissement, of een storing. "
               "Bij twijfel: false. Verwachtingen, koersdoelen, koersvoorspellingen, opinies, samenvattingen en koppen met "
@@ -147,7 +153,7 @@ def classify_missing(titles, cache):
         if isinstance(out, list) and len(out) == len(todo):
             for en, obj in zip(todo, out):
                 if isinstance(obj, dict) and obj.get("r") in ("opwaarts", "neerwaarts", "neutraal"):
-                    cache[en] = {"nl": str(obj.get("nl", en)), "r": obj["r"], "breaking": obj.get("breaking") is True}
+                    cache[en] = {"nl": str(obj.get("nl", en)), "r": obj["r"], "breaking": obj.get("breaking") is True, "v": 2}
         else:
             print("classificatie: onverwacht formaat")
     except Exception as e:
