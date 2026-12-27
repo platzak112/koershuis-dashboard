@@ -7,61 +7,80 @@
 <title>Het Koershuis - ideaal olie-dashboard (voorstel)</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Source+Serif+Pro:wght@200;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b1020;--bg2:#121a2d;--panel:#121a2d;--panel2:#182239;--line:#293650;--muted:#93a2bb;--text:#edf2fb;--dn:#ff6678;--up:#43d6a0;--blue:#79a9ff;--oil:#ffa640;--glow:rgba(121,169,255,.18)}
-:root[data-theme="light"]{color-scheme:light;--bg:#FBE4D4;--bg2:#FBE4D4;--panel:#FFEADB;--panel2:#FBE3D0;--line:#D9C2B2;--muted:#5C6B63;--text:#1C4F3C;--dn:#A8243A;--up:#1F8A5B;--blue:#1C4F3C;--oil:#E07B1F;--glow:rgba(28,79,60,.12)}
+:root{color-scheme:dark;--bg:#0b1020;--panel:rgba(18,26,45,.88);--panel2:#182239;--line:#293650;--muted:#93a2bb;--text:#edf2fb;--dn:#ff6678;--up:#43d6a0;--blue:#79a9ff;--oil:#ffa640;--glow:rgba(121,169,255,.22);--glow2:rgba(67,214,160,.14)}
+:root[data-theme="light"]{color-scheme:light;--bg:#FBE4D4;--panel:rgba(255,234,219,.9);--panel2:#FBE3D0;--line:#D9C2B2;--muted:#5C6B63;--text:#1C4F3C;--dn:#A8243A;--up:#1F8A5B;--blue:#1C4F3C;--oil:#E07B1F;--glow:rgba(28,79,60,.14);--glow2:rgba(224,123,31,.14)}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--bg);color:var(--text);font:16px/1.5 Barlow,Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;background-image:radial-gradient(1200px 500px at 15% -10%,var(--glow),transparent 60%),radial-gradient(900px 400px at 110% 10%,var(--glow),transparent 60%)}
-main{max-width:1500px;margin:0 auto;padding:28px 22px 64px;display:grid;gap:22px}
+body{background:var(--bg);color:var(--text);font:16px/1.5 Barlow,Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;background-image:radial-gradient(1100px 520px at 10% -12%,var(--glow),transparent 60%),radial-gradient(900px 480px at 105% 8%,var(--glow2),transparent 60%),radial-gradient(800px 500px at 50% 110%,var(--glow),transparent 60%)}
+main{max-width:1500px;margin:0 auto;padding:24px 20px 70px;display:grid;gap:20px}
+.mut{color:var(--muted)}
+.up{color:var(--up)}.dn{color:var(--dn)}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 .merk{font-family:"Source Serif Pro",Georgia,serif;font-size:26px;line-height:1;color:#A3B5CB}
 :root[data-theme="light"] .merk{color:#2A6B52}
 .merk-de{font-weight:200}.merk-koers{font-weight:600}
-.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-.thema{font:inherit;font-size:14px;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
-.mut{color:var(--muted)}
-.hero{display:grid;gap:18px;grid-template-columns:1fr}
-.kop{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-.01em;margin:0;font-variant-numeric:tabular-nums}
-.label{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.delta{font-size:20px;font-weight:600}
-.up{color:var(--up)}.dn{color:var(--dn)}.zij{color:var(--muted)}
-.strip{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
-.chip{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
-.chip .v{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;font-size:clamp(34px,4.5vw,56px);line-height:1;margin-top:6px;font-variant-numeric:tabular-nums}
+.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;margin-top:8px}
+.knoppen{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn{font:inherit;font-size:14px;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
+.badge{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+.badge.ok{color:var(--up);border-color:var(--up)}.badge.oud{color:var(--oil);border-color:var(--oil)}
+/* ticker */
+.ticker{overflow:hidden;border:1px solid var(--line);border-radius:999px;background:var(--panel);padding:10px 0;white-space:nowrap}
+.ticker-spoor{display:inline-flex;gap:48px;animation:rol 60s linear infinite;padding-left:24px}
+.ticker:hover .ticker-spoor{animation-play-state:paused}
+.ticker-spoor span{font-size:16px}
+.ticker-spoor b{color:var(--blue);margin-right:10px;font-weight:700}
+@keyframes rol{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* tabs */
 .tabs{display:flex;gap:10px;flex-wrap:wrap}
 .tabs button,.seg button{font:inherit;font-size:15px;font-weight:600;padding:11px 18px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
 .tabs button[aria-selected="true"],.seg button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
 :root[data-theme="light"] .tabs button[aria-selected="true"],:root[data-theme="light"] .seg button[aria-pressed="true"]{color:#FFEADB}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px;min-width:0;box-shadow:0 10px 40px rgba(0,0,0,.12)}
-h2{font-family:"Barlow Condensed",Barlow,sans-serif;font-size:26px;font-weight:600;margin:0 0 16px;letter-spacing:.04em;text-transform:uppercase}
-.grid{display:grid;gap:22px;grid-template-columns:1fr}
-.bar{height:14px;border-radius:999px;background:linear-gradient(90deg,var(--dn) 0 33.3%,var(--oil) 33.3% 66.6%,var(--up) 66.6% 100%);position:relative;margin:18px 0 8px}
-.bar i{position:absolute;top:-6px;width:6px;height:26px;background:var(--text);border-radius:3px;transform:translateX(-50%)}
+/* kaarten */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;min-width:0;box-shadow:0 14px 50px rgba(0,0,0,.14);backdrop-filter:blur(6px);animation:opkomen .6s ease both}
+.card.groot{padding:30px}
+@keyframes opkomen{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+h2{font-family:"Barlow Condensed",Barlow,sans-serif;font-size:24px;font-weight:600;margin:0 0 14px;letter-spacing:.05em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2 small{font-family:Barlow,sans-serif;font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.label{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.kop{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;font-size:clamp(56px,8vw,118px);line-height:.92;letter-spacing:-.01em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.grid{display:grid;gap:20px;grid-template-columns:1fr}
+.kpis{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.kpi .v{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;font-size:34px;line-height:1.05;margin-top:4px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:14px;margin-top:4px}
+.bar{height:12px;border-radius:999px;background:linear-gradient(90deg,var(--dn) 0 33.3%,var(--oil) 33.3% 66.6%,var(--up) 66.6% 100%);position:relative;margin:14px 0 6px}
+.bar i{position:absolute;top:-6px;width:6px;height:24px;background:var(--text);border-radius:3px;transform:translateX(-50%);transition:left .6s ease}
 .schaal{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
-table{width:100%;border-collapse:collapse;font-size:17px}
-th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line)}
-th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
-td.num{font-variant-numeric:tabular-nums;font-family:"Barlow Condensed",Barlow,sans-serif;font-size:20px;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+td.num{font-variant-numeric:tabular-nums;font-family:"Barlow Condensed",Barlow,sans-serif;font-size:18px;font-weight:600}
 ul.list{list-style:none;margin:0;padding:0}
-ul.list li{padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+ul.list li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
 ul.list li:last-child{border-bottom:0}
-.nieuw{background:var(--panel2);border-radius:14px;padding:14px 14px!important;margin:6px -14px}
+.nieuw{background:var(--panel2);border-radius:14px;padding:12px 14px!important;margin:6px -14px}
 :root[data-theme="light"] .nieuw{background:#FFEDE0}
 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;padding:3px 10px;border-radius:999px;margin-right:10px}
 .tag.up{background:rgba(67,214,160,.18);color:var(--up)}
 .tag.dn{background:rgba(255,102,120,.18);color:var(--dn)}
-.niet{border:1px dashed var(--line);color:var(--muted)}
-.legenda{display:flex;gap:22px;flex-wrap:wrap;margin-top:12px;font-size:15px;color:var(--muted)}
+.signaal{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.signaal .richting{font-family:"Barlow Condensed",Barlow,sans-serif;font-size:clamp(40px,5vw,64px);font-weight:700;line-height:1}
+.redenen li{padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}
+.redenen li:last-child{border-bottom:0}
+.legenda{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:var(--muted)}
 .legenda i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
-svg text{fill:var(--muted);font-size:15px;font-family:Barlow,sans-serif}
+svg text{fill:var(--muted);font-size:14px;font-family:Barlow,sans-serif}
 .hide{display:none!important}
-.big-score{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;font-size:clamp(80px,12vw,168px);line-height:.9;font-variant-numeric:tabular-nums}
+input.zoek{font:inherit;font-size:16px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);width:100%;max-width:420px}
 a.bron{color:inherit;font-size:14px}
+.niet{border:1px dashed var(--line);color:var(--muted)}
 @media(min-width:900px){
- .hero{grid-template-columns:1.4fr 1fr;align-items:stretch}
- .strip{grid-template-columns:repeat(4,1fr)}
- .grid.two{grid-template-columns:1.3fr 1fr}
- .grid.three{grid-template-columns:1fr 1fr}
+ .hero{display:grid;gap:20px;grid-template-columns:1.5fr 1fr}
+ .grid.two{grid-template-columns:1.35fr 1fr}
+ .grid.three{grid-template-columns:1fr 1fr 1fr}
+ .kpis{grid-template-columns:repeat(4,1fr)}
 }
 </style>
 </head>
@@ -70,17 +89,20 @@ a.bron{color:inherit;font-size:14px}
   <div class="topbar">
     <div>
       <div class="merk"><span class="merk-de">het</span><span class="merk-koers">koershuis.</span></div>
-      <div class="eyebrow" style="margin-top:8px">Marktmonitor · Olie · voorstel</div>
+      <div class="eyebrow">Marktmonitor · Olie · voorstel</div>
     </div>
-    <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
-      <span class="mut" id="bijgewerkt" style="font-size:15px"></span>
-      <button type="button" class="thema" id="thema" aria-label="Wissel donker en licht">Wissel thema</button>
+    <div class="knoppen">
+      <span class="badge" id="status"></span>
+      <button type="button" class="btn" id="thema" aria-label="Wissel donker en licht">Wissel thema</button>
     </div>
   </div>
 
+  <div class="ticker" aria-label="Laatste koppen"><div class="ticker-spoor" id="ticker"></div></div>
+
   <nav class="tabs" role="tablist" aria-label="Onderdelen">
     <button role="tab" aria-selected="true" data-tab="overzicht">Overzicht</button>
-    <button role="tab" aria-selected="false" data-tab="techniek">Techniek</button>
+    <button role="tab" aria-selected="false" data-tab="markt">Markt</button>
+    <button role="tab" aria-selected="false" data-tab="sentiment">Sentiment</button>
     <button role="tab" aria-selected="false" data-tab="nieuws">Nieuws</button>
     <button role="tab" aria-selected="false" data-tab="agenda">Agenda</button>
     <button role="tab" aria-selected="false" data-tab="bronnen">Bronnen</button>
@@ -88,28 +110,28 @@ a.bron{color:inherit;font-size:14px}
 
   <!-- OVERZICHT -->
   <div class="grid" data-panel="overzicht">
-    <section class="hero">
-      <div class="card" style="padding:36px">
+    <div class="hero">
+      <section class="card groot">
         <div class="label">Brent</div>
         <p class="kop" id="brent-koers"></p>
-        <div class="delta" id="brent-delta" style="margin-top:12px"></div>
-      </div>
-      <div class="card" style="padding:36px">
-        <div class="label">Sentiment</div>
-        <div class="big-score" id="score-groot" style="margin-top:6px"></div>
-        <div class="mut" id="score-tekst" style="font-size:18px;margin-top:8px"></div>
-        <div class="bar"><i id="score-balk"></i></div>
-        <div class="schaal"><span>0 bearish</span><span>50 neutraal</span><span>100 bullish</span></div>
-      </div>
-    </section>
+        <div id="brent-delta" style="margin-top:12px;font-size:20px;font-weight:600"></div>
+        <svg id="spark" viewBox="0 0 800 120" style="width:100%;height:auto;margin-top:18px" role="img" aria-label="Brent over de metingen"></svg>
+      </section>
+      <section class="card groot">
+        <div class="label">Richting, uit de data</div>
+        <div class="signaal" style="margin-top:10px"><div class="richting" id="richting"></div><div class="mut" id="richting-tekst" style="font-size:16px;max-width:300px"></div></div>
+        <ul class="list redenen" id="redenen" style="margin-top:16px"></ul>
+        <div class="mut" style="margin-top:12px;font-size:13px">Afleiding uit sentiment, voortschrijdend gemiddelde en RSI. Geen advies.</div>
+      </section>
+    </div>
 
-    <section class="strip" id="strip"></section>
+    <section class="kpis" id="kpis"></section>
 
     <div class="grid two">
       <section class="card">
-        <h2>Sentiment vs prijs</h2>
-        <table><thead><tr><th>Datum</th><th>Score</th><th>Brent</th><th>WTI</th><th>Spread</th></tr></thead><tbody id="dagen"></tbody></table>
-        <div class="mut" style="margin-top:12px;font-size:15px">Elke regel is één dag: de laatste meting van die dag. Nederlandse tijd.</div>
+        <h2>Sentiment en Brent over de tijd <small id="tijdlijn-tekst"></small></h2>
+        <svg id="tijdlijn" viewBox="0 0 1000 320" role="img" aria-label="Sentiment en Brent over de metingen" style="width:100%;height:auto"></svg>
+        <div class="legenda"><span><i style="background:var(--blue)"></i>sentiment (0–100)</span><span><i style="background:var(--oil)"></i>Brent</span></div>
       </section>
       <section class="card">
         <h2>Komende marktmomenten</h2>
@@ -118,42 +140,80 @@ a.bron{color:inherit;font-size:14px}
     </div>
 
     <section class="card">
-      <h2>Laatste breaking headlines</h2>
+      <h2>Laatste breaking headlines <small>afgelopen 3 dagen</small></h2>
       <ul class="list" id="top-nieuws"></ul>
     </section>
   </div>
 
-  <!-- TECHNIEK -->
-  <div class="grid hide" data-panel="techniek">
-    <section class="card">
-      <div class="tabs seg" style="margin-bottom:18px">
+  <!-- MARKT -->
+  <div class="grid hide" data-panel="markt">
+    <section class="card groot">
+      <div class="tabs seg" style="margin-bottom:16px">
         <button type="button" aria-pressed="true" data-kader="kort">Laatste handelsmaand</button>
         <button type="button" aria-pressed="false" data-kader="lang">Laatste 3 handelsmaanden</button>
       </div>
-      <h2>Brent dagcandles</h2>
+      <h2>Brent dagcandles <small>met voortschrijdend gemiddelde en niveaus</small></h2>
       <svg id="grafiek" viewBox="0 0 1200 560" role="img" aria-label="Brent dagcandles" style="width:100%;height:auto"></svg>
-      <div class="legenda"><span><i style="background:var(--up)"></i>slot hoger dan opening</span><span><i style="background:var(--dn)"></i>slot lager dan opening</span></div>
+      <div class="legenda"><span><i style="background:var(--up)"></i>slot hoger dan opening</span><span><i style="background:var(--dn)"></i>slot lager dan opening</span><span><i style="background:var(--blue)"></i>10-daags gemiddelde</span><span><i style="background:var(--oil)"></i>20-daags gemiddelde</span></div>
     </section>
     <div class="grid two">
       <section class="card">
-        <h2>Spread Brent − WTI per dag</h2>
-        <svg id="spread" viewBox="0 0 700 300" role="img" aria-label="Spread per dag" style="width:100%;height:auto"></svg>
+        <h2>RSI (14) <small id="rsi-waarde"></small></h2>
+        <svg id="rsi" viewBox="0 0 1200 200" style="width:100%;height:auto" role="img" aria-label="RSI"></svg>
       </section>
       <section class="card">
-        <h2>Toelichting</h2>
+        <h2>Toelichting <small>uit de interpretatie</small></h2>
         <ul class="list" id="uitleg"></ul>
+      </section>
+    </div>
+    <div class="grid two">
+      <section class="card">
+        <h2>Spread Brent − WTI per dag</h2>
+        <svg id="spread" viewBox="0 0 700 300" style="width:100%;height:auto" role="img" aria-label="Spread per dag"></svg>
+      </section>
+      <section class="card">
+        <h2>Volatiliteit <small>10 handelsdagen</small></h2>
+        <div class="kpis" id="vol"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- SENTIMENT -->
+  <div class="grid hide" data-panel="sentiment">
+    <div class="grid two">
+      <section class="card">
+        <h2>Sentiment vs prijs per dag</h2>
+        <table><thead><tr><th>Datum</th><th>Score</th><th>Brent</th><th>WTI</th><th>Spread</th><th>Brent-verandering</th></tr></thead><tbody id="dagen"></tbody></table>
+        <div class="mut" style="margin-top:12px;font-size:14px">Elke regel is één dag: de laatste meting van die dag. Nederlandse tijd.</div>
+      </section>
+      <section class="card">
+        <h2>Voorspellende kracht <small id="corr-n"></small></h2>
+        <svg id="scatter" viewBox="0 0 600 340" style="width:100%;height:auto" role="img" aria-label="Sentiment tegenover de volgende dagverandering"></svg>
+        <div class="mut" id="corr-tekst" style="margin-top:10px;font-size:15px"></div>
+      </section>
+    </div>
+    <div class="grid two">
+      <section class="card">
+        <h2>Koppen per dag <small>bullish en bearish</small></h2>
+        <svg id="dichtheid" viewBox="0 0 700 300" style="width:100%;height:auto" role="img" aria-label="Aantal koppen per dag"></svg>
+        <div class="legenda"><span><i style="background:var(--up)"></i>bullish</span><span><i style="background:var(--dn)"></i>bearish</span></div>
+      </section>
+      <section class="card">
+        <h2>Bronnen <small>aantal koppen</small></h2>
+        <ul class="list" id="bronnen-lijst"></ul>
       </section>
     </div>
   </div>
 
   <!-- NIEUWS -->
   <div class="grid hide" data-panel="nieuws">
-    <section class="card">
-      <div class="tabs seg" style="margin-bottom:18px">
+    <section class="card groot">
+      <div class="tabs seg" style="margin-bottom:14px">
         <button type="button" aria-pressed="true" data-filter="alle">Alle</button>
         <button type="button" aria-pressed="false" data-filter="bullish">Bullish</button>
         <button type="button" aria-pressed="false" data-filter="bearish">Bearish</button>
       </div>
+      <input class="zoek" id="zoek" type="search" placeholder="Zoek in koppen of bronnen" aria-label="Zoek in nieuws" style="margin-bottom:14px">
       <div class="mut" id="nieuws-teller" style="margin-bottom:10px;font-size:15px"></div>
       <ul class="list" id="nieuws"></ul>
     </section>
@@ -161,16 +221,16 @@ a.bron{color:inherit;font-size:14px}
 
   <!-- AGENDA -->
   <div class="grid hide" data-panel="agenda">
-    <section class="card">
-      <h2>Marktmomenten</h2>
+    <section class="card groot">
+      <h2>Marktmomenten <small>de komende 7 dagen</small></h2>
       <ul class="list" id="agenda"></ul>
-      <div class="mut" style="margin-top:14px;font-size:15px">Nederlandse tijd. Vaste weekmomenten; rond feestdagen kan de dag afwijken.</div>
+      <div class="mut" style="margin-top:14px;font-size:14px">Nederlandse tijd. Vaste weekmomenten; rond feestdagen kan de dag afwijken.</div>
     </section>
   </div>
 
   <!-- BRONNEN -->
   <div class="grid hide" data-panel="bronnen">
-    <section class="card">
+    <section class="card groot">
       <h2>Bronnen en gegevens</h2>
       <table>
         <thead><tr><th>Gegeven</th><th>Bron</th><th>Status</th></tr></thead>
@@ -180,13 +240,13 @@ a.bron{color:inherit;font-size:14px}
           <tr><td>Sentiment en dagstempels</td><td>Berekend uit de koppen, opgeslagen in data.json</td><td class="up">gekoppeld</td></tr>
           <tr><td>Marktagenda</td><td>Vaste weekmomenten (API, EIA, Baker Hughes, CFTC)</td><td class="up">gekoppeld</td></tr>
           <tr><td>World Oil Monitor (prijzen)</td><td>worldoilmonitor.com/prices</td><td class="dn">niet gekoppeld: de site was in deze sessie niet bereikbaar</td></tr>
-          <tr><td>Voorraden (EIA), rigs, productie</td><td>nog te kiezen</td><td class="zij">voorstel, niet gekoppeld</td></tr>
+          <tr><td>Voorraden (EIA), rigs, productie</td><td>nog te kiezen</td><td class="mut">voorstel, niet gekoppeld</td></tr>
         </tbody>
       </table>
     </section>
     <div class="grid two">
-      <section class="card niet"><h2 style="color:var(--text)">Voorstel: voorraden</h2>Wekelijkse olievoorraden in de VS (EIA) met het verschil ten opzichte van vorige week. Zo zie je of een cijfer een verrassing is.</section>
-      <section class="card niet"><h2 style="color:var(--text)">Voorstel: rigs en productie</h2>Aantal actieve olieboringen (Baker Hughes) en productie per land. Die beïnvloeden het sentiment op de middellange termijn.</section>
+      <section class="card niet"><h2 style="color:var(--text)">Voorstel: voorraden</h2>Wekelijkse olievoorraden in de VS (EIA), met het verschil ten opzichte van vorige week. Zo zie je of een cijfer een verrassing is.</section>
+      <section class="card niet"><h2 style="color:var(--text)">Voorstel: rigs en productie</h2>Actieve olieboringen (Baker Hughes) en productie per land. Die beïnvloeden het sentiment op de middellange termijn.</section>
     </div>
   </div>
 </main>
@@ -201,8 +261,63 @@ const nlDatum = (d, o) => new Date(d + 'T12:00:00').toLocaleDateString('nl-NL', 
 const nlTijd = t => new Date(t).toLocaleString('nl-NL', { timeZone: 'Europe/Amsterdam', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).replace(/\./g, '');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const kleur = () => document.documentElement.getAttribute('data-theme') === 'light';
+const gem = a => a.reduce((x, y) => x + y, 0) / a.length;
+const dagKey = t => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Europe/Amsterdam' });
 
-/* Thema: standaard licht, per apparaat onthouden */
+/* ===== Gegevens ===== */
+const last = D.last || {};
+const hist = D.hist || [];
+const laatsteRun = hist.length ? hist[hist.length - 1] : null;
+const dagen = D.dagen || {};
+const candles = D.candles || [];
+const items = (D.items || []).filter(x => x.breaking !== false);
+const closes = candles.map(c => c.c);
+
+/* ===== Berekeningen (alleen uit de eigen data) ===== */
+function sma(v, n) { return v.map((_, i) => i >= n - 1 ? gem(v.slice(i - n + 1, i + 1)) : null); }
+function rsiReeks(v, n = 14) {
+  const uit = v.map(() => null);
+  if (v.length < n + 1) return uit;
+  let g = 0, l = 0;
+  for (let i = 1; i <= n; i++) { const d = v[i] - v[i - 1]; if (d > 0) g += d; else l -= d; }
+  let ag = g / n, al = l / n;
+  uit[n] = al === 0 ? 100 : 100 - 100 / (1 + ag / al);
+  for (let i = n + 1; i < v.length; i++) {
+    const d = v[i] - v[i - 1];
+    ag = (ag * (n - 1) + Math.max(d, 0)) / n;
+    al = (al * (n - 1) + Math.max(-d, 0)) / n;
+    uit[i] = al === 0 ? 100 : 100 - 100 / (1 + ag / al);
+  }
+  return uit;
+}
+function volatiliteit(v, n = 10) {
+  if (v.length < n + 1) return null;
+  const r = []; for (let i = v.length - n; i < v.length; i++) r.push(Math.log(v[i] / v[i - 1]));
+  const m = gem(r), sd = Math.sqrt(gem(r.map(x => (x - m) ** 2)));
+  return sd * Math.sqrt(252) * 100;
+}
+function niveaus(C) {
+  const hi = [], lo = [];
+  for (let i = 1; i < C.length - 1; i++) {
+    if (C[i].h > C[i - 1].h && C[i].h > C[i + 1].h) hi.push(C[i].h);
+    if (C[i].l < C[i - 1].l && C[i].l < C[i + 1].l) lo.push(C[i].l);
+  }
+  const slot = C.length ? C[C.length - 1].c : null;
+  const weerstand = hi.filter(v => v > slot).sort((a, b) => a - b)[0];
+  const steun = lo.filter(v => v < slot).sort((a, b) => b - a)[0];
+  return { weerstand, steun };
+}
+function pearson(x, y) {
+  if (x.length < 3) return null;
+  const mx = gem(x), my = gem(y);
+  let sxy = 0, sxx = 0, syy = 0;
+  for (let i = 0; i < x.length; i++) { sxy += (x[i] - mx) * (y[i] - my); sxx += (x[i] - mx) ** 2; syy += (y[i] - my) ** 2; }
+  return sxx && syy ? sxy / Math.sqrt(sxx * syy) : null;
+}
+const sma10 = sma(closes, 10), sma20 = sma(closes, 20), rsi = rsiReeks(closes), volNu = volatiliteit(closes);
+const laatsteRsi = rsi.filter(v => v !== null).pop();
+
+/* ===== Thema ===== */
 (function () {
   let t = 'light';
   try { if (localStorage.getItem('thema') === 'dark') t = 'dark'; } catch (e) {}
@@ -215,69 +330,280 @@ const kleur = () => document.documentElement.getAttribute('data-theme') === 'lig
   });
 })();
 
-/* Tabs */
+/* ===== Tabs ===== */
 document.querySelectorAll('[role=tab]').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('[role=tab]').forEach(x => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
   document.querySelectorAll('[data-panel]').forEach(p => p.classList.toggle('hide', p.dataset.panel !== b.dataset.tab));
   tekenAlles();
 }));
 
-/* Gegevens */
-const last = D.last || {};
-const hist = D.hist || [];
-const laatsteRun = hist.length ? hist[hist.length - 1] : null;
-const dagen = D.dagen || {};
-const candles = D.candles || [];
-const items = (D.items || []).filter(x => x.breaking !== false);
+/* ===== Status ===== */
+function status() {
+  if (!D.updated) { $('#status').textContent = 'geen data'; return; }
+  const min = Math.round((Date.now() - new Date(D.updated)) / 60000);
+  const oud = min > 30;
+  $('#status').className = 'badge ' + (oud ? 'oud' : 'ok');
+  $('#status').textContent = (oud ? 'let op: ' : 'actueel · ') + 'bijgewerkt ' + (min < 60 ? min + ' min geleden' : Math.round(min / 60) + ' u geleden');
+}
 
-$('#bijgewerkt').textContent = D.updated ? 'Laatste meting: ' + nlTijd(D.updated) : '';
+/* ===== Ticker ===== */
+function ticker() {
+  const koppen = items.filter(x => Date.now() - new Date(x.t) < 3 * 864e5).slice(0, 12);
+  const regel = koppen.map(x => `<span><b>${x.bull ? '▲' : '▼'}</b>${esc(x.tekst)}</span>`).join('');
+  $('#ticker').innerHTML = regel + regel || '<span>Geen koppen.</span>';
+}
 
+/* ===== Overzicht ===== */
 function prijzen() {
   const bs = last.brentSlot, ws = last.wtiSlot;
-  const spread = last.brent - last.wti, spreadSlot = bs - ws;
   $('#brent-koers').textContent = usd(last.brent);
-  $('#brent-delta').innerHTML = `<span class="${last.brent >= bs ? 'up' : 'dn'}">${last.brent >= bs ? '▲' : '▼'} ${usd(Math.abs(last.brent - bs))} (${pct(last.brent, bs)})</span> <span class="mut" style="font-size:16px">t.o.v. vorige slot</span>`;
-  const chip = (naam, v, slot, ok) => `<div class="chip"><div class="label">${naam}</div><div class="v">${v}</div><div class="${ok ? 'up' : 'dn'}" style="font-size:16px;font-weight:600;margin-top:6px">${ok ? '▲' : '▼'} ${slot}</div></div>`;
-  $('#strip').innerHTML =
-    chip('WTI', usd(last.wti), `${usd(Math.abs(last.wti - ws))} (${pct(last.wti, ws)})`, last.wti >= ws) +
-    chip('Spread Brent − WTI', usd(spread), `${usd(Math.abs(spread - spreadSlot))} t.o.v. vorige slot`, spread >= spreadSlot) +
-    chip('Score', (last.score ?? 50) + ' / 100', (last.score ?? 50) < 45 ? 'bearish' : (last.score ?? 50) > 55 ? 'bullish' : 'neutraal', (last.score ?? 50) >= 50) +
-    chip('Dagstempels', Object.keys(dagen).length, 'dagen in de tabel', true);
+  $('#brent-delta').innerHTML = `<span class="${last.brent >= bs ? 'up' : 'dn'}">${last.brent >= bs ? '▲' : '▼'} ${usd(Math.abs(last.brent - bs))} (${pct(last.brent, bs)})</span> <span class="mut" style="font-size:16px;font-weight:400">t.o.v. vorige slot</span>`;
 }
-
-function score() {
+function spark() {
+  const v = hist.map(h => h.brent).filter(x => x != null);
+  if (v.length < 2) { $('#spark').innerHTML = ''; return; }
+  const W = 800, H = 120, hi = Math.max(...v), lo = Math.min(...v), m = (hi - lo) * 0.1 || 0.5;
+  const x = i => i * W / (v.length - 1), y = q => 8 + (hi + m - q) * (H - 16) / (hi - lo + 2 * m);
+  const pad = v.map((q, i) => `${x(i)},${y(q)}`).join(' ');
+  $('#spark').innerHTML = `<defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--oil)" stop-opacity=".35"/><stop offset="1" stop-color="var(--oil)" stop-opacity="0"/></linearGradient></defs><polygon points="0,${H} ${pad} ${W},${H}" fill="url(#g)"/><polyline points="${pad}" fill="none" stroke="var(--oil)" stroke-width="3"/>`;
+}
+function richting() {
   const s = last.score ?? 50;
-  $('#score-groot').textContent = s;
-  const oud = [...hist].reverse().find(h => new Date(h.t) < new Date(Date.now() - 864e5));
-  $('#score-tekst').textContent = (s < 45 ? 'bearish' : s > 55 ? 'bullish' : 'neutraal') + (oud ? ' · ' + ((s - oud.score) > 0 ? '+' : '') + (s - oud.score) + ' punten t.o.v. 24 uur geleden' : '');
-  $('#score-balk').style.left = s + '%';
+  const redenen = [];
+  let som = 0;
+  if (s > 55) { som++; redenen.push(['up', 'Sentiment is bullish (' + s + ' van 100).']); }
+  else if (s < 45) { som--; redenen.push(['dn', 'Sentiment is bearish (' + s + ' van 100).']); }
+  else redenen.push(['mut', 'Sentiment is neutraal (' + s + ' van 100).']);
+  const ma = sma20[sma20.length - 1];
+  if (ma != null) {
+    if (last.brent > ma) { som++; redenen.push(['up', 'Brent staat boven het 20-daags gemiddelde (' + usd(ma) + ').']); }
+    else { som--; redenen.push(['dn', 'Brent staat onder het 20-daags gemiddelde (' + usd(ma) + ').']); }
+  }
+  if (laatsteRsi != null) {
+    if (laatsteRsi > 70) { som--; redenen.push(['dn', 'RSI ' + laatsteRsi.toFixed(0) + ': overbought, kans op een terugval.']); }
+    else if (laatsteRsi < 30) { som++; redenen.push(['up', 'RSI ' + laatsteRsi.toFixed(0) + ': oversold, kans op herstel.']); }
+    else redenen.push(['mut', 'RSI ' + laatsteRsi.toFixed(0) + ': geen extreme stand.']);
+  }
+  const r = som >= 2 ? 'opwaarts' : som <= -2 ? 'neerwaarts' : 'zijwaarts';
+  $('#richting').textContent = r;
+  $('#richting').className = 'richting ' + (r === 'opwaarts' ? 'up' : r === 'neerwaarts' ? 'dn' : 'mut');
+  $('#richting-tekst').textContent = 'Score ' + som + ' op een schaal van −3 tot +3 (ondergrens voor richting: 2).';
+  $('#redenen').innerHTML = redenen.map(([k, t]) => `<li class="${k}">${t}</li>`).join('');
+}
+function kpis() {
+  const s = last.score ?? 50;
+  const oud = hist.length ? [...hist].reverse().find(h => new Date(h.t) < new Date(Date.now() - 864e5)) : null;
+  const dsc = oud ? s - oud.score : null;
+  const spread = last.brent - last.wti, spreadSlot = last.brentSlot - last.wtiSlot;
+  const tegels = [
+    ['WTI', usd(last.wti), pct(last.wti, last.wtiSlot) + ' t.o.v. vorige slot', last.wti >= last.wtiSlot],
+    ['Spread Brent − WTI', usd(spread), usd(Math.abs(spread - spreadSlot)) + (spread >= spreadSlot ? ' breder' : ' kleiner') + ' t.o.v. vorige slot', spread >= spreadSlot],
+    ['Sentiment', s + ' / 100', s < 45 ? 'bearish' : s > 55 ? 'bullish' : 'neutraal', s >= 50],
+    ['Verandering sentiment', dsc == null ? '–' : (dsc > 0 ? '+' : '') + dsc, dsc == null ? 'geen meting van 24 uur geleden' : 'punten in 24 uur', dsc == null || dsc >= 0],
+    ['Volatiliteit (10 dagen)', volNu == null ? '–' : volNu.toFixed(0) + '%', 'jaarlijks, uit dagkoersen', null],
+    ['RSI (14)', laatsteRsi == null ? '–' : laatsteRsi.toFixed(0), laatsteRsi > 70 ? 'overbought' : laatsteRsi < 30 ? 'oversold' : 'neutraal', laatsteRsi != null && laatsteRsi < 50],
+    ['Steun (dichtstbij)', (niveaus(candles.slice(-40)).steun != null) ? usd(niveaus(candles.slice(-40)).steun) : '–', 'uit de laatste 40 candles', true],
+    ['Weerstand (dichtstbij)', (niveaus(candles.slice(-40)).weerstand != null) ? usd(niveaus(candles.slice(-40)).weerstand) : '–', 'uit de laatste 40 candles', false]
+  ];
+  $('#kpis').innerHTML = tegels.map(([naam, v, s2, ok]) => `<div class="kpi"><div class="label">${naam}</div><div class="v">${v}</div><div class="s ${ok === null ? 'mut' : ok ? 'up' : 'dn'}">${s2}</div></div>`).join('');
+}
+function tijdlijn() {
+  const h = hist.filter(x => x.brent != null && x.score != null);
+  $('#tijdlijn-tekst').textContent = h.length ? h.length + ' metingen' : '';
+  if (h.length < 2) { $('#tijdlijn').innerHTML = '<text x="20" y="40">Nog te weinig metingen.</text>'; return; }
+  const W = 1000, H = 320, pad = 50;
+  const x = i => pad + i * (W - 2 * pad) / (h.length - 1);
+  const bH = h.map(p => p.brent), bLo = Math.min(...bH), bHi = Math.max(...bH), bm = (bHi - bLo) * 0.15 || 0.5;
+  const yb = q => 16 + (bHi + bm - q) * (H - 52) / (bHi - bLo + 2 * bm);
+  const ys = q => 16 + (100 - q) * (H - 52) / 100;
+  let s = '';
+  [0, 25, 50, 75, 100].forEach(v => { s += `<line x1="${pad}" x2="${W - pad}" y1="${ys(v)}" y2="${ys(v)}" stroke="var(--line)" stroke-dasharray="4 6"/><text x="${pad - 10}" y="${ys(v) + 5}" text-anchor="end">${v}</text>`; });
+  s += `<polyline points="${h.map((p, i) => x(i) + ',' + yb(p.brent)).join(' ')}" fill="none" stroke="var(--oil)" stroke-width="3"/>`;
+  s += `<polyline points="${h.map((p, i) => x(i) + ',' + ys(p.score)).join(' ')}" fill="none" stroke="var(--blue)" stroke-width="3"/>`;
+  h.forEach((p, i) => { s += `<circle cx="${x(i)}" cy="${ys(p.score)}" r="3.5" fill="var(--blue)"/>`; });
+  s += `<text x="${pad}" y="${H - 6}">${nlTijd(h[0].t)}</text><text x="${W - pad}" y="${H - 6}" text-anchor="end">${nlTijd(h[h.length - 1].t)}</text>`;
+  s += `<text x="${W - pad}" y="${yb(bLo) - 6}" text-anchor="end" style="fill:var(--oil)">${usd(bHi)} / ${usd(bLo)}</text>`;
+  $('#tijdlijn').innerHTML = s;
+}
+function topNieuws() {
+  const lijst = items.filter(x => Date.now() - new Date(x.t) < 3 * 864e5).sort((a, b) => new Date(b.t) - new Date(a.t));
+  $('#top-nieuws').innerHTML = lijst.slice(0, 5).map(x => nieuwsRegel(x, false)).join('') || '<li class="mut">Geen breaking headlines.</li>';
+  $('#top-agenda').innerHTML = agendaMomenten().slice(0, 4).map(agendaTekst).join('') || '<li class="mut">Geen momenten meer.</li>';
 }
 
-function dagTabel() {
-  const rijen = Object.entries(dagen).sort((a, b) => b[0].localeCompare(a[0]));
-  $('#dagen').innerHTML = rijen.map(([k, x]) => `<tr><td>${nlDatum(k)}</td><td class="num">${x.score}</td><td class="num">${usd(x.brent)}</td><td class="num">${usd(x.wti)}</td><td class="num">${usd(x.brent - x.wti)}</td></tr>`).join('') || '<tr><td colspan="5" class="mut">Nog geen dagstempels.</td></tr>';
-}
-
-function nieuwsItems(filter) {
+/* ===== Nieuws ===== */
+let filter = 'alle';
+function nieuwsItems() {
+  const q = ($('#zoek').value || '').toLowerCase();
   const nu = Date.now();
-  return items.filter(x => nu - new Date(x.t) < 3 * 864e5 && (filter === 'alle' || (filter === 'bullish') === !!x.bull))
+  return items.filter(x => nu - new Date(x.t) < 3 * 864e5
+    && (filter === 'alle' || (filter === 'bullish') === !!x.bull)
+    && (!q || (x.tekst + ' ' + (x.bron || '')).toLowerCase().includes(q)))
     .sort((a, b) => new Date(b.t) - new Date(a.t));
 }
 function nieuwsRegel(x, nieuw) {
-  return `<li class="${nieuw ? 'nieuw' : ''}"><div class="mut" style="font-size:15px">${nlTijd(x.t)}</div><div><span class="tag ${x.bull ? 'up' : 'dn'}">${x.bull ? 'BULLISH' : 'BEARISH'}</span>${esc(x.tekst)}</div><div class="mut" style="font-size:14px">${esc(x.bron)} · <a class="bron" href="${esc(x.url)}" target="_blank" rel="noopener">bron ↗</a></div></li>`;
+  return `<li class="${nieuw ? 'nieuw' : ''}"><div class="mut" style="font-size:14px">${nlTijd(x.t)}</div><div><span class="tag ${x.bull ? 'up' : 'dn'}">${x.bull ? 'BULLISH' : 'BEARISH'}</span>${esc(x.tekst)}</div><div class="mut" style="font-size:13px">${esc(x.bron)} · <a class="bron" href="${esc(x.url)}" target="_blank" rel="noopener">bron ↗</a></div></li>`;
 }
-function nieuwsLijst(filter) {
-  const lijst = nieuwsItems(filter);
+function nieuwsLijst() {
+  const lijst = nieuwsItems();
   const nieuwTijd = laatsteRun ? laatsteRun.t : null;
-  $('#nieuws').innerHTML = lijst.map(x => nieuwsRegel(x, x.ronde === nieuwTijd)).join('') || '<li class="mut">Geen breaking headlines in de afgelopen 3 dagen.</li>';
+  $('#nieuws').innerHTML = lijst.map(x => nieuwsRegel(x, x.ronde === nieuwTijd)).join('') || '<li class="mut">Geen koppen die aan het filter voldoen.</li>';
   $('#nieuws-teller').textContent = lijst.length + ' koppen in de afgelopen 3 dagen';
 }
 document.querySelectorAll('[data-filter]').forEach(b => b.addEventListener('click', () => {
+  filter = b.dataset.filter;
   document.querySelectorAll('[data-filter]').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
-  nieuwsLijst(b.dataset.filter);
+  nieuwsLijst();
+}));
+$('#zoek').addEventListener('input', nieuwsLijst);
+
+/* ===== Markt ===== */
+let kader = 'kort';
+function kaarsen(reeks, n0) {
+  const W = 1200, H = 560, pad = 70, rechts = 100;
+  const hi = Math.max(...reeks.map(c => c.h)), lo = Math.min(...reeks.map(c => c.l));
+  const m = (hi - lo) * 0.07 || 1;
+  const y = v => 16 + (hi + m - v) * (H - 60) / (hi - lo + 2 * m);
+  const bw = Math.max(4, Math.min(34, (W - pad - rechts) / reeks.length * 0.66));
+  const x = i => pad + i * ((W - pad - rechts) / Math.max(1, reeks.length - 1));
+  const up = kleur() ? '#1F8A5B' : '#43d6a0', dn = kleur() ? '#A8243A' : '#ff6678';
+  let s = '';
+  [hi, hi - (hi - lo) / 4, (hi + lo) / 2, lo + (hi - lo) / 4, lo].forEach(v => { s += `<line x1="${pad}" x2="${W - rechts + 20}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="4 6"/><text x="${W - rechts + 26}" y="${y(v) + 5}">${usd(v)}</text>`; });
+  const n = closes.length - reeks.length;
+  const lijn = (arr, kleurLijn) => {
+    const pts = arr.slice(n).map((v, i) => v == null ? null : x(i) + ',' + y(v)).filter(Boolean);
+    return pts.length > 1 ? `<polyline points="${pts.join(' ')}" fill="none" stroke="${kleurLijn}" stroke-width="2.5"/>` : '';
+  };
+  s += lijn(sma10, 'var(--blue)') + lijn(sma20, 'var(--oil)');
+  const nv = niveaus(candles.slice(0, n + reeks.length));
+  if (nv.weerstand != null) s += `<line x1="${pad}" x2="${W - rechts + 20}" y1="${y(nv.weerstand)}" y2="${y(nv.weerstand)}" stroke="var(--dn)" stroke-width="1.5" stroke-dasharray="8 6"/><text x="${pad + 6}" y="${y(nv.weerstand) - 6}" style="fill:var(--dn)">weerstand ${usd(nv.weerstand)}</text>`;
+  if (nv.steun != null) s += `<line x1="${pad}" x2="${W - rechts + 20}" y1="${y(nv.steun)}" y2="${y(nv.steun)}" stroke="var(--up)" stroke-width="1.5" stroke-dasharray="8 6"/><text x="${pad + 6}" y="${y(nv.steun) + 16}" style="fill:var(--up)">steun ${usd(nv.steun)}</text>`;
+  reeks.forEach((c, i) => {
+    const f = c.c >= c.o ? up : dn;
+    s += `<line x1="${x(i)}" x2="${x(i)}" y1="${y(c.h)}" y2="${y(c.l)}" stroke="${f}" stroke-width="2"/>`;
+    s += `<rect x="${x(i) - bw / 2}" y="${y(Math.max(c.o, c.c))}" width="${bw}" height="${Math.max(2, Math.abs(y(c.o) - y(c.c)))}" fill="${f}" rx="2"/>`;
+  });
+  s += `<text x="${pad}" y="${H - 14}">${nlDatum(reeks[0].d, { day: 'numeric', month: 'short' })}</text><text x="${W - rechts}" y="${H - 14}" text-anchor="end">${nlDatum(reeks[reeks.length - 1].d, { day: 'numeric', month: 'short' })}</text>`;
+  return s;
+}
+function grafiek() {
+  if (!candles.length) { $('#grafiek').innerHTML = ''; return; }
+  const aantal = kader === 'kort' ? 21 : 63;
+  const reeks = candles.slice(-aantal);
+  $('#grafiek').innerHTML = kaarsen(reeks);
+}
+function rsiGrafiek() {
+  const W = 1200, H = 200, pad = 70, rechts = 100;
+  const reeks = rsi.slice(-63);
+  const n = candles.length - reeks.length;
+  const x = i => pad + i * (W - pad - rechts) / Math.max(1, reeks.length - 1);
+  const y = v => 10 + (100 - v) * (H - 30) / 100;
+  let s = '';
+  [30, 50, 70].forEach(v => { s += `<line x1="${pad}" x2="${W - rechts + 20}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="4 6"/><text x="${W - rechts + 26}" y="${y(v) + 5}">${v}</text>`; });
+  const pts = reeks.map((v, i) => v == null ? null : x(i) + ',' + y(v)).filter(Boolean);
+  if (pts.length > 1) s += `<polyline points="${pts.join(' ')}" fill="none" stroke="var(--blue)" stroke-width="2.5"/>`;
+  $('#rsi-waarde').textContent = laatsteRsi != null ? 'nu ' + laatsteRsi.toFixed(0) : '';
+  $('#rsi').innerHTML = s;
+}
+function spreadGrafiek() {
+  const rijen = Object.entries(dagen).sort((a, b) => a[0].localeCompare(b[0]));
+  if (rijen.length < 2) { $('#spread').innerHTML = '<text x="10" y="30">Nog te weinig dagstempels.</text>'; return; }
+  const W = 700, H = 300, pad = 20;
+  const v = rijen.map(([, x]) => x.brent - x.wti);
+  const hi = Math.max(...v), lo = Math.min(...v), m = (hi - lo) * 0.15 || 0.5;
+  const y = q => 22 + (hi + m - q) * (H - 60) / (hi - lo + 2 * m);
+  const bw = Math.min(50, (W - 2 * pad) / rijen.length * 0.6);
+  const x = i => pad + (i + 0.5) * (W - 2 * pad) / rijen.length;
+  let s = `<line x1="${pad}" x2="${W - pad}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+  v.forEach((q, i) => {
+    const top = Math.min(y(q), y(0)), hh = Math.abs(y(q) - y(0));
+    s += `<rect x="${x(i) - bw / 2}" y="${top}" width="${bw}" height="${Math.max(2, hh)}" fill="${q >= 0 ? 'var(--up)' : 'var(--dn)'}" rx="3"/>`;
+    s += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle">${nlDatum(rijen[i][0], { day: 'numeric', month: 'short' })}</text>`;
+    s += `<text x="${x(i)}" y="${q >= 0 ? top - 6 : top + hh + 16}" text-anchor="middle" style="fill:var(--text)">${usd(q)}</text>`;
+  });
+  $('#spread').innerHTML = s;
+}
+function volPanel() {
+  const r = [];
+  if (volNu != null) r.push(['Volatiliteit', volNu.toFixed(0) + '%', 'jaarlijks, uit de laatste 10 dagkoersen']);
+  const laatste = candles[candles.length - 1];
+  if (laatste) r.push(['Dagbereik', usd(laatste.h - laatste.l), 'hoogste min laagste koers van de laatste candle']);
+  if (candles.length > 10) { const gem10 = gem(candles.slice(-10).map(c => c.h - c.l)); r.push(['Gemiddeld dagbereik', usd(gem10), 'over de laatste 10 candles']); }
+  $('#vol').innerHTML = r.map(([a, b, c]) => `<div class="kpi"><div class="label">${a}</div><div class="v">${b}</div><div class="s mut">${c}</div></div>`).join('') || '<div class="mut">Nog geen gegevens.</div>';
+}
+function uitleg() {
+  const i = D.interp && D.interp.for ? D.interp : null;
+  const regels = i ? [
+    ['Kort (laatste handelsmaand)', i.kort_trend],
+    ['Kort, scenario', i.kort_scenario],
+    ['Lang (3 handelsmaanden)', i.lang_trend],
+    ['Lang, scenario', i.lang_scenario]
+  ] : [];
+  $('#uitleg').innerHTML = regels.filter(r => r[1]).map(r => `<li><b>${r[0]}:</b> ${esc(r[1])}</li>`).join('') || '<li class="mut">Nog geen interpretatie beschikbaar.</li>';
+}
+document.querySelectorAll('[data-kader]').forEach(b => b.addEventListener('click', () => {
+  kader = b.dataset.kader;
+  document.querySelectorAll('[data-kader]').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  grafiek();
 }));
 
-/* Agenda: vaste weekmomenten, zelfde regels als de pagina */
+/* ===== Sentiment ===== */
+function dagTabel() {
+  const rijen = Object.entries(dagen).sort((a, b) => a[0].localeCompare(b[0]));
+  const uit = rijen.map(([k, x], i) => {
+    const vorige = i ? rijen[i - 1][1] : null;
+    const ch = vorige ? (x.brent - vorige.brent) / vorige.brent * 100 : null;
+    return `<tr><td>${nlDatum(k)}</td><td class="num">${x.score}</td><td class="num">${usd(x.brent)}</td><td class="num">${usd(x.wti)}</td><td class="num">${usd(x.brent - x.wti)}</td><td class="num ${ch == null ? '' : ch >= 0 ? 'up' : 'dn'}">${ch == null ? '–' : pct(x.brent, vorige.brent)}</td></tr>`;
+  });
+  $('#dagen').innerHTML = uit.reverse().join('') || '<tr><td colspan="6" class="mut">Nog geen dagstempels.</td></tr>';
+}
+function voorspelling() {
+  const rijen = Object.entries(dagen).sort((a, b) => a[0].localeCompare(b[0]));
+  const xs = [], ys = [];
+  for (let i = 1; i < rijen.length; i++) {
+    const a = rijen[i - 1][1], b = rijen[i][1];
+    xs.push(a.score); ys.push((b.brent - a.brent) / a.brent * 100);
+  }
+  $('#corr-n').textContent = xs.length ? 'n = ' + xs.length : '';
+  const W = 600, H = 340, pad = 50;
+  if (xs.length < 3) { $('#scatter').innerHTML = '<text x="20" y="40">Nog te weinig dagen om te vergelijken.</text>'; $('#corr-tekst').textContent = ''; return; }
+  const xlo = 0, xhi = 100, ylo = Math.min(...ys, 0) - 0.5, yhi = Math.max(...ys, 0) + 0.5;
+  const x = q => pad + (q - xlo) * (W - 2 * pad) / (xhi - xlo), y = q => 16 + (yhi - q) * (H - 2 * pad) / (yhi - ylo);
+  let s = `<line x1="${x(50)}" x2="${x(50)}" y1="16" y2="${H - pad}" stroke="var(--line)" stroke-dasharray="4 6"/><line x1="${pad}" x2="${W - pad}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+  s += `<text x="${x(50)}" y="${H - 12}" text-anchor="middle">50 neutraal</text><text x="${pad}" y="${H - 12}">0 bearish</text><text x="${W - pad}" y="${H - 12}" text-anchor="end">100 bullish</text>`;
+  xs.forEach((q, i) => { s += `<circle cx="${x(q)}" cy="${y(ys[i])}" r="7" fill="${ys[i] >= 0 ? 'var(--up)' : 'var(--dn)'}" opacity=".85"/>`; });
+  s += `<text x="${pad - 8}" y="${y(yhi) + 4}" text-anchor="end">${yhi.toFixed(1)}%</text><text x="${pad - 8}" y="${y(ylo) + 4}" text-anchor="end">${ylo.toFixed(1)}%</text>`;
+  $('#scatter').innerHTML = s;
+  const r = pearson(xs, ys);
+  $('#corr-tekst').textContent = r == null ? '' : 'Correlatie tussen de score van de ene dag en de Brent-verandering van de volgende dag: r = ' + r.toFixed(2).replace('.', ',') + '. Bij weinig dagen is dit nog niet betrouwbaar.';
+}
+function dichtheid() {
+  const per = {};
+  items.forEach(x => { const k = dagKey(x.t); per[k] = per[k] || { up: 0, dn: 0 }; per[k][x.bull ? 'up' : 'dn']++; });
+  const keys = Object.keys(per).sort();
+  const W = 700, H = 300, pad = 30;
+  if (!keys.length) { $('#dichtheid').innerHTML = '<text x="20" y="40">Geen koppen.</text>'; return; }
+  const max = Math.max(...keys.map(k => per[k].up + per[k].dn));
+  const bw = Math.min(60, (W - 2 * pad) / keys.length * 0.6);
+  const yv = v => H - 40 - v * (H - 70) / max;
+  let s = '';
+  keys.forEach((k, i) => {
+    const cx = pad + (i + 0.5) * (W - 2 * pad) / keys.length;
+    const u = per[k].up, d = per[k].dn;
+    s += `<rect x="${cx - bw / 2}" y="${yv(u)}" width="${bw}" height="${H - 40 - yv(u)}" fill="var(--up)" rx="3"/>`;
+    s += `<rect x="${cx - bw / 2}" y="${yv(u + d)}" width="${bw}" height="${H - 40 - yv(d)}" fill="var(--dn)" rx="3" opacity=".85"/>`;
+    s += `<text x="${cx}" y="${H - 14}" text-anchor="middle">${nlDatum(k, { day: 'numeric', month: 'short' })}</text><text x="${cx}" y="${yv(u + d) - 6}" text-anchor="middle" style="fill:var(--text)">${u + d}</text>`;
+  });
+  $('#dichtheid').innerHTML = s;
+}
+function bronnenLijst() {
+  const telling = {};
+  items.forEach(x => { const b = x.bron || 'onbekend'; telling[b] = (telling[b] || 0) + 1; });
+  const top = Object.entries(telling).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  $('#bronnen-lijst').innerHTML = top.map(([b, n]) => `<li style="display:flex;justify-content:space-between"><span>${esc(b)}</span><b>${n}</b></li>`).join('') || '<li class="mut">Geen bronnen.</li>';
+}
+
+/* ===== Agenda ===== */
 const AGENDA_REGELS = { Tue: [['22:30', 'API-voorraden']], Wed: [['16:30', 'EIA-voorraden']], Fri: [['19:00', 'Baker Hughes rigtelling'], ['21:30', 'CFTC-posities']] };
 function amsOff(t) {
   const p = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Amsterdam', timeZoneName: 'longOffset' }).formatToParts(new Date(t + ':00Z')).find(x => x.type === 'timeZoneName').value;
@@ -299,83 +625,21 @@ function agendaMomenten() {
 }
 function agendaTekst(m) {
   const min = Math.floor((m.t - Date.now()) / 60000), d = Math.floor(min / 1440), u = Math.floor(min % 1440 / 60);
-  return `<li><b style="font-size:19px">${esc(m.naam)}</b><br><span class="mut">${nlTijd(m.t.toISOString())} · over ${d ? d + ' d ' : ''}${u} u ${min % 60} min</span></li>`;
+  return `<li><b style="font-size:18px">${esc(m.naam)}</b><br><span class="mut">${nlTijd(m.t.toISOString())} · over ${d ? d + ' d ' : ''}${u} u ${min % 60} min</span></li>`;
 }
 function agenda() {
-  const m = agendaMomenten();
-  $('#agenda').innerHTML = m.map(agendaTekst).join('') || '<li class="mut">Geen momenten meer.</li>';
-  $('#top-agenda').innerHTML = m.slice(0, 4).map(agendaTekst).join('') || '<li class="mut">Geen momenten meer.</li>';
+  $('#agenda').innerHTML = agendaMomenten().map(agendaTekst).join('') || '<li class="mut">Geen momenten meer.</li>';
 }
 
-function topNieuws() {
-  $('#top-nieuws').innerHTML = nieuwsItems('alle').slice(0, 5).map(x => nieuwsRegel(x, false)).join('') || '<li class="mut">Geen breaking headlines.</li>';
-}
-
-/* Techniek */
-let kader = 'kort';
-function kaarsen(reeks) {
-  const W = 1200, H = 560, pad = 70, rechts = 90;
-  const hi = Math.max(...reeks.map(c => c.h)), lo = Math.min(...reeks.map(c => c.l));
-  const m = (hi - lo) * 0.07 || 1;
-  const y = v => 16 + (hi + m - v) * (H - 60) / (hi - lo + 2 * m);
-  const bw = Math.max(4, Math.min(34, (W - pad - rechts) / reeks.length * 0.66));
-  const x = i => pad + i * ((W - pad - rechts) / Math.max(1, reeks.length - 1));
-  const up = kleur() ? '#1F8A5B' : '#43d6a0', dn = kleur() ? '#A8243A' : '#ff6678';
-  let s = '';
-  [hi, hi - (hi - lo) / 4, (hi + lo) / 2, lo + (hi - lo) / 4, lo].forEach(v => { s += `<line x1="${pad}" x2="${W - rechts + 20}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="4 6"/><text x="${W - rechts + 26}" y="${y(v) + 5}">${usd(v)}</text>`; });
-  reeks.forEach((c, i) => {
-    const f = c.c >= c.o ? up : dn;
-    s += `<line x1="${x(i)}" x2="${x(i)}" y1="${y(c.h)}" y2="${y(c.l)}" stroke="${f}" stroke-width="2"/>`;
-    s += `<rect x="${x(i) - bw / 2}" y="${y(Math.max(c.o, c.c))}" width="${bw}" height="${Math.max(2, Math.abs(y(c.o) - y(c.c)))}" fill="${f}" rx="2"/>`;
-  });
-  s += `<text x="${pad}" y="${H - 14}">${nlDatum(reeks[0].d, { day: 'numeric', month: 'short' })}</text><text x="${W - rechts}" y="${H - 14}" text-anchor="end">${nlDatum(reeks[reeks.length - 1].d, { day: 'numeric', month: 'short' })}</text>`;
-  return s;
-}
-function grafiek() {
-  if (!candles.length) { $('#grafiek').innerHTML = ''; return; }
-  const reeks = kader === 'kort' ? candles.slice(-21) : candles.slice(-63);
-  $('#grafiek').innerHTML = kaarsen(reeks);
-}
-function spreadGrafiek() {
-  const rijen = Object.entries(dagen).sort((a, b) => a[0].localeCompare(b[0]));
-  if (rijen.length < 2) { $('#spread').innerHTML = '<text x="10" y="30">Nog te weinig dagstempels.</text>'; return; }
-  const W = 700, H = 300, pad = 20;
-  const v = rijen.map(([, x]) => x.brent - x.wti);
-  const hi = Math.max(...v), lo = Math.min(...v), m = (hi - lo) * 0.15 || 0.5;
-  const y = q => 22 + (hi + m - q) * (H - 60) / (hi - lo + 2 * m);
-  const bw = Math.min(50, (W - 2 * pad) / rijen.length * 0.6);
-  const x = i => pad + (i + 0.5) * (W - 2 * pad) / rijen.length;
-  let s = `<line x1="${pad}" x2="${W - pad}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
-  v.forEach((q, i) => {
-    const top = Math.min(y(q), y(0)), hh = Math.abs(y(q) - y(0));
-    s += `<rect x="${x(i) - bw / 2}" y="${top}" width="${bw}" height="${Math.max(2, hh)}" fill="${q >= 0 ? 'var(--up)' : 'var(--dn)'}" rx="3"/>`;
-    s += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle">${nlDatum(rijen[i][0], { day: 'numeric', month: 'short' })}</text>`;
-    s += `<text x="${x(i)}" y="${q >= 0 ? top - 6 : top + hh + 16}" text-anchor="middle" style="fill:var(--text)">${usd(q)}</text>`;
-  });
-  $('#spread').innerHTML = s;
-}
-function uitleg() {
-  const i = D.interp && D.interp.for ? D.interp : null;
-  const regels = i ? [
-    ['Kort (laatste handelsmaand)', i.kort_trend],
-    ['Kort, scenario', i.kort_scenario],
-    ['Lang (3 handelsmaanden)', i.lang_trend],
-    ['Lang, scenario', i.lang_scenario]
-  ] : [];
-  $('#uitleg').innerHTML = regels.filter(r => r[1]).map(r => `<li><b>${r[0]}:</b> ${esc(r[1])}</li>`).join('') ||
-    '<li class="mut">Nog geen interpretatie beschikbaar. Die komt mee met de automatische update.</li>';
-}
-document.querySelectorAll('[data-kader]').forEach(b => b.addEventListener('click', () => {
-  kader = b.dataset.kader;
-  document.querySelectorAll('[data-kader]').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
-  grafiek();
-}));
-
+/* ===== Alles tekenen ===== */
 function tekenAlles() {
-  prijzen(); score(); dagTabel(); nieuwsLijst('alle'); topNieuws(); agenda(); grafiek(); spreadGrafiek(); uitleg();
+  status(); ticker(); prijzen(); spark(); richting(); kpis(); tijdlijn(); topNieuws();
+  grafiek(); rsiGrafiek(); spreadGrafiek(); volPanel(); uitleg();
+  dagTabel(); voorspelling(); dichtheid(); bronnenLijst();
+  nieuwsLijst(); agenda();
 }
 tekenAlles();
-setInterval(agenda, 60000);
+setInterval(() => { agenda(); topNieuws(); status(); }, 30000);
 </script>
 </body>
 </html>
