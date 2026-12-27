@@ -1,0 +1,83 @@
+# Dashboard Crude - WTI ("hetkoershuis.")
+
+Publiek olie-dashboard van een olie-trader. Taal van de pagina en van de gebruiker: Nederlands.
+Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
+
+## Bestanden
+
+- `index.html`: de hele pagina (HTML, CSS en JS in één bestand, geen build). Leest de gegevens uit `window.DATA`, geladen uit `data.js`.
+- `update.py`: draait via GitHub Actions. Haalt WTI (`CL=F`) en Brent (`BZ=F`) op met yfinance, nieuws via RSS (Google News, daarna Bing News, daarna OilPrice.com als terugval), vertaalt en classificeert koppen met Gemini, berekent de sentimentscore en schrijft `data.json` en `data.js`.
+- `.github/workflows/update.yml`: draait `update.py` elke 5 minuten. Het secret `GEMINI_API_KEY` staat in de repository-instellingen.
+- `worker.js`: Cloudflare Worker (staat niet in GitHub, draait bij Cloudflare op `hetkoershuis.replay-et.workers.dev`). Geeft live koersen van Brent en WTI terug voor de Vernieuwen-knop. Geen GitHub-token nodig.
+
+## Regels die altijd gelden
+
+1. **Verander alleen wat gevraagd wordt.** Geen "verbeteringen" die niemand vroeg. Er zijn eerder dingen kapotgegaan door meeveranderen.
+2. **Donkere modus mag niet veranderen** tenzij daar expliciet om gevraagd wordt. Alle lichte-modus-werk is een aparte laag (`:root[data-theme="light"]`).
+3. **Data, berekeningen en teksten niet aanpassen** bij een stijlwijziging.
+4. **Test voordat je klaar meldt**, in een echte browser (Playwright, Chromium) met nepdata:
+   - beide thema's (donker en licht),
+   - smal (390px) en breed (1400px),
+   - geen scriptfouten (`pageerror`),
+   - de JS-syntax van elk `<script>`-blok met `node --check`.
+5. **Geen vaste getallen of datums in tekst of grafieken.** Alles komt uit de data (zie "Dynamische onderdelen").
+6. Bij twijfel over iets dat de gebruiker niet vroeg: vraag eerst.
+7. **Wijzigingen direct doorvoeren in `index.html`** (en de andere betrokken bestanden), committen en pushen naar `main`, zodat ze meteen live staan. Geen aparte branch of pull request, tenzij de gebruiker daar om vraagt. Vraagt de gebruiker om een test, voorbeeld of testomgeving, maak dan een apart bestand (bijvoorbeeld `test.html`) en blijf van `index.html` af tot de gebruiker zegt dat het erin moet.
+8. Omdat wijzigingen direct live gaan, is stap 4 (testen) verplicht voordat je pusht. Schrijf in de commitbericht kort wat er veranderd is, zodat de gebruiker het in de geschiedenis kan terugdraaien.
+
+## Indeling
+
+- **Mobiel** (onder 900px), van boven naar beneden: Brent en WTI, sentiment, technische analyse (grafiek), sentiment vs prijs, agenda marktmomenten.
+- **Desktop** (900px en breder), twee kolommen:
+  - links: Brent en WTI naast elkaar, één grafiek met de knop om te wisselen, sentiment vs prijs, agenda;
+  - rechts: het sentimentblok. Dat wordt nooit langer dan de linkerkolom. Bij meer berichten scrolt de lijst binnen het blok.
+- Bij één grafiek op desktop geen kader eromheen. Kaders om grafieken zijn er alleen bij twee grafieken naast elkaar.
+
+## Kleuren
+
+**Donker**: zoals het altijd was. Niet aanraken.
+
+**Licht** (alles via CSS-variabelen en regels onder `:root[data-theme="light"]`):
+
+- achtergrond `#FBE4D4`, blokken `#FFEADB`
+- accent, titels, knoppen `#1C4F3C` (tekst op accentkleur `#FFEADB`)
+- bullish groen `#1F8A5B`, bearish rood `#A8243A`, candles bearish `#8E1B2E`
+- oranje `#E07B1F`
+- highlight nieuwe sentimentitems `#FFEDE0`, en alleen in licht vetgedrukt
+- inactieve grafiekknop volledig transparant (in beide thema's)
+
+## Dynamische onderdelen
+
+- **Korte grafiek**: de laatste handelsmaand, gerekend vanaf vandaag (Europe/Amsterdam) een maand terug. Knop: "Laatste handelsmaand".
+- **Lange grafiek**: de laatste 3 maanden, op dezelfde manier. Knop: "Laatste 3 handelsmaanden". `update.py` haalt daarom 4 maanden op.
+- De grafiek schaalt mee met de breedte van het blok. De candles schalen mee (korte grafiek 65% van de ruimte per candle, lange 70%). De lettergrootte in de grafiek blijft gelijk.
+- Er zijn geen stipjes bij toppen en dalen. Het rode rondje bij een doorbroken trendlijn blijft wel.
+- Steun- en weerstandslijnen en de toelichting (Trend, Uitbraak, Recent, Steun, Weerstand, Scenario) worden berekend uit de candles. Gemini mag de tekst alleen aanvullen als die klopt met de berekende richting en prijzen.
+
+## Trendlijnen (afgesproken theorie)
+
+- Een top is pas bevestigd als de volgende candle omlaag sluit (slot onder open). Een bodem is pas bevestigd als de volgende candle omhoog sluit.
+- Dalende lijn: vanaf de hoogste top door de daaropvolgende bevestigde, lagere toppen, doorgetrokken met dezelfde helling tot de laatste candle. Stijgende lijn is het spiegelbeeld met bodems.
+- Na een doorbraak (een slot voorbij de lijn) wordt er pas een nieuwe lijn getekend als er na de doorbraak een nieuwe bevestigde top of bodem is. Die lijn loopt vanaf het oorspronkelijke eerste punt, niet alleen door de twee nieuwste punten.
+- Staat er geen geldige lijn in de data, dan tekent de pagina er geen. Dat is bedoeld.
+
+## Sentiment
+
+- Elke kop wordt door Gemini vertaald en geclassificeerd (bullish, bearish of neutraal). Neutrale koppen worden niet getoond.
+- Score 0-100, berekend over een archief van 7 dagen. Gewicht per kop: halfwaardetijd 2 dagen, en bronweging (grote bronnen 1,0, andere 0,6).
+- De lijst toont alleen de laatste 2 dagen. Geen blogs en geen koppen die eindigen op een vraagteken. Geen bijna-dubbele koppen.
+- Tags: "BULLISH" en "BEARISH" in hoofdletters, kleine afgeronde badges.
+- In de technische toelichting zijn "opwaarts", "neerwaarts" en "zijwaarts" gekleurde gewone tekst in kleine letters (geen tags).
+
+## Vernieuwen-knop
+
+- Haalt `data.json` en de live koersen (Worker) op, tekent alles opnieuw met de opbouw-animatie en voegt een stempel toe aan "Sentiment vs prijs".
+- Die stempels staan in `localStorage` (`stempels`, maximaal 50) en gelden alleen voor dat apparaat. De automatische updates van GitHub maken geen regels in die tabel.
+- De scoreteller en balk blijven op de oude waarde tot de verversing klaar is, en tellen dan van 0 op naar de nieuwe waarde.
+- Het wisselen van thema speelt dezelfde opbouw-animatie af.
+
+## Overig
+
+- Tijden altijd in Nederlandse tijd (Europe/Amsterdam, met zomer- en wintertijd).
+- Bij `data.js` een cache-buster in de URL (`?t=`), en `index.html` heeft meta-tags tegen cachen.
+- Op mobiel staat de regel "Laatste meting: …" niet in beeld (desktop wel).
