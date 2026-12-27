@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:53+01:00",
+ "updated": "2026-12-27T05:02+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -208,6 +208,12 @@
   {
    "t": "2026-12-27T00:53+01:00",
    "score": 38,
+   "brent": 90.8,
+   "wti": 80.93
+  },
+  {
+   "t": "2026-12-27T05:02+01:00",
+   "score": 37,
    "brent": 90.8,
    "wti": 80.93
   }
@@ -817,7 +823,7 @@
   }
  ],
  "last": {
-  "score": 38,
+  "score": 37,
   "brent": 90.8,
   "wti": 80.93,
   "brentSlot": 90.65,
@@ -1303,6 +1309,38 @@
    "bron": "Crude Oil Prices Today | OilPrice.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckdfVDFhN1hwQU01c2x2eEpLdE1WXzI5b1QtQ3NiWllPc0J2VHpEdmZ5SjdaQXpXUnVUNldCTDVUNWFKazkzQUQtZGVta3IyUkQxNF9sV3NVVE9SUHZwY0FYRWhzOUFWTF9WVkJpTjFiTERvNUpyV3hDZkdwN1RFWHhzTFRpY0gxUWJ2Q3BiSE90RkJFT0J0UHJJQVlNNVRIRktIY3FzSEEyejBLRHFyMXZBTdIBuAFBVV95cUxQNDBPS1FLamFVMm9DbXQ2THBhbXZlbV9QN0tSZjRKa1NJQUd4TVVEaW44T2d3Nk94Z2Nibl9lSUVuOVQtb09fbkRnaGpFbXk3UjZPVTdoM3ljSUcxNEMyUnZMX1o2VzJZNnNJS1VjUmFtWm1qQm5ESkZaVHQ5Z283TURaRmdaU08yR1lxZ1BDQUVhUjVCam1WNmRXTEMybWozUDc3SHBuSk14Q3RrT3hHSmkwZ29WbmY3?oc=5",
    "bull": false
+  },
+  {
+   "t": "2026-12-26T23:34+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "Ruwolftransporten uit de Perzische Golf stijgen begin december tot 25,2 miljoen vaten per dag",
+   "bron": "LEADERSHIP Newspapers",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0xXZUVZM1pFVjZQYloydjBzeGxldG1GcER0MXh6VTN0eUtJMHRoLVRlMlRlWGxnNWFjSWJ3OXJ5SjJLVkFuR09wUmF2VnczZGhuZGFlTmM2eFRfTGtIMk41WG1FOFlSS08wdmh4ZmN0MVZEaTI1dmpQemxnT3JHanRSR1dYbFdJRU9FYjhtQmVjRmxLeFdDTzQyelIzSEFULVJn?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-27T01:00+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "Een kijkje in het Amerikaanse olieveld dat de megaveld-reset van Irak met 12 miljoen vaten per dag ontgrendelt",
+   "bron": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzBKdzZlbmNsOHAzUFUwa0VWYWJxM01CU0JrU1dKeVUxZzdmT3NqS1JRR3VoUjlkRXZCUGk2VjRwSlpDVTBIM0pqSUZQeHlYQ3hVNXdmRkRzNzRXWVh3VjhmbE1sQkR0Wkx3a05VRjdiZzBhWVNXWERCV3V5NjhkUVNpdEI5YWRhU0pWQVJ4SVp1V2p1X3JRcnFiVzJjUXBodTlFVEtteURweDBGa1djN05n0gG3AUFVX3lxTFAzWmp6QUZvVHlwTzJoa1duOURubmFuanltZzBqRWs2dFc3OTRXTVZ3dlhIYTAxTjB0Z05kaXJ2UXRnUlFmRUJfcnQ5Ml9rejlmZTNCaDZJb1YtbUZBTVptcnJ5R21pd0pkem85YWdMaEhlYThTNVgySWtISUpBQzVmT0d0VjM5X3Q5X3dBZy1TQVNKNzl5MlhSbm95RzRBbVBDa3YyZmR0SDl0dFBUS0xvb3BIMzNDZw?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-27T01:04+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "De Amerikaanse zeeblokkade wurgt de Iraanse economie en de begroting van Teheran gaat uit van nul olie-inkomsten",
+   "bron": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYm5scm1RRGhKNGRnRERlZWV5Z3BnVGtzUEZKZkc1blZaQVRnSFo0UE5kUFJhZ1RBQU5Fd0ZWWkdwTTl3LVhHak9BbEE2akhOSk1kT0F2ZWhlaE9LMTFBV2Z5MEVTem8zdXQzMWFhZ0RQWTdmYUlFb1VWT0E1ZTQtcHZCVDlZRWl4SGh0T0phMGgtV3BPSmc?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-27T03:11+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "Jaaroverzicht: Wereldwijde oliemarkten bereiden zich voor op overschot in 2027 na turbulent jaar",
+   "bron": "Philippine News Agency",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUU1vTUtBU3VqRDBpYXVSSFpXakRuNS1fdFlNVWU2MHM2QjIwQmVVSlBlNC1hTlRtLTRZUHZESXdGMDRmZ05SMUZ2S2s5RkxpblhNdHJLZjZkazVZQU9RcUN6OG5IUTkzYWY2MXJVVEx3MUdPZElMX3I2Z2lET3pBREdPQlNPd0ZWQnFOV0xFU3lneVcxY3B1Q2xFMmh4YkZmbjg2RzV3?oc=5",
+   "bull": false
   }
  ],
  "archief": [
@@ -1784,6 +1822,38 @@
    "tekst": "Hoe China's gok op een 'elektrostaat' een oliecrisis omzette in strategisch voordeel",
    "bron": "Crude Oil Prices Today | OilPrice.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckdfVDFhN1hwQU01c2x2eEpLdE1WXzI5b1QtQ3NiWllPc0J2VHpEdmZ5SjdaQXpXUnVUNldCTDVUNWFKazkzQUQtZGVta3IyUkQxNF9sV3NVVE9SUHZwY0FYRWhzOUFWTF9WVkJpTjFiTERvNUpyV3hDZkdwN1RFWHhzTFRpY0gxUWJ2Q3BiSE90RkJFT0J0UHJJQVlNNVRIRktIY3FzSEEyejBLRHFyMXZBTdIBuAFBVV95cUxQNDBPS1FLamFVMm9DbXQ2THBhbXZlbV9QN0tSZjRKa1NJQUd4TVVEaW44T2d3Nk94Z2Nibl9lSUVuOVQtb09fbkRnaGpFbXk3UjZPVTdoM3ljSUcxNEMyUnZMX1o2VzJZNnNJS1VjUmFtWm1qQm5ESkZaVHQ5Z283TURaRmdaU08yR1lxZ1BDQUVhUjVCam1WNmRXTEMybWozUDc3SHBuSk14Q3RrT3hHSmkwZ29WbmY3?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-26T23:34+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "Ruwolftransporten uit de Perzische Golf stijgen begin december tot 25,2 miljoen vaten per dag",
+   "bron": "LEADERSHIP Newspapers",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0xXZUVZM1pFVjZQYloydjBzeGxldG1GcER0MXh6VTN0eUtJMHRoLVRlMlRlWGxnNWFjSWJ3OXJ5SjJLVkFuR09wUmF2VnczZGhuZGFlTmM2eFRfTGtIMk41WG1FOFlSS08wdmh4ZmN0MVZEaTI1dmpQemxnT3JHanRSR1dYbFdJRU9FYjhtQmVjRmxLeFdDTzQyelIzSEFULVJn?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-27T01:00+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "Een kijkje in het Amerikaanse olieveld dat de megaveld-reset van Irak met 12 miljoen vaten per dag ontgrendelt",
+   "bron": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzBKdzZlbmNsOHAzUFUwa0VWYWJxM01CU0JrU1dKeVUxZzdmT3NqS1JRR3VoUjlkRXZCUGk2VjRwSlpDVTBIM0pqSUZQeHlYQ3hVNXdmRkRzNzRXWVh3VjhmbE1sQkR0Wkx3a05VRjdiZzBhWVNXWERCV3V5NjhkUVNpdEI5YWRhU0pWQVJ4SVp1V2p1X3JRcnFiVzJjUXBodTlFVEtteURweDBGa1djN05n0gG3AUFVX3lxTFAzWmp6QUZvVHlwTzJoa1duOURubmFuanltZzBqRWs2dFc3OTRXTVZ3dlhIYTAxTjB0Z05kaXJ2UXRnUlFmRUJfcnQ5Ml9rejlmZTNCaDZJb1YtbUZBTVptcnJ5R21pd0pkem85YWdMaEhlYThTNVgySWtISUpBQzVmT0d0VjM5X3Q5X3dBZy1TQVNKNzl5MlhSbm95RzRBbVBDa3YyZmR0SDl0dFBUS0xvb3BIMzNDZw?oc=5",
+   "bull": false
+  },
+  {
+   "t": "2026-12-27T01:04+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "De Amerikaanse zeeblokkade wurgt de Iraanse economie en de begroting van Teheran gaat uit van nul olie-inkomsten",
+   "bron": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYm5scm1RRGhKNGRnRERlZWV5Z3BnVGtzUEZKZkc1blZaQVRnSFo0UE5kUFJhZ1RBQU5Fd0ZWWkdwTTl3LVhHak9BbEE2akhOSk1kT0F2ZWhlaE9LMTFBV2Z5MEVTem8zdXQzMWFhZ0RQWTdmYUlFb1VWT0E1ZTQtcHZCVDlZRWl4SGh0T0phMGgtV3BPSmc?oc=5",
+   "bull": true
+  },
+  {
+   "t": "2026-12-27T03:11+01:00",
+   "ronde": "2026-12-27T05:02+01:00",
+   "tekst": "Jaaroverzicht: Wereldwijde oliemarkten bereiden zich voor op overschot in 2027 na turbulent jaar",
+   "bron": "Philippine News Agency",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUU1vTUtBU3VqRDBpYXVSSFpXakRuNS1fdFlNVWU2MHM2QjIwQmVVSlBlNC1hTlRtLTRZUHZESXdGMDRmZ05SMUZ2S2s5RkxpblhNdHJLZjZkazVZQU9RcUN6OG5IUTkzYWY2MXJVVEx3MUdPZElMX3I2Z2lET3pBREdPQlNPd0ZWQnFOV0xFU3lneVcxY3B1Q2xFMmh4YkZmbjg2RzV3?oc=5",
    "bull": false
   }
  ],
@@ -2278,6 +2348,42 @@
   "Dollar Slips as Stocks Rally and Crude Prices Fall": {
    "nl": "Dollar daalt terwijl aandelen stijgen en olieprijzen dalen",
    "r": "neerwaarts"
+  },
+  "QEP Resources - American shale oil producer": {
+   "nl": "QEP Resources - Amerikaanse schalieolieproducent",
+   "r": "neutraal"
+  },
+  "Coinbase hit by hack as attackers steal 'small amount' of corporate cash": {
+   "nl": "Coinbase getroffen door hack waarbij aanvallers 'kleine hoeveelheid' bedrijfscontanten stelen",
+   "r": "neutraal"
+  },
+  "Yearender: Global oil markets brace for 2027 surplus after turbulent year": {
+   "nl": "Jaaroverzicht: Wereldwijde oliemarkten bereiden zich voor op overschot in 2027 na turbulent jaar",
+   "r": "neerwaarts"
+  },
+  "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba": {
+   "nl": "Dominicaanse Republiek zegt dieselbrandstof bestemd voor Cuba in beslag te hebben genomen",
+   "r": "neutraal"
+  },
+  "How Tantita secures oil assets with tech, partnerships": {
+   "nl": "Hoe Tantita olie-activa beveiligt met technologie en partnerschappen",
+   "r": "neutraal"
+  },
+  "The US naval blockade is strangling Iran's economy, and Tehran's budget assumes zero oil revenue": {
+   "nl": "De Amerikaanse zeeblokkade wurgt de Iraanse economie en de begroting van Teheran gaat uit van nul olie-inkomsten",
+   "r": "opwaarts"
+  },
+  "Inside The U.S. Oil Play Unlocking Iraq's 12 Million Bpd Megafield Reset": {
+   "nl": "Een kijkje in het Amerikaanse olieveld dat de megaveld-reset van Irak met 12 miljoen vaten per dag ontgrendelt",
+   "r": "neerwaarts"
+  },
+  "Gulf Crude Oil Shipments Rises To 25.2 Million Barrels Daily In Early December": {
+   "nl": "Ruwolftransporten uit de Perzische Golf stijgen begin december tot 25,2 miljoen vaten per dag",
+   "r": "neerwaarts"
+  },
+  "THE OTHER SIDE OF THE PIPELINE: It Goes Both Ways - Canada Needs U.S. Oil and Gas Too": {
+   "nl": "DE ANDERE KANT VAN DE PIJPLEIDING: Het werkt beide kanten op - Canada heeft ook Amerikaanse olie en gas nodig",
+   "r": "neutraal"
   }
  }
 }
