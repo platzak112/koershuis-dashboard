@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:23+01:00",
+ "updated": "2026-12-27T20:33+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -66,6 +66,12 @@
    "score": 64,
    "usd": 50240.22,
    "eur": 46957.99
+  },
+  {
+   "t": "2026-12-27T20:33+01:00",
+   "score": 57,
+   "usd": 50209.69,
+   "eur": 46931.64
   }
  ],
  "candles": [
@@ -928,13 +934,13 @@
    "o": 49297.46,
    "h": 50240.78,
    "l": 49126.22,
-   "c": 50240.22
+   "c": 50209.69
   }
  ],
  "last": {
-  "score": 64,
-  "usd": 50240.22,
-  "eur": 46957.99,
+  "score": 57,
+  "usd": 50209.69,
+  "eur": 46931.64,
   "usdSlot": 49297.64,
   "eurSlot": 46055.34
  },
@@ -1091,6 +1097,16 @@
    "bull": true,
    "breaking": true,
    "zwaar": true,
+   "keus": true
+  },
+  {
+   "t": "2026-12-27T18:28+01:00",
+   "ronde": "2026-12-27T20:33+01:00",
+   "tekst": "China breidt verbod op cryptomijnen uit naar productie en reparatie van apparatuur",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1teHloSUVFd3Y3VWZBOVBobGcxV01TUDNMXzRBRXd1LTEzeVI5V05CamlfSXpWdFJtaklwejRMa1BpODJ0c1AwYkpqWUQ4SXVqeDYtNTZ1dVdBZm91MVdyamdIemNjVjFvbHhYeHFoUGVGVlQ4Z0E?oc=5",
+   "bull": false,
+   "breaking": true,
    "keus": true
   }
  ],
@@ -1657,6 +1673,16 @@
    "keus": true
   },
   {
+   "t": "2026-12-27T18:28+01:00",
+   "ronde": "2026-12-27T20:33+01:00",
+   "tekst": "China breidt verbod op cryptomijnen uit naar productie en reparatie van apparatuur",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1teHloSUVFd3Y3VWZBOVBobGcxV01TUDNMXzRBRXd1LTEzeVI5V05CamlfSXpWdFJtaklwejRMa1BpODJ0c1AwYkpqWUQ4SXVqeDYtNTZ1dVdBZm91MVdyamdIemNjVjFvbHhYeHFoUGVGVlQ4Z0E?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": true
+  },
+  {
    "t": "2026-12-27T19:32+01:00",
    "ronde": "2026-12-27T20:19+01:00",
    "tekst": "Short interest in BlackRock Bitcoin ETF stijgt naar All-Time High van 79,4 miljoen aandelen",
@@ -1699,11 +1725,17 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-10T10:36+01:00",
-  "wijziging": -1.2,
-  "halving": "2028-04-13T21:59+02:00"
+  "aanpassing": "2027-01-10T11:18+01:00",
+  "wijziging": -1.5,
+  "halving": "2028-04-13T21:53+02:00"
  },
  "tr2": {
+  "How to talk to journalists: State of Crypto": {
+   "nl": "Hoe te praten met journalisten: Stand van zaken rondom crypto",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin price on 27 Dec at 2:15 pm ET Prediction & Odds - Bitcoin": {
    "nl": "Bitcoin prijs op 27 dec om 14:15 uur ET Voorspelling & Kansen - Bitcoin",
    "r": "neutraal",
@@ -1720,12 +1752,6 @@
    "nl": "Grayscale's Zcash-fonds leidt kerstinstroom voor Amerikaanse spot crypto-ETF's",
    "r": "opwaarts",
    "breaking": true,
-   "v": 2
-  },
-  "Bitcoin Forecasts Diverge Sharply for 2027: $25,000 vs. $85,000": {
-   "nl": "Bitcoin-voorspellingen lopen sterk uiteen voor 2027: $25.000 vs. $85.000",
-   "r": "neutraal",
-   "breaking": false,
    "v": 2
   },
   "BTC price at 3 PM EST on Dec 27, 2026": {
@@ -1822,6 +1848,12 @@
    "nl": "Venice Token: Waarom deze crypto met 2.215% steeg in 2026 terwijl Bitcoin daalde - Grayscale Bitcoin Mini Trust",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "China Expands Crypto Mining Crackdown to Cover Equipment Manufacturing and Repair": {
+   "nl": "China breidt verbod op cryptomijnen uit naar productie en reparatie van apparatuur",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "US Strategic Bitcoin Reserve Sparks Market Shock": {
@@ -1986,14 +2018,14 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin Heads for Its First Back-to-Back Losing Years": {
-   "nl": "Bitcoin op weg naar zijn eerste opeenvolgende verliesjaren",
-   "r": "neerwaarts",
+  "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday": {
+   "nl": "Waarom $50.625 belangrijker was dan $50.000 voor Bitcoin-shorts op zondag",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
-  "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday": {
-   "nl": "Waarom $50.625 belangrijker was dan $50.000 voor Bitcoin-shorts op zondag",
+  "Bitcoin (BTC)": {
+   "nl": "Bitcoin (BTC)",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2034,9 +2066,21 @@
    "breaking": true,
    "v": 2
   },
+  "Wrapped BTC Price, WBTC Price, Live Charts, and Marketcap - Coinbase Brazil": {
+   "nl": "Gewrapte BTC-prijs, WBTC-prijs, live grafieken en marktkapitalisatie - Coinbase Brazilië",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Stock Price & Latest News": {
    "nl": "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Koers & Laatste Nieuws",
    "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin Heads for Its First Back-to-Back Losing Years": {
+   "nl": "Bitcoin op weg naar zijn eerste opeenvolgende verliesjaren",
+   "r": "neerwaarts",
    "breaking": false,
    "v": 2
   },
@@ -2070,28 +2114,16 @@
    "breaking": true,
    "v": 2
   },
-  "Convert ILY to BTC — ILITY to Bitcoin Converter": {
-   "nl": "Converteer ILY naar BTC — ILITY naar Bitcoin Conversie",
+  "Convert BTC to TIKTOK — Bitcoin to Tiktok Coin Converter": {
+   "nl": "Converteer BTC naar TIKTOK — Bitcoin naar Tiktok-munteenheid converter",
    "r": "neutraal",
    "breaking": false,
-   "v": 2
-  },
-  "Bitcoin’s Year-End Lift: Grayscale Mini Trust Draws $5.2 Million as BTC Momentum Stays Weak": {
-   "nl": "Bitcoin's jaareindesprint: Grayscale Mini Trust trekt $5,2 miljoen aan terwijl BTC-momentum zwak blijft",
-   "r": "opwaarts",
-   "breaking": true,
    "v": 2
   },
   "REGULATION | 6x More Crypto Firms Have Withdrawn Licence Applications in South Africa Than Rejected": {
    "nl": "REGELGEVING | 6x meer cryptobedrijven hebben vergunningsaanvragen ingetrokken in Zuid-Afrika dan afgewezen",
    "r": "neutraal",
    "breaking": true,
-   "v": 2
-  },
-  "IREN tokenized stock (xStock) Price, IRENX Price, Live Charts, and Marketcap: bitcoin price, solana price, btc price - Coinbase Australia": {
-   "nl": "IREN getokeniseerd aandeel (xStock) Koers, IRENX Koers, Live Grafieken en Marktkapitalisatie: bitcoinprijs, solanaprijs, btc-prijs - Coinbase Australië",
-   "r": "neutraal",
-   "breaking": false,
    "v": 2
   },
   "Bitcoin Price Today | Live BTC Price, Chart & Market Data": {
@@ -2109,12 +2141,6 @@
   "Bitcoin Holds Close to $50,000 as PIEVERSE Jumps 13%": {
    "nl": "Bitcoin houdt stand dicht bij $50.000 terwijl PIEVERSE 13% springt",
    "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Viral Altcoin Explodes by 13% as Bitcoin (BTC) Eyes $50K Again: Weekend Watch": {
-   "nl": "Virale altcoin explodeert met 13% terwijl Bitcoin (BTC) opnieuw mikt op $50K: Weekendwacht",
-   "r": "opwaarts",
    "breaking": false,
    "v": 2
   },
@@ -2262,8 +2288,8 @@
    "breaking": false,
    "v": 2
   },
-  "Euro - Bitcoin (EUR - BTC) price chart": {
-   "nl": "Euro - Bitcoin (EUR - BTC) prijsgrafiek",
+  "BTC Jun 2027 18.000 put (BTC270617P00018000) interactive stock chart": {
+   "nl": "BTC jun 2027 18.000 put (BTC270617P00018000) interactieve aandelenkaart",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2307,12 +2333,6 @@
   "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027": {
    "nl": "Crypto Markt Vandaag, 26 dec: Cryptomarkten tonen tekenen van leven nu Bitcoin standhoudt nabij $50.000 richting 2027",
    "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin (BTC)": {
-   "nl": "Bitcoin (BTC)",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -2388,6 +2408,12 @@
    "breaking": false,
    "v": 2
   },
+  "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027": {
+   "nl": "McGlone waarschuwt dat Bitcoin in 2027 tot onder 10x goud zal zakken",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds": {
    "nl": "Bitcoins reputatie van een 'Sinterklaasrally' is grotendeels een mythe, zo blijkt uit een overzicht van 11 jaar",
    "r": "neutraal",
@@ -2408,6 +2434,12 @@
   },
   "CTC to BTC: CTC Price in Bitcoin": {
    "nl": "CTC naar BTC: CTC-prijs in Bitcoin",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter": {
+   "nl": "Voorbij Bitcoin: Waarom Wall Street warmloopt voor Hyperliquid's HYPE in de cryptowinter",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2544,6 +2576,12 @@
    "breaking": true,
    "v": 2
   },
+  "Bitcoin’s ETF Lifeline: IBIT Draws $58.6 Million as BTC Remains in the Red": {
+   "nl": "De ETF-reddingslijn van Bitcoin: IBIT trekt 58,6 miljoen dollar aan terwijl BTC in de min blijft",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Bitcoin ETF Feels the Chill as Investors Pull $4.68 Million from BTCO": {
    "nl": "Bitcoin ETF voelt de kou nu beleggers $4,68 miljoen uit BTCO trekken",
    "r": "neerwaarts",
@@ -2670,12 +2708,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin mining companies expand their artificial intelligence operations to 1.5 gigawatts": {
-   "nl": "Bitcoin mining-bedrijven breiden hun kunstmatige intelligentie-activiteiten uit naar 1,5 gigawatt",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even": {
    "nl": "Tweederde van Amerikaanse crypto ETF's verdient te weinig om kiet te spelen",
    "r": "neutraal",
@@ -2696,12 +2728,6 @@
   },
   "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test": {
    "nl": "Bitcoins stap naar Wall Street stelt gedecentraliseerd ethos op de proef",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls": {
-   "nl": "'Shark Tank'-ster Kevin O'Leary geeft botte waarschuwing af aan de Bitcoin-stieren",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2928,6 +2954,12 @@
    "breaking": false,
    "v": 2
   },
+  "From 2027, US crypto sellers must tell brokers which coins they sell": {
+   "nl": "Vanaf 2027 moeten Amerikaanse cryptoverkopers aan brokers vertellen welke munten ze verkopen",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox": {
    "nl": "Bitcoins grootste nachtmerrie: Satoshi's terugkeer en een paradox van $52 miljard",
    "r": "neerwaarts",
@@ -3020,9 +3052,9 @@
    "eur": 46055.34
   },
   "2026-12-27": {
-   "score": 64,
-   "usd": 50240.22,
-   "eur": 46957.99
+   "score": 57,
+   "usd": 50209.69,
+   "eur": 46931.64
   }
  }
 }
