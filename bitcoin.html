@@ -386,10 +386,14 @@ function render(){
  ul.querySelectorAll('li.nieuw').forEach(x=>x.classList.remove('nieuw'));
  ul.querySelectorAll('li.live').forEach(x=>x.remove());
 
- data.items.filter(x=>Date.now()-new Date(x.t)<3*864e5&&!/[?？]["'”’)\s]*$/.test(x.tekst)&&!/blog|substack|medium|seeking alpha|motley fool|fool\.com|zerohedge/i.test(x.bron||'')&&!/blog/i.test(x.tekst)).sort((a,b)=>new Date(a.t)-new Date(b.t)).forEach(x=>{
+ // Geen emoticons in nieuwsberichten.
+ const schoon=t=>String(t||'').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{23E9}-\u{23FA}\u{FE0F}\u{200D}\u{20E3}]+/gu,' ').replace(/\s+/g,' ').trim();
+ // Nieuws van 3 kalenderdagen: vandaag en de 2 dagen ervoor (Nederlandse tijd).
+ const dagNL=t=>new Date(t).toLocaleDateString('en-CA',{timeZone:'Europe/Amsterdam'}),vanafNieuws=new Date(Date.parse(dagNL(Date.now())+'T12:00:00Z')-2*864e5).toISOString().slice(0,10);
+ data.items.filter(x=>dagNL(x.t)>=vanafNieuws&&!/[?？]["'”’)\s]*$/.test(x.tekst)&&!/blog|substack|medium|seeking alpha|motley fool|fool\.com|zerohedge/i.test(x.bron||'')&&!/blog/i.test(x.tekst)).sort((a,b)=>new Date(a.t)-new Date(b.t)).forEach(x=>{
   const li=el('li','',x.ronde===now.t?'live nieuw':'live');
   li.append(el('b',nl(x.t)+' '),(()=>{const t=el('span',x.bull?'bullish':'bearish');t.className='tag '+(x.bull?'up':'dn');return t;})(),el('br'));
-  const a=el(/^https:\/\//.test(x.url)?'a':'span',x.tekst+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
+  const a=el(/^https:\/\//.test(x.url)?'a':'span',schoon(x.tekst)+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
   li.append(a);ul.prepend(li)});
 }
 btn.hidden=false;setTimeout(()=>{try{render()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.innerHTML='<span class="laatste-meting">Laatste meting: '+nl(data.updated)+'</span>';document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;setTimeout(()=>li.classList.add('go'),60*i);});},0);

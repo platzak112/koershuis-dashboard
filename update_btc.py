@@ -81,7 +81,8 @@ def lees_feed(url, vaste_bron):
 
 def news():
     """Google News eerst; lukt dat niet, dan de andere bronnen. Geen nieuws is geen fout."""
-    grens = NOW.timestamp() - DAGEN_TERUG * 86400
+    # Kalenderdagen: vandaag en de 2 dagen ervoor, gerekend vanaf middernacht Nederlandse tijd.
+    grens = datetime.datetime.combine(NOW.date() - datetime.timedelta(days=DAGEN_TERUG - 1), datetime.time(), TZ).timestamp()
     out = []
     for naam, url, vaste_bron in FEEDS:
         try:
@@ -91,15 +92,15 @@ def news():
         except Exception as e:
             print("nieuwsbron", naam, "niet bereikbaar:", repr(e))
     out.sort(key=moment, reverse=True)
-    # Per dag een maximum, anders vullen de koppen van vandaag alle plekken en vallen eerdere dagen weg.
-    per_dag = {}
-    for h in out:
-        lijst = per_dag.setdefault(datetime.datetime.fromtimestamp(moment(h), TZ).date(), [])
-        if len(lijst) < 60:
-            lijst.append(h)
-    return [h for lijst in per_dag.values() for h in lijst]
+    return out
 
 GEEN_BRON = ["blog", "substack", "medium", "seeking alpha", "motley fool", "fool.com", "zerohedge"]
+
+EMOTICONS = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\u23E9-\u23FA\uFE0F\u200D\u20E3]+")
+
+def schoon(tekst):
+    """Haal emoticons uit een kop."""
+    return re.sub(r"\s+", " ", EMOTICONS.sub(" ", tekst or "")).strip()
 
 def geschikt(kop, bron):
     """Geen blogs en geen koppen die als vraag eindigen."""
@@ -132,9 +133,14 @@ RUIS = re.compile(r"jaaroverzicht|vooruitblik|vooruitzicht|outlook|kijkje|achter
 def classify_missing(titles, cache):
     """Vertaal en bepaal de richting van koppen die nog niet in de cache staan, in één verzoek."""
     todo = [t for t in titles if t and (t not in cache or cache[t].get("v") != 2)]
-    if not todo or not GEMINI_KEY:
+    if not GEMINI_KEY:
         return cache
-    todo = todo[:80]  # nieuwste eerst; de rest volgt bij de volgende run
+    # alle nieuwe koppen, in porties zodat het antwoord compleet blijft
+    for begin in range(0, len(todo), 80):
+        classificeer(todo[begin:begin + 80], cache)
+    return cache
+
+def classificeer(todo, cache):
     prompt = ("Hieronder staan Engelse nieuwskoppen over Bitcoin en crypto. Geef per kop: "
               "de Nederlandse vertaling in 'nl'; de verwachte richting van de Bitcoinprijs in 'r': "
               "'opwaarts' als het nieuws de Bitcoinprijs waarschijnlijk omhoog duwt, 'neerwaarts' als het hem omlaag duwt, "
@@ -158,7 +164,6 @@ def classify_missing(titles, cache):
             print("classificatie: onverwacht formaat")
     except Exception as e:
         print("CLASSIFICATIE MISLUKT:", repr(e))
-    return cache
 
 STOP_WOORDEN = set("""oil price prices crude brent barrel barrels market markets says said could would after over amid from with that this their about into more than rise rises fall falls rose drop drops gain gains
 bitcoin btc crypto cryptocurrency cryptocurrencie cryptovaluta koers bitcoinprijs
@@ -271,7 +276,7 @@ for h in headlines:
         ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(TZ).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
-    items.append({"t": ts, "ronde": now_iso, "tekst": info["nl"], "bron": h["bron"], "url": h["link"], "bull": b, "breaking": True})
+    items.append({"t": ts, "ronde": now_iso, "tekst": schoon(info["nl"]), "bron": h["bron"], "url": h["link"], "bull": b, "breaking": True})
 archive = old.get("archief", [])
 known = set(a.get("url") for a in archive)
 import difflib

@@ -42,29 +42,29 @@ def candles(ticker, volumes=None):
                     "l": round(float(row["Low"]), 2), "c": round(float(row["Close"]), 2)})
     return out
 
-def brent_candles(nu=None):
-    """Candles van één Brent-contract: van de komende contracten dat met de meeste handel.
-    BZ=F plakt twee contracten aan elkaar, wat bij de wissel een gat en een valse koersdaling geeft."""
+def contract_candles(wortel, terugval, nu=None):
+    """Candles van één maandcontract: van de komende contracten dat met de meeste handel.
+    De doorlopende reeks van Yahoo (BZ=F, CL=F) plakt contracten aan elkaar, wat bij de wissel een gat geeft."""
     nu = nu or NOW
     kandidaten = []
     for k in range(1, 7):
         jaar, maand = divmod(nu.year * 12 + nu.month - 1 + k, 12)
-        ticker = "BZ%s%02d.NYM" % ("FGHJKMNQUVXZ"[maand], jaar % 100)
+        ticker = "%s%s%02d.NYM" % (wortel, "FGHJKMNQUVXZ"[maand], jaar % 100)
         vol = []
         try:
             rows = candles(ticker, vol)
         except Exception as e:
-            print("Brent-contract mislukt", ticker, repr(e))
+            print("contract mislukt", ticker, repr(e))
             continue
         if len(rows) >= 40:
             kandidaten.append((rows[-1]["d"], sum(vol[-5:]), ticker, rows))
     if kandidaten:
         laatste = max(x[0] for x in kandidaten)
         beste = max((x for x in kandidaten if x[0] == laatste), key=lambda x: x[1])
-        print("Brent-contract", beste[2])
+        print("contract", beste[2])
         return beste[3]
-    print("Geen Brent-contract gevonden, terugval op BZ=F")
-    return candles("BZ=F")
+    print("Geen contract gevonden, terugval op", terugval)
+    return candles(terugval)
 
 from urllib.parse import quote_plus
 DAGEN_TERUG = 3  # dagen terug voor nieuws; de lijst op de pagina toont dezelfde periode
@@ -105,7 +105,8 @@ def lees_feed(url, vaste_bron):
 
 def news():
     """Google News eerst; lukt dat niet, dan de andere bronnen. Geen nieuws is geen fout."""
-    grens = NOW.timestamp() - DAGEN_TERUG * 86400
+    # Kalenderdagen: vandaag en de 2 dagen ervoor, gerekend vanaf middernacht Nederlandse tijd.
+    grens = datetime.datetime.combine(NOW.date() - datetime.timedelta(days=DAGEN_TERUG - 1), datetime.time(), TZ).timestamp()
     out = []
     for naam, url, vaste_bron in FEEDS:
         try:
@@ -115,15 +116,15 @@ def news():
         except Exception as e:
             print("nieuwsbron", naam, "niet bereikbaar:", repr(e))
     out.sort(key=moment, reverse=True)
-    # Per dag een maximum, anders vullen de koppen van vandaag alle plekken en vallen eerdere dagen weg.
-    per_dag = {}
-    for h in out:
-        lijst = per_dag.setdefault(datetime.datetime.fromtimestamp(moment(h), TZ).date(), [])
-        if len(lijst) < 60:
-            lijst.append(h)
-    return [h for lijst in per_dag.values() for h in lijst]
+    return out
 
 GEEN_BRON = ["blog", "substack", "medium", "seeking alpha", "motley fool", "fool.com", "zerohedge"]
+
+EMOTICONS = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\u23E9-\u23FA\uFE0F\u200D\u20E3]+")
+
+def schoon(tekst):
+    """Haal emoticons uit een kop."""
+    return re.sub(r"\s+", " ", EMOTICONS.sub(" ", tekst or "")).strip()
 
 def geschikt(kop, bron):
     """Geen blogs en geen koppen die als vraag eindigen."""
@@ -156,8 +157,14 @@ RUIS = re.compile(r"jaaroverzicht|vooruitblik|vooruitzicht|outlook|kijkje|achter
 def classify_missing(titles, cache):
     """Vertaal en bepaal de richting van koppen die nog niet in de cache staan, in één verzoek."""
     todo = [t for t in titles if t and (t not in cache or "breaking" not in cache[t])]
-    if not todo or not GEMINI_KEY:
+    if not GEMINI_KEY:
         return cache
+    # alle nieuwe koppen, in porties zodat het antwoord compleet blijft
+    for begin in range(0, len(todo), 80):
+        classificeer(todo[begin:begin + 80], cache)
+    return cache
+
+def classificeer(todo, cache):
     prompt = ("Hieronder staan Engelse nieuwskoppen over olie (WTI/Brent). Geef per kop: "
               "de Nederlandse vertaling in 'nl'; de verwachte richting van de olieprijs in 'r': "
               "'opwaarts' als het nieuws de olieprijs waarschijnlijk omhoog duwt, 'neerwaarts' als het hem omlaag duwt, "
@@ -179,7 +186,6 @@ def classify_missing(titles, cache):
             print("classificatie: onverwacht formaat")
     except Exception as e:
         print("CLASSIFICATIE MISLUKT:", repr(e))
-    return cache
 
 STOP_WOORDEN = set("""oil price prices crude brent barrel barrels market markets says said could would after over amid from with that this their about into more than rise rises fall falls rose drop drops gain gains
 olie olieprijs prijs prijzen ruwe vaten markt zegt meldt stijgt daalt stijgen daling stijging over voor door naar meer tegen uit zijn wordt worden heeft hebben ook nieuwe nieuw komt""".split())
@@ -245,8 +251,8 @@ def load_old():
         return {"hist": [], "items": [], "tr": {}}
 
 old = load_old()
-wti = candles("CL=F")
-brent = brent_candles()
+wti = contract_candles("CL", "CL=F")
+brent = contract_candles("BZ", "BZ=F")
 if not wti or not brent:
     print("Geen koersen ontvangen; de vorige gegevens blijven staan.")
     raise SystemExit(0)
@@ -270,7 +276,7 @@ for h in headlines:
         ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(TZ).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
-    items.append({"t": ts, "ronde": now_iso, "tekst": info["nl"], "bron": h["bron"], "url": h["link"], "bull": b, "breaking": True})
+    items.append({"t": ts, "ronde": now_iso, "tekst": schoon(info["nl"]), "bron": h["bron"], "url": h["link"], "bull": b, "breaking": True})
 archive = old.get("archief", [])
 known = set(a.get("url") for a in archive)
 import difflib

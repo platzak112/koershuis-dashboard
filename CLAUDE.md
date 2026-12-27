@@ -6,7 +6,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 ## Bestanden
 
 - `index.html`: de hele pagina (HTML, CSS en JS in één bestand, geen build). Leest de gegevens uit `window.DATA`, geladen uit `data.js`.
-- `update.py`: draait via GitHub Actions. Haalt WTI (`CL=F`) en Brent op met yfinance (Brent: één maandcontract, `BZ??.NYM`, dat met de meeste handel over 5 dagen; `BZ=F` alleen als terugval, want die plakt contracten aan elkaar), nieuws via RSS (Google News, daarna Bing News, daarna OilPrice.com als terugval), vertaalt en classificeert koppen met Gemini, berekent de sentimentscore en schrijft `data.json` en `data.js`.
+- `update.py`: draait via GitHub Actions. Haalt WTI en Brent op met yfinance (van elk één maandcontract, `CL??.NYM` en `BZ??.NYM`, dat met de meeste handel over 5 dagen; `CL=F` en `BZ=F` alleen als terugval, want die plakken contracten aan elkaar), nieuws via RSS (Google News, daarna Bing News, daarna OilPrice.com als terugval), vertaalt en classificeert koppen met Gemini, berekent de sentimentscore en schrijft `data.json` en `data.js`.
 - `.github/workflows/update.yml`: draait `update.py` elke 5 minuten. Het secret `GEMINI_API_KEY` staat in de repository-instellingen.
 - `worker.js`: Cloudflare Worker (staat niet in GitHub, draait bij Cloudflare op `hetkoershuis.replay-et.workers.dev`). Geeft live koersen van Brent en WTI terug voor de Vernieuwen-knop. Geen GitHub-token nodig.
 
@@ -71,7 +71,8 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 - Elke kop wordt door Gemini vertaald en geclassificeerd (bullish, bearish of neutraal). Neutrale koppen worden niet getoond.
 - Score 0-100, berekend over een archief van 7 dagen. Gewicht per kop: halfwaardetijd 2 dagen, en bronweging (grote bronnen 1,0, andere 0,6).
-- De lijst toont alleen de laatste 3 dagen en alleen breaking headlines (Gemini markeert ze; achtergrond, jaaroverzichten, vooruitblikken en analyses vallen weg). Alleen koppen over olie, van wire-bronnen en Google News. Geen blogs en geen koppen die eindigen op een vraagteken. Geen bijna-dubbele koppen.
+- De lijst toont alleen 3 kalenderdagen (vandaag en de 2 dagen ervoor), zonder maximum aantal berichten, en alleen breaking headlines (Gemini markeert ze; achtergrond, jaaroverzichten, vooruitblikken en analyses vallen weg). Alleen koppen over olie, van wire-bronnen en Google News. Geen blogs en geen koppen die eindigen op een vraagteken. Geen bijna-dubbele koppen.
+- Geen emoticons in nieuwsberichten.
 - Tags: "BULLISH" en "BEARISH" in hoofdletters, kleine afgeronde badges.
 - In de technische toelichting zijn "opwaarts", "neerwaarts" en "zijwaarts" gekleurde gewone tekst in kleine letters (geen tags).
 
