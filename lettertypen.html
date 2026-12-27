@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lettertypen testen</title>
+<style>
+html,body{margin:0;height:100%}
+body{display:flex;flex-direction:column;background:#FBE4D4;color:#1C4F3C;font:14px/1.4 system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:10px;border-bottom:1px solid #e3c4ad}
+button{font:inherit;font-weight:700;padding:8px 14px;border-radius:10px;border:1px solid #1C4F3C;background:transparent;color:#1C4F3C;cursor:pointer}
+button[aria-pressed="true"]{background:#1C4F3C;color:#FFEADB}
+iframe{flex:1;width:100%;border:0}
+</style>
+</head>
+<body>
+<nav id="keuze"></nav>
+<iframe id="voorbeeld" src="index.html" title="Voorbeeld van het dashboard"></iframe>
+<script>
+// Testpagina: toont het echte dashboard en wisselt alleen het lettertype. index.html zelf verandert niet.
+const lettertypen=['DM Sans','Figtree','Albert Sans','Plus Jakarta Sans','Instrument Sans','Onest'];
+const nav=document.getElementById('keuze'),frame=document.getElementById('voorbeeld');
+let gekozen='DM Sans';
+function pasToe(){
+  const d=frame.contentDocument;if(!d||!d.head)return;
+  let s=d.getElementById('proefletter');
+  if(!s){s=d.createElement('style');s.id='proefletter';d.head.appendChild(s);}
+  const gewichten='@import url("https://fonts.googleapis.com/css2?family='+gekozen.replace(/ /g,'+')+':wght@400;500;700&display=swap");';
+  s.textContent=gekozen==='DM Sans'?'':gewichten+'body *:not(.merk):not(.merk *){font-family:"'+gekozen+'",system-ui,sans-serif !important}';
+}
+lettertypen.forEach((naam,i)=>{
+  const b=document.createElement('button');
+  b.textContent=i?i+'. '+naam:'Nu: '+naam;
+  b.setAttribute('aria-pressed',naam===gekozen);
+  b.onclick=()=>{gekozen=naam;nav.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));pasToe();};
+  nav.appendChild(b);
+});
+frame.addEventListener('load',pasToe);
+</script>
+</body>
+</html>
