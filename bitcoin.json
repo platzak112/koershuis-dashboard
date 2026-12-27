@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:33+01:00",
+ "updated": "2026-12-27T20:49+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -72,6 +72,12 @@
    "score": 57,
    "usd": 50209.69,
    "eur": 46931.64
+  },
+  {
+   "t": "2026-12-27T20:49+01:00",
+   "score": 57,
+   "usd": 50172.63,
+   "eur": 46899.0
   }
  ],
  "candles": [
@@ -934,13 +940,13 @@
    "o": 49297.46,
    "h": 50240.78,
    "l": 49126.22,
-   "c": 50209.69
+   "c": 50172.63
   }
  ],
  "last": {
   "score": 57,
-  "usd": 50209.69,
-  "eur": 46931.64,
+  "usd": 50172.63,
+  "eur": 46899.0,
   "usdSlot": 49297.64,
   "eurSlot": 46055.34
  },
@@ -1725,25 +1731,19 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-10T11:18+01:00",
-  "wijziging": -1.5,
-  "halving": "2028-04-13T21:53+02:00"
+  "aanpassing": "2027-01-10T12:15+01:00",
+  "wijziging": -1.7,
+  "halving": "2028-04-13T21:59+02:00"
  },
  "tr2": {
+  "Bitcoin price on 27 Dec at 2:35 pm ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoin prijs op 27 dec om 14:35 uur ET Voorspelling & Kansen - Bitcoin",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "How to talk to journalists: State of Crypto": {
    "nl": "Hoe te praten met journalisten: Stand van zaken rondom crypto",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin price on 27 Dec at 2:15 pm ET Prediction & Odds - Bitcoin": {
-   "nl": "Bitcoin prijs op 27 dec om 14:15 uur ET Voorspelling & Kansen - Bitcoin",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "BTC price range on Dec 27, 2026 at 3pm EST Crypto Prediction Market": {
-   "nl": "BTC-prijsbereik op 27 december 2026 om 15:00 uur EST Crypto Voorspellingsmarkt",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -1928,8 +1928,8 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin needs to close above $87,509 on New Year's eve to finish 2026 higher. Here's your year-end scoreca": {
-   "nl": "Bitcoin moet op oudejaarsavond boven de $87.509 sluiten om 2026 hoger te eindigen. Hier is je jaareinde scorekaart",
+  "XRP price at Dec 27, 2026 at 11am EST Crypto Prediction Market": {
+   "nl": "XRP prijs op 27 dec 2026 om 11:00 uur EST Crypto Voorspellingsmarkt",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2018,14 +2018,14 @@
    "breaking": false,
    "v": 2
   },
-  "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday": {
-   "nl": "Waarom $50.625 belangrijker was dan $50.000 voor Bitcoin-shorts op zondag",
-   "r": "neutraal",
+  "Bitcoin Heads for Its First Back-to-Back Losing Years": {
+   "nl": "Bitcoin op weg naar zijn eerste opeenvolgende verliesjaren",
+   "r": "neerwaarts",
    "breaking": false,
    "v": 2
   },
-  "Bitcoin (BTC)": {
-   "nl": "Bitcoin (BTC)",
+  "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday": {
+   "nl": "Waarom $50.625 belangrijker was dan $50.000 voor Bitcoin-shorts op zondag",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2066,21 +2066,9 @@
    "breaking": true,
    "v": 2
   },
-  "Wrapped BTC Price, WBTC Price, Live Charts, and Marketcap - Coinbase Brazil": {
-   "nl": "Gewrapte BTC-prijs, WBTC-prijs, live grafieken en marktkapitalisatie - Coinbase Brazilië",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Stock Price & Latest News": {
    "nl": "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Koers & Laatste Nieuws",
    "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin Heads for Its First Back-to-Back Losing Years": {
-   "nl": "Bitcoin op weg naar zijn eerste opeenvolgende verliesjaren",
-   "r": "neerwaarts",
    "breaking": false,
    "v": 2
   },
@@ -2114,16 +2102,28 @@
    "breaking": true,
    "v": 2
   },
-  "Convert BTC to TIKTOK — Bitcoin to Tiktok Coin Converter": {
-   "nl": "Converteer BTC naar TIKTOK — Bitcoin naar Tiktok-munteenheid converter",
+  "Convert ILY to BTC — ILITY to Bitcoin Converter": {
+   "nl": "Converteer ILY naar BTC — ILITY naar Bitcoin Converter",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Bitcoin’s Year-End Lift: Grayscale Mini Trust Draws $5.2 Million as BTC Momentum Stays Weak": {
+   "nl": "De eindejaarsstijging van Bitcoin: Grayscale Mini Trust trekt 5,2 miljoen dollar aan terwijl het BTC-momentum zwak blijft",
+   "r": "opwaarts",
+   "breaking": true,
    "v": 2
   },
   "REGULATION | 6x More Crypto Firms Have Withdrawn Licence Applications in South Africa Than Rejected": {
    "nl": "REGELGEVING | 6x meer cryptobedrijven hebben vergunningsaanvragen ingetrokken in Zuid-Afrika dan afgewezen",
    "r": "neutraal",
    "breaking": true,
+   "v": 2
+  },
+  "IREN tokenized stock (xStock) Price, IRENX Price, Live Charts, and Marketcap: bitcoin price, solana price, btc price - Coinbase Australia": {
+   "nl": "IREN getokeniseerd aandeel (xStock) Koers, IRENX Koers, Live Grafieken en Marktkapitalisatie: bitcoin koers, solana koers, btc koers - Coinbase Australië",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "Bitcoin Price Today | Live BTC Price, Chart & Market Data": {
@@ -2210,12 +2210,6 @@
    "breaking": true,
    "v": 2
   },
-  "Can Bitcoin survive the quantum threat? Zhao says upgrades are key": {
-   "nl": "Kan Bitcoin de kwantumdreiging overleven? Zhao zegt dat upgrades cruciaal zijn",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin’s slide: Why Morocco remains cautious about crypto": {
    "nl": "Bitcoin's glijvlucht: Waarom Marokko voorzichtig blijft t.a.v. crypto",
    "r": "neerwaarts",
@@ -2288,8 +2282,8 @@
    "breaking": false,
    "v": 2
   },
-  "BTC Jun 2027 18.000 put (BTC270617P00018000) interactive stock chart": {
-   "nl": "BTC jun 2027 18.000 put (BTC270617P00018000) interactieve aandelenkaart",
+  "Euro - Bitcoin (EUR - BTC) price chart": {
+   "nl": "Euro - Bitcoin (EUR - BTC) koersgrafiek",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2333,6 +2327,12 @@
   "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027": {
    "nl": "Crypto Markt Vandaag, 26 dec: Cryptomarkten tonen tekenen van leven nu Bitcoin standhoudt nabij $50.000 richting 2027",
    "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin (BTC)": {
+   "nl": "Bitcoin (BTC)",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -2408,12 +2408,6 @@
    "breaking": false,
    "v": 2
   },
-  "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027": {
-   "nl": "McGlone waarschuwt dat Bitcoin in 2027 tot onder 10x goud zal zakken",
-   "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds": {
    "nl": "Bitcoins reputatie van een 'Sinterklaasrally' is grotendeels een mythe, zo blijkt uit een overzicht van 11 jaar",
    "r": "neutraal",
@@ -2438,12 +2432,6 @@
    "breaking": false,
    "v": 2
   },
-  "Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter": {
-   "nl": "Voorbij Bitcoin: Waarom Wall Street warmloopt voor Hyperliquid's HYPE in de cryptowinter",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Mid-sized Bitcoin whales are about 2% from breaking even after BTC misses $50,000 close": {
    "nl": "Middelgrote Bitcoin-whales staan ongeveer 2% van break-even na missen van $50.000 sluiting door BTC",
    "r": "neerwaarts",
@@ -2464,6 +2452,12 @@
   },
   "Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH": {
    "nl": "Massieve BTC-naar-ETH rotatie zet door nu mysterieuze whale 121.892 ETH staket",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Review finds faulty links in 100 of 1,051 white-paper entries in EU’s MiCA crypto register": {
+   "nl": "Onderzoek vindt foutieve links in 100 van de 1.051 whitepaper-inzendingen in het EU MiCA-cryptoregister",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2570,21 +2564,9 @@
    "breaking": true,
    "v": 2
   },
-  "Fresh Money Finds Leveraged Bitcoin ETF as BTC Momentum Stays Weak": {
-   "nl": "Vers geld vindt met hefboom uitgeruste Bitcoin ETF nu BTC-momentum zwak blijft",
+  "Bitcoin ETF Draws Fresh Money as BTC Momentum Stays Under Pressure": {
+   "nl": "Bitcoin ETF trekt vers geld aan terwijl BTC-momentum onder druk blijft",
    "r": "opwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "Bitcoin’s ETF Lifeline: IBIT Draws $58.6 Million as BTC Remains in the Red": {
-   "nl": "De ETF-reddingslijn van Bitcoin: IBIT trekt 58,6 miljoen dollar aan terwijl BTC in de min blijft",
-   "r": "opwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "Bitcoin ETF Feels the Chill as Investors Pull $4.68 Million from BTCO": {
-   "nl": "Bitcoin ETF voelt de kou nu beleggers $4,68 miljoen uit BTCO trekken",
-   "r": "neerwaarts",
    "breaking": true,
    "v": 2
   },
@@ -2616,6 +2598,12 @@
    "nl": "China is van plan om opslag en reparatie van Bitcoin-miners te verbieden",
    "r": "neerwaarts",
    "breaking": true,
+   "v": 2
+  },
+  "Advanced AI-Powered Crypto Investment Research Platform": {
+   "nl": "Geavanceerd door AI aangedreven crypto-investeringsonderzoeksplatform",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "Bankless sees tighter AI regulation in 2027, with crypto protocols offering open models a potential refuge": {
@@ -2656,6 +2644,12 @@
   },
   "AI Equipment Commercially Live at Bitcoin Miners Equals 1.5 Nuclear Reactors; CoreWeave Accounts for 70%": {
    "nl": "AI-apparatuur commercieel live bij Bitcoin-miners gelijk aan 1,5 kernreactor; CoreWeave is goed voor 70%",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "T-Rex 2X Inverse Bitcoin Daily Target ETF (BTCZ) Stock Price, News, Quote & History": {
+   "nl": "T-Rex 2X Inverse Bitcoin Daily Target ETF (BTCZ) Aandelenkoers, Nieuws, Koers & Historie",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2708,6 +2702,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin mining companies expand their artificial intelligence operations to 1.5 gigawatts": {
+   "nl": "Bitcoin-miningbedrijven breiden hun kunstmatige intelligentie-activiteiten uit naar 1,5 gigawatt",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even": {
    "nl": "Tweederde van Amerikaanse crypto ETF's verdient te weinig om kiet te spelen",
    "r": "neutraal",
@@ -2728,6 +2728,12 @@
   },
   "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test": {
    "nl": "Bitcoins stap naar Wall Street stelt gedecentraliseerd ethos op de proef",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls": {
+   "nl": "'Shark Tank'-ster Kevin O'Leary geeft directe waarschuwing aan Bitcoin-stieren",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -2954,12 +2960,6 @@
    "breaking": false,
    "v": 2
   },
-  "From 2027, US crypto sellers must tell brokers which coins they sell": {
-   "nl": "Vanaf 2027 moeten Amerikaanse cryptoverkopers aan brokers vertellen welke munten ze verkopen",
-   "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox": {
    "nl": "Bitcoins grootste nachtmerrie: Satoshi's terugkeer en een paradox van $52 miljard",
    "r": "neerwaarts",
@@ -3053,8 +3053,8 @@
   },
   "2026-12-27": {
    "score": 57,
-   "usd": 50209.69,
-   "eur": 46931.64
+   "usd": 50172.63,
+   "eur": 46899.0
   }
  }
 }
