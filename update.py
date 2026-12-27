@@ -253,6 +253,16 @@ def load_old():
 old = load_old()
 wti = contract_candles("CL", "CL=F")
 brent = contract_candles("BZ", "BZ=F")
+
+def correctie(reeks, doorlopend):
+    """Verschil tussen het gekozen contract en de doorlopende reeks die de Vernieuwen-knop (Worker) toont."""
+    try:
+        ref = candles(doorlopend)
+        if reeks and ref and ref[-1]["d"] == reeks[-1]["d"]:
+            return round(reeks[-1]["c"] - ref[-1]["c"], 2)
+    except Exception as e:
+        print("correctie mislukt", doorlopend, repr(e))
+    return 0
 if not wti or not brent:
     print("Geen koersen ontvangen; de vorige gegevens blijven staan.")
     raise SystemExit(0)
@@ -343,6 +353,7 @@ data = {
     "updated": now_iso,
     "hist": hist,
     "candles": brent,
+    "correctie": {"brent": correctie(brent, "BZ=F"), "wti": correctie(wti, "CL=F")},
     "last": {"score": sc, "brent": last_brent, "wti": last_wti,
              "brentSlot": brent_slot, "wtiSlot": wti_slot},
     "items": items,

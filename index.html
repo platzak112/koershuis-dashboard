@@ -406,12 +406,20 @@ btn.onclick=async function(){
   ]);
   vers=res[0];live=res[1];
  }catch(e){}
+ var liveOk=live&&isFinite(live.brent)&&isFinite(live.wti)&&live.brent>0&&live.wti>0;
+ // De Worker geeft de doorlopende reeks; reken die om naar het contract van de grafiek.
+ // In het weekend (markt dicht) blijft alles staan, zodat er niets verspringt.
+ var reeks=(vers&&vers.candles&&vers.candles.length)?vers.candles:DATA.candles;
+ var vandaagCandle=reeks.at(-1).d===vandaag();
+ var weekend=/Sat|Sun/.test(new Date().toLocaleDateString('en-US',{timeZone:'Europe/Amsterdam',weekday:'short'}));
+ var gebruik=liveOk&&(vandaagCandle||!weekend),corr=(vers&&vers.correctie)||DATA.correctie||{};
+ live=gebruik?{brent:+(live.brent+(corr.brent||0)).toFixed(2),wti:+(live.wti+(corr.wti||0)).toFixed(2)}:null;
  nieuweCandles(vers,live);
  var oud=new Set(((data&&data.items)||[]).map(function(x){return x.url}));
  var nieuwe=(vers&&vers.items)?vers.items.filter(function(x){return !oud.has(x.url)}).length:0;
  if(vers&&vers.last&&vers.hist&&vers.items)data=Object.assign({},data,vers,{candles:DATA.candles});
- var liveOk=live&&isFinite(live.brent)&&isFinite(live.wti)&&live.brent>0&&live.wti>0;
- if(liveOk){data.last=Object.assign({},data.last,{brent:live.brent,wti:live.wti});}
+ if(gebruik){var was=data.last;data.last=Object.assign({},was,{brent:live.brent,wti:live.wti},
+  vandaagCandle?{}:{brentSlot:was.brent,wtiSlot:was.wti});}
  try{render()}catch(e){st.textContent='Weergave mislukt: '+e.message;btn.disabled=false;return;}
  st.innerHTML=(liveOk?'<span class="laatste-meting">Ververst: '+nl(new Date())+'</span>':'Koersen niet live op te halen; laatste bekende koersen getoond.')+(vers&&vers.items&&!nieuwe?' Geen nieuwe breaking headlines gevonden.':'');
  btn.disabled=false;
