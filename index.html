@@ -168,7 +168,7 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 <section class="sent">
 <h2>Sentiment vs prijs</h2>
 <table>
-<tr><th>Meting</th><th>Score</th><th>Brent</th><th>WTI</th></tr>
+<tr><th>Meting</th><th>Score</th><th>Percentage</th><th>Brent</th><th>WTI</th></tr>
 </table>
 <div class="mut"></div>
 </section>
@@ -330,8 +330,8 @@ function render(){
  const diff=prev?now.score-prev.score:0;
  const chg=big.nextElementSibling;chg.className='';if(prev){chg.textContent='Laatste 24 uur: ';const val=el('b',(diff>0?'+':diff<0?'−':'')+Math.abs(diff)+' punten ('+pct(now.score,prev.score)+')',diff<0?'dn':diff>0?'up':'');chg.appendChild(val);}else{chg.textContent='Geen meting van vóór vandaag om mee te vergelijken.';}
  const vs=[...document.querySelectorAll('h2')].find(x=>x.textContent==='Sentiment vs prijs').parentElement;
- const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Datum</th><th>Score</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);
- Object.entries(data.dagen||{}).sort((a,b)=>b[0].localeCompare(a[0])).forEach(([k,x])=>{const r=t.insertRow();r.insertCell().textContent=new Date(k+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'');r.insertCell().textContent=x.score;r.insertCell().textContent=usd(x.brent);r.insertCell().textContent=usd(x.wti)});
+ const t=vs.querySelectorAll('table')[0];t.rows[0].innerHTML='<th>Datum</th><th>Score</th><th>Percentage</th><th>Brent</th><th>WTI</th>';while(t.rows.length>1)t.deleteRow(1);
+ const dagen=Object.entries(data.dagen||{}).sort((a,b)=>b[0].localeCompare(a[0]));dagen.forEach(([k,x],i)=>{const r=t.insertRow();r.insertCell().textContent=new Date(k+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'');r.insertCell().textContent=x.score;const vorige=dagen[i+1];const pc=r.insertCell();if(vorige&&vorige[1].brent){const v=(x.brent-vorige[1].brent)/vorige[1].brent*100;pc.textContent=(v>=0?'▲ ':'▼ ')+Math.abs(v).toFixed(1).replace('.',',')+'%';pc.className=v>=0?'up':'dn'}else pc.textContent='–';r.insertCell().textContent=usd(x.brent);r.insertCell().textContent=usd(x.wti)});
  vs.querySelector('.mut').textContent='Elke regel is één dag: de laatste meting van die dag. Nederlandse tijd.';
  const ul=sec.querySelector('ul.tl');
  ul.querySelectorAll('li.nieuw').forEach(x=>x.classList.remove('nieuw'));
