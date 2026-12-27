@@ -296,7 +296,7 @@ for h in hist:
     except Exception:
         continue
     dagen[dag] = {"score": h["score"], "brent": h["brent"], "wti": h["wti"]}
-dagen = dict(sorted(dagen.items())[-7:])
+dagen = dict(sorted(dagen.items())[-14:])  # ruim bewaren: de pagina vergelijkt met de vorige handelsdag
 
 
 data = {
