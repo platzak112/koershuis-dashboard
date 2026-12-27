@@ -65,14 +65,14 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 - Elke kop wordt door Gemini vertaald en geclassificeerd (bullish, bearish of neutraal). Neutrale koppen worden niet getoond.
 - Score 0-100, berekend over een archief van 7 dagen. Gewicht per kop: halfwaardetijd 2 dagen, en bronweging (grote bronnen 1,0, andere 0,6).
-- De lijst toont alleen de laatste 2 dagen. Geen blogs en geen koppen die eindigen op een vraagteken. Geen bijna-dubbele koppen.
+- De lijst toont alleen de laatste 3 dagen en alleen breaking headlines (Gemini markeert ze; achtergrond, jaaroverzichten, vooruitblikken en analyses vallen weg). Alleen koppen over olie, van wire-bronnen en Google News. Geen blogs en geen koppen die eindigen op een vraagteken. Geen bijna-dubbele koppen.
 - Tags: "BULLISH" en "BEARISH" in hoofdletters, kleine afgeronde badges.
 - In de technische toelichting zijn "opwaarts", "neerwaarts" en "zijwaarts" gekleurde gewone tekst in kleine letters (geen tags).
 
 ## Vernieuwen-knop
 
-- Haalt `data.json` en de live koersen (Worker) op, tekent alles opnieuw met de opbouw-animatie en voegt een stempel toe aan "Sentiment vs prijs".
-- Die stempels staan in `localStorage` (`stempels`, maximaal 50) en gelden alleen voor dat apparaat. De automatische updates van GitHub maken geen regels in die tabel.
+- Haalt `data.json` en de live koersen (Worker) op, tekent alles opnieuw met de opbouw-animatie. Maakt geen stempel meer aan.
+- "Sentiment vs prijs" toont dagstempels uit `data.json` (`dagen`): per Nederlandse kalenderdag de laatste meting van die dag (score, Brent, WTI), de laatste 7 dagen. Dezelfde data voor iedereen, geen `localStorage`. De stempels komen uit de automatische updates van GitHub.
 - De scoreteller en balk blijven op de oude waarde tot de verversing klaar is, en tellen dan van 0 op naar de nieuwe waarde.
 - Het wisselen van thema speelt dezelfde opbouw-animatie af.
 

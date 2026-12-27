@@ -40,11 +40,20 @@ def candles(ticker):
                     "l": round(float(row["Low"]), 2), "c": round(float(row["Close"]), 2)})
     return out
 
-FEEDS = [
-    ("Google News", "https://news.google.com/rss/search?q=crude+oil+when:2d&hl=en-US&gl=US&ceid=US:en", ""),
+from urllib.parse import quote_plus
+DAGEN_TERUG = 3  # dagen terug voor nieuws; de lijst op de pagina toont dezelfde periode
+def gnews(zoek):
+    return "https://news.google.com/rss/search?q=" + quote_plus(zoek + " when:%dd" % DAGEN_TERUG) + "&hl=en-US&gl=US&ceid=US:en"
+# Gecombineerd: brede olie-zoekopdrachten plus wire-bronnen (Reuters, AP, CNBC, Bloomberg, FT via Google News).
+FEEDS = [("Google News", gnews(z), "") for z in [
+    "crude oil", "oil prices", "Brent crude", "WTI crude", "OPEC", "Strait of Hormuz oil",
+    "site:reuters.com oil", "site:apnews.com oil", "site:cnbc.com oil", "site:bloomberg.com oil", "site:ft.com oil",
+]] + [
     ("Bing News", "https://www.bing.com/news/search?q=crude+oil+price&format=rss", ""),
     ("OilPrice", "https://oilprice.com/rss/main", "OilPrice.com"),
 ]
+# Alleen koppen die over olie of de olieketen gaan; de rest (bijv. beursnieuws) valt af.
+OLIE = re.compile(r"oil|crude|brent|wti|opec|barrel|petroleum|refiner|tanker|hormuz|pipeline|\blng\b|gasoline|diesel", re.I)
 
 def moment(h):
     try:
@@ -70,19 +79,17 @@ def lees_feed(url, vaste_bron):
 
 def news():
     """Google News eerst; lukt dat niet, dan de andere bronnen. Geen nieuws is geen fout."""
-    grens = NOW.timestamp() - 2 * 86400
+    grens = NOW.timestamp() - DAGEN_TERUG * 86400
     out = []
     for naam, url, vaste_bron in FEEDS:
         try:
-            gevonden = [h for h in lees_feed(url, vaste_bron) if moment(h) >= grens and geschikt(h["title"], h["bron"])]
+            gevonden = [h for h in lees_feed(url, vaste_bron) if moment(h) >= grens and geschikt(h["title"], h["bron"]) and OLIE.search(h["title"])]
             print("nieuwsbron", naam, "->", len(gevonden), "koppen")
             out += gevonden
         except Exception as e:
             print("nieuwsbron", naam, "niet bereikbaar:", repr(e))
-        if naam == "Google News" and out:
-            break
     out.sort(key=moment, reverse=True)
-    return out[:40]
+    return out[:150]
 
 GEEN_BRON = ["blog", "substack", "medium", "seeking alpha", "motley fool", "fool.com", "zerohedge"]
 
@@ -122,9 +129,10 @@ def classify_missing(titles, cache):
     prompt = ("Hieronder staan Engelse nieuwskoppen over olie (WTI/Brent). Geef per kop: "
               "de Nederlandse vertaling in 'nl'; de verwachte richting van de olieprijs in 'r': "
               "'opwaarts' als het nieuws de olieprijs waarschijnlijk omhoog duwt, 'neerwaarts' als het hem omlaag duwt, "
-              "'neutraal' als het niet duidelijk is; en 'breaking': true alleen als het een concrete gebeurtenis is "
-              "die vandaag of heel recent heeft plaatsgevonden en de olieprijs nu kan bewegen, zoals een aanval, sanctie, "
+              "'neutraal' als het niet duidelijk is; en 'breaking': true alleen als de kop een nieuw, concreet feit meldt "
+              "dat vandaag of gisteren is gebeurd en de olieprijs nu kan bewegen, zoals een aanval, sanctie, "
               "besluit van OPEC+, verrassend voorraadcijfer of een verstoring van productie of transport. "
+              "Bij twijfel: false. Verwachtingen, opinies, samenvattingen en koppen met 'kan', 'zou' of 'mogelijk' zijn false. "
               "Zet 'breaking' op false voor analyses, jaaroverzichten, vooruitzichten, achtergrondverhalen, meningen, "
               "uitleg, blogs en speculatie over wat later kan gebeuren. "
               "Antwoord uitsluitend als JSON-array met objecten {\"nl\":..., \"r\":..., \"breaking\": true of false}, "
@@ -260,6 +268,16 @@ hist = old.get("hist", [])
 hist.append({"t": now_iso, "score": sc, "brent": last_brent, "wti": last_wti})
 hist = hist[-200:]
 
+# Dagstempel: per Nederlandse kalenderdag de laatste meting (dus om 00:00 begint een nieuwe dag).
+dagen = dict(old.get("dagen", {}))
+for h in hist:
+    try:
+        dag = datetime.datetime.fromisoformat(h["t"]).astimezone(TZ).date().isoformat()
+    except Exception:
+        continue
+    dagen[dag] = {"score": h["score"], "brent": h["brent"], "wti": h["wti"]}
+dagen = dict(sorted(dagen.items())[-7:])
+
 
 data = {
     "updated": now_iso,
@@ -271,6 +289,7 @@ data = {
     "archief": archive,
     "interp": interpret(brent, old.get("interp")),
     "tr2": tr2,
+    "dagen": dagen,
 }
 with open("data.json", "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
