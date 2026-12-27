@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:40+01:00",
+ "updated": "2026-12-27T11:49+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -232,6 +232,12 @@
   {
    "t": "2026-12-27T11:40+01:00",
    "score": 64,
+   "brent": 87.94,
+   "wti": 80.63
+  },
+  {
+   "t": "2026-12-27T11:49+01:00",
+   "score": 59,
    "brent": 87.94,
    "wti": 80.63
   }
@@ -827,7 +833,7 @@
   }
  ],
  "last": {
-  "score": 64,
+  "score": 59,
   "brent": 87.94,
   "wti": 80.63,
   "brentSlot": 90.65,
@@ -871,21 +877,30 @@
    "breaking": true
   },
   {
-   "t": "2026-12-26T09:51+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Irak rapporteert meer dan $700 miljoen aan verlies door aanvallen op olietankers",
-   "bron": "IraqiNews",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTRkN1BCZzdfMEFTb0cyNHpfSlVRLUJLdFpQWEI3ZHNhUmF2bEUtZ29DQ1pjY3BzSy1qUG5sN3NDV0xNQjFkT1l6VHEtTnZwOC1mdU1kamdJVDVmNGd3elFnc0JBcWpVUTd0VzJRWERjX3Z1dE1TeUtxMWU3UnJwbHNHTlBNNkttcDFienpxQ0R5SGdMcmhEcENxcjJhRlA1?oc=5",
-   "bull": true,
-   "breaking": true
-  },
-  {
    "t": "2026-12-26T12:29+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "Olie wint bijna 3% na abrupt einde van Russisch-Oekraïense gesprekken",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWtYZERTUXQtdlZ5Z0tDa3NCMEFGcjdYZ09lMmROMy1RdWlCZnhrUnN5MVdmNWxFVGZIZEJSLW1hcFdYdXgxT0I3bkRMMlJ4SnNJSkptRnJFSkZzUHlLR3VVZ0VyTTY5RWlfVVpZdXhrcXFMTmNnak54Q01JbXlNaFNBRndacmVjNGMtTW9YS0xfN2E5?oc=5",
    "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-26T12:56+01:00",
+   "ronde": "2026-12-27T11:49+01:00",
+   "tekst": "In China beheerde olietanker geraakt nabij Hormuz terwijl VS scheepsbeschermingsplan pauzeert, aldus rapport",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-26T13:32+01:00",
+   "ronde": "2026-12-27T11:49+01:00",
+   "tekst": "Energiestromen Straat van Hormuz hersteld tot 80%, alleen Iraanse olie wordt geblokkeerd om Midden-Oosten te verlaten: Marco Rubio",
+   "bron": "hornbill tv",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3I1cEZQZ2twLVFCeTF4QkN5YmtYU1hvYmNtd3NYYURrSEdSRUY2dGhTWFNMaVZVUmlsTUZGa1hjSWNYQzRUUk9NSUhtQlBGVFV3SUFkMkFLcFJPWkx0T3VzRGZoV0x5TTZKM1NyelNINllocjRKelA1cXFUQklUMWZsV0hIWHV2cy1hZHp5Z2dYaFh1VFhrb2xMV0dPejBuV2ZEMGVSeVg4WU9nZm15TWtkTUQ?oc=5",
+   "bull": false,
    "breaking": true
   },
   {
@@ -1007,15 +1022,6 @@
   },
   {
    "t": "2026-12-27T10:03+01:00",
-   "ronde": "2026-12-27T10:12+01:00",
-   "tekst": "Aanvallen op tankers in Straat van Hormuz veroorzaken 'catastrofale' olievlekken: Rapport",
-   "bron": "Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGF6NGcyTlVLMExXcFV0S2EzU0hYcjl6SWh4SExqYWEwaW8wbmlNX0dCRjYzUjcyU2g5LVVlcEVzOVlOa3dSRlJlTEp0OHBpbE9ZLUlVN0FxU1RxVjJNeXlvTnViTnFidzAyd3JEQlNURDcxWWlnUFVpYXAzV3NYUUJ3OWxjTkJ6V1NSOFNTb1RPSDNBZDdlMk9LUnRiMHJyMXYxUUlmdVpuZ3dZVGZsR1VfVEN0ZnZaanZYT3Uyazh1NW1tQmM0LUMtTDNvSDZ2c1FGLWc0c9IB3AFBVV95cUxNa1hZSHl2Y2wtaGNabFN3dVR2cTNFQ21SVTFBcjhaalJicWJqWmhGUVg3VFZ1SUs5Uzl0UXkxTncyYVZxTVI0S1l6MXlmaVJTZllBc3VaQUlQYWhPYXNPMjBPdzZxM3pzb1hsaXhDMGdiUXEzVUtfczRGa0x3LXNhUzlvN1RxVVFfNk1CMkk3UG4tTjF4aHY2WnRoYWd2Q2ZSRE1LNGVIVXIySU5XSHhFTFpidnJwdmtVQ0FGQ0RaREtkRE85bVN6V2NuQ3E4eURha2hoOHhEVFR5YmlS?oc=5",
-   "bull": true,
-   "breaking": true
-  },
-  {
-   "t": "2026-12-27T10:03+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "Nigeria verlengt OPEC-quotareeks tot zeven maanden nu ruwe olieproductie stijgt met 1,72%",
    "bron": "LEADERSHIP Newspapers",
@@ -1047,15 +1053,6 @@
    "tekst": "Twee olietankers exploderen vlakbij de Straat van Hormuz",
    "bron": "WANA News Agency",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fNG1Jc2lTaExYWjZPUWkzQmhNZTYtWkdpaUsxVnFhQkxNcUo5dVM0eGtvblZ2cE04c29kYkZRWnE2dzAzYzczQzF1UWdnbVlEY0VFYnRTOUJ0OW1HcjhjelZsMjJSc0dQanpTTDBBazFFbkE?oc=5",
-   "bull": true,
-   "breaking": true
-  },
-  {
-   "t": "2026-12-27T11:33+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Twee overtredende olietankers exploderen in de Straat van Hormuz na het raken van mijnen",
-   "bron": "Mehr News Agency",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09HT0JLSUtTZk9pNktkMTZGdDhwQ0JoeDJDNkZwMFgzMjZCME5vaDJPRTUtRUxxUkhxVjJjU0k5UWwwTUJMMG9kZmRjSExScGNTc1d5SEQ4XzhabDg1NW1pU180NWdYTXhpRnJORDNKaUhfa0ZlLU9qWTlrWHhzNTBMdGpLNUphaEE2dFc5bXg5UEF5QWQwMndxVHFKZw?oc=5",
    "bull": true,
    "breaking": true
   }
@@ -1098,21 +1095,30 @@
    "breaking": true
   },
   {
-   "t": "2026-12-26T09:51+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Irak rapporteert meer dan $700 miljoen aan verlies door aanvallen op olietankers",
-   "bron": "IraqiNews",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTRkN1BCZzdfMEFTb0cyNHpfSlVRLUJLdFpQWEI3ZHNhUmF2bEUtZ29DQ1pjY3BzSy1qUG5sN3NDV0xNQjFkT1l6VHEtTnZwOC1mdU1kamdJVDVmNGd3elFnc0JBcWpVUTd0VzJRWERjX3Z1dE1TeUtxMWU3UnJwbHNHTlBNNkttcDFienpxQ0R5SGdMcmhEcENxcjJhRlA1?oc=5",
-   "bull": true,
-   "breaking": true
-  },
-  {
    "t": "2026-12-26T12:29+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "Olie wint bijna 3% na abrupt einde van Russisch-Oekraïense gesprekken",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWtYZERTUXQtdlZ5Z0tDa3NCMEFGcjdYZ09lMmROMy1RdWlCZnhrUnN5MVdmNWxFVGZIZEJSLW1hcFdYdXgxT0I3bkRMMlJ4SnNJSkptRnJFSkZzUHlLR3VVZ0VyTTY5RWlfVVpZdXhrcXFMTmNnak54Q01JbXlNaFNBRndacmVjNGMtTW9YS0xfN2E5?oc=5",
    "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-26T12:56+01:00",
+   "ronde": "2026-12-27T11:49+01:00",
+   "tekst": "In China beheerde olietanker geraakt nabij Hormuz terwijl VS scheepsbeschermingsplan pauzeert, aldus rapport",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-26T13:32+01:00",
+   "ronde": "2026-12-27T11:49+01:00",
+   "tekst": "Energiestromen Straat van Hormuz hersteld tot 80%, alleen Iraanse olie wordt geblokkeerd om Midden-Oosten te verlaten: Marco Rubio",
+   "bron": "hornbill tv",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3I1cEZQZ2twLVFCeTF4QkN5YmtYU1hvYmNtd3NYYURrSEdSRUY2dGhTWFNMaVZVUmlsTUZGa1hjSWNYQzRUUk9NSUhtQlBGVFV3SUFkMkFLcFJPWkx0T3VzRGZoV0x5TTZKM1NyelNINllocjRKelA1cXFUQklUMWZsV0hIWHV2cy1hZHp5Z2dYaFh1VFhrb2xMV0dPejBuV2ZEMGVSeVg4WU9nZm15TWtkTUQ?oc=5",
+   "bull": false,
    "breaking": true
   },
   {
@@ -1234,15 +1240,6 @@
   },
   {
    "t": "2026-12-27T10:03+01:00",
-   "ronde": "2026-12-27T10:12+01:00",
-   "tekst": "Aanvallen op tankers in Straat van Hormuz veroorzaken 'catastrofale' olievlekken: Rapport",
-   "bron": "Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGF6NGcyTlVLMExXcFV0S2EzU0hYcjl6SWh4SExqYWEwaW8wbmlNX0dCRjYzUjcyU2g5LVVlcEVzOVlOa3dSRlJlTEp0OHBpbE9ZLUlVN0FxU1RxVjJNeXlvTnViTnFidzAyd3JEQlNURDcxWWlnUFVpYXAzV3NYUUJ3OWxjTkJ6V1NSOFNTb1RPSDNBZDdlMk9LUnRiMHJyMXYxUUlmdVpuZ3dZVGZsR1VfVEN0ZnZaanZYT3Uyazh1NW1tQmM0LUMtTDNvSDZ2c1FGLWc0c9IB3AFBVV95cUxNa1hZSHl2Y2wtaGNabFN3dVR2cTNFQ21SVTFBcjhaalJicWJqWmhGUVg3VFZ1SUs5Uzl0UXkxTncyYVZxTVI0S1l6MXlmaVJTZllBc3VaQUlQYWhPYXNPMjBPdzZxM3pzb1hsaXhDMGdiUXEzVUtfczRGa0x3LXNhUzlvN1RxVVFfNk1CMkk3UG4tTjF4aHY2WnRoYWd2Q2ZSRE1LNGVIVXIySU5XSHhFTFpidnJwdmtVQ0FGQ0RaREtkRE85bVN6V2NuQ3E4eURha2hoOHhEVFR5YmlS?oc=5",
-   "bull": true,
-   "breaking": true
-  },
-  {
-   "t": "2026-12-27T10:03+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "Nigeria verlengt OPEC-quotareeks tot zeven maanden nu ruwe olieproductie stijgt met 1,72%",
    "bron": "LEADERSHIP Newspapers",
@@ -1274,15 +1271,6 @@
    "tekst": "Twee olietankers exploderen vlakbij de Straat van Hormuz",
    "bron": "WANA News Agency",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fNG1Jc2lTaExYWjZPUWkzQmhNZTYtWkdpaUsxVnFhQkxNcUo5dVM0eGtvblZ2cE04c29kYkZRWnE2dzAzYzczQzF1UWdnbVlEY0VFYnRTOUJ0OW1HcjhjelZsMjJSc0dQanpTTDBBazFFbkE?oc=5",
-   "bull": true,
-   "breaking": true
-  },
-  {
-   "t": "2026-12-27T11:33+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Twee overtredende olietankers exploderen in de Straat van Hormuz na het raken van mijnen",
-   "bron": "Mehr News Agency",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09HT0JLSUtTZk9pNktkMTZGdDhwQ0JoeDJDNkZwMFgzMjZCME5vaDJPRTUtRUxxUkhxVjJjU0k5UWwwTUJMMG9kZmRjSExScGNTc1d5SEQ4XzhabDg1NW1pU180NWdYTXhpRnJORDNKaUhfa0ZlLU9qWTlrWHhzNTBMdGpLNUphaEE2dFc5bXg5UEF5QWQwMndxVHFKZw?oc=5",
    "bull": true,
    "breaking": true
   }
@@ -1645,12 +1633,14 @@
    "r": "opwaarts"
   },
   "Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns": {
-   "nl": "Blokkade door Trump dreigt olie-inkomsten van Iran weg te vaagen, waarschuwt parlementslid",
-   "r": "opwaarts"
+   "nl": "Blokkade van Trump dreigt Iraanse olie-inkomsten weg te vaagen, waarschuwt parlementslid",
+   "r": "opwaarts",
+   "breaking": false
   },
   "Libya reaps economic gains from Strait of Hormuz disruptions": {
-   "nl": "Libië plukt economische vruchten van verstoringen in de Straat van Hormuz",
-   "r": "opwaarts"
+   "nl": "Libië plukt economische vruchten van verstoringen in Straat van Hormuz",
+   "r": "neutraal",
+   "breaking": false
   },
   "West Asia crisis, fuel diversification shape India's petroleum sector in 2026": {
    "nl": "West-Aziatische crisis en brandstofdiversificatie bepalen Indiase petroleumnector in 2026",
@@ -1789,8 +1779,9 @@
    "r": "neerwaarts"
   },
   "Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States": {
-   "nl": "Olieprijzen dalen doordat beleggers mogelijke Hormuz-deal tussen Iran en Golfstaten afwegen",
-   "r": "neerwaarts"
+   "nl": "Olieprijzen dalen doordat investeerders potentiële Hormuz-deal tussen Iran en Golfstaten afwegen",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Oil Traders Double Down on Iran Deal Bet as Odds Worsen: Bousso": {
    "nl": "Oliehandelaren zetten extra in op Iran-deal terwijl de kansen verslechteren: Bousso",
@@ -1821,7 +1812,8 @@
   },
   "Yearender: Global oil markets brace for 2027 surplus after turbulent year": {
    "nl": "Jaaroverzicht: Wereldwijde oliemarkten bereiden zich voor op overschot in 2027 na turbulent jaar",
-   "r": "neerwaarts"
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba": {
    "nl": "Dominicaanse Republiek zegt dieselbrandstof bestemd voor Cuba in beslag te hebben genomen",
@@ -2319,6 +2311,71 @@
    "nl": "KERSTMIS OLIEUPDATE – Oliemarkten gesloten voor Kerstmis nu WTI boven $81 blijft, Brent boven $90 blijft en Canadese korting op zware olie smaller wordt",
    "r": "neutraal",
    "breaking": false
+  },
+  "Oil Ministry: New Marketing Policy Adopted to Ensure Continued Oil Exports » Iraqi News Agency": {
+   "nl": "Olieministerie: Nieuw marketingbeleid aangenomen om voortzetting van olie-export te waarborgen » Iraaks persbureau",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Attacks on tankers in Strait of Hormuz causing 'catastrophic' oil spills: Report": {
+   "nl": "Aanvallen op tankers in de Straat van Hormuz veroorzaken 'catastrofale' olielekken: Rapport",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Two Oil Tankers Catch Fire East of Strait of Hormuz": {
+   "nl": "Twee olietankers vlam vatten ten oosten van de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Sensex, Nifty Extend Losses As Brent Crude Climbs Above $93": {
+   "nl": "Sensex en Nifty breiden verliezen uit nu Brent-olie stijgt tot boven $93",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Strait of Hormuz: Extreme swimmer traverses contested waters": {
+   "nl": "Straat van Hormuz: Extreemzwemmer doorkruist betwiste wateren",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil and Gas Development Co Ltd (OGDCq.L) | Stock Price & Latest News": {
+   "nl": "Oil and Gas Development Co Ltd (OGDCq.L) | Aandeelkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio": {
+   "nl": "Energiestromen Straat van Hormuz hersteld tot 80%, alleen Iraanse olie wordt geblokkeerd om Midden-Oosten te verlaten: Marco Rubio",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says": {
+   "nl": "In China beheerde olietanker geraakt nabij Hormuz terwijl VS scheepsbeschermingsplan pauzeert, aldus rapport",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Steady Oil Prices Set for Weekly Gain as Iran War Rumbles On": {
+   "nl": "Stabiele olieprijzen op weg naar Wekelijkse Winst terwijl de oorlog in Iran voortduurt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Another Tanker Strikes Sea Mine in Strait of Hormuz": {
+   "nl": "Opnieuw raakt een tanker zeemijn in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Russia’s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz": {
+   "nl": "Rusland's Sechin zegt dat Amerikaanse bedrijven profiteren van de sluiting van de Straat van Hormuz",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "New UAE Pipeline Bypassing Hormuz Now 50% Complete, ADNOC CEO Says": {
+   "nl": "Nieuwe VAE-pijpleiding die Hormuz omzeilt nu voor 50% voltooid, aldus ADNOC CEO",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "MicroSectors Big Oil 3X Leveraged ETN (NRGU.N) | Stock Price & Latest News": {
+   "nl": "MicroSectors Big Oil 3X Leveraged ETN (NRGU.N) | Aandeelkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -2348,7 +2405,7 @@
    "wti": 80.93
   },
   "2026-12-27": {
-   "score": 64,
+   "score": 59,
    "brent": 87.94,
    "wti": 80.63
   }
