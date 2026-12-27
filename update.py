@@ -111,22 +111,30 @@ def score(items):
         return 50
     return max(0, min(100, round(50 + 50 * (b - s) / (b + s))))
 
+# Achtergrond, vooruitblikken en analyses horen niet bij het sentiment.
+RUIS = re.compile(r"jaaroverzicht|vooruitblik|vooruitzicht|outlook|kijkje|achtergrond|analyse|uitleg|explainer|weekoverzicht|jaarverslag", re.I)
+
 def classify_missing(titles, cache):
     """Vertaal en bepaal de richting van koppen die nog niet in de cache staan, in één verzoek."""
-    todo = [t for t in titles if t and t not in cache]
+    todo = [t for t in titles if t and (t not in cache or "breaking" not in cache[t])]
     if not todo or not GEMINI_KEY:
         return cache
     prompt = ("Hieronder staan Engelse nieuwskoppen over olie (WTI/Brent). Geef per kop: "
-              "de Nederlandse vertaling in 'nl', en de verwachte richting van de olieprijs in 'r': "
+              "de Nederlandse vertaling in 'nl'; de verwachte richting van de olieprijs in 'r': "
               "'opwaarts' als het nieuws de olieprijs waarschijnlijk omhoog duwt, 'neerwaarts' als het hem omlaag duwt, "
-              "'neutraal' als het niet duidelijk is. Antwoord uitsluitend als JSON-array met objecten {\"nl\":..., \"r\":...}, "
+              "'neutraal' als het niet duidelijk is; en 'breaking': true alleen als het een concrete gebeurtenis is "
+              "die vandaag of heel recent heeft plaatsgevonden en de olieprijs nu kan bewegen, zoals een aanval, sanctie, "
+              "besluit van OPEC+, verrassend voorraadcijfer of een verstoring van productie of transport. "
+              "Zet 'breaking' op false voor analyses, jaaroverzichten, vooruitzichten, achtergrondverhalen, meningen, "
+              "uitleg, blogs en speculatie over wat later kan gebeuren. "
+              "Antwoord uitsluitend als JSON-array met objecten {\"nl\":..., \"r\":..., \"breaking\": true of false}, "
               "in dezelfde volgorde en met hetzelfde aantal items.\n" + json.dumps(todo, ensure_ascii=False))
     try:
         out = gemini(prompt)
         if isinstance(out, list) and len(out) == len(todo):
             for en, obj in zip(todo, out):
                 if isinstance(obj, dict) and obj.get("r") in ("opwaarts", "neerwaarts", "neutraal"):
-                    cache[en] = {"nl": str(obj.get("nl", en)), "r": obj["r"]}
+                    cache[en] = {"nl": str(obj.get("nl", en)), "r": obj["r"], "breaking": obj.get("breaking") is True}
         else:
             print("classificatie: onverwacht formaat")
     except Exception as e:
@@ -199,20 +207,20 @@ tr2 = classify_missing([h["title"] for h in headlines], old.get("tr2", {}))
 items = []
 for h in headlines:
     info = tr2.get(h["title"])
-    if not info or info["r"] == "neutraal":
+    if not info or info["r"] == "neutraal" or not info.get("breaking") or RUIS.search(info["nl"]):
         continue
     b = info["r"] == "opwaarts"
     try:
         ts = email.utils.parsedate_to_datetime(h["pub"]).astimezone(TZ).isoformat(timespec="minutes")
     except Exception:
         ts = now_iso
-    items.append({"t": ts, "ronde": now_iso, "tekst": info["nl"], "bron": h["bron"], "url": h["link"], "bull": b})
+    items.append({"t": ts, "ronde": now_iso, "tekst": info["nl"], "bron": h["bron"], "url": h["link"], "bull": b, "breaking": True})
 archive = old.get("archief", [])
 known = set(a.get("url") for a in archive)
 import difflib
 def kaal(t):
     return re.sub(r"[^a-z0-9 ]", "", (t or "").lower())
-archive = [a for a in archive if geschikt(a.get("tekst", ""), a.get("bron"))]
+archive = [a for a in archive if a.get("breaking") and geschikt(a.get("tekst", ""), a.get("bron")) and not RUIS.search(a.get("tekst", ""))]
 for it in items:
     if it["url"] in known or not geschikt(it["tekst"], it["bron"]):
         continue
