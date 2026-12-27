@@ -149,8 +149,22 @@ def classify_missing(titles, cache):
         print("CLASSIFICATIE MISLUKT:", repr(e))
     return cache
 
+STOP_WOORDEN = set("""oil price prices crude brent barrel barrels market markets says said could would after over amid from with that this their about into more than rise rises fall falls rose drop drops gain gains
+olie olieprijs prijs prijzen ruwe vaten markt zegt meldt stijgt daalt stijgen daling stijging over voor door naar meer tegen uit zijn wordt worden heeft hebben ook nieuwe nieuw komt""".split())
+
+def kern(tekst):
+    """De inhoudswoorden van een kop (zonder algemene woorden en zonder meervoud-s)."""
+    woorden = {w[:-1] if w.endswith("s") and len(w) > 4 else w for w in re.findall(r"[a-z]{3,}", (tekst or "").lower())}
+    return woorden - STOP_WOORDEN
+
+def zelfde_gebeurtenis(a, b):
+    """Twee koppen gaan over dezelfde gebeurtenis als ze minstens 3 inhoudswoorden delen en de helft van de kleinste kop."""
+    ka, kb = kern(a), kern(b)
+    gedeeld = ka & kb
+    return len(gedeeld) >= 3 and len(gedeeld) >= 0.5 * min(len(ka), len(kb))
+
 def dedupe(headlines):
-    """Verwijder koppen die bijna dezelfde tekst hebben als een eerdere kop."""
+    """Verwijder koppen die over dezelfde gebeurtenis of bijna dezelfde tekst gaan als een eerdere kop."""
     import difflib
     keep = []
     for h in headlines:
@@ -158,7 +172,7 @@ def dedupe(headlines):
         dup = False
         for k in keep:
             kt = re.sub(r"[^a-z0-9 ]", "", k["title"].lower())
-            if difflib.SequenceMatcher(None, t, kt).ratio() > 0.6:
+            if difflib.SequenceMatcher(None, t, kt).ratio() > 0.6 or zelfde_gebeurtenis(h["title"], k["title"]):
                 dup = True
                 break
         if not dup:
@@ -232,7 +246,7 @@ archive = [a for a in archive if a.get("breaking") and geschikt(a.get("tekst", "
 for it in items:
     if it["url"] in known or not geschikt(it["tekst"], it["bron"]):
         continue
-    if any(difflib.SequenceMatcher(None, kaal(it["tekst"]), kaal(a.get("tekst"))).ratio() > 0.7 for a in archive):
+    if any(difflib.SequenceMatcher(None, kaal(it["tekst"]), kaal(a.get("tekst"))).ratio() > 0.7 or zelfde_gebeurtenis(it["tekst"], a.get("tekst")) for a in archive):
         continue
     archive.append(it)
     known.add(it["url"])
@@ -243,6 +257,12 @@ def recent(a):
     except Exception:
         return False
 archive = sorted([a for a in archive if recent(a)], key=lambda a: a["t"])
+# Dubbelen die al in het archief stonden: de eerste melding van een gebeurtenis blijft staan.
+uniek = []
+for a in archive:
+    if not any(zelfde_gebeurtenis(a.get("tekst"), b.get("tekst")) for b in uniek):
+        uniek.append(a)
+archive = uniek
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
 def bronweging(a):
     b = (a.get("bron") or "").lower()
