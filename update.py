@@ -183,7 +183,7 @@ def interpret(brent_candles, prev):
     if not GEMINI_KEY or not brent_candles:
         return prev
     last_d = brent_candles[-1]["d"]
-    if prev and prev.get("for") == last_d and prev.get("sym") == "BZ=F":
+    if prev and prev.get("for") == last_d and prev.get("sym") == "BZ=F" and prev.get("v") == 2:
         return prev
     rows = brent_candles[-40:]
     table = "\n".join(f'{r["d"]} O{r["o"]} H{r["h"]} L{r["l"]} C{r["c"]}' for r in rows)
@@ -193,11 +193,13 @@ def interpret(brent_candles, prev):
               "kort_trend, kort_scenario, lang_trend, lang_scenario. "
               "kort = laatste 14 candles, lang = alle candles. "
               "Trend: een of twee zinnen. Scenario: een of twee zinnen met een concreet prijsniveau en wat het betekent. "
+              "Noem geen datums en geen jaartallen. "
               "Noem geen advies. Verzin geen cijfers die niet in de data staan.\n\n" + table)
     try:
         out = gemini(prompt)
         out["for"] = last_d
         out["sym"] = "BZ=F"
+        out["v"] = 2
         return out
     except Exception as e:
         print("interpretatie mislukt:", repr(e))

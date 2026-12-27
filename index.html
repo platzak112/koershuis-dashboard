@@ -167,12 +167,12 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 <div class="mut" id="tech-cap"></div>
 <div class="tabs"><button id="b1" aria-pressed="true" onclick="view(1)">Laatste handelsmaand</button><button id="b2" aria-pressed="false" onclick="view(2)">Laatste 3 handelsmaanden</button></div>
 <div class="views"><div class="view" id="v1"><h3 class="vt">Laatste handelsmaand</h3>
-<svg id="c" viewBox="0 0 400 370" role="img" aria-label="Brent dagcandles 26 november tot 11 december met steun, weerstand en dalende trendlijn"></svg>
+<svg id="c" viewBox="0 0 400 370" role="img" aria-label="Brent dagcandles met steun, weerstand en trendlijnen"></svg>
 <ul id="ul-kort"></ul>
 <div class="mut" id="noot-kort"></div>
 </div>
 <div class="view" id="v2" hidden><h3 class="vt">Laatste 3 handelsmaanden</h3>
-<svg id="c2" viewBox="0 0 400 370" role="img" aria-label="Brent dagcandles 28 september tot 11 december met steun, weerstand en dalende trendlijn"></svg>
+<svg id="c2" viewBox="0 0 400 370" role="img" aria-label="Brent dagcandles met steun, weerstand en trendlijnen"></svg>
 <ul id="ul-lang"></ul>
 <div class="mut" id="noot-lang"></div>
 </div>
@@ -242,6 +242,7 @@ const trend=(T.down&&T.down.chain.length>1&&T.down.broken===null)?'neerwaarts':(
 const lc=t=>t.charAt(0).toLowerCase()+t.slice(1);
 const hi=Math.max(...C.map(c=>c[1]))*1.05,lo=Math.min(...C.map(c=>c[2]))*0.95;
 const klopt=(t,w)=>{if(!t)return null;t=String(t).replace(/bullish/gi,'opwaarts').replace(/bearish/gi,'neerwaarts');
+if(/\b20\d\d\b|\b\d{1,2}[-\/]\d{1,2}\b|\b(\d{1,2}|begin|eind|midden|half)\s(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)\b/i.test(t))return null;
 if(w!=='neerwaarts'&&/neerwaarts|dalende trend/i.test(t))return null;if(w!=='opwaarts'&&/opwaarts|stijgende trend/i.test(t))return null;
 if((t.match(/\$\s?\d+([.,]\d+)?/g)||[]).some(p=>{const v=parseFloat(p.replace(/[$\s]/g,'').replace(',','.'));return v<lo||v>hi}))return null;return lc(t);};
 const W=w=>'<span class="kl '+(w==='opwaarts'?'up':(w==='neerwaarts'?'dn':'zij'))+'">'+w+'</span>';
@@ -368,6 +369,17 @@ const BASE_LAST='2026-12-17';const CANDLES_DONE=new Set();
 function checkCandle(base,d,v){if(!/^\d{4}-\d{2}-\d{2}$/.test(d||''))return'ongeldige datum';if(d<=base)return'dag bestaat al';if(!Array.isArray(v)||v.length!==4||v.some(x=>typeof x!=='number'||!isFinite(x)))return'geen 4 geldige getallen';const[o,h,l,c]=v;if(!(l<=o&&o<=h&&l<=c&&c<=h))return'waarden kloppen niet';return null;}
 function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).forEach(c=>{if(CANDLES_DONE.has(c.d))return;CANDLES_DONE.add(c.d);k.push([c.o,c.h,c.l,c.c]);L.push([c.o,c.h,c.l,c.c]);});}
 var WORKER_URL='https://hetkoershuis.replay-et.workers.dev';
+// Nieuwe candles en de live koers meteen in beide grafieken en de toelichting.
+function nieuweCandles(vers,live){
+ if(vers&&vers.candles&&vers.candles.length){DATA.candles=vers.candles.slice();DATA.interp=vers.interp;DATA.net=vers.net}
+ const c=DATA.candles.at(-1),p=live&&live.brent;
+ if(c&&p>0&&c.d===vandaag())DATA.candles=DATA.candles.slice(0,-1).concat({d:c.d,o:c.o,h:Math.max(c.h,p),l:Math.min(c.l,p),c:p});
+ data=Object.assign({},data,{candles:DATA.candles});
+ const kort=periode(1,5,DATA.candles.slice(-21)).slice(),lang=periode(3,5,DATA.candles).slice();
+ KORT.splice(0,KORT.length,...kort);LANG.splice(0,LANG.length,...lang);
+ const rij=x=>[x.o,x.h,x.l,x.c];k.splice(0,k.length,...kort.map(rij));L.splice(0,L.length,...lang.map(rij));
+ tekenKort();tekenLang();updateAnalysis();
+}
 btn.onclick=async function(){
  if(btn.disabled)return;
  btn.disabled=true;st.innerHTML='Verversen\u2026';
@@ -379,9 +391,10 @@ btn.onclick=async function(){
   ]);
   vers=res[0];live=res[1];
  }catch(e){}
+ nieuweCandles(vers,live);
  var oud=new Set(((data&&data.items)||[]).map(function(x){return x.url}));
  var nieuwe=(vers&&vers.items)?vers.items.filter(function(x){return !oud.has(x.url)}).length:0;
- if(vers&&vers.last&&vers.hist&&vers.items)data=Object.assign({},data,vers,{candles:data.candles});
+ if(vers&&vers.last&&vers.hist&&vers.items)data=Object.assign({},data,vers,{candles:DATA.candles});
  var liveOk=live&&isFinite(live.brent)&&isFinite(live.wti)&&live.brent>0&&live.wti>0;
  if(liveOk){data.last=Object.assign({},data.last,{brent:live.brent,wti:live.wti});}
  try{render()}catch(e){st.textContent='Weergave mislukt: '+e.message;btn.disabled=false;return;}

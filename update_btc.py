@@ -189,7 +189,7 @@ def interpret(candles_usd, prev):
     if not GEMINI_KEY or not candles_usd:
         return prev
     last_d = candles_usd[-1]["d"]
-    if prev and prev.get("for") == last_d:
+    if prev and prev.get("for") == last_d and prev.get("v") == 2:
         return prev
     rows = candles_usd[-40:]
     table = "\n".join(f'{r["d"]} O{r["o"]} H{r["h"]} L{r["l"]} C{r["c"]}' for r in rows)
@@ -200,10 +200,12 @@ def interpret(candles_usd, prev):
               "kort = laatste 14 candles, lang = alle candles. "
               "Trend: een of twee zinnen. Scenario: een of twee zinnen met een concreet prijsniveau en wat het betekent. "
               "Schrijf prijzen als hele dollars met een punt voor de duizendtallen, bijvoorbeeld $87.234. "
+              "Noem geen datums en geen jaartallen. "
               "Noem geen advies. Verzin geen cijfers die niet in de data staan.\n\n" + table)
     try:
         out = gemini(prompt)
         out["for"] = last_d
+        out["v"] = 2
         return out
     except Exception as e:
         print("interpretatie mislukt:", repr(e))
