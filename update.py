@@ -29,16 +29,42 @@ def gemini(prompt, want_json=True):
             print("Gemini mislukt met", model, repr(e))
     raise last
 
-def candles(ticker):
+def candles(ticker, volumes=None):
     df = yf.download(ticker, period="4mo", interval="1d", progress=False, auto_adjust=False)
     df.columns = [c[0] if isinstance(c, tuple) else c for c in df.columns]
     df = df.dropna(subset=["Open", "High", "Low", "Close"])
+    if volumes is not None:
+        volumes.extend(float(v) for v in df["Volume"].fillna(0))
     out = []
     for idx, row in df.iterrows():
         out.append({"d": idx.strftime("%Y-%m-%d"),
                     "o": round(float(row["Open"]), 2), "h": round(float(row["High"]), 2),
                     "l": round(float(row["Low"]), 2), "c": round(float(row["Close"]), 2)})
     return out
+
+def brent_candles(nu=None):
+    """Candles van één Brent-contract: van de komende contracten dat met de meeste handel.
+    BZ=F plakt twee contracten aan elkaar, wat bij de wissel een gat en een valse koersdaling geeft."""
+    nu = nu or NOW
+    kandidaten = []
+    for k in range(1, 7):
+        jaar, maand = divmod(nu.year * 12 + nu.month - 1 + k, 12)
+        ticker = "BZ%s%02d.NYM" % ("FGHJKMNQUVXZ"[maand], jaar % 100)
+        vol = []
+        try:
+            rows = candles(ticker, vol)
+        except Exception as e:
+            print("Brent-contract mislukt", ticker, repr(e))
+            continue
+        if len(rows) >= 40:
+            kandidaten.append((rows[-1]["d"], sum(vol[-5:]), ticker, rows))
+    if kandidaten:
+        laatste = max(x[0] for x in kandidaten)
+        beste = max((x for x in kandidaten if x[0] == laatste), key=lambda x: x[1])
+        print("Brent-contract", beste[2])
+        return beste[3]
+    print("Geen Brent-contract gevonden, terugval op BZ=F")
+    return candles("BZ=F")
 
 from urllib.parse import quote_plus
 DAGEN_TERUG = 3  # dagen terug voor nieuws; de lijst op de pagina toont dezelfde periode
@@ -214,7 +240,7 @@ def load_old():
 
 old = load_old()
 wti = candles("CL=F")
-brent = candles("BZ=F")
+brent = brent_candles()
 if not wti or not brent:
     print("Geen koersen ontvangen; de vorige gegevens blijven staan.")
     raise SystemExit(0)
