@@ -208,12 +208,13 @@ const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(H[i]>=H[i-1]&&H[i]>=H[i+1]&&C
 return{n,tops,bots,down:lineOf(H,C.map(c=>Math.max(c[0],c[3])),Cl,tops,s0,n),up:lineOf(Lo.map(v=>-v),C.map(c=>-Math.min(c[0],c[3])),Cl.map(v=>-v),bots,s0,n)};}
 // Een trendlijn mag wel door lonten, nooit door de body van een candle.
 // W = lont (ankerpunten), B = buitenkant van de body, Wc = slot.
-// De lijn eindigt op de laatste bevestigde top (of bodem) waarvoor dat kan, en begint zo ver mogelijk terug.
+// De lijn eindigt op de laatste bevestigde top (of bodem) waarvoor dat kan, en begint op de hoogste top (laagste bodem) daarvoor.
+// Tussen die twee punten geen body door de lijn; erna telt alleen het slot.
 function lineOf(W,B,Wc,piv,s0,n){let top=s0;for(let i=s0;i<n;i++)if(W[i]>W[top])top=i;
-const start=[top,...piv.filter(p=>p>top)];
+const start=[top,...piv.filter(p=>p>top)].sort((x,y)=>W[y]-W[x]);
 for(let e=piv.length-1;e>=0;e--){const b=piv[e];
 for(const a of start){if(a>=b||W[b]>=W[a])continue;const sl=(W[b]-W[a])/(b-a);let geldig=true,broken=null;
-for(let i=a+1;i<n;i++){const v=W[a]+sl*(i-a)+1e-9;if(i>b&&Wc[i]>v){broken=i;break}if(B[i]>v){geldig=false;break}}
+for(let i=a+1;i<n;i++){const v=W[a]+sl*(i-a)+1e-9;if(i>b){if(Wc[i]>v){broken=i;break}}else if(B[i]>v){geldig=false;break}}
 if(geldig)return{chain:[a,b],a,b,sl,broken,W};}}
 return{chain:[top],a:top,b:top,sl:0,broken:null,W};}
 function lineSvg(T,C,X,Y){const N=C.length-1;let g='';
