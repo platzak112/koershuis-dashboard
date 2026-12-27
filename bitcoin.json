@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:19+01:00",
+ "updated": "2026-12-27T20:23+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -60,6 +60,12 @@
    "score": 71,
    "usd": 50117.18,
    "eur": 46853.45
+  },
+  {
+   "t": "2026-12-27T20:23+01:00",
+   "score": 64,
+   "usd": 50240.22,
+   "eur": 46957.99
   }
  ],
  "candles": [
@@ -922,13 +928,13 @@
    "o": 49297.46,
    "h": 50240.78,
    "l": 49126.22,
-   "c": 50117.18
+   "c": 50240.22
   }
  ],
  "last": {
-  "score": 71,
-  "usd": 50117.18,
-  "eur": 46853.45,
+  "score": 64,
+  "usd": 50240.22,
+  "eur": 46957.99,
   "usdSlot": 49297.64,
   "eurSlot": 46055.34
  },
@@ -941,7 +947,19 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUIzRmQyZl9pZ2h1ekRmYjkyTHFkQ1NuRzVwemdGNjV1cjdySUpZUXdnYUVHLUpXUVFpaUZWZ3hsaEJLWHVXc0xKdGlaVzZ4U1ByaDJobTdtcXRqTXU4SUgtRHY3Tml3SUdXRjNab2JTNy1kTnMxZHpLTWQwS0lEOFQwVWk5ZTJ5SFBZNnZFRDUzZEJjYUx5czlROWlGa2s?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
+  },
+  {
+   "t": "2026-12-25T09:00+01:00",
+   "ronde": "2026-12-27T19:18+01:00",
+   "tekst": "HMRC-cryptobelastingdeadline: Britse beurzen hebben een zelfcertificaat nodig voor elke bestaande gebruiker vóór 31 dec.",
+   "bron": "Blockchainreporter",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wYlNaaTI5ZHpQYlVWYzNKUEc5NFJjZmF3MUIyZ3IxWm1xZHpEalJPdUxNMTVWNEhMQW9GQm50TW90clRWS1FUZFhpRUpOWktqQnk5ZmZra3dCb1Q5b2VTdTdsZGZ5RFNSR3d4b21wUmdUYk1mTWZVS2hiZEFnZw?oc=5",
+   "bull": false,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-25T09:31+01:00",
@@ -951,7 +969,8 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fcVRLWlF4Wjd6MS1mam9PNndNam1tSUZFNGJIWDZPM3hWeVZUNDNJTkZtekx2WVFBVThnM2ZhWG5YalBKWHRUTWxqSXVGZTBJejU1YlF4ZVY?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   },
   {
    "t": "2026-12-25T10:42+01:00",
@@ -961,7 +980,30 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2dGcmNYaWxWTHlobjh2T2RfWUVOa2tXaFY1OVdZYVZsYVNBUW5ib1ZpTGc5WG1sbDRaZVR3TWh0YnVDdl9yM24wQ1hkNGVnMFFlQ0htR3lvZEhGTjFseGlvTjFOUk1hemxEVFlsWlBRc01xbzB2OUhRby1ZLThKRVV0a0VJcFF6a3B2cGdTQ2JHSGV2U0F5RUE3SDlLczk0bWJCRUdTWTIzaVFzRmMzc2czUzFnUFRBTk5GZlZrNmxXQS0xSWc?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
+  },
+  {
+   "t": "2026-12-25T12:48+01:00",
+   "ronde": "2026-12-27T19:06+01:00",
+   "tekst": "21Shares en ProShares sluiten acht Amerikaanse crypto-ETF's in januari omdat subschalige fondsen kosten niet dekken",
+   "bron": "HedgeCo.Net",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHpLYzE3Q3Q2LW4temRLSlczaVdDWTVxYnBXakRYMS1kbGVMUDR5ZlhBZWVXUGc5Yjg1SUhPbjQ3bkRoaHMyc2FRNmFQSkxwUUFzVmtHYjhraGJiOU9sTFF1QUxGal9mOF93YzFDcmQwLTFETThCNlhabDVfY0p0SVNUbV84aERreDN4UUxrS3l0dm5tMDMzNEMzOXYzenVMUGVrbTZKdWxRQWNyYW9OT3FDNWp1TUl0aDZQSy1mME11VUZwd1NXVXBVb3VvYnRyRkFaVQ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
+  },
+  {
+   "t": "2026-12-25T12:48+01:00",
+   "ronde": "2026-12-27T20:19+01:00",
+   "tekst": "Amerikaanse spot Bitcoin ETF's trekken $281,7 miljoen aan op kerstavond en keren wekelijkse uitstroom om nu Fidelity en BlackRock leiden",
+   "bron": "HedgeCo.Net",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGxrd1I5dElORUdKNVhFUmpHN1JGRmQyelVRWGZxMXppRVpFaDNXRXh6bURQT3hqeFF1dWcxU0xiZ3cwRlRjamVKQjlGUkpqcXNia1ZJbWkzcUpVRnUyUUU2Y29PRnZHM1YxcWx3OC1OT2FHdXhQSDdPTnFQSHQxZFg2X1ZRVXFHTEdkemhwTXdva0VqU1hEOWEzNTNaZ2FQREgyQ0RiNjJFN3RycmUwRUoxeWM3SnozUjZWS25TWFk4cWlGMHR2S0tXV0xGQTlLcmtpS1pLaUFSUDVSWFdHZmdhNFFpQQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-25T13:30+01:00",
@@ -971,17 +1013,74 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   },
   {
-   "t": "2026-12-26T22:11+01:00",
+   "t": "2026-12-25T22:07+01:00",
    "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "China stelt voor om verbod op cryptocurrency-mining uit te breiden naar apparatuur en gerelateerde diensten",
-   "bron": "International Business Times",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wdXc5SVNJSlM0R2x5bF9JblBWSC1ybWU2QkRqOUl4dlZQeE40YnlxekNfY29ySy01aWZnZWtrVHVtdU80NjBQMFRsZ0F1dDJudVFXZUpGYnFXUzJ0WC1ILXAybElpSFQ5NzBOWUZn?oc=5",
+   "tekst": "Russisch hogehuis keurt gevangenisstraffen goed voor niet-geregistreerde Bitcoin-miners, in afwachting van Poetins handtekening",
+   "bron": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNem9EVmk0OXVHQ1hvOHZHaFhCalZSY2swMXJmTHJHVmFCb0hDa3lqSk14Y21YNjhlcmxrMDhuSlI0OUwxLUZIejZFRHduOU1LTGZsNTJzREIxcV84X1QtUWlTb2xNTWNjdlZrdnpuTnExLXlBSGNIZnF3QndUNWFWeg?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": true
+   "zwaar": false,
+   "keus": true
+  },
+  {
+   "t": "2026-12-26T09:14+01:00",
+   "ronde": "2026-12-27T19:18+01:00",
+   "tekst": "China is van plan om opslag en reparatie van Bitcoin-miners te verbieden",
+   "bron": "Altcoin Buzz",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVlZFamNOSkV5WGxBanhNSFo3M1NYUU1tMlpyNUVUU2J2b2Z6UExtTUZ4c2hRelMwREx0WThkbF9uVmFXU2JSWGFScVNwTFRVQjFLTnFRaFNUN3lEXzhiQUFVT25VMU1lRXdGTnp4eG5MbG8?oc=5",
+   "bull": false,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
+  },
+  {
+   "t": "2026-12-26T21:42+01:00",
+   "ronde": "2026-12-27T20:19+01:00",
+   "tekst": "Bitcoin, Ethereum en XRP Whales pompen $1,25 miljard in crypto terwijl VS 48 aan ponzi gelinkte websites aanpakt",
+   "bron": "CryptoRank",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbkEySU1iam5PY2hvd1kyLUoyTlQ5ZHRkU0pzc090YnJVT0cxUWU2dGMyVVBlS0dKa1pIYWZxY1VNTV9wV1pBVENUSk5MS2gwQUpmN3NNZGVFM0E5VHAxWnJ3ekJZdlZPVUg5OThBaEc1bzRKZ1VaNmctMnhqNjJPS2x0MTRsSGR0Y0JWeTJiTk5ZalJNbGxHQ25VNA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
+  },
+  {
+   "t": "2026-12-26T22:01+01:00",
+   "ronde": "2026-12-27T19:04+01:00",
+   "tekst": "Bitmax is van plan zijn hele Bitcoin-treasury te verkopen met een verlies van net iets meer dan 50%",
+   "bron": "PrimeXBT",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczZkQWFPLUI1X2dyUjgtOEZpTzE4UE1QYTJkd0lXVU0td011aS1VVWw1WEl5clhrSzluOURGSDl0THJsSFpXejh2UTJHOGxNZ3dQN19JZDZ5WW00WWt1YUFVRDNESXV0OVp0VTRLUEV0X1BqOUFFUThZeTdkczlKazB6N21Zb0Z2YVBqLVJ2WDVqcGc1Uk9PMkNrN3F1QWxvbi00?oc=5",
+   "bull": false,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
+  },
+  {
+   "t": "2026-12-27T08:01+01:00",
+   "ronde": "2026-12-27T15:08+01:00",
+   "tekst": "Metaplanet-gelieerde wallets ontvangen 2.272 BTC ter waarde van $112,18 miljoen",
+   "bron": "PrimeXBT",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa25JQ0pYVUtkOTJrd0NSUXNheDFJNVR1bDJFVWNvc3dVMXJ3eFZmWkU1MmJSUTQtZ09QbUNSalhCUXU4Mm9MQXZWaWNiOHdpODZITFZkZW42WDVPallwQ3VneERMWEhHRWgyRzFYT0hIeDhwckFlU015azRDNG4yY0xkVHB1ajRHdG9MbkZYM1RmYVlT?oc=5",
+   "bull": true,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
+  },
+  {
+   "t": "2026-12-27T09:00+01:00",
+   "ronde": "2026-12-27T20:19+01:00",
+   "tekst": "NET BINNEN: Bitcoin herovert $50.000",
+   "bron": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX09Ja01YYXo0bHd0MngxWnZ0UGtiQkJSZ2F5cy16Xzh4RElmVWVKNU5lSEU5cXZlZXhsWmRyLXZXM0RqdDlXRk41NndxdHY1Y1JPNlVxbllES3NQcTlSQkI4UW11VVN4SFBkcUFTd0RIdmxLcEE5elh5TWxPS0lTWVRlQ0h6MDg3bks5Q0lR?oc=5",
+   "bull": true,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-27T18:10+01:00",
@@ -991,7 +1090,8 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTR6d0pHRG94cXZha1Y3czFqby03VTFEejNGeU5zYXVRaTh6WnNnR3otZk81eVRQT2ZHOVFaVWtJUGRfblIxck50Q1lKY1l1dmNoN0h5NzVRbW9ma3V5YVNEdkxtR090eVFaRUZsSk5ocWRxTDZiMFl4cmU5UmdwOEl6Q2VGVWhDTFBzRm5KRHZyZw?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   }
  ],
  "archief": [
@@ -1003,7 +1103,8 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUIzRmQyZl9pZ2h1ekRmYjkyTHFkQ1NuRzVwemdGNjV1cjdySUpZUXdnYUVHLUpXUVFpaUZWZ3hsaEJLWHVXc0xKdGlaVzZ4U1ByaDJobTdtcXRqTXU4SUgtRHY3Tml3SUdXRjNab2JTNy1kTnMxZHpLTWQwS0lEOFQwVWk5ZTJ5SFBZNnZFRDUzZEJjYUx5czlROWlGa2s?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   },
   {
    "t": "2026-12-24T22:30+01:00",
@@ -1013,7 +1114,8 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYm11enktcTBkellNUVdTMlZUdFFCdTVsMkhya0w1ZHEycURxczd1elJ1SWU5X0dWZUQ5Y2VlQXpzTHlZN0hPcjN5R0x3Vl94UVhFaXczeUd4cFZKMWFpUW11c3ZyUmZkN1FkeWZIdl9VYnA1VzRSam5xSTZsYzg5enRxdWR4V0FVREVmb25hQTk4SGJGOHBJWHV5RVVsZV9PZG9peEJBaHVrczlNbVhDUmdTcUViZDVWNFNBZWxB?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-24T23:30+01:00",
@@ -1023,7 +1125,8 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2JrdE83TmpBWFZIVFRZVWxaNkJxRnk2YU0tTW93Zm5ZWVplNGtoZ1pYOUoxN0VvYzNMc1F1akdybmtvT0lKd2tzMVc5ckRPS1ctVzMyVmVSdVZJd1NKeGZMUU9sWUc4STZmalByaUZTelpJSjhWbEh6WkVfM2Q2ZGgxUXhQcUt6WHdEYXBvZ000TW1aUW9WNUk0SzJVb3VYNVNtOE55VVBoQWc2MC1qRlFWUnI?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-24T23:41+01:00",
@@ -1033,7 +1136,8 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T01:00+01:00",
@@ -1043,7 +1147,8 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSV09uV1VwZ1VBTkNsQVJuYmFWcEs4S2Q1a2drMVUtb0QzejV0czdIdG1Wel9ockJjQ3lpMU1yaFFyRDY4UW5BWndDNGNZREhVM0drclhfTXVaNVE?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T09:00+01:00",
@@ -1053,7 +1158,8 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wYlNaaTI5ZHpQYlVWYzNKUEc5NFJjZmF3MUIyZ3IxWm1xZHpEalJPdUxNMTVWNEhMQW9GQm50TW90clRWS1FUZFhpRUpOWktqQnk5ZmZra3dCb1Q5b2VTdTdsZGZ5RFNSR3d4b21wUmdUYk1mTWZVS2hiZEFnZw?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-25T09:31+01:00",
@@ -1063,7 +1169,8 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fcVRLWlF4Wjd6MS1mam9PNndNam1tSUZFNGJIWDZPM3hWeVZUNDNJTkZtekx2WVFBVThnM2ZhWG5YalBKWHRUTWxqSXVGZTBJejU1YlF4ZVY?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   },
   {
    "t": "2026-12-25T10:42+01:00",
@@ -1073,7 +1180,8 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2dGcmNYaWxWTHlobjh2T2RfWUVOa2tXaFY1OVdZYVZsYVNBUW5ib1ZpTGc5WG1sbDRaZVR3TWh0YnVDdl9yM24wQ1hkNGVnMFFlQ0htR3lvZEhGTjFseGlvTjFOUk1hemxEVFlsWlBRc01xbzB2OUhRby1ZLThKRVV0a0VJcFF6a3B2cGdTQ2JHSGV2U0F5RUE3SDlLczk0bWJCRUdTWTIzaVFzRmMzc2czUzFnUFRBTk5GZlZrNmxXQS0xSWc?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   },
   {
    "t": "2026-12-25T12:21+01:00",
@@ -1083,7 +1191,8 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T12:48+01:00",
@@ -1093,7 +1202,8 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHpLYzE3Q3Q2LW4temRLSlczaVdDWTVxYnBXakRYMS1kbGVMUDR5ZlhBZWVXUGc5Yjg1SUhPbjQ3bkRoaHMyc2FRNmFQSkxwUUFzVmtHYjhraGJiOU9sTFF1QUxGal9mOF93YzFDcmQwLTFETThCNlhabDVfY0p0SVNUbV84aERreDN4UUxrS3l0dm5tMDMzNEMzOXYzenVMUGVrbTZKdWxRQWNyYW9OT3FDNWp1TUl0aDZQSy1mME11VUZwd1NXVXBVb3VvYnRyRkFaVQ?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-25T12:48+01:00",
@@ -1103,7 +1213,8 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGxrd1I5dElORUdKNVhFUmpHN1JGRmQyelVRWGZxMXppRVpFaDNXRXh6bURQT3hqeFF1dWcxU0xiZ3cwRlRjamVKQjlGUkpqcXNia1ZJbWkzcUpVRnUyUUU2Y29PRnZHM1YxcWx3OC1OT2FHdXhQSDdPTnFQSHQxZFg2X1ZRVXFHTEdkemhwTXdva0VqU1hEOWEzNTNaZ2FQREgyQ0RiNjJFN3RycmUwRUoxeWM3SnozUjZWS25TWFk4cWlGMHR2S0tXV0xGQTlLcmtpS1pLaUFSUDVSWFdHZmdhNFFpQQ?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-25T13:30+01:00",
@@ -1113,7 +1224,8 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   },
   {
    "t": "2026-12-25T15:27+01:00",
@@ -1123,7 +1235,8 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGtNM0w4RDB3bVJMMnZWVThzdERZRWdCNnF0UzgzMW9IVWhsNXdROEo1M1o1Q3lkb1FYZDl0MTZUd2oxbWZ6NGc3Nk5MeEZhSDM3V2FfLWVObUNnVDk4ajdEQnI1TkpXUTJLTk9OOGg3dGhQNDM3eWNDWVdUYk93WlRlN2c3S0cxMmcwZWNKVHBqUTlHWW9OWFBrb3dWTjZSdjZuV3oxSVQ?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T16:11+01:00",
@@ -1133,7 +1246,8 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1U2SDFEQXE3dU16VVVpRW5oWkdhdFhZR0ZsUDBWc0ZrYUwyY1gyWGxBUTB2LTkxZF9OUGhxZGNyNFR3bzE5ODRCNnFzNTBHa3YydzJsZThCenZkZV9sd3Bvb056bF90NlJHSnZiUFB2dlhsR0dfZ0RCZnFrNTdCVU1IQzBta0w0Vm9qNXFn?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T19:08+01:00",
@@ -1143,7 +1257,8 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVdvT0puT2pyUEJqTk9sNXIwREJzODZ2TTFQbUMzOGt5eFdJTzhabjc3T2dzYzdiNEpjcy1SSlBoTUhMN1NuVmlvVnAyNGZrb1FjM1dLSEx6eG5LeDJENmRJd1dQVDI2bEl3R0xtaEE4UjBUOGcwQVhHcTl2eUJwcWI1bXV6dGNvR2pCNTY3Z0F5X0RXUUgtM29TeGpadXB6WHBFSm5fT0FpTzRVUE4ybFZTaXI?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T21:03+01:00",
@@ -1153,7 +1268,8 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcWloTEx6d3hqSTQ5dUhTckF5dW00SG04Y3dVdVByMGVZZ0MtU3BMcFlTTjdYNDN1RWxKSUtBZlZYbFFfc0ZHSF83dXhGR1htRXlkaFgyaUpxempseVR1X3Q2OE9VMFFQVm8yU2RBT1FrNzA3RmJRODNGd2tMUGhEV3ZraHliUWVEQlpR?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T21:05+01:00",
@@ -1163,7 +1279,8 @@
    "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxONTZCcG5fNWxDWjNOZ1NWMFdFS2xtZGVGV1N0MWdvZEFjSDZCeVFxZm5ZWEd6QVJtSXoyaTFEblhDSDJpeWdpTVcyc2hGeGZXb1pqdWg4VmR5NHZSaWhCdjFNWWNxS1JsR0NuZTJ5VnBTMExncFB5Z2pXNFRaYllMMDlxMXJ1RDl4bnh1NzhxUnlLYTBWRU80UFJwRTZ2Nkk2UFRNS1BRZTNlelVIc2xrSHlMcGk2VUJMdXEwWk4yeE9PVWxhclpGbmpjWkF0dExhTmF0VmNhNTI2X2J5OWxBZ0Y0dHRYN05URkw1REF0Y3ZRMzkwd2ZHZjVJM0JwUlVDeWR5TU5GVzh4Wm1IV1dRVmV0MHBkcWxnSk1ReG96ZXlVVHBBX0NZRVkyd1FOYjI2dFY5VHVqZGhhYnM5QTRSMGV3UmtRX00wWmp1X3JtRzR3OWNWd2ZzaUxpVlg5bWU1cDJv0gHoAkFVX3lxTFBCSWExYmk5Ym1zLU55U1NmTWJyZVlBMXBHR2hYRzlZR01XeTlfdHFaVzJtYjk1SmlHYlVzSnZ5WF9YVEswNUNrVUVEbEV1T3MzWUZxWF85Q1MzaWNKNUllellIMnV6ZF83Znd0cTRwcUVVdjZtT2ZKbDRtM0NpNWJqMXlrX3FJdm13N3AxTXpJWE1KeWxHQXpGQ09Ld1g5eEhSUmlZU01GRUhEa21Vd3Q2alhLUHpmVXIzTnVYOTl4MVBqZHNBSXFKOVE4Mm1XX2hRRjZpYmRBUzZyNlV5MWtoVVdDZWJ3NU9abmtPeVJTVEZvMHE5aXdBX3RuQ3FrQkdIZm5pQS1rd3RpdXp1QmwweEdLeTg2VmFWRHBiUzRiT3UzRlRORi15U0lqUDc4U2ZFd1dlRW1NSWRhSGh3a1Z3RmhkVGNQTU1pRWRRWU5oOGJmbUFmeEtnQjJLN3RhOTM5bF9vb2hZVw?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-25T22:07+01:00",
@@ -1173,7 +1290,8 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNem9EVmk0OXVHQ1hvOHZHaFhCalZSY2swMXJmTHJHVmFCb0hDa3lqSk14Y21YNjhlcmxrMDhuSlI0OUwxLUZIejZFRHduOU1LTGZsNTJzREIxcV84X1QtUWlTb2xNTWNjdlZrdnpuTnExLXlBSGNIZnF3QndUNWFWeg?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-25T23:55+01:00",
@@ -1183,7 +1301,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NMHNMMHFELXkxMkR6aW12eGlYZnFlSGtaMmpKLU9GdjJrM3A1RzVGLU1xNDk2aHVFODhDZlBjbFhEc1dMdHpnbm9Xc2l6TDdDUlNFT3huSGNNQkp0MFZpR080V2NkOXFiOWRVc1htbDdWb1JrSWc?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T00:08+01:00",
@@ -1193,7 +1312,8 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMnBxS0dVekg0QWV6X2hhY1ZpN2xWaTd4M29LaHZwX1RBOS00SVNJWVBCOHhBOVBRNUZQa0NYWGlWcENuT05fdXV5eEhOV1RPYmVWMnIyOS1HYXdxWmRxcjliZUNueWt3bHZsTTFmd19hWkVVQ0lGazM2d3podU0?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T09:14+01:00",
@@ -1203,7 +1323,8 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVlZFamNOSkV5WGxBanhNSFo3M1NYUU1tMlpyNUVUU2J2b2Z6UExtTUZ4c2hRelMwREx0WThkbF9uVmFXU2JSWGFScVNwTFRVQjFLTnFRaFNUN3lEXzhiQUFVT25VMU1lRXdGTnp4eG5MbG8?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-26T11:01+01:00",
@@ -1213,7 +1334,8 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0o2VkxHUnk1TkZkX0pvMy1hc1Y1LURHdDVmN0l0VUpSMWZ3d0JuaUtudlhWcHZsQXpHajF2cDZsM0xWYy1kVThqdjZhZy01OEtHY2tKTlZ0Uy0yQXFDTGVHMjVrc2w2MmNMbkhmVl9xeFhHSUNueVBiUHJKOGFaQk9nOFNldkFVZmotV2RYLUoxRTllQXJtRThRYllfYkhpbUdueWFjclVxakdFSERrNU9OQVZqUQ?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T11:02+01:00",
@@ -1223,7 +1345,8 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONlo1VHhhU25JV05JTWZuUGQtZUpfVTNCSDV4bEJUZm9aOVB2XzVvM29BNDJWNk9ZN0lQNzJ2bUFiZkVDZGFjZ21JbG1oa21kalhRLXpGZmV2ajhmcDlwT29hS2I4N1ZKV0NYVEtHR0Jqd1hoeW5TS0EwczZOV2tPUXhwa29LVnRoSVFjcFNvLVRrVkdYazg2RS1LRGdYdjFEa29HUWtmOE4tWE45UHNEbTFfQQ?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T11:04+01:00",
@@ -1233,7 +1356,8 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFFWTXVfMVgzdHlNakl6Zm01X05YYUF2TnhYTjlTYWNnZEtRR1g3X3FmeFhNSXJ5REtOLUJqYzdRUTdLQm1Ld1hCai1SRmk5SGJpdkpDLWlsdW9nNWNZLXc5UHExVjhSa1hIY2hjY2JoUlR6dG15dkF0Z3o3QmVDdGxxWTItVHVYVTV2Qkltcjh0WW5rN1dSMXBfWkVvT20zNlc4OTAweUFabDRUNFB1UkZvcHU?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T11:36+01:00",
@@ -1243,7 +1367,8 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hbk1GdTV6N3VwQ05WU1E3UW45U2NOa0dJbWlXSVJPRzhYazhOQ0RoV3VBUjlTLWEzbEI0TjdvRmhFOXVsR1hOVWQtZEVHNHNLdmtuQ2MtZE02RkYycEJiZmVMZXhLU1ZIZVNweHJDN2xxWmlyaWs5U0F2WFVSUW8?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T11:36+01:00",
@@ -1253,7 +1378,8 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jX3hWYzlrV1FudDQ4YWp3NTl6U1dhS3BsMVhaMHVBZUozVTYwMnpSZzFvQk5MRmgxU3NtYktiWnlZZnZXNDBnMHRNMk5iUk5GTlBUMnNrN25RT3RLUWFiTTlwdXk0VDNOTEpKbnJHVDhHdw?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T11:38+01:00",
@@ -1263,7 +1389,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40aElWdE5CbjZOZEtlYkJpYk44Q3AzY0xWYnBOYmw2T3pIRmZKRUhwaWNrRUZRcDFteHZaWmFxdG9XOVd5YlhPVE5uVVFCSzhiZDQzTG91b0o0cDJXeWJhQ0Zra1JyNzN2RXdUM2p1UGZuOWdiU0E?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T13:00+01:00",
@@ -1273,7 +1400,8 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3g3VE5BaFVjMzRvLUJ2NUppUkN1d3Z4cThmNExtZVVtMGp3c0JSQ0NGRWt5LU96NVdsVF9FOVczTzFSdkdzM24wZHFscjNGRU81SmNlN29ubFd4NVlGaFl3RXRtUUVyeGN6QW9XRWRFRXpXUVRBdzZSS19FMjFKc1JGbVdYakgwTW1XZjl3X3BEazFFdGdWZDJweXZaOXgzVW5FTFJDTzhrSTg?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T13:00+01:00",
@@ -1283,7 +1411,8 @@
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX0tJbmlTUUpKUm1VbWt2MlZ2blFjRFYyNUNwZV9OWkVaWGxSaFl1SFlqTlVBVUU1NDhqRFBSbGFkd2R6Y1VJdk5oa0RMMGxobDB0ZzVSdDhrTlFrQk4wMHI0aGlIVGt0R2dybzVlV0NvZDFMM1lIOUZPSkgydW1XRmVva1hDdDdYWWh5c3liWm0wa08xZ2pER081a204WmlvYk1YbmdrN0lqTEFKM0VKZVFnWDRjZ04tS09SYkJvMDIzTWg0Tk5qRlNDaGdPRkpKWEhYdVZybTFPUlpJUXhUWTE4VGlsTVptVzlZckd3?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T14:54+01:00",
@@ -1293,7 +1422,8 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfV3BoSVJob0s1SFFYNVNGOGQxdkFiS0JUbWpNcW91dnJsaGJ6ejVjb0RJY0R0alZlaDhYYXVMbFQ3NHE5NUFFbmtRTEtDVU5XM2Z1RlhzajFhY3M0dUZud0ZDVWJpSElzLXc?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T15:16+01:00",
@@ -1303,7 +1433,8 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnlNZVRZYzRLT1NSWm5Pa05fSW95Q2FlVy1GcVpjcm5lNTQ3YkZxVk5mV1RIaDVTdVd5ZGM1alRaQkhzandUdEs0eW0xQ01zX0M1enlzeUw4Y2pQTnU5dnZ2WmhmbnJnY0VfckcyYXJFMFRPZDdhUzRjOFllQ0hKMFZiTENhNVM3N1lYNmxWSUNrNXhLUUNuYlJ1VmNsVkV2S3M5TWQ4LVBPVlZ2a0ducGpNaDk5c2V0bU9WS25DS3U?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T16:15+01:00",
@@ -1313,7 +1444,8 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWNNOGJuemxTX0h1VnJ0LXlXNTI2ZnRobkcyM21fOHJlQmc0Ujd5TVVNb1JMZHY4VXJvT1lVR1pQclR5SWJtX25uWC1HSHFaN1hwNVYteVdVVEwtRHhHU3JSSkNxcnVNa0hUajR3WTdoNXdZT2hlNVo3VXRjSDQ4R05aZkRSNjVDSXdnQ2xDZllBR1d6djFOMFBybw?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T20:10+01:00",
@@ -1323,7 +1455,8 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUUgtblFGSHJscHBabmpDZDBlcGxVOEVDWWJBcFZhRUk5XzAzUWJFZDNfLUxCTTBHd3RoUXdqVkxBV3E4TGZYNU1Ka0NPeEltc2MxdmwtLWFZVURTdVV0SVpXMlZZbUpRRmlfSGFtQURmVE1RbHBubm1VSDJkR2YwNlM3b25nd1lxZDRSdzNOdmlVS21Zeko0WklwWTkwREhMRmk5R21FRno5V0pZZzRsTHE1TmFUbzI4NnFJ?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-26T21:42+01:00",
@@ -1333,7 +1466,8 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbkEySU1iam5PY2hvd1kyLUoyTlQ5ZHRkU0pzc090YnJVT0cxUWU2dGMyVVBlS0dKa1pIYWZxY1VNTV9wV1pBVENUSk5MS2gwQUpmN3NNZGVFM0E5VHAxWnJ3ekJZdlZPVUg5OThBaEc1bzRKZ1VaNmctMnhqNjJPS2x0MTRsSGR0Y0JWeTJiTk5ZalJNbGxHQ25VNA?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-26T22:01+01:00",
@@ -1343,7 +1477,8 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczZkQWFPLUI1X2dyUjgtOEZpTzE4UE1QYTJkd0lXVU0td011aS1VVWw1WEl5clhrSzluOURGSDl0THJsSFpXejh2UTJHOGxNZ3dQN19JZDZ5WW00WWt1YUFVRDNESXV0OVp0VTRLUEV0X1BqOUFFUThZeTdkczlKazB6N21Zb0Z2YVBqLVJ2WDVqcGc1Uk9PMkNrN3F1QWxvbi00?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-26T22:11+01:00",
@@ -1353,7 +1488,8 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wdXc5SVNJSlM0R2x5bF9JblBWSC1ybWU2QkRqOUl4dlZQeE40YnlxekNfY29ySy01aWZnZWtrVHVtdU80NjBQMFRsZ0F1dDJudVFXZUpGYnFXUzJ0WC1ILXAybElpSFQ5NzBOWUZn?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": false
   },
   {
    "t": "2026-12-27T00:42+01:00",
@@ -1363,7 +1499,8 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYjY1Skh3UUlkZlk2ZFJfOE5Ma1JKRndGYmtGUDNGcTljcGQ0UTk3bGc0dTl6cjV1TjQ5S3QxZXY1c2lhLVFPUVNqWVJiSmRTMGpGcWFDd2ZoRjA?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T01:05+01:00",
@@ -1373,7 +1510,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNnR0Rlo2SjlBbFd5S2NXVUtuYWVvUG9UV0ZlYWRkWlZnMXlCYTRLUzRPLWFVVEVqSXpfNGhxZXNIUGRpQnRweDJ0LUk1bEdnQ3lnZWsyaDFNQzZqZWNrTEZUanl6dmVDV29xV3NvUUpYWlNxQnc?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T04:43+01:00",
@@ -1383,7 +1521,8 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkZnMHhISm5VYTRCeS1tdkZEak5wRXF4WWRJeGZfV2xyTUgwbVlEQUhCRGUwa2tIS3NOekxVRkllU3dtZHhkbEU3SHo5S1ZSOER2SU1ZdE1Qemoxb21lWmFPbzctRXlMNXprNGNScWtJZ2psdVNhYkxrNkhPeU4zSkh5dGYxcEppM3BnZ1pYN3UycUdkWkhid1F6RWE?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T07:00+01:00",
@@ -1393,7 +1532,8 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mZ0t0NkpKZ1RMUVZfeWVoc0JzQUJHVEpOa0xOOWk4YVJPaGllVzRia3pheUt5MHJzcVdkTGx5WWs0RTdHRXV4ZngyWWJFSVc1Tzh2TE5tZlNfQldnUVZKRUUxQ1pzZ2tkZmtn?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T07:36+01:00",
@@ -1403,7 +1543,8 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXdLSzU5NTM4WWhsNTJTTGhVRklpZnNia2dqck4xbk9pZlJQaFJ0QzFySmFaM0pRQ3JRLWFEVmRmejZPam9lbDA0SWRYZ29DLVZ2YWI2cFR6RHVMdS1ENWRyNlFILWxmcjMxeUlCS000LU5QOGpHc09BZDdUQzV3QmtlYl9ueHZLU0F2Zk10OEdoZkJr?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T08:01+01:00",
@@ -1413,7 +1554,8 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa25JQ0pYVUtkOTJrd0NSUXNheDFJNVR1bDJFVWNvc3dVMXJ3eFZmWkU1MmJSUTQtZ09QbUNSalhCUXU4Mm9MQXZWaWNiOHdpODZITFZkZW42WDVPallwQ3VneERMWEhHRWgyRzFYT0hIeDhwckFlU015azRDNG4yY0xkVHB1ajRHdG9MbkZYM1RmYVlT?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-27T08:25+01:00",
@@ -1423,7 +1565,8 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNjhINmU2RjlUZnN5anAzR0l1WnVFbzg1N2NUaVhGTFhhOVUweEFjbDJzVnAxaHkwVWNVT3JMOHZvdzAxYnlWdmtYeWdqa0RLNVpzMnNVYWd5bGl2YVB3SXl6V2E3VmZnWUdmMFlfWjF4dmk0Y2hZQVFSeGsxRWtsdXNGamIyZw?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T09:00+01:00",
@@ -1433,7 +1576,8 @@
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV2hlU3JxQlBKTVZjanBCSENld0F4SVpyckZ0a1djTU00dzNYaEFpcFZrMVVKN2lrNGZOU0p0OGxZd1JOTjV6dVRROTJncW42ZmtnR2VNVmEzbVQtQ1lfZ0xNWk1EenhtMFVycVlFbFo4ZWRwa2ZQMVBwTU9JWEE3dGRpZVZWMzNNV3loSTFKOF8xQjM2cnlFUUxoVTYtYWVZU1RCd3BsazZtLXp2MVBqM05rbzlwemlxTlZjeTVudXBwQXlLN0lSUlZ0dUtBU1NBMy00dFZUb0hWNUZDZmc0bjVn?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T09:00+01:00",
@@ -1443,7 +1587,8 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX09Ja01YYXo0bHd0MngxWnZ0UGtiQkJSZ2F5cy16Xzh4RElmVWVKNU5lSEU5cXZlZXhsWmRyLXZXM0RqdDlXRk41NndxdHY1Y1JPNlVxbllES3NQcTlSQkI4UW11VVN4SFBkcUFTd0RIdmxLcEE5elh5TWxPS0lTWVRlQ0h6MDg3bks5Q0lR?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": true
   },
   {
    "t": "2026-12-27T10:44+01:00",
@@ -1453,7 +1598,8 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSDdLekpkVUhRM1lYRm1udy0wTTBDYV9EdjA2OVliRU4yZWFnTl9INjdoVG40bVlpTzc0OGp6NTlJcGtCUjJNWXdEblNXdXIzV0NaZUlJUDZkUnl1Vzk3VnJmZnBRanJpQ0VEWTc1UkNLeDlNVTQ5UDltV0E0MzRTNHdBVmpMaGZkcTllVjlMSXdHUDZuZXZHZnFn?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T11:03+01:00",
@@ -1463,7 +1609,8 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbEFNM0RvWmJrYVU2bDVoVU95LWhUNFVmS2ZBbjZUR0xJVzh4M05lY2ZlbEQ4OEczN3ZJUTlWVUtQOHhtQXdIQXRCVHhwRE51c205SkV4ZDJmc2VlLUxsRGgyUk5Za3JaazQ1Qmx1Wmhtbm1aYWZGQjVtVUlWallMQ3JmaUNqZFVESm1sUzJMNDB3NDB0TWdRRTZLVDF2YWhabk9obG9rNEE3UGdwOVlSRENyejRqcFUzTlA3Y2sydFFxN1R2QU53NmFPdUJncWh5?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T13:00+01:00",
@@ -1473,7 +1620,8 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjlValNpMXNaakpQNlFrNHVzNm5jcGFScEhidW5rOWhzNFU4UUxoaDBnRkhERUhEdTFYUUpYWWdDSXROWGxGRGJ2Rl93Rm96UDJJMUgwTE1ReUV2N1ZneGs2WC1NM1BGTjlHd3ptdWNRNllvMmg0WkVmVWJxaTRoakZzalgtRXVBZ2xVSFRaM1VJMlNvZ3hsZnBTTzZleXhjTXVKNVc3Ti1zZDVURWpJYkxhTkJ1TWQ4bC0zdVowX1JENnRSZGdUeTlsZk94bDl6U1pqNXFRNzNEcUlpUnc?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T13:05+01:00",
@@ -1483,7 +1631,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JY1hxeTExcmQ1cndNNnYyNjNMVUMzcjF2Njctdi1yU3VCQjRVLUFGNVRBZTlqa29CU19PeF9OdnRSbjFhNU8zRTl5RlFpT2V2RnZSeXlKdURUQWg3M2twdVQyY3M2dE5RcVlsQnFVVlExZGxQblE?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T14:42+01:00",
@@ -1493,7 +1642,8 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2lGRTFWV0Y3VkYyMFlXcjZpb0hwRWt4RzNmaXNVVWhKMWhYWjZLOUNXWENGcTZHcWZtQkpLM3lVZ0ZBWWxxaGdiZzNXSmZFUHdnVjFEb2pUc2xuTFNocW1OZUo1WWxvZlV3bHltb3ozTFRmZnFDdWYwaXhTRVhlV2dSMmVGZzNYTFFlYWswenJBQzJETHdj?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T18:10+01:00",
@@ -1503,7 +1653,8 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTR6d0pHRG94cXZha1Y3czFqby03VTFEejNGeU5zYXVRaTh6WnNnR3otZk81eVRQT2ZHOVFaVWtJUGRfblIxck50Q1lKY1l1dmNoN0h5NzVRbW9ma3V5YVNEdkxtR090eVFaRUZsSk5ocWRxTDZiMFl4cmU5UmdwOEl6Q2VGVWhDTFBzRm5KRHZyZw?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": true
+   "zwaar": true,
+   "keus": true
   },
   {
    "t": "2026-12-27T19:32+01:00",
@@ -1513,7 +1664,8 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeTh0ck13MXA1aTFpX3dUX0xFcGlvTkR5T1drVU1vRkRhVDZpWWJJVkVXQTRjVUVxNzVUc245OFhOQ2hWSV9kWHNHVm04ckluMXNFWGF1MDB1VDBrM1BZRF9aY2FDRHFzbE1iYTNGdWZscUViN3dUYUlTSTd3dkUyUW5VOTlCaG0xaHFyR205dHJCZ1BESHI1aTRpQkM5S3JHWmRIZElpOHI3NHpfU3JicUo4UGdLSVZDYng4SmN4NU8zQWlYaVFZODM2OG0?oc=5",
    "bull": false,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T19:59+01:00",
@@ -1523,7 +1675,8 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   },
   {
    "t": "2026-12-27T20:09+01:00",
@@ -1533,7 +1686,8 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHZmd0NvaG4wZV9wR3V6ZzJZRk92UERIS3RrTWt1cFhrQTdUU0VFS2poOVdTN1lfLU1qQ0paeWNYc2Q0MGNZZi1DWlNueDl3MDlYTFBoOE0teXJYbGxnUnpQM2FjVHQ0Wm15VWF0Rm9OQ1hOdXNnSHRpT2JNSm1HYlFFWHJIOTJab09XVDNWSGQ1SVRyWERnT2VvSFE1N0hYSGc?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false
+   "zwaar": false,
+   "keus": false
   }
  ],
  "interp": {
@@ -1550,6 +1704,12 @@
   "halving": "2028-04-13T21:59+02:00"
  },
  "tr2": {
+  "Bitcoin price on 27 Dec at 2:15 pm ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoin prijs op 27 dec om 14:15 uur ET Voorspelling & Kansen - Bitcoin",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "BTC price range on Dec 27, 2026 at 3pm EST Crypto Prediction Market": {
    "nl": "BTC-prijsbereik op 27 december 2026 om 15:00 uur EST Crypto Voorspellingsmarkt",
    "r": "neutraal",
@@ -1607,12 +1767,6 @@
   "Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corporate Treasury Exits": {
    "nl": "Bitcoin-prijs staat voor historische verliesreeks van 2 jaar te midden van kwantumbeveiligingsangst, AI-pivots van BTC-miners en uitstroom uit bedrijfsreserves",
    "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin price Today at 1:40 pm ET Prediction & Odds - Bitcoin": {
-   "nl": "Bitcoin-prijs Vandaag om 13:40 uur ET Voorspelling & Kansen - Bitcoin",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -1739,6 +1893,12 @@
   "Crypto ETFs: While Bitcoin and Ethereum Shed $9.27 Billion, XRP and Solana Hold Firm": {
    "nl": "Crypto ETF's: Terwijl Bitcoin en Ethereum $9,27 miljard verloren, houden XRP en Solana stand",
    "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin needs to close above $87,509 on New Year's eve to finish 2026 higher. Here's your year-end scoreca": {
+   "nl": "Bitcoin moet op oudejaarsavond boven de $87.509 sluiten om 2026 hoger te eindigen. Hier is je jaareinde scorekaart",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -1952,10 +2112,10 @@
    "breaking": false,
    "v": 2
   },
-  "JUST IN: Bitcoin reclaims $50,000 🚀": {
-   "nl": "NET BINNEN: Bitcoin herovert $50.000 🚀",
+  "Viral Altcoin Explodes by 13% as Bitcoin (BTC) Eyes $50K Again: Weekend Watch": {
+   "nl": "Virale altcoin explodeert met 13% terwijl Bitcoin (BTC) opnieuw mikt op $50K: Weekendwacht",
    "r": "opwaarts",
-   "breaking": true,
+   "breaking": false,
    "v": 2
   },
   "$Bitcoin (BTC.CC)$ last fill in": {
@@ -2594,12 +2754,6 @@
    "breaking": false,
    "v": 2
   },
-  "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings": {
-   "nl": "CZ passeert Satoshi Nakamoto, Tether's Devasini neemt tweede plaats in cryptorijkdom-ranglijst",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "10 Bitcoin Miners and Data Center Colocation Firms Commercialize 1.5 GW of AI Capacity, With CoreWeave Leading": {
    "nl": "10 Bitcoin-miners en datacenter-colocatiebedrijven commercialiseren 1,5 GW aan AI-capaciteit, met CoreWeave voorop",
    "r": "neutraal",
@@ -2866,9 +3020,9 @@
    "eur": 46055.34
   },
   "2026-12-27": {
-   "score": 71,
-   "usd": 50117.18,
-   "eur": 46853.45
+   "score": 64,
+   "usd": 50240.22,
+   "eur": 46957.99
   }
  }
 }
