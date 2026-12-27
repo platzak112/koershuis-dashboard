@@ -57,12 +57,12 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 - **Lange grafiek**: de laatste 3 maanden, op dezelfde manier. Knop: "Laatste 3 handelsmaanden". `update.py` haalt daarom 4 maanden op.
 - De grafiek schaalt mee met de breedte van het blok. De candles schalen mee (korte grafiek 65% van de ruimte per candle, lange 70%). De lettergrootte in de grafiek blijft gelijk.
 - Er zijn geen stipjes bij toppen en dalen. Het rode rondje bij een doorbroken trendlijn blijft wel.
-- Steun- en weerstandslijnen en de toelichting (Trend, Uitbraak, Recent, Steun, Weerstand, Scenario) worden berekend uit de candles. Gemini mag de tekst alleen aanvullen als die klopt met de berekende richting en prijzen.
+- Steun- en weerstandslijnen en de toelichting (Trend, Uitbraak, Recent, Steun, Weerstand, Scenario) worden volledig berekend uit de candles. Er komt geen Gemini-tekst meer in de toelichting (dat gaf tegenstrijdigheden).
 
 ## Trendlijnen (afgesproken theorie)
 
 - Een top is pas bevestigd als de volgende candle omlaag sluit (slot onder open). Een bodem is pas bevestigd als de volgende candle omhoog sluit.
-- Voor trendlijnen ligt een top of dal altijd op de body (open of slot), nooit op een lont; een trendlijn mag door lonten. Steun en weerstand blijven op de lonten. De lijn loopt naar de laatste bevestigde top (of bodem) in de grafiek waarvoor dat kan. Het beginpunt is de eerdere top (bodem) die de meeste raakpunten geeft: bevestigde toppen binnen een halve gemiddelde candlegrootte van de lijn; bij gelijke stand de hoogste top (laagste bodem). Tussen begin en eind mag hij nooit door de body van een candle; erna telt alleen het slot: een slot voorbij de lijn is een doorbraak.
+- Voor trendlijnen ligt een top of dal altijd op de body (open of slot), nooit op een lont; een trendlijn mag door lonten. Ook steun en weerstand liggen op de bodies. De lijn loopt naar de laatste bevestigde top (of bodem) in de grafiek waarvoor dat kan. Het beginpunt is de eerdere top (bodem) die de meeste raakpunten geeft: bevestigde toppen binnen een halve gemiddelde candlegrootte van de lijn; bij gelijke stand de hoogste top (laagste bodem). Tussen begin en eind mag hij nooit door de body van een candle; erna telt alleen het slot: een slot voorbij de lijn is een doorbraak.
 - Dalende lijn: van een hogere naar een latere, lagere bevestigde top, doorgetrokken met dezelfde helling tot de laatste candle. Stijgende lijn is het spiegelbeeld met bodems.
 - Na een doorbraak krijgt de lijn een rood rondje; een nieuwe bevestigde top of bodem levert volgens dezelfde regel een nieuwe lijn op.
 - Staat er geen geldige lijn in de data, dan tekent de pagina er geen. Dat is bedoeld.

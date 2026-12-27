@@ -202,13 +202,12 @@ button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;paddi
 </main>
 <script>document.write('<script src="data.js?t='+Date.now()+'"><\/script>')</script>
 <script>
-function trendInfo(C){const n=C.length,s0=Math.max(0,n-60);const H=C.map(c=>c[1]),Lo=C.map(c=>c[2]),O=C.map(c=>c[0]),Cl=C.map(c=>c[3]);
-const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(H[i]>=H[i-1]&&H[i]>=H[i+1]&&Cl[i+1]<O[i+1])tops.push(i);if(Lo[i]<=Lo[i-1]&&Lo[i]<=Lo[i+1]&&Cl[i+1]>O[i+1])bots.push(i);}
+// Een top of dal ligt altijd op de body (open of slot), nooit op een lont. Geldt voor trendlijnen, steun en weerstand.
+function trendInfo(C){const n=C.length,s0=Math.max(0,n-60);const O=C.map(c=>c[0]),Cl=C.map(c=>c[3]);
+const BH=C.map(c=>Math.max(c[0],c[3])),BL=C.map(c=>Math.min(c[0],c[3]));
+const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(BH[i]>=BH[i-1]&&BH[i]>=BH[i+1]&&Cl[i+1]<O[i+1])tops.push(i);if(BL[i]<=BL[i-1]&&BL[i]<=BL[i+1]&&Cl[i+1]>O[i+1])bots.push(i);}
 const tol=C.slice(s0).reduce((t,c)=>t+c[1]-c[2],0)/(n-s0)/2;
-// Trendlijnen: een top of dal ligt op de body (open of slot), niet op de lont.
-const BH=C.map(c=>Math.max(c[0],c[3])),BL=C.map(c=>Math.min(c[0],c[3])),lt=[],lb=[];
-for(let i=s0+1;i<n-1;i++){if(BH[i]>=BH[i-1]&&BH[i]>=BH[i+1]&&Cl[i+1]<O[i+1])lt.push(i);if(BL[i]<=BL[i-1]&&BL[i]<=BL[i+1]&&Cl[i+1]>O[i+1])lb.push(i);}
-return{n,tops,bots,down:lineOf(BH,Cl,lt,s0,n,tol),up:lineOf(BL.map(v=>-v),Cl.map(v=>-v),lb,s0,n,tol)};}
+return{n,tops,bots,down:lineOf(BH,Cl,tops,s0,n,tol),up:lineOf(BL.map(v=>-v),Cl.map(v=>-v),bots,s0,n,tol)};}
 // Een trendlijn mag wel door lonten, nooit door de body van een candle.
 // W = buitenkant van de body (ankerpunten), Wc = slot, tol = hoe dicht een top (bodem) bij de lijn moet komen om te tellen.
 // De lijn eindigt op de laatste bevestigde top (bodem) waarvoor dat kan. Als begin telt de top met de meeste raakpunten;
@@ -231,7 +230,8 @@ pr(T.down,-1);pr(T.up,1);
 return g;}
 const vandaag=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});
 function analyseTxt(C,lastD){if(C.length<3)return null;const last=C[C.length-1],prev=C[C.length-2],N=niveaus(C),live=lastD===vandaag();
-const richting=(N.top!==undefined&&last[3]>N.top)?'opwaarts':((N.bodem!==undefined&&last[3]<N.bodem)?'neerwaarts':'zijwaarts');
+const boven=N.top!==undefined&&last[3]>N.top,onder=N.bodem!==undefined&&last[3]<N.bodem;
+const richting=(boven&&(!onder||N.topI>N.bodemI))?'opwaarts':(onder?'neerwaarts':'zijwaarts');
 let brk=dl(lastD)+(live?' staat Brent op ':' sloot Brent op ')+usd(last[3]);
 if(richting==='opwaarts')brk+=', boven de laatste top van '+usd(N.top)+'.';
 else if(richting==='neerwaarts')brk+=', onder de laatste bodem van '+usd(N.bodem)+'.';
@@ -241,23 +241,27 @@ else if(richting==='neerwaarts')sc='zolang de koers onder '+usd(N.bodem)+' sluit
 else sc=(N.top!==undefined&&N.bodem!==undefined)?'een slot boven '+usd(N.top)+' wijst omhoog, een slot onder '+usd(N.bodem)+' wijst omlaag.':'er is nog geen duidelijke top of bodem.';
 return{brk,richting,sc,recent:'vorige candle sloot op '+usd(prev[3])+', laatste '+(live?'stand ':'slot ')+usd(last[3])+' met een hoogste koers van '+usd(last[1])+'.',
 weer:N.res.length?N.res.map(usd).join(', ')+'.':'geen eerdere top boven de koers.',steun:N.sup.length?N.sup.map(usd).join(', ')+'.':'geen eerdere bodem onder de koers.'};}
-function buildUl(C,lastD,pre){const a=analyseTxt(C,lastD);if(!a)return '';const ip=(DATA.interp&&DATA.interp.for===lastD)?DATA.interp:null;const T=trendInfo(C);const first=C[0],last=C[C.length-1];
+// De hele toelichting wordt uit de candles berekend, zodat tekst en grafiek altijd hetzelfde zeggen.
+function buildUl(C,lastD){const a=analyseTxt(C,lastD);if(!a)return '';const T=trendInfo(C);const first=C[0],last=C[C.length-1];
 const pctN=(last[3]-first[3])/first[3]*100;const pct=Math.abs(pctN).toFixed(1).replace('.',',');
 const laatste=C.slice(-10),ma=laatste.reduce((x,c)=>x+c[3],0)/laatste.length;
-const trend=(T.down&&T.down.chain.length>1&&T.down.broken===null)?'neerwaarts':((T.up&&T.up.chain.length>1&&T.up.broken===null)?'opwaarts':'zijwaarts');
-const lc=t=>t.charAt(0).toLowerCase()+t.slice(1);
-const hi=Math.max(...C.map(c=>c[1]))*1.05,lo=Math.min(...C.map(c=>c[2]))*0.95;
-const klopt=(t,w)=>{if(!t)return null;t=String(t).replace(/bullish/gi,'opwaarts').replace(/bearish/gi,'neerwaarts');
-if(/\b20\d\d\b|\b\d{1,2}[-\/]\d{1,2}\b|\b(\d{1,2}|begin|eind|midden|half)\s(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)\b/i.test(t))return null;
-if(w!=='neerwaarts'&&/neerwaarts|dalende trend/i.test(t))return null;if(w!=='opwaarts'&&/opwaarts|stijgende trend/i.test(t))return null;
-if((t.match(/\$\s?\d+([.,]\d+)?/g)||[]).some(p=>{const v=parseFloat(p.replace(/[$\s]/g,'').replace(',','.'));return v<lo||v>hi}))return null;return lc(t);};
+const lijn=i=>i.chain.length<2?0:(i.broken===null?1:2),d=lijn(T.down),u=lijn(T.up);
+let trend='zijwaarts',uitleg;
+if(d===1&&u===1)uitleg='de koers zit tussen een dalende toplijn en een stijgende bodemlijn';
+else if(d===1){trend='neerwaarts';uitleg='de lijn over lagere toppen is intact'+(u===2?' en de lijn over hogere bodems is doorbroken':'')}
+else if(u===1){trend='opwaarts';uitleg=d===2?'de lijn over lagere toppen is doorbroken en de lijn over hogere bodems is intact':'de lijn over hogere bodems is intact'}
+else if(d===2)uitleg='de lijn over lagere toppen is doorbroken';
+else if(u===2)uitleg='de lijn over hogere bodems is doorbroken';
+else uitleg='er is nu geen geldige trendlijn';
+const tegen=(trend==='opwaarts'&&pctN<0)||(trend==='neerwaarts'&&pctN>0);
+uitleg+='; over de hele periode staat de koers '+(tegen?'nog wel ':'')+pct+'% '+(pctN<0?'lager':'hoger')+' (vanaf '+usd(first[3])+').';
+const binnen=(a.richting==='opwaarts'&&trend==='neerwaarts')?' Dit is een opleving binnen de dalende trend.':((a.richting==='neerwaarts'&&trend==='opwaarts')?' Dit is een terugval binnen de stijgende trend.':'');
 const W=w=>'<span class="kl '+(w==='opwaarts'?'up':(w==='neerwaarts'?'dn':'zij'))+'">'+w+'</span>';
-const tt=klopt(ip&&ip[pre+'_trend'],trend),st=klopt(ip&&ip[pre+'_scenario'],a.richting);
-let h='<li><b>Trend:</b> '+W(trend)+', '+(tt||((trend==='opwaarts'?'de lijn over hogere bodems is intact':(trend==='neerwaarts'?'de lijn over lagere toppen is intact':'er is nu geen intacte trendlijn'))+'; sinds de eerste candle ('+usd(first[0])+') staat de koers '+pct+'% '+(pctN<0?'lager':'hoger')+'.'))+'</li>';
+let h='<li><b>Trend:</b> '+W(trend)+', '+uitleg+'</li>';
 h+='<li><b>Gemiddelde:</b> '+laatste.length+'-daags gemiddelde '+usd(ma)+'.</li>';
 h+='<li><b>Uitbraak:</b> '+a.brk+'</li><li><b>Recent:</b> '+a.recent+'</li>';
 h+='<li><b>Steun:</b> '+a.steun+'</li><li><b>Weerstand:</b> '+a.weer+'</li>';
-h+='<li><b>Scenario:</b> '+W(a.richting)+', '+(st||a.sc)+'</li>';return h;}
+h+='<li><b>Scenario:</b> '+W(a.richting)+', '+a.sc+binnen+'</li>';return h;}
 function updateAnalysis(){try{const lastD=((DATA.candles||[]).at(-1)||{}).d||BASE_LAST;
 
 const begin=dl(LANG[0].d);
@@ -268,14 +272,15 @@ const bron=' Bron: Yahoo Finance, Brent-future.'+(lastD===vandaag()?' De laatste
 document.getElementById('noot-kort').textContent='Dagcandles van '+dl(KORT[0].d)+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('noot-lang').textContent='Dagcandles van '+begin+' t/m '+dl(lastD)+'.'+uitleg+bron;
 document.getElementById('tech-cap').textContent=(lastD===vandaag()?'Koersen t/m vandaag, ':'Koersen t/m slot ')+new Date(lastD+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})+'.';
-document.getElementById('ul-kort').innerHTML=buildUl(k,lastD,'kort');
-document.getElementById('ul-lang').innerHTML=buildUl(L,lastD,'lang');
+document.getElementById('ul-kort').innerHTML=buildUl(k,lastD);
+document.getElementById('ul-lang').innerHTML=buildUl(L,lastD);
 }catch(e){console.error(e);document.getElementById('st').textContent='Toelichting mislukt: '+e.message}}
 const usd=v=>'$'+v.toFixed(2).replace('.',',');
 function dl(d){return new Date(d+'T12:00:00').toLocaleDateString('nl-NL',{day:'numeric',month:'short'}).replace('.','');}
 function niveaus(C){const T=trendInfo(C),slot=C[C.length-1][3];
-return{res:[...new Set(T.tops.map(i=>C[i][1]).filter(v=>v>slot))].sort((a,b)=>a-b).slice(0,2),sup:[...new Set(T.bots.map(i=>C[i][2]).filter(v=>v<slot))].sort((a,b)=>b-a).slice(0,2),
-top:T.tops.length?C[T.tops[T.tops.length-1]][1]:undefined,bodem:T.bots.length?C[T.bots[T.bots.length-1]][2]:undefined};}
+return{res:[...new Set(T.tops.map(i=>Math.max(C[i][0],C[i][3])).filter(v=>v>slot))].sort((a,b)=>a-b).slice(0,2),sup:[...new Set(T.bots.map(i=>Math.min(C[i][0],C[i][3])).filter(v=>v<slot))].sort((a,b)=>b-a).slice(0,2),
+top:T.tops.length?Math.max(C[T.tops.at(-1)][0],C[T.tops.at(-1)][3]):undefined,bodem:T.bots.length?Math.min(C[T.bots.at(-1)][0],C[T.bots.at(-1)][3]):undefined,
+topI:T.tops.at(-1),bodemI:T.bots.at(-1)};}
 function schaal(C){const N=niveaus(C),T=trendInfo(C),eind=[];[[T.down,1],[T.up,-1]].forEach(([i,f])=>{if(i&&i.chain.length>1)eind.push(f*(i.W[i.a]+i.sl*(C.length-1-i.a)))});
 const hi=Math.max(...C.map(c=>c[1]),...N.res),lo=Math.min(...C.map(c=>c[2]),...N.sup),m=(hi-lo)*0.05||1;return v=>15+(hi+m-v)*320/(hi-lo+2*m);}
 var VW=400;
