@@ -193,6 +193,11 @@ KOERSBERICHT = re.compile(
     r".{0,60}?(\b(daal[td]|dalen|stijgt|stijgen|zakt|zakken|klimt|klimmen|springt|keldert|kelderen|wint|verliest|"
     r"levert winst|trekt zich terug|op weg naar|raakt|hoger|lager|slot|sluit)\b|\d+([.,]\d+)?\s?%)", re.I)
 
+# Beurzen, fondsen, koersprognoses en opinie: nooit breaking nieuws.
+GEEN_NIEUWS = re.compile(
+    r"\b(sensex|nifty|uso|etf|etv|futures|vat\b.{0,3}rs|analyse|opinie|terugblik|koersdoel)\b|\brs ?\d|"
+    r"olieprijs(prognose|verwachting|voorspelling)|prij(s|zen) (van )?(de )?ruwe[- ]olie|prijzen ruwe olie", re.I)
+
 def selecteer(archive):
     """Strenge tweede selectie: alleen berichten die de markt echt kunnen bewegen, elke gebeurtenis één keer."""
     todo = [a for a in archive if "keus3" not in a]
@@ -352,7 +357,8 @@ for a in archive:
 archive = uniek
 selecteer(archive)
 # getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
-gekozen = [a for a in archive if a.get("keus3", True) and not KOERSBERICHT.search(a.get("tekst", ""))]
+gekozen = [a for a in archive if a.get("keus3", a.get("keus2", True))
+           and not KOERSBERICHT.search(a.get("tekst", "")) and not GEEN_NIEUWS.search(a.get("tekst", ""))]
 print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
 def bronweging(a):
