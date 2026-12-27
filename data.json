@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:07+01:00",
+ "updated": "2026-12-27T19:17+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -286,6 +286,12 @@
   {
    "t": "2026-12-27T19:07+01:00",
    "score": 55,
+   "brent": 87.94,
+   "wti": 80.63
+  },
+  {
+   "t": "2026-12-27T19:17+01:00",
+   "score": 52,
    "brent": 87.94,
    "wti": 80.63
   }
@@ -881,7 +887,7 @@
   }
  ],
  "last": {
-  "score": 55,
+  "score": 52,
   "brent": 87.94,
   "wti": 80.63,
   "brentSlot": 88.45,
@@ -961,12 +967,192 @@
    "breaking": true
   },
   {
+   "t": "2026-12-25T01:43+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Handelaren zetten 760 miljoen dollar in op dalende olie in afwachting van Hormuz-aankondiging",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDdVU2NxNHdNSC11d3lLaEhabERiamczVGhtNy1TaXNPb0ZHa1A4Mk5aeThSZTRRSTExOW9lRER6RDRfTG9XOG43NVF1dnNQcHZCQmhDXzA1R05xQlJrSGF6X3lBWm1iZ3cyNUtxdEVlVmlwRWUycEpjREFnTmFxNXpWUWR1R3hKdW43Q21nc0JGUXE3TGhIbkdWUlVqeDNsV0RSTkZuSQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T05:16+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Benzine- en olieprijzen vandaag, 25 december: Dalen tegelijkertijd",
+   "bron": "Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0F0QWlsMmE0V291V21yZk5lV2VPX3V2V3ROVXFHdXdzT1pKemV0T0lBRmx4cnRLYWg0akR2akRzR1dDUUJMX2UxbVpOOFV2SU91Zk9TdUlyR2hvLXRkU3JUNzdkZHRFeVR0dUk0Yk1aSjF3d2YycGQzbFNxcFdIc2ljRHQxWGd6amgwM25Db1o?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T05:31+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Olie levert winst in doordat handelaren Oman-Iran gesprekken afwegen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkRDMFpXeE42Qm9QVHJRRG9GYkVKMm44QnBJZmVLUHZXZXRkWUI0VUQ2ZUEwX1BXVm9FYjZtMk5hTVhHdWlBZ2twN2tFN21xaUg0NGpxTG90dEQ1ZlhfNnJhZkc2NURoVVJXVTVjOXVkV0FZZWQ4WTQ1TTVpZE5RMVV0bG55Zw?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T05:57+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Trump vernieuwt aanval op OPEC voorafgaand aan productieoverleg van de groep",
+   "bron": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Nkem4zVjlKMDZfc2RxbWtpcEVYRF9vUkl2cG1mZXZXY1dNRnRNRjVJamY0TF93cUFDQWNQQ3BXMkFYOUQzVHVaaHZlNlFvTG1GMkFiX0lMWjNmb3pTS3JFMWNrV0w3QUtOOTQxTmtRUGlZX2RIS1owUndBV0tzLVpIS3FmV19RTDlJcEppUnZpMWh6WE9LVXoyQWc4Yl9LSWFz?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T08:12+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Japans Eneos voert ongeplande stilstand uit van Negishi ruwe-olie destillatie-eenheid",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T08:39+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Scott Bessent betwist Iraanse bewering dat tankers mijnen hebben geraakt - United States Brent Oil Fund, LP ETV (ARCA:B",
+   "bron": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMzB3VThzTFJadmlSYzNFdU9BR01rMEpLT0dCVGF1WU93V0RUc2ZfaWRHWmtVX3VBLWFwQ3M1M21VcWJNRjJCNHZUS2Jlb1o5WDNEeWFDcjExZXJpNkt4Wk8zM3k0dzFaSnlMQ3g4SmhqT0wwbTdPUjFlZDd5ckhSR0g1azdhY3Z0OHJ6Rm5hWWlYN3lJVzNKSkhVRG5ZNFhqVlJVUkdxWFhvbTVBWklvUWhQdW5IclRtcnRuUEhfMVd3WENNejR2cTNpTk9yUQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T09:06+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Ruwe olie trekt zich terug nu tankeraanvallen botsen met Amerikaanse uitlatingen over Iran",
+   "bron": "Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlAzZ3lVSTVaLW1ZMjVtRnBSLTVSRUJfR0hySlZGbXJaMUVwTkhqSF9PYXhZeFg4b1VGV1QzLTR1cjc0YUpfNkw2clVuWkRYcVk4c0Ryb2ZvREZ1UVBUeklEYnRkQzJpUVp5VG5sa0xuUG9WVldJVzZRYjB6TDdlNlRSUlY2emNTNldrQWpiNmtWUFNjQmwzNTIwdUpwdWo4cHp1aE90RGNMbTlYLTZr?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T09:29+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Schepen die Straat van Hormuz passeren dalen tot 5 per dag in het weekend",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDVVc3NmUUgyRnhCMkE5UXQyaC1mTTI0cWdxemRZc25ha0o0NldQRmVNWThBeFF6X29KQ3ZmaUN3RDlUZHVGUlMybF9PZjBtSFFEUmdmVFltTXlRY0NJYjdla3FYSkkzSFp3MU1YTDJYRUNWWHNWOW00T0x5X0ZZQkZfOS04bjBKbDg0RDJGS2psT24tRnJybTJR?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T09:48+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Aantal actieve Amerikaanse olie- en gasboringen stijgt tot hoogste niveau sinds maart 2025, aldus Baker Hughes",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjZxX2NoODIxaWkzREhrRUM1bnBIWEdsN1JsTVRhNWN0SXM1REltRlU4THdyN2hSNzhvaXBFb2dEcHR6YTVyVksta2RKMlNaTnQyWjRIVkd6WVNNTEJwVVdZenVpWkJnNmhpbE1VZVlIZDJQZ1ZTYlpDWUg4UHNlZTRRa3pTellqUHZrenhPNVNuRmkwal83VlhOei0yY3JQSGVfcnpxUDdMWnc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T10:04+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Iran verklaart Straat van Hormuz gesloten nadat 'ongeautoriseerd' schip wordt geraakt",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T10:05+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "OPEC verlaagt prognose voor wereldwijde olievraagstijging in 2026 verder",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0tBMU1NQVpTRFhNRDlwN2pXMFpJVnJFY19FSTltWVhkUExTSU1UWHozai1lZFNpTXIzN3ZPQjFWRTJyVV9QSFNCSVY3MW9zZVBNcWRSdWV4X3hLbV80R2wxUmlwTEU0WTZ6SGQtV3VvSTRKZjZGOFhQSmgyRF9wNVpjYTQybkYzOVdNRHRRQ0RYVWxzcWc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T11:04+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Goldman verlaagt olieprijsvoorspellingen vanwege akkoord om Straat van Hormuz te heropenen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T11:12+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "VS richt zich op mijnenleggende schepen in de Straat van Hormuz te midden van blokkade die wereldwijde oliemarkten verstoort - ABC News",
+   "bron": "Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T12:35+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "VS dringt aan op meer verkeer in Hormuz tijdens industriebijeenkomst, aldus bronnen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0tDM1dMeHI1QkRYNkRFYWxHdTdtRVc4cVo1VzRoZURkLU1tamZEOFcwSmh6THpaVHZGOHc2S0ZmX0x6LXF5MG1tOFVOR2F3YmJORHA1NnRfS1BDYU9yNzNmejN2WmxzY1dVcEN2TjhVLWY2elBqQnliZVpfcDE0ZDQ4WkJvSUtrMHBQUFVBblR6dzlBRkdKS0FzVWNHanAxaWc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T13:04+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Banken verhogen olieprijsprognoses vanwege aanhoudende verstoringen in de Golf",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkJCUnJ0UGhBRDNCcWRtN1QzR2h5eEl4TEoxWGVaaVowMXA5NWxtM19jYnA5OUtYanNlZTloLUM2VFZTenhiazU5M1VjWU1vM2JXVTM4bUd6NG9FMnlQMWlDRVpWalJIQTY0V2c0QS1KeWdtQVFHa184aW56NEdGMWdPNi1kLUM5eW1YU0xJLU83ZkFWd1E?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T14:01+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-25T14:50+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "Olieprijzen dalen 4% nadat Qatar en Bessent hoop wekken op deal tussen VS en Iran",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjZicmtPeG9nUzk1bG9iLVhUS2ppUllzcGhEVDdGWUV5UkZtWUEwUUQyYmttTl81SFNxa3BOM09KaFpIU1VkcG84N0NhUW5oOTFNSkdHUHhka0drVDl6czUzdjRMd3F0djJhRWNNS3F2UEtrUDJNc3I2Z0dzWC1MS2g0Vk1kS0xoc2pQTHVQZ1pUTUl0dWw4?oc=5",
    "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T14:58+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Olieprijzen dalen doordat bemiddelaars staakt-het-vuren tussen VS en Iran voorstellen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDB0V3RDU2JhYnVtVXlzLUlZdXVMNTBuUHpYWGZRd044VXg3VjNqZWdXbExlM0d3cEFFa0tJbWxxV3puZjZIRHBmS0VQYWh2QlgwbFdKVUZwQTJHUW5vZW1xQnBaSXhtRkpxZVRUN1Z3dWpDRERQTmYtZzl4R0pIRW83eTc4ZGlXcFBHVFJKenlla0g4aDFEZlNHY1hxdUJ6QzhVYTBuSm1EQWo0V3VncjdZRQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:05+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "UBS verlaagt olieprijsverwachtingen voor Brent vanwege verbeterde oliestromen door Hormuz",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkx6SWdrUmxaREZHSEwwVXh0RDJXZlNOS3pDajlNY1Bod0xuR3A2LURVNXV4Qk5ualZKVXBCamlQTGVWTkJhY25GVkNzeUdQQ05hZ25ldk44dFhuVVlzZnhhdVhoSkJjeWk2a1FVeUxBOEkxWmxyQzdkU1drZXZQZXJLMGdJdEl6TEZwR2gxRFJYcDFSX1phTTdRdnY?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:19+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Brent-oliestructuur verandert om toenemend aanbodrisico te weerspiegelen naarmate Iraanse spanningen oplopen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTndYTXBXZjN3M1AxSl81eVBaYkV6SUlMQXQ0UDJKbGZmUUtONHVJZERvZ3ZsU3Q1OWlpZUlKMUFBcWtwZnNndVV4c243NERKSXVOVFEzWTVlVnIzRTRCX1FJaUlyRmpKZmdEMjRCeE5QcjFCVGU0VDZLai1xandZWW81SUVCQWp5OFdrRUFsUjZsOE1LX1NOOGJ3UUQ4MWdsWVdSbk9SMF82R093NTZ0akQ3RQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:34+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Beschadigde Qatarese LNG-tanker wacht op berging na aanval nu risico's in Hormuz escaleren",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3NvSDZxd0xkb2w2ZDFUNjlLaU9lR3BtWENNeGItOXZ1dGljOU00bGtDLWt2alZDVUR6TzFtR3ZmN05udTZDMndnQ2NPaW9uM2dQYnVZc1JoRlo5ZzV5RV9kREtOaWVfakpBRExhc0hQYVJIMUc4Z0YzVXpfU1BRTS0ycnJqUDFqb3BQTGQ0UmxHdnpwYjh3TUVYVFNKbUpOcDlvM2Z4b3BoU1lzMmc?oc=5",
+   "bull": true,
    "breaking": true
   },
   {
@@ -1056,6 +1242,15 @@
    "tekst": "Shafaq News..Derde olietanker geraakt door mijn ten oosten van Hormuz",
    "bron": "شفق نيوز",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSFN1ek4yZENHWURlUzJwVXd1TEV4Rzl6TzVteXdrRzZQSFJxSkZBS0JXRXdrNFl1NC1Yek9sZnI2TFo2LXJjOGtNVTBoN0JqeFhmMGJqcXo2b2dYX0tnVm5WMktmdjBZX1FtcVd4eU9TaWFxQzNPM0J4RQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-26T11:25+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Olie op weg naar wekelijkse winst nadat VS dreigt met onbepaalde blokkade van Iran",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFFWQTQ0Y3ZLS0REc0EtYWZPU0pTSDFJcF94VENVOC1iRWRlclJWTWVRUXVqdkFtRnI3U241Y2hRYW5mWWphWkU2UzZJV182Vi1OZW55cEhjemh2RThMN3VJdlhiMlM2amtwa0lzcldkbUF1QVd0Mmo2bkdyOTE2WWpCc3BPSFNRMDNDaW5kYW9yR2JxM1c4MmJtSTNrSXg0ZXowYg?oc=5",
    "bull": true,
    "breaking": true
   },
@@ -1413,12 +1608,192 @@
    "breaking": true
   },
   {
+   "t": "2026-12-25T01:43+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Handelaren zetten 760 miljoen dollar in op dalende olie in afwachting van Hormuz-aankondiging",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDdVU2NxNHdNSC11d3lLaEhabERiamczVGhtNy1TaXNPb0ZHa1A4Mk5aeThSZTRRSTExOW9lRER6RDRfTG9XOG43NVF1dnNQcHZCQmhDXzA1R05xQlJrSGF6X3lBWm1iZ3cyNUtxdEVlVmlwRWUycEpjREFnTmFxNXpWUWR1R3hKdW43Q21nc0JGUXE3TGhIbkdWUlVqeDNsV0RSTkZuSQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T05:16+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Benzine- en olieprijzen vandaag, 25 december: Dalen tegelijkertijd",
+   "bron": "Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0F0QWlsMmE0V291V21yZk5lV2VPX3V2V3ROVXFHdXdzT1pKemV0T0lBRmx4cnRLYWg0akR2akRzR1dDUUJMX2UxbVpOOFV2SU91Zk9TdUlyR2hvLXRkU3JUNzdkZHRFeVR0dUk0Yk1aSjF3d2YycGQzbFNxcFdIc2ljRHQxWGd6amgwM25Db1o?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T05:31+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Olie levert winst in doordat handelaren Oman-Iran gesprekken afwegen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkRDMFpXeE42Qm9QVHJRRG9GYkVKMm44QnBJZmVLUHZXZXRkWUI0VUQ2ZUEwX1BXVm9FYjZtMk5hTVhHdWlBZ2twN2tFN21xaUg0NGpxTG90dEQ1ZlhfNnJhZkc2NURoVVJXVTVjOXVkV0FZZWQ4WTQ1TTVpZE5RMVV0bG55Zw?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T05:57+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Trump vernieuwt aanval op OPEC voorafgaand aan productieoverleg van de groep",
+   "bron": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Nkem4zVjlKMDZfc2RxbWtpcEVYRF9vUkl2cG1mZXZXY1dNRnRNRjVJamY0TF93cUFDQWNQQ3BXMkFYOUQzVHVaaHZlNlFvTG1GMkFiX0lMWjNmb3pTS3JFMWNrV0w3QUtOOTQxTmtRUGlZX2RIS1owUndBV0tzLVpIS3FmV19RTDlJcEppUnZpMWh6WE9LVXoyQWc4Yl9LSWFz?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T08:12+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Japans Eneos voert ongeplande stilstand uit van Negishi ruwe-olie destillatie-eenheid",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T08:39+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Scott Bessent betwist Iraanse bewering dat tankers mijnen hebben geraakt - United States Brent Oil Fund, LP ETV (ARCA:B",
+   "bron": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMzB3VThzTFJadmlSYzNFdU9BR01rMEpLT0dCVGF1WU93V0RUc2ZfaWRHWmtVX3VBLWFwQ3M1M21VcWJNRjJCNHZUS2Jlb1o5WDNEeWFDcjExZXJpNkt4Wk8zM3k0dzFaSnlMQ3g4SmhqT0wwbTdPUjFlZDd5ckhSR0g1azdhY3Z0OHJ6Rm5hWWlYN3lJVzNKSkhVRG5ZNFhqVlJVUkdxWFhvbTVBWklvUWhQdW5IclRtcnRuUEhfMVd3WENNejR2cTNpTk9yUQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T09:06+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Ruwe olie trekt zich terug nu tankeraanvallen botsen met Amerikaanse uitlatingen over Iran",
+   "bron": "Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlAzZ3lVSTVaLW1ZMjVtRnBSLTVSRUJfR0hySlZGbXJaMUVwTkhqSF9PYXhZeFg4b1VGV1QzLTR1cjc0YUpfNkw2clVuWkRYcVk4c0Ryb2ZvREZ1UVBUeklEYnRkQzJpUVp5VG5sa0xuUG9WVldJVzZRYjB6TDdlNlRSUlY2emNTNldrQWpiNmtWUFNjQmwzNTIwdUpwdWo4cHp1aE90RGNMbTlYLTZr?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T09:29+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Schepen die Straat van Hormuz passeren dalen tot 5 per dag in het weekend",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDVVc3NmUUgyRnhCMkE5UXQyaC1mTTI0cWdxemRZc25ha0o0NldQRmVNWThBeFF6X29KQ3ZmaUN3RDlUZHVGUlMybF9PZjBtSFFEUmdmVFltTXlRY0NJYjdla3FYSkkzSFp3MU1YTDJYRUNWWHNWOW00T0x5X0ZZQkZfOS04bjBKbDg0RDJGS2psT24tRnJybTJR?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T09:48+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Aantal actieve Amerikaanse olie- en gasboringen stijgt tot hoogste niveau sinds maart 2025, aldus Baker Hughes",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjZxX2NoODIxaWkzREhrRUM1bnBIWEdsN1JsTVRhNWN0SXM1REltRlU4THdyN2hSNzhvaXBFb2dEcHR6YTVyVksta2RKMlNaTnQyWjRIVkd6WVNNTEJwVVdZenVpWkJnNmhpbE1VZVlIZDJQZ1ZTYlpDWUg4UHNlZTRRa3pTellqUHZrenhPNVNuRmkwal83VlhOei0yY3JQSGVfcnpxUDdMWnc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T10:04+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Iran verklaart Straat van Hormuz gesloten nadat 'ongeautoriseerd' schip wordt geraakt",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T10:05+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "OPEC verlaagt prognose voor wereldwijde olievraagstijging in 2026 verder",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0tBMU1NQVpTRFhNRDlwN2pXMFpJVnJFY19FSTltWVhkUExTSU1UWHozai1lZFNpTXIzN3ZPQjFWRTJyVV9QSFNCSVY3MW9zZVBNcWRSdWV4X3hLbV80R2wxUmlwTEU0WTZ6SGQtV3VvSTRKZjZGOFhQSmgyRF9wNVpjYTQybkYzOVdNRHRRQ0RYVWxzcWc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T11:04+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Goldman verlaagt olieprijsvoorspellingen vanwege akkoord om Straat van Hormuz te heropenen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T11:12+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "VS richt zich op mijnenleggende schepen in de Straat van Hormuz te midden van blokkade die wereldwijde oliemarkten verstoort - ABC News",
+   "bron": "Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T12:35+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "VS dringt aan op meer verkeer in Hormuz tijdens industriebijeenkomst, aldus bronnen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0tDM1dMeHI1QkRYNkRFYWxHdTdtRVc4cVo1VzRoZURkLU1tamZEOFcwSmh6THpaVHZGOHc2S0ZmX0x6LXF5MG1tOFVOR2F3YmJORHA1NnRfS1BDYU9yNzNmejN2WmxzY1dVcEN2TjhVLWY2elBqQnliZVpfcDE0ZDQ4WkJvSUtrMHBQUFVBblR6dzlBRkdKS0FzVWNHanAxaWc?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T13:04+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Banken verhogen olieprijsprognoses vanwege aanhoudende verstoringen in de Golf",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkJCUnJ0UGhBRDNCcWRtN1QzR2h5eEl4TEoxWGVaaVowMXA5NWxtM19jYnA5OUtYanNlZTloLUM2VFZTenhiazU5M1VjWU1vM2JXVTM4bUd6NG9FMnlQMWlDRVpWalJIQTY0V2c0QS1KeWdtQVFHa184aW56NEdGMWdPNi1kLUM5eW1YU0xJLU83ZkFWd1E?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T14:01+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-25T14:50+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "Olieprijzen dalen 4% nadat Qatar en Bessent hoop wekken op deal tussen VS en Iran",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjZicmtPeG9nUzk1bG9iLVhUS2ppUllzcGhEVDdGWUV5UkZtWUEwUUQyYmttTl81SFNxa3BOM09KaFpIU1VkcG84N0NhUW5oOTFNSkdHUHhka0drVDl6czUzdjRMd3F0djJhRWNNS3F2UEtrUDJNc3I2Z0dzWC1MS2g0Vk1kS0xoc2pQTHVQZ1pUTUl0dWw4?oc=5",
    "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T14:58+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Olieprijzen dalen doordat bemiddelaars staakt-het-vuren tussen VS en Iran voorstellen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDB0V3RDU2JhYnVtVXlzLUlZdXVMNTBuUHpYWGZRd044VXg3VjNqZWdXbExlM0d3cEFFa0tJbWxxV3puZjZIRHBmS0VQYWh2QlgwbFdKVUZwQTJHUW5vZW1xQnBaSXhtRkpxZVRUN1Z3dWpDRERQTmYtZzl4R0pIRW83eTc4ZGlXcFBHVFJKenlla0g4aDFEZlNHY1hxdUJ6QzhVYTBuSm1EQWo0V3VncjdZRQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:05+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "UBS verlaagt olieprijsverwachtingen voor Brent vanwege verbeterde oliestromen door Hormuz",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkx6SWdrUmxaREZHSEwwVXh0RDJXZlNOS3pDajlNY1Bod0xuR3A2LURVNXV4Qk5ualZKVXBCamlQTGVWTkJhY25GVkNzeUdQQ05hZ25ldk44dFhuVVlzZnhhdVhoSkJjeWk2a1FVeUxBOEkxWmxyQzdkU1drZXZQZXJLMGdJdEl6TEZwR2gxRFJYcDFSX1phTTdRdnY?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:19+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Brent-oliestructuur verandert om toenemend aanbodrisico te weerspiegelen naarmate Iraanse spanningen oplopen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTndYTXBXZjN3M1AxSl81eVBaYkV6SUlMQXQ0UDJKbGZmUUtONHVJZERvZ3ZsU3Q1OWlpZUlKMUFBcWtwZnNndVV4c243NERKSXVOVFEzWTVlVnIzRTRCX1FJaUlyRmpKZmdEMjRCeE5QcjFCVGU0VDZLai1xandZWW81SUVCQWp5OFdrRUFsUjZsOE1LX1NOOGJ3UUQ4MWdsWVdSbk9SMF82R093NTZ0akQ3RQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-25T15:34+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Beschadigde Qatarese LNG-tanker wacht op berging na aanval nu risico's in Hormuz escaleren",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3NvSDZxd0xkb2w2ZDFUNjlLaU9lR3BtWENNeGItOXZ1dGljOU00bGtDLWt2alZDVUR6TzFtR3ZmN05udTZDMndnQ2NPaW9uM2dQYnVZc1JoRlo5ZzV5RV9kREtOaWVfakpBRExhc0hQYVJIMUc4Z0YzVXpfU1BRTS0ycnJqUDFqb3BQTGQ0UmxHdnpwYjh3TUVYVFNKbUpOcDlvM2Z4b3BoU1lzMmc?oc=5",
+   "bull": true,
    "breaking": true
   },
   {
@@ -1508,6 +1883,15 @@
    "tekst": "Shafaq News..Derde olietanker geraakt door mijn ten oosten van Hormuz",
    "bron": "شفق نيوز",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSFN1ek4yZENHWURlUzJwVXd1TEV4Rzl6TzVteXdrRzZQSFJxSkZBS0JXRXdrNFl1NC1Yek9sZnI2TFo2LXJjOGtNVTBoN0JqeFhmMGJqcXo2b2dYX0tnVm5WMktmdjBZX1FtcVd4eU9TaWFxQzNPM0J4RQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-26T11:25+01:00",
+   "ronde": "2026-12-27T19:17+01:00",
+   "tekst": "Olie op weg naar wekelijkse winst nadat VS dreigt met onbepaalde blokkade van Iran",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFFWQTQ0Y3ZLS0REc0EtYWZPU0pTSDFJcF94VENVOC1iRWRlclJWTWVRUXVqdkFtRnI3U241Y2hRYW5mWWphWkU2UzZJV182Vi1OZW55cEhjemh2RThMN3VJdlhiMlM2amtwa0lzcldkbUF1QVd0Mmo2bkdyOTE2WWpCc3BPSFNRMDNDaW5kYW9yR2JxM1c4MmJtSTNrSXg0ZXowYg?oc=5",
    "bull": true,
    "breaking": true
   },
@@ -1821,8 +2205,9 @@
    "breaking": false
   },
   "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank": {
-   "nl": "GERANGSCHIKT: De grootste producenten van ruwe olie in 2025 – Visual Capitalist – Bekijk hoe landen scoren",
-   "r": "neutraal"
+   "nl": "GERANGSCHIKT: De grootste ruwe olieproducenten in 2025 – Visual Capitalist – Bekijk de ranglijst van landen",
+   "r": "neutraal",
+   "breaking": false
   },
   "Easing Supply Concerns Knock Crude Oil Prices Lower": {
    "nl": "Afnemende zorgen over het aanbod duwen prijzen ruwe olie omlaag",
@@ -1918,8 +2303,9 @@
    "r": "opwaarts"
   },
   "Wall Street Is Betting on Cheaper Oil in 2027. Somebody Had Better Tell Tehran": {
-   "nl": "Wall Street gokt op goedkopere olie in 2027. Iemand kan Teheran maar beter inlichten",
-   "r": "neerwaarts"
+   "nl": "Wall Street gokt op goedkopere olie in 2027. Iemand zou Teheran moeten inlichten",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Forecasters see oil glut in 2027": {
    "nl": "Voorspellers zien olieoverschot in 2027",
@@ -1932,8 +2318,9 @@
    "breaking": false
   },
   "WTI Price Forecast: Failed Breakout Raises Downside Risk": {
-   "nl": "WTI-prijsvoorspelling: Mislukte uitbraak verhoogt neerwaarts risico",
-   "r": "neerwaarts"
+   "nl": "WTI-prijsvoorspelling: Mislukte uitbraak vergroot neerwaarts risico",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Oil Wavers as Hormuz Flows Hold Steady": {
    "nl": "Olie weifelt nu stromen door Hormuz stabiel blijven",
@@ -1950,8 +2337,9 @@
    "breaking": false
   },
   "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST": {
-   "nl": "Brent ruwe olieprijs op 28 december 2026 om 17:00 uur EST",
-   "r": "neutraal"
+   "nl": "Brent ruwe olieprijs op 28 dec 2026 om 17:00 EST",
+   "r": "neutraal",
+   "breaking": false
   },
   "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader": {
    "nl": "Kan Nigeria een oliemagazijn en schone energie-leider worden",
@@ -1983,8 +2371,9 @@
    "breaking": false
   },
   "Texas Upstream Oil Jobs Count Holds Steady": {
-   "nl": "Aantal banen in de Texaanse upstream-oliesector blijft stabiel",
-   "r": "neutraal"
+   "nl": "Aantal oliebanen upstream in Texas blijft stabiel",
+   "r": "neutraal",
+   "breaking": false
   },
   "How Will Iran’s Regime Survive 2027 Without Oil Revenues? - National Council of Resistance of Iran": {
    "nl": "Hoe zal het Iraanse regime 2027 overleven zonder olie-inkomsten? - National Council of Resistance of Iran",
@@ -2004,8 +2393,9 @@
    "r": "neutraal"
   },
   "The Global Oil Shock That Wasn’t": {
-   "nl": "De wereldwijde olieschok die uitbleef",
-   "r": "neerwaarts"
+   "nl": "De wereldwijde olieschok die er geen was",
+   "r": "neutraal",
+   "breaking": false
   },
   "Devon Faces $50MM Court Order in Wastewater Row": {
    "nl": "Devon geconfronteerd met gerechtelijk bevel van $ 50 miljoen in ruzie over afvalwater",
@@ -2136,16 +2526,19 @@
    "r": "neerwaarts"
   },
   "Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028": {
-   "nl": "Aankopen voor de strategische oliereserve zullen de vraag naar ruwe olie tot 2028 ondersteunen",
-   "r": "opwaarts"
+   "nl": "Aankopen voor strategische oliereserve moeten de vraag naar ruwe olie ondersteunen tot 2028",
+   "r": "opwaarts",
+   "breaking": false
   },
   "Oil Price Uncertainty as Negotiations Continue": {
-   "nl": "Onzekerheid over de olieprijs terwijl onderhandelingen voortduren",
-   "r": "neutraal"
+   "nl": "Onzekerheid over olieprijs terwijl onderhandelingen doorgaan",
+   "r": "neutraal",
+   "breaking": false
   },
   "Goldman Sachs Says Global Oil Demand Takes Big Hit, Sees Risks to Price Forecast": {
-   "nl": "Goldman Sachs zegt dat wereldwijde vraag naar olie flinke klap krijgt en ziet risico's voor prijsverwachting",
-   "r": "neerwaarts"
+   "nl": "Goldman Sachs zegt dat wereldwijde olievraag harde klap krijgt, ziet risico's voor prijsvoorspelling",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "$680B Fuel Bill of 2026: EU, China, India Pay While U.S. Gains": {
    "nl": "Brandstofrekening van $680 miljard in 2026: EU, China en India betalen terwijl VS profiteert",
@@ -2223,8 +2616,9 @@
    "r": "neerwaarts"
   },
   "Shafaq News..Basrah crude loses nearly 3% over week": {
-   "nl": "Shafaq News..Basrah ruwe olie verliest bijna 3% in de loop van de week",
-   "r": "neerwaarts"
+   "nl": "Shafaq News..Basrah-olie verliest bijna 3% gedurende de week",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Highlights of global energy sector in 2026": {
    "nl": "Hoogtepunten van de globale energieusector in 2026",
@@ -3361,6 +3755,316 @@
    "nl": "West van Suez: Brent daalt tot onder $90/vat, LSGO-cracks raken nieuwe dieptepunten",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Oil Set for Weekly Gains After US Threatens Indefinite Blockade of Iran": {
+   "nl": "Olie op weg naar wekelijkse winst nadat VS dreigt met onbepaalde blokkade van Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "UAE Petrol Prices for January 2027 Could Ease as Oil Retreats": {
+   "nl": "Benzineprijzen in de VAE voor januari 2027 zouden kunnen dalen naarmate olie terugvalt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "FORECAST: Goldman Sees 2026 Brent at $80-$90 Until US-Iran Deal or Major Escalation": {
+   "nl": "PROGNOSE: Goldman ziet Brent in 2026 op $80-$90 tot VS-Iran akkoord of grote escalatie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30.": {
+   "nl": "Futu Futures Daily Report | Trump bekritiseert CHIPS Act, stimuleert sentiment in Amerikaanse aandelenindexfutures; ruwe olie stijgt en trekt zich terug, waarbij Brent onder $90 duikt; let op de publicatie van de Amerikaanse PCE vanavond om 21:30.",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "China dominates DR Congo mining despite US drive for share of spoils": {
+   "nl": "China domineert mijnbouw in Democratische Republiek Congo ondanks pogingen van VS om marktaandeel te veroveren",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Occidental Quarterly Profit Soars to Highest Since 2022 on Oil Rally": {
+   "nl": "Kwartaalwinst Occidental stijgt tot hoogste niveau sinds 2022 door olierally",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Diamondback Bets on Wider WTI-Brent Gap Amid US Export Ban Concerns": {
+   "nl": "Diamondback zet in op groter WTI-Brent prijsverschil te midden van zorgen over Amerikaans exportverbod",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Barclays Keeps $100 Brent Oil Forecast for 2026 But Risks Skew Higher": {
+   "nl": "Barclays handhaaft Brent-olieprognose van $100 voor 2026, maar risico's neigen naar boven",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Damaged Qatari LNG Tanker Awaits Salvage After Strike as Hormuz Risks Escalate": {
+   "nl": "Beschadigde Qatarese LNG-tanker wacht op berging na aanval nu risico's in Hormuz escaleren",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Falls to Lowest Since March on Expected Peace Deal": {
+   "nl": "Olie daalt tot laagste niveau sinds maart door verwacht vredesakkoord",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says": {
+   "nl": "Wereldwijde energiezekerheid in gevaar als Straat van Hormuz niet binnen enkele weken opent, aldus IEA-chef",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Brent Oil Structure Changes to Reflect Mounting Supply Risk as Iran Tensions Flare": {
+   "nl": "Brent-oliestructuur verandert om toenemend aanbodrisico te weerspiegelen naarmate Iraanse spanningen oplopen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "UBS Cuts Brent Crude Price Forecasts on Improved Hormuz Oil Flows": {
+   "nl": "UBS verlaagt olieprijsverwachtingen voor Brent vanwege verbeterde oliestromen door Hormuz",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Bypass the Strait of Hormuz? Why That’s Not So Easy": {
+   "nl": "De Straat van Hormuz omzeilen? Waarom dat niet zo eenvoudig is",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Ease as Mediators Propose US-Iran Ceasefire": {
+   "nl": "Olieprijzen dalen doordat bemiddelaars staakt-het-vuren tussen VS en Iran voorstellen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "ProShares UltraShort Bloomberg Crude Oil (SCO.N) | Stock Price & Latest News": {
+   "nl": "ProShares UltraShort Bloomberg Crude Oil (SCO.N) | Aandelenkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US Crude Inventories Rise as Refinery Runs Ease and Imports Climb, EIA Says": {
+   "nl": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Strait of Hormuz blockade hands oil traders record payday": {
+   "nl": "Blokkade Straat van Hormuz levert oliehandelaren recordwinsten op",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil-Dri Corporation of America (ODC.N) | Stock Price & Latest News": {
+   "nl": "Oil-Dri Corporation of America (ODC.N) | Aandelenkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion": {
+   "nl": "Irak bereikt akkoord met VS om olie-export via Straat van Hormuz te hervatten nu oorlogsschade $60 miljard bereikt",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Banks Hike Oil Price Forecasts on Prolonged Gulf Disruptions": {
+   "nl": "Banken verhogen olieprijsprognoses vanwege aanhoudende verstoringen in de Golf",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "OUTLOOK RAISED: Barclays Raises 2027 Brent Crude Outlook to $88/bbl on Tight Supply Outlook": {
+   "nl": "VOORUITZICHT VERHOOGD: Barclays verhoogt Brent-olievoruitzicht voor 2027 naar $88/vat vanwege krappe aanbodverwachting",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US Pushes for Hormuz Traffic Increase at Industry Meeting, Sources Say": {
+   "nl": "VS dringt aan op meer verkeer in Hormuz tijdens industriebijeenkomst, aldus bronnen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool": {
+   "nl": "Bekijk Everybody's Business: In een jaar van gierende inflatie koelen de olieprijzen af",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News": {
+   "nl": "VS richt zich op mijnenleggende schepen in de Straat van Hormuz te midden van blokkade die wereldwijde oliemarkten verstoort - ABC News",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz": {
+   "nl": "Goldman verlaagt olieprijsvoorspellingen vanwege akkoord om Straat van Hormuz te heropenen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Brent crude price outlook: Consolidation expected as buyers support the contract": {
+   "nl": "Brent olieprijsvooruitzicht: Consolidatie verwacht nu kopers het contract ondersteunen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Fall After US and Iran Receive Framework Ceasefire Proposal": {
+   "nl": "Olieprijzen dalen nadat VS en Iran voorstel voor een staakt-het-vuren ontvangen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil settles flat for the week even as Iran escalates ship attacks": {
+   "nl": "Olie sluit de week per saldo onveranderd ondanks dat Iran scheepsaanvallen opvoert",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent futures market closed today – here’s a recap of what drove prices this week": {
+   "nl": "Brent futuresmarkt vandaag gesloten – hier is een terugblik op wat de prijzen dreef deze week",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast": {
+   "nl": "OPEC verlaagt prognose voor wereldwijde olievraagstijging in 2026 verder",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Iran Declares Strait of Hormuz Closed as ‘Unauthorised’ Vessel Hit": {
+   "nl": "Iran verklaart Straat van Hormuz gesloten nadat 'ongeautoriseerd' schip wordt geraakt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade": {
+   "nl": "Olieprijzen op hoogste punt in bijna drie weken nu vredesverwachtingen VS-Iran vervagen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices Flat After Iran Says Dozens of Vessels are Crossing Hormuz": {
+   "nl": "Olieprijzen stabiel nadat Iran zegt dat tientallen schepen Hormuz passeren",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "US Oil and Gas Rig Count Rises to Highest Since March 2025, Baker Hughes Says": {
+   "nl": "Aantal actieve Amerikaanse olie- en gasboringen stijgt tot hoogste niveau sinds maart 2025, aldus Baker Hughes",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "JP Morgan Sees Brent Staying in Low $100s Even if Hormuz Reopens in June": {
+   "nl": "JP Morgan verwacht dat Brent in lage $100 blijft, zelfs als Hormuz in juni heropent",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Micro WTI Crude Oil Futures,Feb (MCLG27.NYM) Stock Historical Prices & Data - Yahoo Finance": {
+   "nl": "Micro WTI Crude Oil Futures, Feb (MCLG27.NYM) Historische aandelenkoersen & gegevens - Yahoo Finance",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Vessels Crossing Strait of Hormuz rop to 5 Per Day Over Weekend": {
+   "nl": "Schepen die Straat van Hormuz passeren dalen tot 5 per dag in het weekend",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "OPEC+ Agrees to Keep November Oil Output Targets Steady": {
+   "nl": "OPEC+ spreekt af om oliedoelstellingen voor november stabiel te houden",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Crude Oil Pulls Back as Tanker Attacks Clash With U.S. Iran Comments": {
+   "nl": "Ruwe olie trekt zich terug nu tankeraanvallen botsen met Amerikaanse uitlatingen over Iran",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Friday, December 25, 2026: Trump Says US \"Controls\" Hormuz as Brent Holds at $90.80": {
+   "nl": "Vrijdag 25 december 2026: Trump zegt dat VS Hormuz \"controleert\" terwijl Brent standhoudt op $90,80",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Shandong Molong Petroleum Machinery Co Ltd (002490.SZ) | Stock Price & Latest News": {
+   "nl": "Shandong Molong Petroleum Machinery Co Ltd (002490.SZ) | Aandelenkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Scott Bessent Disputes Iran Claim of Tankers Hitting Mines - United States Brent Oil Fund, LP ETV (ARCA:B": {
+   "nl": "Scott Bessent betwist Iraanse bewering dat tankers mijnen hebben geraakt - United States Brent Oil Fund, LP ETV (ARCA:B",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Crude Oil: Prices Remain Stable; Iranian Attacks Have Limited Impact on Shipments Through the Strait of Hormuz": {
+   "nl": "Ruwe olie: Prijzen blijven stabiel; Iraanse aanvallen hebben beperkte impact op transporten door Straat van Hormuz",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit": {
+   "nl": "Japans Eneos voert ongeplande stilstand uit van Negishi ruwe-olie destillatie-eenheid",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices close Thursday mixed amid holiday-thinned trading": {
+   "nl": "Olieprijzen sluiten donderdag gemengd te midden van door vakantie gedempte handel",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent crude steady at $90.59 amid Christmas holiday": {
+   "nl": "Brent olie stabiel op $90,59 te midden van kerstvakantie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease": {
+   "nl": "Bitcoin nadert $50.000 in kerstherstel nu olieprijzen dalen en techangst afneemt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil production in Russia has fallen to a 17-year low: what caused it": {
+   "nl": "Olieproductie in Rusland gedaald tot laagste punt in 17 jaar: wat was de oorzaak",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil price situation, week 52/2026: Brent jumps eleven dollars, then Trump slows it": {
+   "nl": "Olieprijssituatie, week 52/2026: Brent springt elf dollar, waarna Trump het afremt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Palm Oil Prices Firm in Southeast Asia, 25 Dec 2026": {
+   "nl": "Palmolieprijzen stevig in Zuidoost-Azië, 25 dec 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War": {
+   "nl": "Kernverschillen tussen West Texas Intermediate (WTI) en Brent Crude en de invloed van de Iranoorlog",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Trump renews attack on OPEC ahead of group's production meeting": {
+   "nl": "Trump vernieuwt aanval op OPEC voorafgaand aan productieoverleg van de groep",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Pares Gains as Traders Weigh Oman-Iran Talks": {
+   "nl": "Olie levert winst in doordat handelaren Oman-Iran gesprekken afwegen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil set for 40% annual gains despite price retreat as geopolitical risks persist": {
+   "nl": "Olie op weg naar jaarwinst van 40% ondanks prijsdaling nu geopolitieke risico's aanhouden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Gasoline and oil prices today, December 25th: Simultaneously decrease": {
+   "nl": "Benzine- en olieprijzen vandaag, 25 december: Dalen tegelijkertijd",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "South Korea battles oil spill in rough seas after tankers collide": {
+   "nl": "Zuid-Korea bestrijdt olievlek in ruwe zee na botsing tussen tankers",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil Majors Face Spending Test From Iran War Windfall Cash": {
+   "nl": "Oliemaatschappijen worden geconfronteerd met uitgavenproef door windfall-winsten uit Iranoorlog",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Tankers Hit in Hormuz as Iran Keeps Up Pressure After US Vote": {
+   "nl": "Tankers geraakt in Hormuz nu Iran druk opvoer na Amerikaanse verkiezingen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Traders Place $760 Million Bet on Falling Oil Ahead of Hormuz Announcement": {
+   "nl": "Handelaren zetten 760 miljoen dollar in op dalende olie in afwachting van Hormuz-aankondiging",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says": {
+   "nl": "Amerikaanse olieproductie zal volgend decennium dalen door olieprijsprognose van onder de $70, aldus EIA",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Two Tankers Carrying Saudi Oil Attacked in Strait of Hormuz": {
+   "nl": "Twee tankers met Saoedische olie aangevallen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -3390,7 +4094,7 @@
    "wti": 80.93
   },
   "2026-12-27": {
-   "score": 55,
+   "score": 52,
    "brent": 87.94,
    "wti": 80.63
   }
