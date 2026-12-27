@@ -19,7 +19,8 @@ iframe{flex:1;width:100%;border:0}
 <iframe id="voorbeeld" src="index.html" title="Voorbeeld van het dashboard"></iframe>
 <script>
 // Testpagina: toont het echte dashboard en wisselt alleen het lettertype. index.html zelf verandert niet.
-const lettertypen=['DM Sans','Figtree','Albert Sans','Plus Jakarta Sans','Instrument Sans','Onest'];
+// De eerste twee zijn de favorieten, daarna 4 varianten die erop lijken.
+const lettertypen=['DM Sans','Onest','Geist','Hanken Grotesk','Wix Madefor Text','Golos Text'];
 const nav=document.getElementById('keuze'),frame=document.getElementById('voorbeeld');
 let gekozen='DM Sans';
 function pasToe(){
@@ -31,7 +32,7 @@ function pasToe(){
 }
 lettertypen.forEach((naam,i)=>{
   const b=document.createElement('button');
-  b.textContent=i?i+'. '+naam:'Nu: '+naam;
+  b.textContent=i===0?'Nu: '+naam:(i===1?'Favoriet: '+naam:(i-1)+'. '+naam);
   b.setAttribute('aria-pressed',naam===gekozen);
   b.onclick=()=>{gekozen=naam;nav.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));pasToe();};
   nav.appendChild(b);
