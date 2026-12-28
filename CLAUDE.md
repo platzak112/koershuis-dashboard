@@ -72,7 +72,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 - Elke kop wordt door Gemini vertaald en geclassificeerd (bullish, bearish of neutraal). Neutrale koppen worden niet getoond.
 - Score 0-100, berekend over een archief van 7 dagen. Gewicht per kop: halfwaardetijd 2 dagen, en bronweging (grote bronnen 1,0, andere 0,6).
 - De lijst toont alleen 3 kalenderdagen (vandaag en de 2 dagen ervoor), zonder maximum aantal berichten, en alleen breaking headlines (Gemini markeert ze; achtergrond, jaaroverzichten, vooruitblikken en analyses vallen weg). Alleen koppen over olie, van wire-bronnen en Google News. Geen blogs en geen koppen die eindigen op een vraagteken. Geen bijna-dubbele koppen.
-- Strenge tweede selectie (`selecteer`): alleen berichten die de markt duidelijk kunnen bewegen, elke gebeurtenis één keer, geen vast aantal. De score telt alleen deze berichten; `archief` blijft volledig. Bij olie vallen koersberichten ("Brent daalt 3,5%") altijd weg (`KOERSBERICHT`), net als analyses en oud nieuws.
+- Tweede selectie (`selecteer`): elk feit één keer, geen vast aantal. Bij olie bewust niet te streng (nieuwe feiten over aanbod, voorraden, productie, aanvallen en diplomatie blijven staan; de gebruiker vond 5 à 6 berichten te weinig); bij Bitcoin alleen berichten die de markt duidelijk kunnen bewegen. De score telt alleen deze berichten; `archief` blijft volledig. Bij olie vallen koersberichten ("Brent daalt 3,5%") altijd weg (`KOERSBERICHT`), net als analyses en oud nieuws.
 - Geen emoticons in nieuwsberichten.
 - Tags: "BULLISH" en "BEARISH" in hoofdletters, kleine afgeronde badges.
 - In de technische toelichting zijn "opwaarts", "neerwaarts" en "zijwaarts" gekleurde gewone tekst in kleine letters (geen tags).

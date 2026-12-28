@@ -199,31 +199,30 @@ GEEN_NIEUWS = re.compile(
     r"olieprijs(prognose|verwachting|voorspelling)|prij(s|zen) (van )?(de )?ruwe[- ]olie|prijzen ruwe olie", re.I)
 
 def selecteer(archive):
-    """Strenge tweede selectie: alleen berichten die de markt echt kunnen bewegen, elke gebeurtenis één keer."""
-    todo = [a for a in archive if "keus3" not in a]
+    """Tweede selectie: nieuw, feitelijk nieuws dat voor de olieprijs telt, elke gebeurtenis één keer."""
+    todo = [a for a in archive if "keus4" not in a]
     if not todo or not GEMINI_KEY:
         return
     for begin in range(0, len(todo), 60):
         deel = todo[begin:begin + 60]
-        al_gekozen = [a["tekst"] for a in archive if a.get("keus3")][-80:]
-        prompt = ("Je bent een strenge eindredacteur voor een oliehandelaar. Het is nu %s (Nederlandse tijd); "
-                  "de oliemarkt is in het weekend en op feestdagen dicht. "
-                  "Kies alleen echt nieuw, breaking nieuws: een concreet feit dat net is gebeurd of bekendgemaakt en de "
-                  "olieprijs direct kan bewegen, zoals een aanval of verstoring die productie of transport echt raakt, "
-                  "sancties, een besluit van OPEC+ of een grote overheid, of een militaire of diplomatieke wending rond "
-                  "grote olielanden of de Straat van Hormuz. "
-                  "Weiger altijd: koersberichten en beursoverzichten, analyses, duiding, vooruitblikken, prognoses, "
-                  "terugblikken en oud nieuws dat opnieuw wordt verteld, uitspraken zonder nieuw besluit, routinecijfers, "
-                  "kleine producenten, bedrijfsnieuws, fondsen en aandelen. "
-                  "Van elk incident of verhaal hooguit één bericht: hetzelfde als in 'al_gekozen' of eerder in de lijst "
-                  "is geweigerd, ook als de woorden anders zijn. Bij twijfel: false. Er is geen vast aantal. "
+        al_gekozen = [a["tekst"] for a in archive if a.get("keus4")][-80:]
+        prompt = ("Je bent eindredacteur voor een oliehandelaar. Het is nu %s (Nederlandse tijd). "
+                  "Kies al het nieuwe, feitelijke nieuws dat voor de olieprijs van belang is: aanvallen en incidenten, "
+                  "verstoringen en hervattingen van productie, raffinage of transport, cijfers over voorraden, aanbod, "
+                  "export en vraag, besluiten en aankondigingen van OPEC+, olielanden en grote overheden, sancties, en "
+                  "militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz. "
+                  "Weiger: koersberichten en beursoverzichten, analyses, duiding, vooruitblikken, prognoses, "
+                  "terugblikken en oud nieuws, fondsen en aandelen, en berichten die niet over de oliemarkt gaan. "
+                  "Weiger ook een bericht dat hetzelfde feit meldt als een bericht in 'al_gekozen' of eerder in de "
+                  "lijst; een nieuwe ontwikkeling in hetzelfde verhaal is geen herhaling. "
+                  "Er is geen vast aantal. Bij twijfel over het belang: true. "
                   "Antwoord uitsluitend als JSON-array met true of false, even lang en in dezelfde volgorde als 'nieuw'.\n"
                   % NOW.strftime("%Y-%m-%d %H:%M")) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [{"tijd": a.get("t", "")[:16], "tekst": a["tekst"]} for a in deel]}, ensure_ascii=False)
         try:
             out = gemini(prompt)
             if isinstance(out, list) and len(out) == len(deel):
                 for a, keus in zip(deel, out):
-                    a["keus3"] = keus is True
+                    a["keus4"] = keus is True
             else:
                 print("selectie: onverwacht formaat")
         except Exception as e:
@@ -357,7 +356,7 @@ for a in archive:
 archive = uniek
 selecteer(archive)
 # getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
-gekozen = [a for a in archive if a.get("keus3", a.get("keus2", True))
+gekozen = [a for a in archive if a.get("keus4", True)
            and not KOERSBERICHT.search(a.get("tekst", "")) and not GEEN_NIEUWS.search(a.get("tekst", ""))]
 print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
