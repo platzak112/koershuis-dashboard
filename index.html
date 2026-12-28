@@ -156,7 +156,7 @@ header{z-index:30}
 }
 #tech-cap{display:none}
 button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;padding:6px 11px!important;border-radius:9px}
-.two section>div{font-variant-numeric:tabular-nums}.rol{display:inline-block;height:1lh;overflow:hidden;vertical-align:top;white-space:pre}.rol>span,.rol>span>span{display:block}.rol>span{will-change:transform}.rol:has(>span){-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent)}.woord{display:inline-block;white-space:nowrap}
+.two section>div{font-variant-numeric:tabular-nums}.rol{display:inline-block;height:1lh;overflow-x:visible;overflow-y:clip;vertical-align:top;white-space:pre}.rol.cijfer{width:1ch;text-align:center}.rol>span,.rol>span>span{display:block}.rol>span{will-change:transform}.rol:has(>span){-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent)}.woord{display:inline-block;white-space:nowrap}
 </style>
 </head>
 <body><main>
@@ -352,26 +352,29 @@ const pct=(a,b)=>{const v=(a-b)/b*100;return(v>0?'+':v<0?'−':'')+Math.abs(v).t
 const usd=v=>'$'+v.toFixed(2).replace('.',',');
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
 // Rollende cijfers: bij een live wijziging draait elk veranderd cijfer omhoog (hoger) of omlaag (lager).
+// Elk cijfer heeft altijd (ook in rust) een vakje van dezelfde breedte, zodat er niets opzij schuift.
 function zetPrijs(el_,tekst,waarde,beweeg,flits){
  const oud=el_.dataset.t,was=+el_.dataset.v;el_.dataset.t=tekst;el_.dataset.v=waarde;
- if(!beweeg||oud===undefined||oud===tekst||waarde===was||document.hidden||matchMedia('(prefers-reduced-motion: reduce)').matches){if(oud!==tekst||!el_.firstElementChild)el_.textContent=tekst;return}
- const op=waarde>was,nieuw=[...tekst],vorig=[...oud],schuif=vorig.length-nieuw.length,lopen=[];let beurt=0;
- el_.textContent='';el_.setAttribute('aria-label',tekst);
+ if(oud===tekst)return;
+ const rol=beweeg&&oud!==undefined&&waarde!==was&&!document.hidden&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const op=waarde>was,nieuw=[...tekst],vorig=[...(oud||'')],schuif=vorig.length-nieuw.length,vakken=[],lopen=[];let beurt=0;
+ el_.setAttribute('aria-label',tekst);
  for(let i=nieuw.length-1;i>=0;i--){
-  const n=nieuw[i],o=vorig[i+schuif],vak=document.createElement('span');vak.className='rol';vak.setAttribute('aria-hidden','true');
-  if(n===o||!/\d/.test(n)||!/\d/.test(o||'')){vak.textContent=n;el_.prepend(vak);continue}
+  const n=nieuw[i],o=vorig[i+schuif],vak=document.createElement('span');vak.className=/\d/.test(n)?'rol cijfer':'rol';vak.setAttribute('aria-hidden','true');vakken.unshift(vak);
+  if(!rol||n===o||!/\d/.test(n)||!/\d/.test(o||'')){vak.textContent=n;continue}
   const rij=[+o];while(rij.at(-1)!==+n)rij.push((rij.at(-1)+(op?1:9))%10);
   if(!op)rij.reverse();
   const strook=document.createElement('span');rij.forEach(d=>{const r=document.createElement('span');r.textContent=d;strook.append(r)});
-  vak.append(strook);el_.prepend(vak);
+  vak.append(strook);
   const eind=-(rij.length-1)/rij.length*100,van=op?0:eind,naar=op?eind:0;
-  lopen.push(strook.animate([{transform:'translateY('+van+'%)'},{transform:'translateY('+naar+'%)'}],{duration:900,delay:70*beurt++,easing:'cubic-bezier(.22,1,.36,1)',fill:'both'}));
+  const loop=strook.animate([{transform:'translateY('+van+'%)'},{transform:'translateY('+naar+'%)'}],{duration:900,delay:70*beurt++,easing:'cubic-bezier(.22,1,.36,1)',fill:'both'});
+  lopen.push(loop.finished.then(()=>{vak.textContent=n}).catch(()=>{}));
  }
  // Per woord bij elkaar houden, zodat een getal niet halverwege naar de volgende regel springt.
- let woord=null;[...el_.children].forEach(v=>{if(v.textContent===' '){woord=null;return}if(!woord){woord=document.createElement('span');woord.className='woord';el_.insertBefore(woord,v)}woord.append(v)});
- if(flits){const kleur=getComputedStyle(document.documentElement).getPropertyValue(op?'--up':'--dn').trim();
+ el_.textContent='';let woord=null;
+ vakken.forEach(v=>{if(v.textContent===' '){woord=null;el_.append(' ');return}if(!woord){woord=document.createElement('span');woord.className='woord';el_.append(woord)}woord.append(v)});
+ if(rol&&flits){const kleur=getComputedStyle(document.documentElement).getPropertyValue(op?'--up':'--dn').trim();
   el_.animate([{color:kleur,offset:.15},{color:kleur,offset:.6}],{duration:1800,easing:'ease-in-out'});}
- Promise.all(lopen.map(a=>a.finished)).then(()=>{if(el_.dataset.t===tekst)el_.textContent=tekst}).catch(()=>{});
 }
 function prijsBlokken(beweeg){
  const d=data.last;if(!d)return;
