@@ -199,36 +199,54 @@ GEEN_NIEUWS = re.compile(
     r"olieprijs(prognose|verwachting|voorspelling)|prij(s|zen) (van )?(de )?ruwe[- ]olie|prijzen ruwe olie", re.I)
 
 def selecteer(archive):
-    """Tweede selectie: nieuw, feitelijk nieuws dat voor de olieprijs telt, elke gebeurtenis één keer."""
-    # Alleen wat nog niet is afgewezen, opnieuw langs om dubbele berichten samen te voegen.
-    todo = [a for a in archive if "keus5" not in a and a.get("keus4") is not False]
+    """Tweede selectie (veld "keus"): feitelijk nieuws dat voor de olieprijs telt. Niet samenvoegen tot verhalen:
+    alleen een herhaling van precies hetzelfde feit valt weg. Op dezelfde dag blijft de nieuwste melding staan,
+    op een latere dag is een herhaling oud nieuws."""
+    def bruikbaar(a):
+        return not KOERSBERICHT.search(a.get("tekst", "")) and not GEEN_NIEUWS.search(a.get("tekst", ""))
+    todo = [a for a in archive if "keus6" not in a and bruikbaar(a)]
     if not todo or not GEMINI_KEY:
         return
-    for begin in range(0, len(todo), 60):
-        deel = todo[begin:begin + 60]
-        al_gekozen = [a["tekst"] for a in archive if a.get("keus5")][-80:]
+    for begin in range(0, len(todo), 40):
+        deel = todo[begin:begin + 40]
+        bekend = {"g%d" % n: a for n, a in enumerate([a for a in archive if a.get("keus6")][-80:])}
+        nieuw = {"n%d" % n: a for n, a in enumerate(deel)}
+        def invoer(groep):
+            return [{"id": k, "tijd": a.get("t", "")[:16], "tekst": a["tekst"]} for k, a in groep.items()]
         prompt = ("Je bent eindredacteur voor een oliehandelaar. Het is nu %s (Nederlandse tijd). "
-                  "Kies al het nieuwe, feitelijke nieuws dat voor de olieprijs van belang is: aanvallen en incidenten, "
+                  "Beoordeel elk bericht in 'nieuw'.\n"
+                  "1. 'nieuws' is true voor feitelijk nieuws dat voor de olieprijs van belang is: aanvallen en incidenten, "
                   "verstoringen en hervattingen van productie, raffinage of transport, cijfers over voorraden, aanbod, "
                   "export en vraag, besluiten en aankondigingen van OPEC+, olielanden en grote overheden, sancties, en "
-                  "militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz. "
-                  "Weiger: koersberichten en beursoverzichten, analyses, duiding, vooruitblikken, prognoses, "
-                  "terugblikken en oud nieuws, fondsen en aandelen, en berichten die niet over de oliemarkt gaan. "
-                  "Voeg streng samen: houd per gebeurtenis of verhaal één bericht, het meest concrete. Alle berichten over "
-                  "dezelfde aanval of dezelfde reeks incidenten (bijvoorbeeld tankers, mijnen, explosies, olielekken en "
-                  "slachtoffers in dezelfde zeestraat op dezelfde dag) zijn één verhaal, ook als de details of woorden "
-                  "verschillen. Weiger een bericht als het verhaal al in 'al_gekozen' of eerder in de lijst staat, tenzij "
-                  "er echt iets nieuws is besloten of gebeurd dat de olieprijs opnieuw kan bewegen. "
-                  "Er is geen vast aantal. Bij twijfel over het belang: true. "
-                  "Antwoord uitsluitend als JSON-array met true of false, even lang en in dezelfde volgorde als 'nieuw'.\n"
-                  % NOW.strftime("%Y-%m-%d %H:%M")) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [{"tijd": a.get("t", "")[:16], "tekst": a["tekst"]} for a in deel]}, ensure_ascii=False)
+                  "militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz. Bij twijfel: true. "
+                  "'nieuws' is false voor koersberichten en beursoverzichten, analyses, duiding, vooruitblikken, "
+                  "prognoses, terugblikken en oud nieuws, fondsen en aandelen, en berichten die niet over olie gaan.\n"
+                  "2. 'herhaling_van' is het id van een bericht in 'al_gekozen', of een eerder bericht in 'nieuw', dat "
+                  "precies hetzelfde feit meldt in andere woorden; anders null. Voeg geen verhalen samen: een nieuwe "
+                  "aanval, een nieuw getroffen schip, een nieuw cijfer, een nieuwe reactie of een nieuw besluit is geen "
+                  "herhaling, ook niet als het over dezelfde plek of hetzelfde conflict gaat. Bij twijfel: null.\n"
+                  "Antwoord uitsluitend als JSON-array met voor elk bericht in 'nieuw' een object "
+                  '{"id": ..., "nieuws": true of false, "herhaling_van": id of null}.\n'
+                  % NOW.strftime("%Y-%m-%d %H:%M")) + json.dumps({"al_gekozen": invoer(bekend), "nieuw": invoer(nieuw)}, ensure_ascii=False)
         try:
             out = gemini(prompt)
-            if isinstance(out, list) and len(out) == len(deel):
-                for a, keus in zip(deel, out):
-                    a["keus5"] = keus is True
-            else:
-                print("selectie: onverwacht formaat")
+            oordeel = {o["id"]: o for o in out if isinstance(o, dict) and o.get("id") in nieuw}
+            if len(oordeel) < len(nieuw):
+                print("selectie: onvolledig antwoord", len(oordeel), "van", len(nieuw))
+            alles = dict(bekend, **nieuw)
+            for k, a in nieuw.items():
+                o = oordeel.get(k)
+                if not o:
+                    continue
+                a["keus6"] = o.get("nieuws") is True
+                eerder = alles.get(o.get("herhaling_van"))
+                if a["keus6"] and eerder is not None and eerder is not a and eerder.get("keus6"):
+                    if eerder.get("t", "")[:10] != a.get("t", "")[:10]:
+                        a["keus6"] = False
+                    elif eerder.get("t", "") <= a.get("t", ""):
+                        eerder["keus6"] = False
+                    else:
+                        a["keus6"] = False
         except Exception as e:
             print("SELECTIE MISLUKT:", repr(e))
 
@@ -246,6 +264,21 @@ def zelfde_gebeurtenis(a, b):
     gedeeld = ka & kb
     return len(gedeeld) >= 3 and len(gedeeld) >= 0.5 * min(len(ka), len(kb))
 
+def uren_uit_elkaar(a, b):
+    def tijd(v):
+        try:
+            return datetime.datetime.fromisoformat(v)
+        except Exception:
+            try:
+                return email.utils.parsedate_to_datetime(v)
+            except Exception:
+                return None
+    x, y = tijd(a), tijd(b)
+    try:
+        return abs((x - y).total_seconds()) / 3600
+    except Exception:
+        return 0
+
 def dedupe(headlines):
     """Verwijder koppen die over dezelfde gebeurtenis of bijna dezelfde tekst gaan als een eerdere kop."""
     import difflib
@@ -255,7 +288,8 @@ def dedupe(headlines):
         dup = False
         for k in keep:
             kt = re.sub(r"[^a-z0-9 ]", "", k["title"].lower())
-            if difflib.SequenceMatcher(None, t, kt).ratio() > 0.6 or zelfde_gebeurtenis(h["title"], k["title"]):
+            r = difflib.SequenceMatcher(None, t, kt).ratio()
+            if r > 0.85 or (uren_uit_elkaar(h.get("pub"), k.get("pub")) <= 6 and (r > 0.6 or zelfde_gebeurtenis(h["title"], k["title"]))):
                 dup = True
                 break
         if not dup:
@@ -332,6 +366,10 @@ for h in headlines:
     except Exception:
         ts = now_iso
     items.append({"t": ts, "ronde": now_iso, "tekst": schoon(info["nl"]), "bron": h["bron"], "url": h["link"], "bull": b, "breaking": True})
+def dubbel(a, b):
+    """Dezelfde melding: vrijwel dezelfde tekst, of dezelfde gebeurtenis binnen 6 uur. Later nieuws blijft staan."""
+    r = difflib.SequenceMatcher(None, kaal(a.get("tekst")), kaal(b.get("tekst"))).ratio()
+    return r > 0.85 or (uren_uit_elkaar(a.get("t"), b.get("t")) <= 6 and (r > 0.7 or zelfde_gebeurtenis(a.get("tekst"), b.get("tekst"))))
 archive = old.get("archief", [])
 known = set(a.get("url") for a in archive)
 import difflib
@@ -341,7 +379,7 @@ archive = [a for a in archive if a.get("breaking") and geschikt(a.get("tekst", "
 for it in items:
     if it["url"] in known or not geschikt(it["tekst"], it["bron"]):
         continue
-    if any(difflib.SequenceMatcher(None, kaal(it["tekst"]), kaal(a.get("tekst"))).ratio() > 0.7 or zelfde_gebeurtenis(it["tekst"], a.get("tekst")) for a in archive):
+    if any(dubbel(it, a) for a in archive):
         continue
     archive.append(it)
     known.add(it["url"])
@@ -355,12 +393,12 @@ archive = sorted([a for a in archive if recent(a)], key=lambda a: a["t"])
 # Dubbelen die al in het archief stonden: de eerste melding van een gebeurtenis blijft staan.
 uniek = []
 for a in archive:
-    if not any(zelfde_gebeurtenis(a.get("tekst"), b.get("tekst")) for b in uniek):
+    if not any(dubbel(a, b) for b in uniek):
         uniek.append(a)
 archive = uniek
 selecteer(archive)
 # getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
-gekozen = [a for a in archive if a.get("keus5", a.get("keus4", True))
+gekozen = [a for a in archive if a.get("keus6", a.get("keus4", True))
            and not KOERSBERICHT.search(a.get("tekst", "")) and not GEEN_NIEUWS.search(a.get("tekst", ""))]
 print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
