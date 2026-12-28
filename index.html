@@ -564,10 +564,10 @@ setTimeout(liveKoers,2500);
  document.addEventListener('keydown',function(e){if(e.key==='Escape')zet(false)});
 })();
 </script><script>
-// Weekend (Nederlandse tijd): de oliemarkt is dicht, dus LIVE is grijs en stil.
+// Weekend (Nederlandse tijd): de oliemarkt is dicht, dus grijs, stil en "GESLOTEN".
 (function(){
  var stip=document.querySelector('.livestip');
- function zet(){stip.classList.toggle('dicht',/Sat|Sun/.test(new Date().toLocaleDateString('en-US',{timeZone:'Europe/Amsterdam',weekday:'short'})))}
+ function zet(){var dicht=/Sat|Sun/.test(new Date().toLocaleDateString('en-US',{timeZone:'Europe/Amsterdam',weekday:'short'}));stip.classList.toggle('dicht',dicht);stip.lastChild.textContent=dicht?'GESLOTEN':'LIVE'}
  zet();setInterval(zet,60000);
 })();
 </script></body>
