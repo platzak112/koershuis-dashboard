@@ -156,7 +156,7 @@ header{z-index:30}
 }
 #tech-cap{display:none}
 button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;padding:6px 11px!important;border-radius:9px}
-.two section>div{font-variant-numeric:tabular-nums}.rol{display:inline-block;height:1lh;overflow-x:visible;overflow-y:clip;vertical-align:top;white-space:pre}.rol.cijfer{width:1ch;text-align:center}.rol>span,.rol>span>span{display:block}.rol>span{will-change:transform}.rol:has(>span){-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent)}.woord{display:inline-block;white-space:nowrap}
+.two section>div{font-variant-numeric:tabular-nums}.rol{display:inline-block;height:1lh;overflow-x:visible;overflow-y:clip;vertical-align:top;white-space:pre}.rol.cijfer{width:1ch;text-align:center}.rol.cijfer>span{display:block;position:relative}.rol .voorbij{position:absolute;left:0;right:0}.rol.cijfer{-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}.woord{display:inline-block;white-space:nowrap}
 </style>
 </head>
 <body><main>
@@ -361,18 +361,21 @@ function zetPrijs(el_,tekst,waarde,beweeg,flits){
  el_.setAttribute('aria-label',tekst);
  for(let i=nieuw.length-1;i>=0;i--){
   const n=nieuw[i],o=vorig[i+schuif],vak=document.createElement('span');vak.className=/\d/.test(n)?'rol cijfer':'rol';vak.setAttribute('aria-hidden','true');vakken.unshift(vak);
-  if(!rol||n===o||!/\d/.test(n)||!/\d/.test(o||'')){vak.textContent=n;continue}
+  if(!/\d/.test(n)){vak.textContent=n;continue}
+  // Het nieuwe cijfer staat altijd op zijn rustplek; de cijfers die voorbijrollen hangen erboven of eronder.
+  const binnen=document.createElement('span');binnen.textContent=n;vak.append(binnen);
+  if(!rol||n===o||!/\d/.test(o||''))continue;
   const rij=[+o];while(rij.at(-1)!==+n)rij.push((rij.at(-1)+(op?1:9))%10);
-  if(!op)rij.reverse();
-  const strook=document.createElement('span');rij.forEach(d=>{const r=document.createElement('span');r.textContent=d;strook.append(r)});
-  vak.append(strook);
-  const eind=-(rij.length-1)/rij.length*100,van=op?0:eind,naar=op?eind:0;
-  const loop=strook.animate([{transform:'translateY('+van+'%)'},{transform:'translateY('+naar+'%)'}],{duration:900,delay:70*beurt++,easing:'cubic-bezier(.22,1,.36,1)',fill:'both'});
-  lopen.push(loop.finished.then(()=>{vak.textContent=n}).catch(()=>{}));
+  const m=rij.length-1,extra=rij.slice(0,m).map((d,k)=>{const r=document.createElement('span');r.className='voorbij';r.textContent=d;r.style.top=(op?k-m:m-k)*100+'%';binnen.append(r);return r});
+  lopen.push({binnen,extra,stappen:op?m:-m,wacht:70*beurt++});
  }
  // Per woord bij elkaar houden, zodat een getal niet halverwege naar de volgende regel springt.
  el_.textContent='';let woord=null;
  vakken.forEach(v=>{if(v.textContent===' '){woord=null;el_.append(' ');return}if(!woord){woord=document.createElement('span');woord.className='woord';el_.append(woord)}woord.append(v)});
+ // Pas bewegen als de vakjes op de pagina staan (hoogte in hele pixels bekend). Over 'top', niet over 'transform':
+ // dan tekent de browser een bewegend cijfer net zo als een stilstaand cijfer en klikt er niets na.
+ lopen.forEach(l=>{const loop=l.binnen.animate([{top:l.stappen*l.binnen.offsetHeight+'px'},{top:'0px'}],{duration:900,delay:l.wacht,easing:'cubic-bezier(.3,.7,.3,1)',fill:'backwards'});
+  loop.finished.then(()=>l.extra.forEach(r=>r.remove())).catch(()=>{})});
  if(rol&&flits){const kleur=getComputedStyle(document.documentElement).getPropertyValue(op?'--up':'--dn').trim();
   el_.animate([{color:kleur,offset:.15},{color:kleur,offset:.6}],{duration:1800,easing:'ease-in-out'});}
 }
