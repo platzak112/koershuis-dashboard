@@ -350,11 +350,15 @@ const nl=t=>new Date(t).toLocaleString('nl-NL',{timeZone:'Europe/Amsterdam',week
 const pct=(a,b)=>{const v=(a-b)/b*100;return(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1).replace('.',',')+'%'};
 const usd=v=>'$'+v.toFixed(2).replace('.',',');
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function prijsBlokken(){
+ const d=data.last;if(!d)return;
+ document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.wti:d.brent,b=i?d.wtiSlot:d.brentSlot,x=c.children[2];c.children[1].textContent=usd(v);x.textContent=(v>=b?'▲ ':'▼ ')+pct(v,b)+' ('+(v>b?'+':v<b?'−':'')+usd(Math.abs(v-b))+')';x.className=v>=b?'up':'dn'});
+}
 function render(){
  const d=data.last;if(!d)return;
  const now=data.hist.at(-1);const ymd=new Date(now.t).toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});const mid=new Date(ymd+'T00:00:00+01:00');
  const prev=[...data.hist].reverse().find(h=>new Date(h.t)<mid)||null;
- document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.wti:d.brent,b=i?d.wtiSlot:d.brentSlot,x=c.children[2];c.children[1].textContent=usd(v);x.textContent=(v>=b?'▲ ':'▼ ')+pct(v,b)+' ('+(v>b?'+':v<b?'−':'')+usd(Math.abs(v-b))+')';x.className=v>=b?'up':'dn'});
+ prijsBlokken();
  const h=[...document.querySelectorAll('h2')].find(x=>x.textContent.startsWith('Sentiment:')),sec=h.parentElement;
  h.textContent='Sentiment: '+(d.score<45?'bearish':d.score>55?'bullish':'neutraal');
  const big=sec.querySelector('.big');big.textContent=d.score+' / 100';
@@ -425,6 +429,29 @@ btn.onclick=async function(){
  st.innerHTML=(liveOk?'<span class="laatste-meting">Ververst: '+nl(new Date())+'</span>':'Koersen niet live op te halen; laatste bekende koersen getoond.')+(vers&&vers.items&&!nieuwe?' Geen nieuwe breaking headlines gevonden.':'');
  btn.disabled=false;
 };
+// Semi-live: alleen de twee prijsblokken, elke 30 seconden. data.json (vorig slot, contract) eens per 5 minuten.
+var basis=null,basisTijd=0,bezig=false;
+async function liveKoers(){
+ if(bezig||btn.disabled||document.hidden)return;
+ bezig=true;
+ try{
+  if(Date.now()-basisTijd>3e5){var v=await fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null});if(v&&v.last){basis=v;basisTijd=Date.now()}}
+  var live=await fetch(WORKER_URL,{cache:'no-store'}).then(function(r){return r.json()});
+  var bron=basis||DATA,reeks=(bron.candles&&bron.candles.length)?bron.candles:DATA.candles;
+  var vandaagCandle=reeks.at(-1).d===vandaag();
+  var weekend=/Sat|Sun/.test(new Date().toLocaleDateString('en-US',{timeZone:'Europe/Amsterdam',weekday:'short'}));
+  if(!btn.disabled&&live.brent>0&&live.wti>0&&(vandaagCandle||!weekend)){
+   var corr=bron.correctie||{},slot=bron.last||data.last;
+   data.last=Object.assign({},data.last,{brent:+(live.brent+(corr.brent||0)).toFixed(2),wti:+(live.wti+(corr.wti||0)).toFixed(2),
+    brentSlot:vandaagCandle?slot.brentSlot:slot.brent,wtiSlot:vandaagCandle?slot.wtiSlot:slot.wti});
+   prijsBlokken();
+  }
+ }catch(e){}
+ bezig=false;
+}
+setInterval(liveKoers,30000);
+document.addEventListener('visibilitychange',liveKoers);
+setTimeout(liveKoers,1500);
 })();
 </script>
 <script>

@@ -367,11 +367,15 @@ const nl=t=>new Date(t).toLocaleString('nl-NL',{timeZone:'Europe/Amsterdam',week
 const pct=(a,b)=>{const v=(a-b)/b*100;return(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1).replace('.',',')+'%'};
 const usd=v=>'$'+Math.round(v).toLocaleString('nl-NL');
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function prijsBlokken(){
+ const d=data.last;if(!d)return;
+ document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.eur:d.usd,b=i?d.eurSlot:d.usdSlot,x=c.children[2],geld=n=>(i?'€':'$')+Math.round(n).toLocaleString('nl-NL');c.children[1].textContent=geld(v);x.textContent=(v>=b?'▲ ':'▼ ')+pct(v,b)+' ('+(v>b?'+':v<b?'−':'')+geld(Math.abs(v-b))+')';x.className=v>=b?'up':'dn'});
+}
 function render(){
  const d=data.last;if(!d)return;
  const now=data.hist.at(-1);const ymd=new Date(now.t).toLocaleDateString('sv-SE',{timeZone:'Europe/Amsterdam'});const mid=new Date(ymd+'T00:00:00+01:00');
  const prev=[...data.hist].reverse().find(h=>new Date(h.t)<mid)||null;
- document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.eur:d.usd,b=i?d.eurSlot:d.usdSlot,x=c.children[2],geld=n=>(i?'€':'$')+Math.round(n).toLocaleString('nl-NL');c.children[1].textContent=geld(v);x.textContent=(v>=b?'▲ ':'▼ ')+pct(v,b)+' ('+(v>b?'+':v<b?'−':'')+geld(Math.abs(v-b))+')';x.className=v>=b?'up':'dn'});
+ prijsBlokken();
  const h=[...document.querySelectorAll('h2')].find(x=>x.textContent.startsWith('Sentiment:')),sec=h.parentElement;
  h.textContent='Sentiment: '+(d.score<45?'bearish':d.score>55?'bullish':'neutraal');
  const big=sec.querySelector('.big');big.textContent=d.score+' / 100';
@@ -435,6 +439,22 @@ btn.onclick=async function(){
  st.innerHTML=(liveOk?'<span class="laatste-meting">Ververst: '+nl(new Date())+'</span>':'Koersen niet live op te halen; laatste bekende koersen getoond.')+(vers&&vers.items&&!nieuwe?' Geen nieuwe breaking headlines gevonden.':'');
  btn.disabled=false;
 };
+// Semi-live: alleen de twee prijsblokken, elke 10 seconden. bitcoin.json (vorig slot) eens per 5 minuten.
+var basisTijd=0,bezig=false;
+async function liveKoers(){
+ if(bezig||btn.disabled||document.hidden)return;
+ bezig=true;
+ try{
+  var slot=null;
+  if(Date.now()-basisTijd>3e5){var v=await fetch('bitcoin.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null});if(v&&v.last){slot={usdSlot:v.last.usdSlot,eurSlot:v.last.eurSlot};basisTijd=Date.now()}}
+  var a=await Promise.all([spot('BTC-USD'),spot('BTC-EUR')]);
+  if(!btn.disabled&&a[0]>0&&a[1]>0){data.last=Object.assign({},data.last,slot,{usd:a[0],eur:a[1]});prijsBlokken();}
+ }catch(e){}
+ bezig=false;
+}
+setInterval(liveKoers,10000);
+document.addEventListener('visibilitychange',liveKoers);
+setTimeout(liveKoers,1500);
 })();
 </script>
 <script>
