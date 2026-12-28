@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:30+01:00",
+ "updated": "2026-12-28T02:37+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -336,6 +336,12 @@
    "score": 52,
    "brent": 87.94,
    "wti": 80.63
+  },
+  {
+   "t": "2026-12-28T02:37+01:00",
+   "score": 50,
+   "brent": 87.39,
+   "wti": 80.17
   }
  ],
  "candles": [
@@ -925,19 +931,26 @@
    "o": 88.24,
    "h": 88.51,
    "l": 87.41,
-   "c": 87.94
+   "c": 88.22
+  },
+  {
+   "d": "2026-12-27",
+   "o": 88.4,
+   "h": 88.6,
+   "l": 87.14,
+   "c": 87.39
   }
  ],
  "correctie": {
-  "brent": 0.0,
-  "wti": 0.0
+  "brent": 0.03,
+  "wti": 0.04
  },
  "last": {
-  "score": 52,
-  "brent": 87.94,
-  "wti": 80.63,
-  "brentSlot": 88.45,
-  "wtiSlot": 81.29
+  "score": 50,
+  "brent": 87.39,
+  "wti": 80.17,
+  "brentSlot": 88.22,
+  "wtiSlot": 80.93
  },
  "items": [
   {
@@ -1193,6 +1206,15 @@
    "zwaar": true,
    "keus": true,
    "keus2": true
+  },
+  {
+   "t": "2026-12-26T10:45+01:00",
+   "ronde": "2026-12-28T02:37+01:00",
+   "tekst": "Tankers passeren Straat van Hormuz op eerste dag van Amerikaanse blokkade, tonen gegevens",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDhQN2x1THE4VEhycTZKbWQ3RE9qeXVHZE9oVkkwWGhTeUNUZ1JxQ3ZtMTZFa3o5RW1HS2VUWGg0d0hrSFZQVjRTOUVrX004MWJKQkN5U0Q1SVZWM3NPVUl5N1pYYmNiYVdrRkFVRVFRYjZQQVZuSmwzOS1DNWk1U2pEc1R3dExFbW5CYVVlQURYY1ZhV0JOalNhYUUyZkZY?oc=5",
+   "bull": false,
+   "breaking": true
   },
   {
    "t": "2026-12-26T13:32+01:00",
@@ -1800,6 +1822,15 @@
    "keus2": false
   },
   {
+   "t": "2026-12-26T10:45+01:00",
+   "ronde": "2026-12-28T02:37+01:00",
+   "tekst": "Tankers passeren Straat van Hormuz op eerste dag van Amerikaanse blokkade, tonen gegevens",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDhQN2x1THE4VEhycTZKbWQ3RE9qeXVHZE9oVkkwWGhTeUNUZ1JxQ3ZtMTZFa3o5RW1HS2VUWGg0d0hrSFZQVjRTOUVrX004MWJKQkN5U0Q1SVZWM3NPVUl5N1pYYmNiYVdrRkFVRVFRYjZQQVZuSmwzOS1DNWk1U2pEc1R3dExFbW5CYVVlQURYY1ZhV0JOalNhYUUyZkZY?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-26T11:20+01:00",
    "ronde": "2026-12-27T15:06+01:00",
    "tekst": "Shafaq News..Derde olietanker geraakt door mijn ten oosten van Hormuz",
@@ -1963,7 +1994,18 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus3": false
+  },
+  {
+   "t": "2026-12-27T00:30+01:00",
+   "ronde": "2026-12-28T02:37+01:00",
+   "tekst": "Aanvallen VS-Iran escaleren, schudden oliestromen op nu Brent ruwe olie intraday $90 nadert",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MTmNNS0c3Y0NsbmJnaTNMRXQ2X2xUcjVTMDFuUVRGYnBxSmtRVlZzUmxURXdKMmVkUU5RVlhfaHNTcGFCQVk5aDVrNmJBQlBvaGhmQWRiaGtNM19MOW5CS3o1UVZKU1BmWUJranMtZDNRa0pER2c?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus3": false
   },
   {
    "t": "2026-12-27T01:04+01:00",
@@ -2263,14 +2305,34 @@
    "keus": false,
    "keus2": true,
    "keus3": false
+  },
+  {
+   "t": "2026-12-28T02:00+01:00",
+   "ronde": "2026-12-28T02:37+01:00",
+   "tekst": "Het bureau van de douane (BOC) schort de inning van accijnzen op in aanmerking komende import van vloeibaar petroleumgas (LPG) en kerosine op voor maximaal drie maanden nadat de gemiddelde prijs van Dubai ruwe olie de $80 per vat overschreed",
+   "bron": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMEowSzd4b1VIamRORkxXcVVsWUZEUEpXNTVTSmhvd0JaZlBCbE5vd0FfU1FpdVNEZmdSX0xXeWw4YXZXOWRwZzhiRVViLUIyTHpBQnB4MmgyVUk5NzJpR3RIbXJtLWF1TEpPQ3VHR3ByTjVrU3ktRGNHSUVmZFZwY1lVU3loZ2phYlUwdHp2QkxiMEd5MUY5alEycTh6T3NLUFZBb2JMVHFybnM4QUExT3hzSk5NUXFZRHlzc2hWVHFXVmM4YWNXQmlrWGtsZGQwdXZB?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus3": false
+  },
+  {
+   "t": "2026-12-28T02:18+01:00",
+   "ronde": "2026-12-28T02:37+01:00",
+   "tekst": "Olie zakt onder $90 nu Iran gesprekken uitsluit en aanvallen op de Straat van Hormuz aanhouden",
+   "bron": "Investing.com Australia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcERGQkFoV1htLTR0X0ZTVVFOVHI5MnpTSUx3UFZZN0NmaXBoaUZ1RktGTGppUm1RTEEybjJrUWkyQmdhQURaUWIxM0RvZXlzWk85TkpHaXRQbWN6Zk1BUzhwb3FkYnBTRFJJVVUyOElUSEpXbEFScWozWlN4VXJjN0VvXzFLeFBLUXJjVVpfS0VvNTVaZS1RYldjc0pjUGMwV1ZCTUUyeExKaVhvSnFzR25sSEdvRGUyamQ4ZA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus3": false
   }
  ],
  "interp": {
-  "kort_trend": "De korte trend toont een neerwaartse beweging, waarbij de koers na een piek afzakt naar lagere niveaus en moeite heeft om eerdere hoogtepunten vast te houden.",
-  "kort_scenario": "Bij een daling onder het niveau van 87.41 kan de neerwaartse druk aanhouden richting de 82.60. Indien de koers opveert en door het niveau van 94.20 breekt, wijst dit op herstel richting de 96.55.",
-  "lang_trend": "De langere trend laat een sterke daling zien vanaf de initiële piek van 118.00 naar lagere regionen rond de 87.94, gekenmerkt door opeenvolgende lagere toppen en dalen.",
-  "lang_scenario": "Wanneer de koers onder de steun van 82.60 zakt, bevestigt dit de voortzetting van de brede daling. Mocht de markt herstellen boven de weerstand van 98.00, dan ontstaat ruimte voor een sterkere opleving richting de 104.87.",
-  "for": "2026-12-24",
+  "kort_trend": "De koers beweegt zijwaarts tot licht opwaarts binnen de laatste veertien sessies, met een slot dat schommelt rond een bandbreedte tussen een dieptepunt van 81.35 en een hoogtepunt van 92.02.",
+  "kort_scenario": "Bij een daling onder het niveau van 81.35 zoekt de markt mogelijk verdere zwakte, terwijl een doorbraak boven de weerstand van 92.02 ruimte biedt naar de recente piek.",
+  "lang_trend": "Over de gehele periode is er een duidelijke neerwaartse trend zichtbaar, waarbij de koers is gedaald vanaf een openingsniveau van 104.3 naar lagere niveaus rond het slot van 87.39.",
+  "lang_scenario": "Indien de koers onder de steun van 81.35 zakt, bevestigt dit de voortzetting van de langere neerwaartse trend; een herstel boven het niveau van 92.02 betekent een doorbreking van het dalende patroon.",
+  "for": "2026-12-27",
   "sym": "BZ=F",
   "v": 2
  },
@@ -2612,8 +2674,9 @@
    "r": "opwaarts"
   },
   "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal": {
-   "nl": "Morgan Stanley verlaagt olieprijsverwachtingen na vredesakkoord tussen de VS en Iran",
-   "r": "neerwaarts"
+   "nl": "Morgan Stanley verlaagt olieprijsprognoses na vredesakkoord VS-Iran",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028": {
    "nl": "Aankopen voor strategische oliereserve moeten de vraag naar ruwe olie ondersteunen tot 2028",
@@ -4385,6 +4448,146 @@
    "nl": "Video: Trump zegt dat VS Iraanse olie en de Straat van Hormuz beheersen",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "Global Oil Prices Under Pressure Post-Holiday as WTI Crude Falls Below $80 Mark Again": {
+   "nl": "Wereldwijde olieprijzen onder druk na feestdagen nu WTI-ruwe olie opnieuw onder de grens van $80 daalt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist": {
+   "nl": "Olie zakt onder $90 nu Iran gesprekken uitsluit en aanvallen op de Straat van Hormuz aanhouden",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Falls Despite Rising Middle East Tensions; Brent Drops Below $90": {
+   "nl": "Olie daalt ondanks oplopende spanningen in het Midden-Oosten; Brent zakt onder $90",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran": {
+   "nl": "Brent zakt onder $90; olie daalt nu Trump de focus legt op economische druk op Iran",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Stock Market Today: Gift Nifty, Gold Rates To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 28": {
+   "nl": "Aandelenmarkt vandaag: Gift Nifty, goudtarieven tot olieprijzen; vijf sleutelfactoren die Sensex en Nifty 50 kunnen stuwen op 28 december",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "OPEC Sees Oil Demand Rebounding to 108.2 Million Barrels a Day in 2027, but Refining Is the Tight Spot": {
+   "nl": "OPEC verwacht dat olievraag in 2027 herstelt tot 108,2 miljoen vat per dag, maar raffinage is het knelpunt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil edges lower with Hormuz flows and tanker attacks in focus": {
+   "nl": "Olie noteert iets lager met stromen door Straat van Hormuz en tanker會在 in focus",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "The Bureau of Customs (BOC) has suspended the collection of excise taxes on eligible imports of liquefied petroleum gas (LPG) and kerosene for up to three months after the average price of Dubai crude oil breached $80 per barrel.\n\nRead more:\nhttps://www.gmanetwork.com/news/money/economy/1013857/boc-suspends-excise-taxes-on-lpg-kerosene-imports-for-3-months/story/": {
+   "nl": "Het bureau van de douane (BOC) schort de inning van accijnzen op in aanmerking komende import van vloeibaar petroleumgas (LPG) en kerosine op voor maximaal drie maanden nadat de gemiddelde prijs van Dubai ruwe olie de $80 per vat overschreed",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Stronger US dollar, softer oil deepens ringgit pressure amid Middle East uncertainty": {
+   "nl": "Sterkere Amerikaanse dollar en zachtere olie vergroten de druk op de ringgit te midden van onzekerheid in het Midden-Oosten",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "WTI and Brent Crude Oil Prices Slip and 2027 Outlook Turns Bearish on Supply-Demand and Geopolitics": {
+   "nl": "WTI- en Brent-ruwe olieprijzen dalen en vooruitzicht voor 2027 wordt bearish door vraag-aanbod en geopolitiek",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "How oil gains, energy pains, global strains shaped 2026": {
+   "nl": "Hoe oliewinsten, energiepijn en wereldwijde spanningen 2026 vormgaven",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil holds steady as war risk eases": {
+   "nl": "Olie houdt stand nu oorlogsrisico afneemt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "The 5 Most-Read Oilprice Stories of 2026, and the Politics Behind Them": {
+   "nl": "De 5 best gelezen Oilprice-verhalen van 2026 en de politiek erachter",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions": {
+   "nl": "Olie daalt te midden van door feestdagen dunne handel, maar kan gesteund worden door Midden-Oosten-spanningen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Chin Teck Plantations expects crude palm oil prices to stay elevated": {
+   "nl": "Chin Teck Plantations verwacht dat ruwe palmolieprijzen hoog blijven",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Today's fuel prices (December 28): World oil prices likely to fall.": {
+   "nl": "Brandstofprijzen vandaag (28 december): wereldwijde olieprijzen dalen waarschijnlijk",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Iran’s plan to sell oil to its own people may barely dent revenue losses": {
+   "nl": "Irans plan om olie te verkopen aan de eigen bevolking brengt nauwelijks een deuk in inkomstenverliezen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran says 4 oil tankers hit naval mines near Strait of Hormuz": {
+   "nl": "Iran zegt dat 4 olietankers zijn geraakt door zeemijnen nabij Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Better Dividend Stock: General Mills vs. Murphy Oil": {
+   "nl": "Beter dividendandeel: General Mills vs. Murphy Oil",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US Fed Shifts to Rate Hikes for First Time in Two Years; Falling Oil Prices and Housing Slowdown Key to Easing in 2027": {
+   "nl": "Amerikaanse centrale bank schakelt over op renteverhogingen voor eerst in twee jaar; dalende olieprijzen en huizenvertraging sleutel tot versoepeling in 2027",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Angel Roa, LNG Energy Group Inc: Profile and Biography": {
+   "nl": "Angel Roa, LNG Energy Group Inc: profiel en biografie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent Crude Price: $90.80 Last Close; New Gulf Tanker Hit": {
+   "nl": "Brent ruwe olieprijs: $90,80 laatste slot; nieuwe Golftanker geraakt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption": {
+   "nl": "Alternatieve routes voor Midden-Oosten olie en gas vanwege verstoring Straat van Hormuz",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Olive Oil Alone Shows No Pain-Reducing Effect in Small Rat Study": {
+   "nl": "Olijfolie alleen toont geen pijnverlichtend effect in kleine rattenstudie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices for the next two days": {
+   "nl": "Olieprijzen voor de komende twee dagen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US-Iran Strikes Escalate, Rattling Oil Markets as Brent Crude Nears $100 Intraday": {
+   "nl": "Aanvallen VS-Iran escaleren, schudden oliestromen op nu Brent ruwe olie intraday $90 nadert",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Tankers Pass Strait of Hormuz on First Day of US Blockade, Data Shows": {
+   "nl": "Tankers passeren Straat van Hormuz op eerste dag van Amerikaanse blokkade, tonen gegevens",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "W H Crawford, Texas Petroleum Investment Co: Profile and Biography": {
+   "nl": "W H Crawford, Texas Petroleum Investment Co: profiel en biografie",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -4417,6 +4620,11 @@
    "score": 52,
    "brent": 87.94,
    "wti": 80.63
+  },
+  "2026-12-28": {
+   "score": 50,
+   "brent": 87.39,
+   "wti": 80.17
   }
  }
 }
