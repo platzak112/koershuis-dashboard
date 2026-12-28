@@ -156,7 +156,7 @@ header{z-index:30}
 }
 #tech-cap{display:none}
 button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;padding:6px 11px!important;border-radius:9px}
-.two section>div{font-variant-numeric:tabular-nums}.rol{display:inline-block;height:1lh;overflow-x:visible;overflow-y:clip;vertical-align:top;white-space:pre}.rol.cijfer{width:1ch;text-align:center}.rol.cijfer>span{display:block;position:relative}.rol .voorbij{position:absolute;left:0;right:0}.rol.cijfer{-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}.woord{display:inline-block;white-space:nowrap}
+.two section>div{font-variant-numeric:tabular-nums}.vak{display:inline-block;white-space:pre}.vak.cijfer{width:1ch;text-align:center}.woord{display:inline-block;white-space:nowrap}
 </style>
 </head>
 <body><main>
@@ -351,37 +351,35 @@ const nl=t=>new Date(t).toLocaleString('nl-NL',{timeZone:'Europe/Amsterdam',week
 const pct=(a,b)=>{const v=(a-b)/b*100;return(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1).replace('.',',')+'%'};
 const usd=v=>'$'+v.toFixed(2).replace('.',',');
 function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
-// Rollende cijfers: bij een live wijziging draait elk veranderd cijfer omhoog (hoger) of omlaag (lager).
-// Elk cijfer heeft altijd (ook in rust) een vakje van dezelfde breedte, zodat er niets opzij schuift.
-function zetPrijs(el_,tekst,waarde,beweeg,flits){
- const oud=el_.dataset.t,was=+el_.dataset.v;el_.dataset.t=tekst;el_.dataset.v=waarde;
- const opbouw=beweeg==='opbouw';
- if(oud===tekst&&!opbouw)return;
- const rol=beweeg&&(opbouw||(oud!==undefined&&waarde!==was))&&!document.hidden&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
- const op=opbouw||waarde>was,nieuw=[...tekst],vorig=[...(oud||'')],schuif=vorig.length-nieuw.length,vakken=[],lopen=[];let beurt=0;
- el_.setAttribute('aria-label',tekst);
- for(let i=nieuw.length-1;i>=0;i--){
-  const n=nieuw[i],o=vorig[i+schuif],vak=document.createElement('span');vak.className=/\d/.test(n)?'rol cijfer':'rol';vak.setAttribute('aria-hidden','true');vakken.unshift(vak);
-  if(!/\d/.test(n)){vak.textContent=n;continue}
-  // Het nieuwe cijfer staat altijd op zijn rustplek; de cijfers die voorbijrollen hangen erboven of eronder.
-  const binnen=document.createElement('span');binnen.textContent=n;vak.append(binnen);
-  if(!rol||(!opbouw&&(n===o||!/\d/.test(o||''))))continue;
-  // Bij opbouwen (laden, vernieuwen, thema) loopt elk cijfer op vanaf 0.
-  const rij=[opbouw?0:+o];do rij.push((rij.at(-1)+(op?1:9))%10);while(rij.at(-1)!==+n);
-  const m=rij.length-1,extra=rij.slice(0,m).map((d,k)=>{const r=document.createElement('span');r.className='voorbij';r.textContent=d;r.style.top=(op?k-m:m-k)*100+'%';binnen.append(r);return r});
-  lopen.push({binnen,extra,stappen:op?m:-m,wacht:70*beurt++});
- }
- // Per woord bij elkaar houden, zodat een getal niet halverwege naar de volgende regel springt.
+// Vloeiend tellen: bij een wijziging telt het bedrag rustig door van de oude naar de nieuwe stand.
+// Elk cijfer heeft een vakje van dezelfde breedte, zodat er niets opzij schuift.
+function tekenTekst(el_,tekst){
  el_.textContent='';let woord=null;
- vakken.forEach(v=>{if(v.textContent===' '){woord=null;el_.append(' ');return}if(!woord){woord=document.createElement('span');woord.className='woord';el_.append(woord)}woord.append(v)});
- // Pas bewegen als de vakjes op de pagina staan (hoogte in hele pixels bekend). Over 'top', niet over 'transform':
- // dan tekent de browser een bewegend cijfer net zo als een stilstaand cijfer en klikt er niets na.
- lopen.forEach(l=>{const loop=l.binnen.animate([{top:l.stappen*l.binnen.offsetHeight+'px'},{top:'0px'}],{duration:900,delay:l.wacht,easing:'cubic-bezier(.3,.7,.3,1)',fill:'backwards'});
-  loop.finished.then(()=>l.extra.forEach(r=>r.remove())).catch(()=>{})});
- if(rol&&flits){const kleur=getComputedStyle(document.documentElement).getPropertyValue(op?'--up':'--dn').trim();
-  el_.animate([{color:kleur,offset:.15},{color:kleur,offset:.6}],{duration:1800,easing:'ease-in-out'});}
+ [...tekst].forEach(n=>{if(n===' '){woord=null;el_.append(' ');return}
+  // Per woord bij elkaar houden, zodat een getal niet halverwege naar de volgende regel springt.
+  if(!woord){woord=document.createElement('span');woord.className='woord';el_.append(woord)}
+  const vak=document.createElement('span');vak.className=/\d/.test(n)?'vak cijfer':'vak';vak.setAttribute('aria-hidden','true');vak.textContent=n;woord.append(vak)});
 }
-window.rolOpbouw=function(){document.querySelectorAll('.two section>div').forEach(x=>{if(x.dataset.t!==undefined)zetPrijs(x,x.dataset.t,+x.dataset.v,'opbouw')})};
+const GETAL=/\d+(?:\.\d{3})*(?:,\d+)?/g,alsGetal=x=>+x.replace(/\./g,'').replace(',','.');
+function zetPrijs(el_,tekst,waarde,beweeg){
+ const oud=el_.dataset.t,opbouw=beweeg==='opbouw';el_.dataset.t=tekst;
+ if(oud===tekst&&!opbouw)return;
+ cancelAnimationFrame(el_._raf);el_.setAttribute('aria-label',tekst);
+ if(!beweeg||oud===undefined||document.hidden||matchMedia('(prefers-reduced-motion: reduce)').matches){tekenTekst(el_,tekst);return}
+ const naar=(tekst.match(GETAL)||[]).map(alsGetal);
+ // Bij laden, vernieuwen en themawissel: oplopen vanaf net onder de stand.
+ let van=opbouw?naar.map(v=>v*.97):(oud.match(GETAL)||[]).map(alsGetal);
+ if(van.length!==naar.length)van=naar.map(v=>v*.97);
+ let t0=null,vorige='';
+ const stap=t=>{if(t0===null)t0=t;const p=Math.max(0,Math.min(1,(t-t0)/1600)),e=1-Math.pow(1-p,3);let i=0;
+  const nu=p===1?tekst:tekst.replace(GETAL,x=>{const d=(x.split(',')[1]||'').length,w=van[i]+(naar[i]-van[i])*e;i++;return w.toLocaleString('nl-NL',{minimumFractionDigits:d,maximumFractionDigits:d,useGrouping:x.includes('.')||!d})});
+  if(nu!==vorige){const vakken=el_.querySelectorAll('.vak'),tekens=[...nu].filter(c=>c!==' ');
+   if(vakken.length===tekens.length)tekens.forEach((c,k)=>{if(vakken[k].textContent!==c)vakken[k].textContent=c});else tekenTekst(el_,nu);
+   vorige=nu}
+  if(p<1)el_._raf=requestAnimationFrame(stap)};
+ stap(performance.now());
+}
+window.rolOpbouw=function(){document.querySelectorAll('.two section>div').forEach(x=>{if(x.dataset.t!==undefined)zetPrijs(x,x.dataset.t,0,'opbouw')})};
 function prijsBlokken(beweeg){
  const d=data.last;if(!d)return;
  document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.wti:d.brent,b=i?d.wtiSlot:d.brentSlot,x=c.children[2];zetPrijs(c.children[1],usd(v),v,beweeg,true);zetPrijs(x,(v>=b?'▲ ':'▼ ')+pct(v,b)+' ('+(v>b?'+':v<b?'−':'')+usd(Math.abs(v-b))+')',v-b,beweeg);x.className=v>=b?'up':'dn'});
