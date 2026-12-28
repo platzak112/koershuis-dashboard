@@ -200,12 +200,13 @@ GEEN_NIEUWS = re.compile(
 
 def selecteer(archive):
     """Tweede selectie: nieuw, feitelijk nieuws dat voor de olieprijs telt, elke gebeurtenis één keer."""
-    todo = [a for a in archive if "keus4" not in a]
+    # Alleen wat nog niet is afgewezen, opnieuw langs om dubbele berichten samen te voegen.
+    todo = [a for a in archive if "keus5" not in a and a.get("keus4") is not False]
     if not todo or not GEMINI_KEY:
         return
     for begin in range(0, len(todo), 60):
         deel = todo[begin:begin + 60]
-        al_gekozen = [a["tekst"] for a in archive if a.get("keus4")][-80:]
+        al_gekozen = [a["tekst"] for a in archive if a.get("keus5")][-80:]
         prompt = ("Je bent eindredacteur voor een oliehandelaar. Het is nu %s (Nederlandse tijd). "
                   "Kies al het nieuwe, feitelijke nieuws dat voor de olieprijs van belang is: aanvallen en incidenten, "
                   "verstoringen en hervattingen van productie, raffinage of transport, cijfers over voorraden, aanbod, "
@@ -213,8 +214,11 @@ def selecteer(archive):
                   "militaire of diplomatieke wendingen rond grote olielanden of de Straat van Hormuz. "
                   "Weiger: koersberichten en beursoverzichten, analyses, duiding, vooruitblikken, prognoses, "
                   "terugblikken en oud nieuws, fondsen en aandelen, en berichten die niet over de oliemarkt gaan. "
-                  "Weiger ook een bericht dat hetzelfde feit meldt als een bericht in 'al_gekozen' of eerder in de "
-                  "lijst; een nieuwe ontwikkeling in hetzelfde verhaal is geen herhaling. "
+                  "Voeg streng samen: houd per gebeurtenis of verhaal één bericht, het meest concrete. Alle berichten over "
+                  "dezelfde aanval of dezelfde reeks incidenten (bijvoorbeeld tankers, mijnen, explosies, olielekken en "
+                  "slachtoffers in dezelfde zeestraat op dezelfde dag) zijn één verhaal, ook als de details of woorden "
+                  "verschillen. Weiger een bericht als het verhaal al in 'al_gekozen' of eerder in de lijst staat, tenzij "
+                  "er echt iets nieuws is besloten of gebeurd dat de olieprijs opnieuw kan bewegen. "
                   "Er is geen vast aantal. Bij twijfel over het belang: true. "
                   "Antwoord uitsluitend als JSON-array met true of false, even lang en in dezelfde volgorde als 'nieuw'.\n"
                   % NOW.strftime("%Y-%m-%d %H:%M")) + json.dumps({"al_gekozen": al_gekozen, "nieuw": [{"tijd": a.get("t", "")[:16], "tekst": a["tekst"]} for a in deel]}, ensure_ascii=False)
@@ -222,7 +226,7 @@ def selecteer(archive):
             out = gemini(prompt)
             if isinstance(out, list) and len(out) == len(deel):
                 for a, keus in zip(deel, out):
-                    a["keus4"] = keus is True
+                    a["keus5"] = keus is True
             else:
                 print("selectie: onverwacht formaat")
         except Exception as e:
@@ -356,7 +360,7 @@ for a in archive:
 archive = uniek
 selecteer(archive)
 # getoond en meegeteld: de strenge selectie (het archief blijft volledig, zodat niets dubbel terugkomt)
-gekozen = [a for a in archive if a.get("keus4", True)
+gekozen = [a for a in archive if a.get("keus5", a.get("keus4", True))
            and not KOERSBERICHT.search(a.get("tekst", "")) and not GEEN_NIEUWS.search(a.get("tekst", ""))]
 print("selectie:", len(gekozen), "van", len(archive))
 GROTE_BRONNEN = ["reuters", "bloomberg", "cnbc", "wall street journal", "financial times", "associated press", "ap news", "marketwatch", "yahoo", "investing.com", "oilprice", "barron", "cnn", "bbc"]
