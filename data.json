@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:47+01:00",
+ "updated": "2026-12-28T07:14+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -354,6 +354,12 @@
    "score": 47,
    "brent": 88.28,
    "wti": 81.03
+  },
+  {
+   "t": "2026-12-28T07:14+01:00",
+   "score": 52,
+   "brent": 88.38,
+   "wti": 81.15
   }
  ],
  "candles": [
@@ -943,7 +949,7 @@
    "o": 88.4,
    "h": 88.66,
    "l": 87.14,
-   "c": 88.28
+   "c": 88.38
   }
  ],
  "correctie": {
@@ -951,61 +957,13 @@
   "wti": 0.02
  },
  "last": {
-  "score": 47,
-  "brent": 88.28,
-  "wti": 81.03,
+  "score": 52,
+  "brent": 88.38,
+  "wti": 81.15,
   "brentSlot": 88.22,
   "wtiSlot": 80.93
  },
  "items": [
-  {
-   "t": "2026-12-24T20:55+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Amerikaanse olie daalt voor tweede dag door afnemende spanningen VS-Iran; goud breidt winsten uit door zwakkere dollar",
-   "bron": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QTVBpRXh1WEZsTnV2WnJaUXJpblhNTkx2eXhJdVR0b0NrMlFuVDlJMlF3dUpVS29WRHEwQng4N3J0MWxQbW9ReGhfb0JXRGNfYWZINFhqamZ1UzVwem5heDUxRnlzOTZiZW5mSG9wcVY2dzRfd2c?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true
-  },
-  {
-   "t": "2026-12-24T21:46+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Dieselprices dalen tot onder $5 voor het eerst sinds juli",
-   "bron": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5U1k3bGpGcUpfQW1qN2lVOXl2OE05U0k5RXUyZW9ZMVplRjI3OE8wWDlJTlJQa1VzMWNPdHRZNDFqNXA4RHZHQW5vSHFSRUJ6eXF5cjM1U3h0YWRRNXFqRTVmSHNBSmp5VFFJWm96SFJxS2dnNTVZ?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": false,
-   "keus2": false
-  },
-  {
-   "t": "2026-12-24T22:30+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Handelaren bouwen wat risicopremie op in olieprijzen",
-   "bron": "Energy Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MUmxCTzVBMWNwbTBMYURsM0ZoSFFzQlI1SnBSMktwX3ZlQ0NnSWVLbTJmS0plWVhCMUJ0QnZCaDVWYlpBWUkycHBwOVRMMmdLcklaOHF4QS0ySm9WZlhDaDFycTNsYkJoYXlHdUJSclhJUQ?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true
-  },
-  {
-   "t": "2026-12-24T22:42+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Handelaren wedden 430 miljoen dollar op lagere olieprijs vóór verlenging staakt-het-vuren door Trump",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3RlbXpTT2QzcHE5ak0yX3E3Y1hTQ2JPVlhTeXNaNGZIWERyQk94V3E5V3NPOWtxVDdWX3NEaDB6dmVkR1YtRjlGWG5Wby1wb3BVX2hZbFBVUV9Ob3VVZ1NkalBFaUN0RXQ4TF9mMlc3LVlDSFRxSmpOSUFlRFJpaHlKTWVvVE1kYU9uY0NEdFEzWjY4MndIbEY5Q05vb3A1cGpTemZTVmd4S3dkUmFrUHNn?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true
-  },
   {
    "t": "2026-12-24T23:15+01:00",
    "ronde": "2026-12-27T19:04+01:00",
@@ -1016,19 +974,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
-  },
-  {
-   "t": "2026-12-25T01:43+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Handelaren zetten 760 miljoen dollar in op dalende olie in afwachting van Hormuz-aankondiging",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDdVU2NxNHdNSC11d3lLaEhabERiamczVGhtNy1TaXNPb0ZHa1A4Mk5aeThSZTRRSTExOW9lRER6RDRfTG9XOG43NVF1dnNQcHZCQmhDXzA1R05xQlJrSGF6X3lBWm1iZ3cyNUtxdEVlVmlwRWUycEpjREFnTmFxNXpWUWR1R3hKdW43Q21nc0JGUXE3TGhIbkdWUlVqeDNsV0RSTkZuSQ?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": false
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T05:57+01:00",
@@ -1040,7 +987,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T08:12+01:00",
@@ -1052,7 +1000,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T09:29+01:00",
@@ -1064,7 +1013,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T09:39+01:00",
@@ -1076,7 +1026,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T09:39+01:00",
@@ -1085,7 +1036,8 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDdVbXk4SGlPWGZnYTdvTFMtNEI5NFA1UFVSWFJFb0JOZWhWMkR3UURzbHlpY3NuSmRGR2FaakZ2ZTZRU2ctQm5yMzlNakZfakVxOGpxZ2ZCTk4yRkhmbmJGR3VvU1I0WFVkZmx0c1JiZGNkNGVoNFBYN3h1cnlqdUpwaVdReU1YcVgzWDd6TEpVeFhsY2c?oc=5",
    "bull": false,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T09:48+01:00",
@@ -1097,7 +1049,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T10:04+01:00",
@@ -1109,19 +1062,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
-  },
-  {
-   "t": "2026-12-25T10:05+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "OPEC verlaagt prognose voor wereldwijde olievraagstijging in 2026 verder",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb0tBMU1NQVpTRFhNRDlwN2pXMFpJVnJFY19FSTltWVhkUExTSU1UWHozai1lZFNpTXIzN3ZPQjFWRTJyVV9QSFNCSVY3MW9zZVBNcWRSdWV4X3hLbV80R2wxUmlwTEU0WTZ6SGQtV3VvSTRKZjZGOFhQSmgyRF9wNVpjYTQybkYzOVdNRHRRQ0RYVWxzcWc?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T11:12+01:00",
@@ -1133,7 +1075,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T12:35+01:00",
@@ -1145,7 +1088,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-25T12:52+01:00",
@@ -1157,7 +1101,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T14:01+01:00",
@@ -1169,7 +1114,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T14:43+01:00",
@@ -1178,19 +1124,8 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1dDWUY4RFhYOXcwV0NSdEtRR0JLR0VMSXBQN3FKaDVTSlNvWE03MHNSNC1Sd2FXRkVGWU1qeHlFczZnbnd5al9ZdHdnOXUwNHhaMUx3ZWxEZTZJSUNpdS13R0lqeUdfV09tR1pJcGVaUHhjZDIxN2hSakJ5a2JkRnZyNGFvY0p0ZFROLS13UjhtSl84N0hvVUhLVnV2ZE9uS21OWXlqTzFxQ1JqX0NmMA?oc=5",
    "bull": true,
-   "breaking": true
-  },
-  {
-   "t": "2026-12-25T15:19+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Brent-oliestructuur verandert om toenemend aanbodrisico te weerspiegelen naarmate Iraanse spanningen oplopen",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTndYTXBXZjN3M1AxSl81eVBaYkV6SUlMQXQ0UDJKbGZmUUtONHVJZERvZ3ZsU3Q1OWlpZUlKMUFBcWtwZnNndVV4c243NERKSXVOVFEzWTVlVnIzRTRCX1FJaUlyRmpKZmdEMjRCeE5QcjFCVGU0VDZLai1xandZWW81SUVCQWp5OFdrRUFsUjZsOE1LX1NOOGJ3UUQ4MWdsWVdSbk9SMF82R093NTZ0akQ3RQ?oc=5",
-   "bull": true,
    "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true
+   "keus6": true
   },
   {
    "t": "2026-12-25T15:34+01:00",
@@ -1202,7 +1137,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T15:42+01:00",
@@ -1211,7 +1147,8 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUx4My1Uam1oY19IejNpWlNKb0toQ0I4Y3RGeHhHcEptLXZLcGVKTVY0bDV6cTJ4ZXRuUi05MHZXc3o0SjU4aExEeWJpVDlFNjJEWnEzazNJenV3ZGZBWUdlc29wN3JSZ2NtTWp2SlJBWEhDLXNCUnNOeENua1B5dUdONXUwQlgtdTN6SFRRZHEwSWNNaFIxZUZwWjU?oc=5",
    "bull": true,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T15:55+01:00",
@@ -1223,7 +1160,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T16:12+01:00",
@@ -1235,7 +1173,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-25T16:38+01:00",
@@ -1247,7 +1186,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-25T18:24+01:00",
@@ -1258,7 +1198,8 @@
    "bull": true,
    "breaking": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T20:20+01:00",
@@ -1270,16 +1211,38 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
-   "t": "2026-12-26T01:08+01:00",
-   "ronde": "2026-12-28T06:33+01:00",
-   "tekst": "Saoedische aanval duwt olie boven $113; goud breekt onder $4.050 in uitverkoop in capitulatiestijl",
-   "bron": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1icVpOT2cxcjV3NGFwRGU5TnpTUHVoN0JjTVZxbHU5N1hCMjcyYXpZam5JUHRaaEZIdVR3eVFrY1RvWUdkQjRfSDBfVGZSQ3JzZDNMb2NoZkQtazJiYmsxSmpEMjRRQ2xmQnlNTnhSMXdVSk9aYnc?oc=5",
+   "t": "2026-12-26T06:28+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Iran zegt dat meer tankers vlam vatten na het raken van mijnen in Straat van Hormuz",
+   "bron": "Africanews",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmE4Rzg3dncxYzZ4MXRvalFxYmZ4dy01S2FRQi1UeFg4U1lFQlZmQ21QWTlkVnJObTNjYzZBa1lvVXRlcWQ1RDVRblAxamtQMU9senl1QktDaXNCOVhZZDhWNWFyTnNwakkwTGZsQVhTblpRZUZZeTVPX1dITU9ubUJfRHZVOTNjNWFHbkw2VUdWYm9hZmpJS0dqNjNabzBRSjR1UnliYmx2bnhNQkRF0gG0AUFVX3lxTE9QUEE3RmI3a1AxRmpIM3prd3l1OWR1QkhLZENuMF8xOUdqOGF4bmdlTUdweHRKZXRCcXl5MExpTkZ6dWs1V1BfbHg5WnVpeGgwdlo5cEJFQ182MUdwNUdZRUF0em96UzBsbWkwX1AzQnMyTUxEWS0tdXVEdEgwZ1hKc2tFeTBRVDFHZ0ZBMEtNSzJETmJmY1hwRmhCc0RKdHk2RDN1VEs0a2ViZEpTcXZiVjZVVA?oc=5",
    "bull": true,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-26T06:52+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "4 niet-conforme olietankers exploderen in Hormuz na mijninslagen",
+   "bron": "Mehr News Agency",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmphLTNwXzVXRTU0VUdiRmhwYVJsYTN1OWZSRWdxUHpldmxQS3BCcDA3a21wUUNzbXRQdEJWczB4ZUo3M3pNc3pRbTNITnpBMHRENHpDWHBDYTdpLVRWaHNVbTZwejhPMmdjY3JRRUczM1NHVWpMYjV0TU1YVzM4T0JtTWk3U1Z6cWQwTDBKNmFwUW9KRkloZ3hIakFzdw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-26T08:16+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "China bevestigt aanval op olietanker in Straat van Hormuz eerder deze week",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGFKWWFJSVk2OGdhZnVhRWo3OHA1azdxMjhtY1BZdEhxT190M3hvNm1FSUhBblVjTlFNemRmUVcxeUMxNDktUThYTHdBQzVTdlhDaDVLNTY4RWQ3ejdJTjJCWmdzbXJIeUEzeThaRWJhSzAtNUE4MmllbTgwRGVJYm5JZXBMUGlidmdybEhaZEw1Nm5qV0xFV0xDMnEwME9PMWVELUFn?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T10:45+01:00",
@@ -1288,7 +1251,8 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDhQN2x1THE4VEhycTZKbWQ3RE9qeXVHZE9oVkkwWGhTeUNUZ1JxQ3ZtMTZFa3o5RW1HS2VUWGg0d0hrSFZQVjRTOUVrX004MWJKQkN5U0Q1SVZWM3NPVUl5N1pYYmNiYVdrRkFVRVFRYjZQQVZuSmwzOS1DNWk1U2pEc1R3dExFbW5CYVVlQURYY1ZhV0JOalNhYUUyZkZY?oc=5",
    "bull": false,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T11:20+01:00",
@@ -1300,7 +1264,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-26T12:56+01:00",
@@ -1312,7 +1277,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-26T13:32+01:00",
@@ -1324,7 +1290,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T13:50+01:00",
@@ -1336,19 +1303,18 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
-   "t": "2026-12-26T15:48+01:00",
-   "ronde": "2026-12-27T10:12+01:00",
-   "tekst": "Olievlekken Straat van Hormuz: Iedereen vergiftigt de Golf",
-   "bron": "www.ahmedshihabeldin.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcVIyeHB1S2h5TllPVWp6MW1pU0p5NjR5X2pvVzR6d2VZWHROT2F1dkd1MGJMdy04WjFsVTlQcTJCWWhxRDhBWHU5dkpNUlFpTEhVdjNBOXB6aUNnMkVxVDZtUXc2X3VMVUlPenc3Vng1NjdnUXc?oc=5",
+   "t": "2026-12-26T15:03+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Twee extra overtredende olietankers vatten vlam in Straat van Hormuz: IRGC-marine",
+   "bron": "نورنیوز",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNG9QNTdIa1Q0bDNaaTlWcm1TYUMzeHA0VjBlTGNNM2JtTjZKS1lza3RjRlhtb3lmRGRxMTMxVEhmdUVkUFhZVEZMdDFsMEJjMG5yUzAtZEthaGVDYXdBZlhXOThqM1VLWXdNaThQQmltdGxOOWRIbmhjb0s2czVQYlYyRzM0OVFyT1JWVUF2TjdQaVpnMnFWajVyZnEyWVFjbUlNbHJaWjgydw?oc=5",
    "bull": true,
    "breaking": true,
-   "zwaar": false,
-   "keus": false,
-   "keus2": false
+   "keus6": true
   },
   {
    "t": "2026-12-26T17:37+01:00",
@@ -1360,7 +1326,18 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-26T18:13+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Iran zegt dat olietanker in lichterlaaie staat na botsing met zeemijn in Hormuz",
+   "bron": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlQ0S3o4VVhic0t0ZkhNY2g1WUpadHpNTFdqYXRTZFdTalVsLThuLWRDM2ZJQ3pURVFCREdfNS1PVGp1UUt3b1V4REJFZGtnZGIwY0NvdWFKWGFhemppQWk5WWVwSVNIZjlFUklHQ1lDaDhSRVB5S3NsVEd3LXNBbUlLWHcxQ2lIeURPdlNzQXVJSlFaRFl2cDVfVDZHeWlBYlFOY2g4NGUtOWprWE5FVUNLLTDSAboBQVVfeXFMTnRNVGVFekNZUXRHYWxQLTJFVDE2MFhaWER0cWJRQVhINzEyRWNqcTNrN25yeWxBcWVPWFdpUjVGd01VN3A1SWUwQUhsNVR4YkdDLTBpQUFkb0k5M1c4Tk14UnlXWFdnWXZzSWZIQktYV2lJY29RdHQwSlUyV1JGNV90TTBfa0Z2aVU4ajJFTUZKS3N4Wm5lZ05Bc0dyUmtvM3pQc3pOb2ZFQ2NYUkM4TWpXcFZNclFJM0Vn?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T22:26+01:00",
@@ -1372,19 +1349,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
-  },
-  {
-   "t": "2026-12-27T00:30+01:00",
-   "ronde": "2026-12-28T02:37+01:00",
-   "tekst": "Aanvallen VS-Iran escaleren, schudden oliestromen op nu Brent ruwe olie intraday $90 nadert",
-   "bron": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MTmNNS0c3Y0NsbmJnaTNMRXQ2X2xUcjVTMDFuUVRGYnBxSmtRVlZzUmxURXdKMmVkUU5RVlhfaHNTcGFCQVk5aDVrNmJBQlBvaGhmQWRiaGtNM19MOW5CS3o1UVZKU1BmWUJranMtZDNRa0pER2c?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus3": false,
-   "keus4": true,
-   "keus5": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T01:04+01:00",
@@ -1399,7 +1365,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T06:01+01:00",
@@ -1414,7 +1381,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T07:27+01:00",
@@ -1429,7 +1397,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T08:17+01:00",
@@ -1444,7 +1413,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T09:03+01:00",
@@ -1459,7 +1429,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T09:59+01:00",
@@ -1474,7 +1445,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T10:03+01:00",
@@ -1489,7 +1461,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T10:39+01:00",
@@ -1504,22 +1477,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
-  },
-  {
-   "t": "2026-12-27T13:04+01:00",
-   "ronde": "2026-12-27T15:06+01:00",
-   "tekst": "Irak adopteert nieuw oliemarketingbeleid om de export op te behouden te midden van sluiting Straat van Hormuz",
-   "bron": "PUKmedia",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14aGZUSHZJak1aaVVJckRBZHZ0eE5xaTQ5V0JJR3puSm92R3JFRVN4S1BXdkVwMlhWWVhQZ1JrdXhwLVJUd0RoX1NqMFcwQ1JoY213?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus3": false,
-   "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T16:47+01:00",
@@ -1534,7 +1493,40 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-27T17:30+01:00",
+   "ronde": "2026-12-27T18:22+01:00",
+   "tekst": "Zeelieden gedood doordat olielekken toenemen in Hormuz",
+   "bron": "Oz Arab Media",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zcDJOM0pTRXlNamlibmxIS1hSc3A0UFNTUEVJNHI1eFpjR0swbGtnM2dxcjJHOXU4dUFjNTFPU0E1bFMwNzhaUF9EaTlSc0VCVnVYRkk4cW5FWFh5YWh5T3l4R2ZQcGR1YlJCSnprQ1NpNkk?oc=5",
+   "bull": true,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true,
+   "keus2": false,
+   "keus3": false,
+   "keus4": true,
+   "keus5": false,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-27T18:39+01:00",
+   "ronde": "2026-12-27T19:00+01:00",
+   "tekst": "Tol van de Hormuz-crisis bereikt 32 zeevarenden terwijl olievlekken zich verspreiden nabij Oman",
+   "bron": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFdNZEc0ZDZhREJzUl9jSjBuQ2tFY2tYcmdrNTZvY1o1Q2RVX3lXTUVYamlNbnNLUzNCdjBmTExmMm9YVDJfeExVbk5pNnQyRTlITkFNTmMydVJwRldHQWpqVXVCVzN1NHdLcEpSRjFta19uWVVwLUwwU21UWF9YajRrLTRvdWtnWDhhLWRtM3VmVXVLVGZSdE9Lei1hOEhhaEFycmM4aTZobUNiNkJ5Z1VJZ0tpX055Z3JIa2JaY1k?oc=5",
+   "bull": true,
+   "breaking": true,
+   "zwaar": false,
+   "keus": true,
+   "keus2": false,
+   "keus3": false,
+   "keus4": true,
+   "keus5": false,
+   "keus6": true
   },
   {
    "t": "2026-12-27T19:18+01:00",
@@ -1549,19 +1541,64 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
-   "t": "2026-12-28T02:00+01:00",
-   "ronde": "2026-12-28T02:37+01:00",
-   "tekst": "Het bureau van de douane (BOC) schort de inning van accijnzen op in aanmerking komende import van vloeibaar petroleumgas (LPG) en kerosine op voor maximaal drie maanden nadat de gemiddelde prijs van Dubai ruwe olie de $80 per vat overschreed",
-   "bron": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMEowSzd4b1VIamRORkxXcVVsWUZEUEpXNTVTSmhvd0JaZlBCbE5vd0FfU1FpdVNEZmdSX0xXeWw4YXZXOWRwZzhiRVViLUIyTHpBQnB4MmgyVUk5NzJpR3RIbXJtLWF1TEpPQ3VHR3ByTjVrU3ktRGNHSUVmZFZwY1lVU3loZ2phYlUwdHp2QkxiMEd5MUY5alEycTh6T3NLUFZBb2JMVHFybnM4QUExT3hzSk5NUXFZRHlzc2hWVHFXVmM4YWNXQmlrWGtsZGQwdXZB?oc=5",
+   "t": "2026-12-27T19:57+01:00",
+   "ronde": "2026-12-28T06:33+01:00",
+   "tekst": "Olietankerverkeer door Hormuz bijna tot stilstand nu aanvallen Iraanse wapenstilstand onder druk zetten",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmc2M19hZmlHRC1zYTdNLXZQZEJzSWJVNWxzRHZ2dnlteTFlS18wNVAxSFFwWWZFSkVkU0FCTGpaMVhJZXlPbW1rbHhOWmxjMXozamhrXzRyZ2M4eFZiQS10UVhBTFJCY2VOeGVqdVh5Ykw2NjBzcDNMR1F3cFJTeWZhRGdlNFpteks5bVFZVXdsSWozNmc1S0xiTWlzMzZLaVJ2aENaRFRKMktlaGg2Yg?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus4": false,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-27T21:17+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Irak past nieuw marketingbeleid toe voor de export van ruwe olie",
+   "bron": "The Peninsula Qatar",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ01IUnZXeDJBeWU1M0IwTm93aXhfNmI3QWl4QmVKYXlYQ2RqRHB3d25YaWlod1drU0V4SDZRUVYza3lNNXh5b19JR1ZuSzV3T042cXVZWmZIeF9OQTVIczJZd0xZUjdNejZZbmo4SXlSNGh6VmJmUUo1OUFxcUFtWFRZUk1kSmFMQmdpZ0hZQll5ZTBYNkhCMkw1QnhTREh6TFhV?oc=5",
    "bull": false,
    "breaking": true,
-   "keus3": false,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-27T22:39+01:00",
+   "ronde": "2026-12-28T06:33+01:00",
+   "tekst": "Tanker getroffen door onbekend projectiel voor de kust van Khasab in Oman, zegt UKMTO",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5",
+   "bull": true,
+   "breaking": true,
    "keus4": true,
-   "keus5": true
+   "keus5": false,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-28T03:33+01:00",
+   "ronde": "2026-12-28T06:33+01:00",
+   "tekst": "Petroecuador hervat export van ruwe olie vanaf raffinaderij Esmeraldas na noodsituatie",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGNhQ2pHdk5fWExFcDdmUjFGT3BOLXlSYjdXRTFnZEM3Z2l3SWZIdE1nelUtbVdJVTJpVjRZRF9CWVVWREpEb2xLZC1fcjFzbFdJdTFHWEFWSTJ5UXNxdzBpeVVXdDI0c3VEMnMzSHE2WUEyTDlNLTNVQ2N6bk5NaUxxSWx3eUpoRWZiVWgweWJqTW5DWXp2d3R3VUwxdjRNamZpTTZhUUZqT0FTdlNLbVdiU3dOU3ZDOFRBOHVKb245R3Nt?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus4": true,
+   "keus5": false,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-28T03:55+01:00",
+   "ronde": "2026-12-28T06:33+01:00",
+   "tekst": "Het Bureau of Internal Revenue (BIR) meldt maandag (28 dec. 2026) dat het een derde opschorting van accijnzen op vloeibaar petroleumgas (LPG) en kerosine zal doorvoeren onder decreet nr. 132.",
+   "bron": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmw0UG5PNk9sMTFULUxJeUlqLTFlVlluTDVJQkg3SnNrRTAtNnRrWjRCZWRnR2hpeDJyMFAxcGhndjRYamgxb3NEYnN2S3FHVGF0bTdQT2V2a1Q2MmZNQ0ZtVldIQ2RVRGk2eXR3UTU5dlBsQ3JZSFlYN2lhU1NHeGczWHhEb0loQ2ZwZ3RiSnVubVYxdUg0Unc4Q3ZNOFpqMmJVZjNRenk2M2Nfckd6d3JjSDhWdTRDY2ZLTzZQQkZNd0ZnVVFTTURrX3Qwb0ctV1Jn?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus4": false,
+   "keus6": true
   }
  ],
  "archief": [
@@ -1611,7 +1648,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": false
   },
   {
    "t": "2026-12-24T21:46+01:00",
@@ -1623,7 +1661,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": false,
-   "keus2": false
+   "keus2": false,
+   "keus6": false
   },
   {
    "t": "2026-12-24T22:30+01:00",
@@ -1635,7 +1674,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": false
   },
   {
    "t": "2026-12-24T22:42+01:00",
@@ -1647,7 +1687,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": false
   },
   {
    "t": "2026-12-24T23:15+01:00",
@@ -1659,7 +1700,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T01:43+01:00",
@@ -1671,7 +1713,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": false
   },
   {
    "t": "2026-12-25T05:16+01:00",
@@ -1707,7 +1750,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T08:12+01:00",
@@ -1719,7 +1763,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T08:39+01:00",
@@ -1755,7 +1800,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T09:39+01:00",
@@ -1767,7 +1813,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T09:39+01:00",
@@ -1776,7 +1823,8 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDdVbXk4SGlPWGZnYTdvTFMtNEI5NFA1UFVSWFJFb0JOZWhWMkR3UURzbHlpY3NuSmRGR2FaakZ2ZTZRU2ctQm5yMzlNakZfakVxOGpxZ2ZCTk4yRkhmbmJGR3VvU1I0WFVkZmx0c1JiZGNkNGVoNFBYN3h1cnlqdUpwaVdReU1YcVgzWDd6TEpVeFhsY2c?oc=5",
    "bull": false,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T09:48+01:00",
@@ -1788,7 +1836,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T10:04+01:00",
@@ -1800,7 +1849,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T10:05+01:00",
@@ -1812,7 +1862,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": false
   },
   {
    "t": "2026-12-25T11:04+01:00",
@@ -1836,7 +1887,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T12:35+01:00",
@@ -1848,7 +1900,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-25T12:52+01:00",
@@ -1860,7 +1913,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T13:04+01:00",
@@ -1884,7 +1938,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T14:43+01:00",
@@ -1893,7 +1948,8 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1dDWUY4RFhYOXcwV0NSdEtRR0JLR0VMSXBQN3FKaDVTSlNvWE03MHNSNC1Sd2FXRkVGWU1qeHlFczZnbnd5al9ZdHdnOXUwNHhaMUx3ZWxEZTZJSUNpdS13R0lqeUdfV09tR1pJcGVaUHhjZDIxN2hSakJ5a2JkRnZyNGFvY0p0ZFROLS13UjhtSl84N0hvVUhLVnV2ZE9uS21OWXlqTzFxQ1JqX0NmMA?oc=5",
    "bull": true,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T14:50+01:00",
@@ -1941,7 +1997,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": false
   },
   {
    "t": "2026-12-25T15:34+01:00",
@@ -1953,7 +2010,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T15:42+01:00",
@@ -1962,7 +2020,8 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUx4My1Uam1oY19IejNpWlNKb0toQ0I4Y3RGeHhHcEptLXZLcGVKTVY0bDV6cTJ4ZXRuUi05MHZXc3o0SjU4aExEeWJpVDlFNjJEWnEzazNJenV3ZGZBWUdlc29wN3JSZ2NtTWp2SlJBWEhDLXNCUnNOeENua1B5dUdONXUwQlgtdTN6SFRRZHEwSWNNaFIxZUZwWjU?oc=5",
    "bull": true,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T15:55+01:00",
@@ -1986,7 +2045,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T16:03+01:00",
@@ -2022,7 +2082,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-25T16:35+01:00",
@@ -2046,7 +2107,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-25T16:40+01:00",
@@ -2069,7 +2131,8 @@
    "bull": true,
    "breaking": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T20:20+01:00",
@@ -2081,7 +2144,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-25T21:12+01:00",
@@ -2102,7 +2166,8 @@
    "bron": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1icVpOT2cxcjV3NGFwRGU5TnpTUHVoN0JjTVZxbHU5N1hCMjcyYXpZam5JUHRaaEZIdVR3eVFrY1RvWUdkQjRfSDBfVGZSQ3JzZDNMb2NoZkQtazJiYmsxSmpEMjRRQ2xmQnlNTnhSMXdVSk9aYnc?oc=5",
    "bull": true,
-   "breaking": true
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2026-12-26T04:27+01:00",
@@ -2117,13 +2182,44 @@
    "keus2": false
   },
   {
+   "t": "2026-12-26T06:28+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Iran zegt dat meer tankers vlam vatten na het raken van mijnen in Straat van Hormuz",
+   "bron": "Africanews",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmE4Rzg3dncxYzZ4MXRvalFxYmZ4dy01S2FRQi1UeFg4U1lFQlZmQ21QWTlkVnJObTNjYzZBa1lvVXRlcWQ1RDVRblAxamtQMU9senl1QktDaXNCOVhZZDhWNWFyTnNwakkwTGZsQVhTblpRZUZZeTVPX1dITU9ubUJfRHZVOTNjNWFHbkw2VUdWYm9hZmpJS0dqNjNabzBRSjR1UnliYmx2bnhNQkRF0gG0AUFVX3lxTE9QUEE3RmI3a1AxRmpIM3prd3l1OWR1QkhLZENuMF8xOUdqOGF4bmdlTUdweHRKZXRCcXl5MExpTkZ6dWs1V1BfbHg5WnVpeGgwdlo5cEJFQ182MUdwNUdZRUF0em96UzBsbWkwX1AzQnMyTUxEWS0tdXVEdEgwZ1hKc2tFeTBRVDFHZ0ZBMEtNSzJETmJmY1hwRmhCc0RKdHk2RDN1VEs0a2ViZEpTcXZiVjZVVA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-26T06:52+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "4 niet-conforme olietankers exploderen in Hormuz na mijninslagen",
+   "bron": "Mehr News Agency",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmphLTNwXzVXRTU0VUdiRmhwYVJsYTN1OWZSRWdxUHpldmxQS3BCcDA3a21wUUNzbXRQdEJWczB4ZUo3M3pNc3pRbTNITnpBMHRENHpDWHBDYTdpLVRWaHNVbTZwejhPMmdjY3JRRUczM1NHVWpMYjV0TU1YVzM4T0JtTWk3U1Z6cWQwTDBKNmFwUW9KRkloZ3hIakFzdw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-26T08:16+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "China bevestigt aanval op olietanker in Straat van Hormuz eerder deze week",
+   "bron": "EnergyNow",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGFKWWFJSVk2OGdhZnVhRWo3OHA1azdxMjhtY1BZdEhxT190M3hvNm1FSUhBblVjTlFNemRmUVcxeUMxNDktUThYTHdBQzVTdlhDaDVLNTY4RWQ3ejdJTjJCWmdzbXJIeUEzeThaRWJhSzAtNUE4MmllbTgwRGVJYm5JZXBMUGlidmdybEhaZEw1Nm5qV0xFV0xDMnEwME9PMWVELUFn?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-26T10:45+01:00",
    "ronde": "2026-12-28T02:37+01:00",
    "tekst": "Tankers passeren Straat van Hormuz op eerste dag van Amerikaanse blokkade, tonen gegevens",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDhQN2x1THE4VEhycTZKbWQ3RE9qeXVHZE9oVkkwWGhTeUNUZ1JxQ3ZtMTZFa3o5RW1HS2VUWGg0d0hrSFZQVjRTOUVrX004MWJKQkN5U0Q1SVZWM3NPVUl5N1pYYmNiYVdrRkFVRVFRYjZQQVZuSmwzOS1DNWk1U2pEc1R3dExFbW5CYVVlQURYY1ZhV0JOalNhYUUyZkZY?oc=5",
    "bull": false,
-   "breaking": true
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T11:20+01:00",
@@ -2135,7 +2231,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-26T11:25+01:00",
@@ -2171,7 +2268,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": false
+   "keus2": false,
+   "keus6": true
   },
   {
    "t": "2026-12-26T13:32+01:00",
@@ -2183,7 +2281,8 @@
    "breaking": true,
    "zwaar": true,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T13:50+01:00",
@@ -2195,7 +2294,18 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-26T15:03+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Twee extra overtredende olietankers vatten vlam in Straat van Hormuz: IRGC-marine",
+   "bron": "نورنیوز",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNG9QNTdIa1Q0bDNaaTlWcm1TYUMzeHA0VjBlTGNNM2JtTjZKS1lza3RjRlhtb3lmRGRxMTMxVEhmdUVkUFhZVEZMdDFsMEJjMG5yUzAtZEthaGVDYXdBZlhXOThqM1VLWXdNaThQQmltdGxOOWRIbmhjb0s2czVQYlYyRzM0OVFyT1JWVUF2TjdQaVpnMnFWajVyZnEyWVFjbUlNbHJaWjgydw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T15:48+01:00",
@@ -2207,7 +2317,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": false,
-   "keus2": false
+   "keus2": false,
+   "keus6": false
   },
   {
    "t": "2026-12-26T17:37+01:00",
@@ -2219,7 +2330,18 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-26T18:13+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Iran zegt dat olietanker in lichterlaaie staat na botsing met zeemijn in Hormuz",
+   "bron": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlQ0S3o4VVhic0t0ZkhNY2g1WUpadHpNTFdqYXRTZFdTalVsLThuLWRDM2ZJQ3pURVFCREdfNS1PVGp1UUt3b1V4REJFZGtnZGIwY0NvdWFKWGFhemppQWk5WWVwSVNIZjlFUklHQ1lDaDhSRVB5S3NsVEd3LXNBbUlLWHcxQ2lIeURPdlNzQXVJSlFaRFl2cDVfVDZHeWlBYlFOY2g4NGUtOWprWE5FVUNLLTDSAboBQVVfeXFMTnRNVGVFekNZUXRHYWxQLTJFVDE2MFhaWER0cWJRQVhINzEyRWNqcTNrN25yeWxBcWVPWFdpUjVGd01VN3A1SWUwQUhsNVR4YkdDLTBpQUFkb0k5M1c4Tk14UnlXWFdnWXZzSWZIQktYV2lJY29RdHQwSlUyV1JGNV90TTBfa0Z2aVU4ajJFTUZKS3N4Wm5lZ05Bc0dyUmtvM3pQc3pOb2ZFQ2NYUkM4TWpXcFZNclFJM0Vn?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T19:54+01:00",
@@ -2256,6 +2378,16 @@
    "keus2": false
   },
   {
+   "t": "2026-12-26T21:05+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Brent-olieprijs: $90,80 laatste slotkoers; Iran claimt mijninslagen",
+   "bron": "globaloilshock.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1NoMGY1NTZMVjlCY1JYTjZnRngxVmxrdWtqZWtKT2Yxam9mdGFWdE1LSzFlZUk5TkUxdmNvUTRfU19lMmFDMWRmc1FOLWVxam9yeFdLUzdENGYzcnFLeUFPNWx1ZXRGUE9fNkJoeFE0REp2ZmVZbTFyQkRSQUFxbXBZVncwWHdrcGFtLVZ0cmVaY3VZdUhhRVFWbkYyOXM?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-26T22:26+01:00",
    "ronde": "2026-12-27T11:40+01:00",
    "tekst": "LNG-scheepvaart Midden-Oosten herstelt tot 50% van het precrisisniveau",
@@ -2265,7 +2397,8 @@
    "breaking": true,
    "zwaar": false,
    "keus": true,
-   "keus2": true
+   "keus2": true,
+   "keus6": true
   },
   {
    "t": "2026-12-26T22:37+01:00",
@@ -2304,7 +2437,8 @@
    "breaking": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": false
   },
   {
    "t": "2026-12-27T01:04+01:00",
@@ -2319,7 +2453,18 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-27T02:51+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Twee olietankers vatten vlam na raken van zeemijn ten oosten van Straat van Hormuz",
+   "bron": "8AM Media",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0JqWFdRbUxNV2NraTRNUFpwVGhoSTBLWUZuY09VNE9wbXE2NURaOUNJQnhaaGdicW9WTDdVZHpqSkRySU9oTUZ2Zzk0S29DWVNwaHdaUXdPaWl2eHR4OWZ5cjh6Zl9SZDFfVWdPUzJ4YkJ4bEI5TnZyZ1ROMktXR0dYdUMzRGR4S2JXTHFuZ2xPSzJ4SGp0TlFKd3o4dw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2026-12-27T04:57+01:00",
@@ -2348,7 +2493,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T07:27+01:00",
@@ -2363,7 +2509,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T08:17+01:00",
@@ -2378,7 +2525,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T08:54+01:00",
@@ -2407,7 +2555,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T09:49+01:00",
@@ -2437,7 +2586,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T10:03+01:00",
@@ -2452,7 +2602,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T10:15+01:00",
@@ -2467,7 +2618,8 @@
    "keus2": true,
    "keus3": true,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": false
   },
   {
    "t": "2026-12-27T10:39+01:00",
@@ -2482,7 +2634,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T10:58+01:00",
@@ -2497,7 +2650,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": false
   },
   {
    "t": "2026-12-27T11:44+01:00",
@@ -2512,7 +2666,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": false
   },
   {
    "t": "2026-12-27T12:16+01:00",
@@ -2537,7 +2692,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": false
   },
   {
    "t": "2026-12-27T13:22+01:00",
@@ -2552,7 +2708,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": false
   },
   {
    "t": "2026-12-27T14:30+01:00",
@@ -2567,7 +2724,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": false
   },
   {
    "t": "2026-12-27T16:47+01:00",
@@ -2582,7 +2740,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T17:30+01:00",
@@ -2597,7 +2756,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": true
   },
   {
    "t": "2026-12-27T18:39+01:00",
@@ -2612,7 +2772,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": true
   },
   {
    "t": "2026-12-27T19:18+01:00",
@@ -2627,7 +2788,8 @@
    "keus2": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": true
   },
   {
    "t": "2026-12-27T19:24+01:00",
@@ -2652,7 +2814,8 @@
    "keus2": false,
    "keus3": false,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": false
   },
   {
    "t": "2026-12-27T19:57+01:00",
@@ -2662,7 +2825,17 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmc2M19hZmlHRC1zYTdNLXZQZEJzSWJVNWxzRHZ2dnlteTFlS18wNVAxSFFwWWZFSkVkU0FCTGpaMVhJZXlPbW1rbHhOWmxjMXozamhrXzRyZ2M4eFZiQS10UVhBTFJCY2VOeGVqdVh5Ykw2NjBzcDNMR1F3cFJTeWZhRGdlNFpteks5bVFZVXdsSWozNmc1S0xiTWlzMzZLaVJ2aENaRFRKMktlaGg2Yg?oc=5",
    "bull": true,
    "breaking": true,
-   "keus4": false
+   "keus4": false,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-27T20:09+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Olieprijzen stijgen na aanvallen op schepen en vastgelopen VS-Iran-gesprekken",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5",
+   "bull": true,
+   "breaking": true
   },
   {
    "t": "2026-12-27T20:11+01:00",
@@ -2680,6 +2853,25 @@
    "keus5": false
   },
   {
+   "t": "2026-12-27T21:10+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Brent ruwe olieprijs: $90,80 laatste slot; nieuwe Golftanker geraakt",
+   "bron": "globaloilshock.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1U4V2FaMTE3MzlMX01ZNlpKRHNYRWstT3h1dmk1amhPelR1R0VlSGRoYXFWejJoYV9HWjl5ejNwd01panM4SUE2LVhmcWJUNzJSTm9XTkRzQTVsaG5fRUhtTkRSWmxyYmQ3V1NodTFySVZLNWJ6RUJWdEtfc0tYWnR5QmxjT0tkVTZmMUdzUmw4UlVNMGhaVTNzVkw2YjBDTjBOYUhLUQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-27T21:17+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Irak past nieuw marketingbeleid toe voor de export van ruwe olie",
+   "bron": "The Peninsula Qatar",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ01IUnZXeDJBeWU1M0IwTm93aXhfNmI3QWl4QmVKYXlYQ2RqRHB3d25YaWlod1drU0V4SDZRUVYza3lNNXh5b19JR1ZuSzV3T042cXVZWmZIeF9OQTVIczJZd0xZUjdNejZZbmo4SXlSNGh6VmJmUUo1OUFxcUFtWFRZUk1kSmFMQmdpZ0hZQll5ZTBYNkhCMkw1QnhTREh6TFhV?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-27T21:32+01:00",
    "ronde": "2026-12-28T06:33+01:00",
    "tekst": "Seplat Energy winst na belasting over 9 maanden 2026 stijgt 142,47% door hogere olieprijzen en productie",
@@ -2687,7 +2879,8 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2R5RVJTcUs0ZHdYdTZPOWZid0MyaFpBZkNXOXQ5TWRYVUtxOFFXTXNGRk5Na3BGLXluOHdKQk9YRzRILTkxTUlpRHdrd0JEOEVRb2JMb1g2Q1ZpMm41M1lLbnNOUWRrRXc4RjdsNjhHWGNIYURxOWJ6YjhhWEdzZWZTeFQxQlU4YlVBMWFTVzhMelJ1MGdDMDVJanRTelNIQ3VpYktGNlZuTHI2c3dReGthQTJQNHc?oc=5",
    "bull": true,
    "breaking": true,
-   "keus4": false
+   "keus4": false,
+   "keus6": false
   },
   {
    "t": "2026-12-27T22:39+01:00",
@@ -2698,7 +2891,18 @@
    "bull": true,
    "breaking": true,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-27T23:55+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Iran zegt dat 4 olietankers zijn geraakt door zeemijnen nabij Straat van Hormuz",
+   "bron": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xRktjRkNlYk5Rc1dJWHl5bWRURXUwUHpCcnhHZ0JNUElkYzZkV29xNXpNRGpscGFrY2FyeDkzTkh0bTB2VTZnNXFsM1hmZXFYVnBMLVZGeGJLOXVjSDhuTTB4TGdSM1NDM2lZUFI4TTN5aUtRVVhVSERuYmZiaHM?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2026-12-28T02:00+01:00",
@@ -2710,7 +2914,8 @@
    "breaking": true,
    "keus3": false,
    "keus4": true,
-   "keus5": true
+   "keus5": true,
+   "keus6": false
   },
   {
    "t": "2026-12-28T02:18+01:00",
@@ -2733,7 +2938,8 @@
    "bull": false,
    "breaking": true,
    "keus4": true,
-   "keus5": false
+   "keus5": false,
+   "keus6": true
   },
   {
    "t": "2026-12-28T03:52+01:00",
@@ -2754,7 +2960,8 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmw0UG5PNk9sMTFULUxJeUlqLTFlVlluTDVJQkg3SnNrRTAtNnRrWjRCZWRnR2hpeDJyMFAxcGhndjRYamgxb3NEYnN2S3FHVGF0bTdQT2V2a1Q2MmZNQ0ZtVldIQ2RVRGk2eXR3UTU5dlBsQ3JZSFlYN2lhU1NHeGczWHhEb0loQ2ZwZ3RiSnVubVYxdUg0Unc4Q3ZNOFpqMmJVZjNRenk2M2Nfckd6d3JjSDhWdTRDY2ZLTzZQQkZNd0ZnVVFTTURrX3Qwb0ctV1Jn?oc=5",
    "bull": false,
    "breaking": true,
-   "keus4": false
+   "keus4": false,
+   "keus6": true
   },
   {
    "t": "2026-12-28T05:02+01:00",
@@ -2774,7 +2981,28 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRFlnNkFfaFdOWGcxaHU4SXV5bHZLR3FGMHpCQWJvUUVzRFc4bzB4NTZWb0RkOHdQWmUwVm1BVno0UVNXX0EycDlqcU5IN2cxR291THFCRklHWlB5ZmtPRXRyb0lHeEthUC1ubEM4d2dQclJvUGNfMHQtVy1XR2JsUXEzSTBVMjE5OEc2MDBqekR6X2FTTEhjek01WE55THBXbnN0WWNmWkRJN3loZ21neklLV1JxOFFWWkJIMEs5Qkg0UV9kYTBvSnFONnFXdFVFOGMw?oc=5",
    "bull": true,
    "breaking": true,
-   "keus4": false
+   "keus4": false,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-28T06:20+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Ecuador getroffen door dubbele ramp: El Niño-regens doden meer dan 100, olielek zorgt voor alarm",
+   "bron": "Connected to India",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDB3MjYzcGpNSEtrWWg3d2VIajh3RzYwQ01EQ2NoWUZNN21VR1ZtampvLWFWNElCclZ2Tzdta3RQYTVhaDBxZlAwSTJaMGRRVEpnT0M5X3lobm84R1loOFJRZXNNcEJMS2piajJmd1FLTGgyejNZaDhBSDAzNFhJY0FjUU0zY01CcFNxdFRqaU1UYzFkdXhSUEtlem9YNkJaWHpVU29fTU5PeFlWWnNPbkhQNHNrUQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-28T06:23+01:00",
+   "ronde": "2026-12-28T07:14+01:00",
+   "tekst": "Drie olietankers raken mijn in Straat van Hormuz",
+   "bron": "Mehr News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQm00cDNvYlo0X00wS3J1cUhwRWpVSDZ4aXFxdktMdnlEbFNZX0JHSU1DakJJWUVnMXdncWJxUFVYQ1AtY2x4Zk0tQXJBam9mWUhQUXg0YmJLOE9CVTEwSmVIelRTVzVfd1NLaTNOSC0wX01ob21kUU55cFkzejJ2bTE4TXpuZzZyb3c?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2026-12-28T06:25+01:00",
@@ -5313,6 +5541,176 @@
    "nl": "Brent ruwe olieprijs springt omhoog na aanval op Zuid-Pars-veld in Iran",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Asian shares and US futures slip, while oil prices rise as tumultuous year winds down": {
+   "nl": "Aziatische aandelen en Amerikaanse futures dalen, terwijl de olieprijzen stijgen nu het tumultueuze jaar ten einde loopt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "The Crude Imperative: The Petro-centric State of US Foreign Policy in the Middle East": {
+   "nl": "De ruwe olie-imperatief: De petro-centrische staat van het Amerikaanse buitenlandse beleid in het Midden-Oosten",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Wood Mackenzie: Oil and Gas Gains $1 Trillion as Middle East Conflict Rewrites the Energy Security Playbook": {
+   "nl": "Wood Mackenzie: Olie en gas winnen 1 biljoen dollar nu conflict in Midden-Oosten het draaiboek voor energieveiligheid herschrijft",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Diesel, gasoline prices up as 2026 ends": {
+   "nl": "Prijzen van diesel en benzine stijgen nu 2026 eindigt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Natural Gas and Oil Forecast: Brent Holds $87.51 on Kpler Blockade Call, Gas Breaks $3.35": {
+   "nl": "Prognose voor aardgas en olie: Brent houdt stand op $87,51 door oproep tot blokkade van Kpler, gas breekt door $3,35",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions": {
+   "nl": "Olie daalt doordat Amerikaanse aandrang op directe gesprekken met Iran de spanningen in het Midden-Oosten vermindert",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Year-end lull, oil risks curb India bond moves": {
+   "nl": "Eindejaarskalmte, olierisico's remmen bewegingen Indiase obligaties",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Hormuz tanker fires: Iran claims 2": {
+   "nl": "Brandende tankers in Straat van Hormuz: Iran claimt er 2",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "OPEC chief to attend Baghdad Energy Investment Forum": {
+   "nl": "OPEC-chef woont Bagdad Energy Investment Forum bij",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Fall as Hopes Grow for US-Iran De-escalation...": {
+   "nl": "Olieprijzen dalen door groeiende hoop op de-escalatie tussen VS en Iran...",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold, silver prices slide again: Rising crude, rate hike fears weigh on bullion; expert weighs in": {
+   "nl": "Prijzen van goud en zilver dalen opnieuw: Stijgende olie, vrees voor renteverhoging drukken op edelmetaal; expert weegt af",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms": {
+   "nl": "Raffinaderijen in Azië in gesprek om olieleveringscontracten te versterken nu 2027 nadert",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "WTI and Brent Crude Prices Slip and 2027 Oil Outlook Turns Bearish on Supply-Demand and Geopolitics Improving": {
+   "nl": "WTI- en Brent-olieprijzen dalen en olievooruitzichten voor 2027 worden bearish door verbetering van vraag-aanbod en geopolitiek",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil Price (WTI) on Dec 29, 2026": {
+   "nl": "Olieprijs (WTI) op 29 december 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Glenn Rachel, Rachel Oil Co Inc: Profile and Biography": {
+   "nl": "Glenn Rachel, Rachel Oil Co Inc: Profiel en Biografie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Gain as Traders Doubt Prospects of Ceasefire in Iran War": {
+   "nl": "Olieprijzen stijgen nu handelaren twijfelen aan vooruitzichten op staakt-het-vuren in oorlog met Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "BACK DOWN & LEAVE: COMMENTARY – Asia’s Oil Industry Wants Trump to Leave the Gulf, But Expects He Won’t: Russell": {
+   "nl": "GEEF TOE EN VERTREK: COMMENTAAR – Aziatische olie-industrie wil dat Trump de Golf verlaat, maar verwacht dat hij dat niet doet: Russell",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Kuwait Could Recover 70% of Oil Production in 6-8 Weeks After Hormuz Reopens, KPC Executive Says": {
+   "nl": "Koeweit kan 70% van olieproductie herstellen in 6-8 weken nadat Hormuz heropent, aldus KPC-executieve",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Hormuz Woes Seen Lingering Into Second Half, Goldman Poll Shows": {
+   "nl": "Zorgen over Hormuz aanhouden tot tweede helft, blijkt uit peiling van Goldman",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz": {
+   "nl": "Iran zegt dat 2 olietankers vlam vatten na het raken van zeemijn nabij Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Two Oil Tankers Explode East of the Strait of Hormuz": {
+   "nl": "Twee olietankers exploderen ten oosten van de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "NUPENG Hails Tinubu As Nigeria Exceeds OPEC Quota For 7th Month": {
+   "nl": "NUPENG prijst Tinubu nu Nigeria OPEC-quotum overtreft voor 7e maand",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Two Oil Tankers Catch Fire After Hitting Sea Mine East of Strait of Hormuz": {
+   "nl": "Twee olietankers vatten vlam na raken van zeemijn ten oosten van Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent Crude Price: $90.80 Last Close; Iran Claims Mine Hits": {
+   "nl": "Brent-olieprijs: $90,80 laatste slotkoers; Iran claimt mijninslagen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran says oil tanker ablaze after sea mine collision in Hormuz": {
+   "nl": "Iran zegt dat olietanker in lichterlaaie staat na botsing met zeemijn in Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Two more violating oil tankers catch fire in Strait of Hormuz: IRGC Navy": {
+   "nl": "Twee extra overtredende olietankers vatten vlam in Straat van Hormuz: IRGC-marine",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iranian navy: oil tanker hits mine near Strait of Hormuz | Middle East News": {
+   "nl": "Iraanse marine: olietanker raakt mijn nabij Straat van Hormuz | Midden-Oosten Nieuws",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "United States Brent Oil Fund LP (BNO) | Stock Price & Latest News": {
+   "nl": "United States Brent Oil Fund LP (BNO) | Aandelenkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Again, Nigeria Meets OPEC Quota As Oil Production Rises 1.72%": {
+   "nl": "Opnieuw haalt Nigeria OPEC-quotum terwijl olieproductie met 1,72% stijgt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "China Confirms Attack on Oil Tanker in Strait of Hormuz Earlier This Week": {
+   "nl": "China bevestigt aanval op olietanker in Straat van Hormuz eerder deze week",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "4 non-compliant oil tankers explode in Hormuz after mines hit": {
+   "nl": "4 niet-conforme olietankers exploderen in Hormuz na mijninslagen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran says more tankers caught fire after hitting mines in Hormuz Strait": {
+   "nl": "Iran zegt dat meer tankers vlam vatten na het raken van mijnen in Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Gasoline and oil prices today, December 26: World oil prices fluctuate sharply": {
+   "nl": "Benzine- en olieprijzen vandaag, 26 december: Wereldwijde olieprijzen fluctueren sterk",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Arthur R Newcombe, Hagan-Kennington Oil Co Inc: Profile and Biography": {
+   "nl": "Arthur R Newcombe, Hagan-Kennington Oil Co Inc: Profiel en Biografie",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -5347,9 +5745,9 @@
    "wti": 80.63
   },
   "2026-12-28": {
-   "score": 47,
-   "brent": 88.28,
-   "wti": 81.03
+   "score": 52,
+   "brent": 88.38,
+   "wti": 81.15
   }
  }
 }
