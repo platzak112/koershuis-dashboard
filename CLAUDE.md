@@ -97,7 +97,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 ## Huisstijl (bevroren op 29 december 2026)
 
-De stijlgids staat in `stijlgids.pdf` (openbaar op de site, zonder link in het menu). Niet aanpassen tenzij de gebruiker daar om vraagt.
+De stijlgids staat in `stijlgids.pdf` (openbaar op de site, zonder link in het menu). De losse bestanden (PNG, SVG, PDF) staan in `huisstijl/`, met een downloadpagina. Niet aanpassen tenzij de gebruiker daar om vraagt.
 
 - Het pand is het logo en blijft altijd heel: geen uitsnedes. Enige uitzondering is de omslagfoto met alleen de daklijn.
 - De naam hetkoershuis. is 40% van de pandbreedte, ook in posters en reclame.
