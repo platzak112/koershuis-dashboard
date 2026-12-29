@@ -16,7 +16,7 @@
 <style>
 :root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--panel2:#182239;--line:#293650;--muted:#93a2bb;--mut:#93a2bb;--text:#edf2fb;--ink:#edf2fb;--red:#ff6678;--dn:#ff6678;--green:#43d6a0;--up:#43d6a0;--blue:#79a9ff;--oil:#ffa640}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 "Wix Madefor Text",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:450;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 "Wix Madefor Text",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:450;padding-top:calc(env(safe-area-inset-top,0px) + min(24px,env(safe-area-inset-top,0px)));padding-bottom:env(safe-area-inset-bottom,0px)}
 main{max-width:1450px;margin:auto;padding:26px 16px 44px;display:grid;gap:14px}
 .merk{text-align:center;font-family:"Source Serif Pro",Georgia,serif;font-size:19px;color:#A3B5CB;margin:0 0 30px;line-height:1.2}
 .merk-de{font-weight:200}.merk-koers{font-weight:600}
@@ -83,7 +83,7 @@ section.go:nth-child(4){animation-delay:.36s,.5s}
 .kl{font-weight:700}
 .kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
 ul.tl li{color:#edf2fb}
-</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><style>.wacht main section{opacity:0}</style><script>(function(h){h.classList.add("wacht");setTimeout(function(){h.classList.remove("wacht")},2500)})(document.documentElement)</script><script src="overgang.js?v=3"></script><style>
+</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><style>.wacht main section{opacity:0}</style><script>(function(h){h.classList.add("wacht");setTimeout(function(){h.classList.remove("wacht")},2500)})(document.documentElement)</script><script src="overgang.js?v=4"></script><style>
 .tabs button:not([aria-pressed="true"]){background:transparent !important}
 header{position:relative}header .merk{display:block;width:100%;text-align:center}
 .thema-wrap{position:absolute;top:-3px;right:0}

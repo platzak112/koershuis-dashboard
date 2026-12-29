@@ -80,7 +80,7 @@ section.go:nth-child(4){animation-delay:.36s,.5s}
 .kl{font-weight:700}
 .kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
 ul.tl li{color:#edf2fb}
-</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><script src="overgang.js?v=3"></script><style>
+</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><script src="overgang.js?v=4"></script><style>
 .tabs button:not([aria-pressed="true"]){background:transparent !important}
 header{position:relative}header .merk{display:block;width:100%;text-align:center}
 .thema-wrap{position:absolute;top:-3px;right:0}
@@ -196,7 +196,8 @@ body{margin:0;padding:0;overflow:hidden}
 /* het scrollen gebeurt binnen dit blok: de browserbalken klappen niet in en elk scherm past precies */
 body main.start{display:block;max-width:none;margin:0;padding:0;height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain}
 body main.start:has(form:focus-within){scroll-snap-type:none}
-@media (pointer:coarse){body main.start{scroll-snap-type:none}body main.start,body main.start *{touch-action:pinch-zoom}}
+html.veeg body main.start{scroll-snap-type:none}
+html.veeg,html.veeg *{touch-action:pinch-zoom;overscroll-behavior:none}
 .scherm{min-height:100%;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
 body>header{position:fixed;left:0;right:0;top:calc(14px + env(safe-area-inset-top,0px) + var(--app));width:calc(100% - 32px);max-width:1418px;margin:0 auto;height:34px;z-index:30;pointer-events:none}
 body>header>*{pointer-events:auto}
@@ -318,61 +319,76 @@ body>header>*{pointer-events:auto}
 })();
 // Pijltjes: naar het scherm erboven of eronder.
 document.querySelectorAll('.pijl').forEach(function(k){k.addEventListener('click',function(){document.getElementById(k.dataset.doel).scrollIntoView({behavior:'smooth'})})});
-// Vegen op telefoon en tablet: de pagina schuift zelf. Zo klapt de browserbalk niet in,
-// waardoor het beeld na het vegen nog een stukje doorschoof (Samsung Internet).
+// Vegen op telefoon en tablet: er schuift niets met de vinger mee. Een veeg gaat precies een stap
+// verder, zodat de pagina nooit halverwege blijft hangen. Ook klapt de browserbalk zo niet in.
 (function(){
- if(!matchMedia('(pointer:coarse)').matches)return;
+ if(!matchMedia('(pointer:coarse)').matches&&!navigator.maxTouchPoints)return;
+ document.documentElement.classList.add('veeg');
  var pager=document.getElementById('pager'),schermen=pager.querySelectorAll('.scherm');
- var begin=null,beweging=0,huidig=0;
- function boven(i){return schermen[i].offsetTop-schermen[0].offsetTop}
- function onder(i){return boven(i)+Math.max(0,schermen[i].offsetHeight-pager.clientHeight)}
- function welk(){var n=0;for(var i=1;i<schermen.length;i++)if(pager.scrollTop>=boven(i)-pager.clientHeight/2)n=i;return n}
+ var begin=null,beweging=0,huidig=0,bezig=false,wacht=0;
+ // de plekken waar de pagina mag staan: elk scherm, en de onderkant van een scherm dat niet past
+ function stops(){
+  var l=[];
+  [].forEach.call(schermen,function(s){
+   var boven=s.offsetTop-schermen[0].offsetTop,rest=s.offsetHeight-pager.clientHeight;
+   l.push(boven);if(rest>8)l.push(boven+rest);
+  });
+  return l;
+ }
+ function dichtst(l,y){var n=0;l.forEach(function(x,i){if(Math.abs(x-y)<Math.abs(l[n]-y))n=i});return n}
  function schuif(doel){
   var van=pager.scrollTop,t0=null,mijn=++beweging;
+  bezig=true;
   requestAnimationFrame(function stap(t){
    if(mijn!==beweging)return;
    if(t0===null)t0=t;
    var p=Math.min(1,(t-t0)/420);
    pager.scrollTop=van+(doel-van)*(1-Math.pow(1-p,3));
-   if(p<1)requestAnimationFrame(stap);
+   if(p<1)requestAnimationFrame(stap);else bezig=false;
   });
  }
- pager.addEventListener('touchstart',function(e){
-  beweging++;
-  if(e.touches.length>1){begin=null;return}
-  var i=welk(),y=e.touches[0].clientY;
-  begin={i:i,y:y,top:pager.scrollTop,laatsteY:y,t:e.timeStamp,snel:0};
- },{passive:true});
- pager.addEventListener('touchmove',function(e){
-  if(!begin||e.touches.length>1)return;
-  if(e.cancelable)e.preventDefault(); // nooit ook nog zelf laten scrollen (bijvoorbeeld vanaf een invoerveld)
-  var y=e.touches[0].clientY,dt=e.timeStamp-begin.t;
-  if(dt>0)begin.snel=(begin.laatsteY-y)/dt;
-  begin.laatsteY=y;begin.t=e.timeStamp;
-  var min=boven(Math.max(0,begin.i-1)),max=onder(Math.min(schermen.length-1,begin.i+1));
-  pager.scrollTop=Math.max(min,Math.min(max,begin.top+begin.y-y));
- },{passive:false});
- function los(){
-  if(!begin)return;
-  var i=begin.i,nu=pager.scrollTop,snel=begin.snel;
-  begin=null;
-  if(i<schermen.length-1&&nu>onder(i)&&(nu-onder(i)>60||snel>.3))schuif(boven(i+1));
-  else if(i>0&&nu<boven(i)&&(boven(i)-nu>60||snel<-.3))schuif(onder(i-1));
-  else if(nu>onder(i))schuif(onder(i));
-  else if(nu<boven(i))schuif(boven(i));
+ function typt(){return /INPUT|TEXTAREA/.test(document.activeElement&&document.activeElement.tagName)}
+ // Is een scherm toch hoger dan het beeld, dan krimpt het pand of de straat, zodat er niets te scrollen valt.
+ function passend(){
+  if(typt())return;
+  [['s1',document.querySelectorAll('.beeldmerk')],['s3',[document.getElementById('rit')]]].forEach(function(p){
+   var s=document.getElementById(p[0]),els=[].slice.call(p[1]);
+   els.forEach(function(x){x.style.height=''});
+   var teveel=s.offsetHeight-pager.clientHeight,zichtbaar=els.filter(function(x){return x.offsetHeight})[0];
+   if(teveel>0&&zichtbaar){var h=Math.max(90,zichtbaar.offsetHeight-teveel)+'px';els.forEach(function(x){x.style.height=h})}
+  });
  }
- pager.addEventListener('touchend',los);
- pager.addEventListener('touchcancel',los);
- // Vangnet: komt de pagina zonder vinger erop toch tussen twee schermen tot stilstand, dan schuift hij door.
- var wacht=0;
+ passend();addEventListener('load',passend);
+ document.getElementById('thema').addEventListener('click',function(){setTimeout(passend,50)});
  function rechtzetten(){
-  if(begin||/INPUT|TEXTAREA/.test(document.activeElement&&document.activeElement.tagName))return;
-  var i=welk(),nu=pager.scrollTop;
-  if(nu<boven(i)-2)schuif(boven(i));else if(nu>onder(i)+2)schuif(onder(i));
+  if(begin||bezig||typt())return;
+  var l=stops(),doel=l[dichtst(l,pager.scrollTop)];
+  if(Math.abs(pager.scrollTop-doel)>2)schuif(doel);
  }
- pager.addEventListener('scroll',function(){huidig=welk();clearTimeout(wacht);wacht=setTimeout(rechtzetten,200)},{passive:true});
+ document.addEventListener('touchstart',function(e){
+  begin=e.touches.length>1?null:{y:e.touches[0].clientY,x:e.touches[0].clientX};
+ },{passive:true});
+ document.addEventListener('touchmove',function(e){
+  if(e.touches.length===1&&e.cancelable)e.preventDefault(); // de browser scrolt zelf nooit
+ },{passive:false});
+ document.addEventListener('touchend',function(e){
+  if(!begin)return;
+  var dy=begin.y-e.changedTouches[0].clientY,dx=begin.x-e.changedTouches[0].clientX;
+  begin=null;
+  if(Math.abs(dy)<40||Math.abs(dy)<Math.abs(dx)||bezig)return;
+  if(typt())document.activeElement.blur();
+  var l=stops(),i=dichtst(l,pager.scrollTop);
+  schuif(l[Math.max(0,Math.min(l.length-1,i+(dy>0?1:-1)))]);
+ });
+ document.addEventListener('touchcancel',function(){begin=null;rechtzetten()});
+ pager.addEventListener('scroll',function(){
+  var l=[].map.call(schermen,function(s){return s.offsetTop-schermen[0].offsetTop});huidig=dichtst(l,pager.scrollTop);
+  clearTimeout(wacht);wacht=setTimeout(rechtzetten,200);
+ },{passive:true});
+ pager.addEventListener('focusout',function(){setTimeout(rechtzetten,350)});
  addEventListener('resize',function(){
-  if(!document.activeElement||!/INPUT|TEXTAREA/.test(document.activeElement.tagName))pager.scrollTop=boven(huidig);
+  passend();
+  if(!typt())pager.scrollTop=schermen[huidig].offsetTop-schermen[0].offsetTop;
  });
 })();
 // Contactformulier. Zolang er geen ontvangstadres is, wordt er niets verstuurd en zegt de pagina dat ook.

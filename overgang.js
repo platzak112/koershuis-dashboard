@@ -25,14 +25,20 @@
  }
  function naam(d){return d.firstChild.firstChild}
 
- // De balken van de browser (boven en onder) krijgen de kleur van de pagina zelf, niet van het gordijn.
- // Zolang het gordijn het beeld bedekt kleurt de achtergrond daarom mee.
- var kleurMeta=null;
+ // De balken van de browser (boven en onder) krijgen de achtergrondkleur van de pagina, niet die van het
+ // gordijn. Die kleurt daarom mee: groen zodra het gordijn het beeld bedekt, en pas weer gewoon als het
+ // helemaal weg is (een keer wisselen, anders knipperen de balken). Een laag achter de inhoud houdt de
+ // pagina zelf intussen in haar eigen kleur. Als <style>, zodat het ook geldt voordat de pagina er is.
+ var kleurMeta=null,kleurStijl=null;
  function balken(d){
-  var els=[document.documentElement,document.body];
-  els.forEach(function(x){if(!x)return;if(d)x.style.setProperty('background',d.kleur,'important');else x.style.removeProperty('background')});
-  if(d&&!kleurMeta){kleurMeta=document.createElement('meta');kleurMeta.name='theme-color';kleurMeta.content=d.kleur;(document.head||document.documentElement).appendChild(kleurMeta)}
-  if(!d&&kleurMeta){kleurMeta.remove();kleurMeta=null}
+  if(d&&!kleurStijl){
+   kleurStijl=document.createElement('style');
+   kleurStijl.textContent='html,body{background:'+d.kleur+' !important}body{position:relative;z-index:0}body::before{content:"";position:fixed;left:0;right:0;top:0;bottom:0;z-index:-1;background:var(--bg)}';
+   kleurMeta=document.createElement('meta');kleurMeta.name='theme-color';kleurMeta.content=d.kleur;
+   (document.head||document.documentElement).appendChild(kleurStijl);
+   (document.head||document.documentElement).appendChild(kleurMeta);
+  }
+  if(!d&&kleurStijl){kleurStijl.remove();kleurMeta.remove();kleurStijl=kleurMeta=null}
  }
 
  // Aankomst: kwamen we hier met de overgang, dan schuift het gordijn verder weg.
@@ -40,14 +46,12 @@
  try{aankomst=sessionStorage.getItem(SLEUTEL);sessionStorage.removeItem(SLEUTEL)}catch(e){}
  if(aankomst&&!rustig&&Date.now()-aankomst<5000){
   var g=gordijn();g.style.top='0px';g.style.transform=g.bedekt;document.documentElement.appendChild(g);balken(g);
-  document.addEventListener('DOMContentLoaded',function(){if(g.isConnected&&!gelicht)balken(g)});
-  var gelicht=false,open=false,openen=function(){
+  var open=false,openen=function(){
    if(open)return;open=true;
    setTimeout(function(){
-    gelicht=true;balken(null);
-    if(!g.animate){g.remove();return}
+    if(!g.animate){g.remove();balken(null);return}
     naam(g).animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-30px)'}],{duration:380,easing:'ease-in',fill:'forwards'});
-    g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove()};
+    g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove();balken(null)};
    },220);
   };
   // de startpagina wacht op de tekeningen, de dashboards op de opbouw van de pagina

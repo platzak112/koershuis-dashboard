@@ -13,6 +13,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 - `worker.js`: Cloudflare Worker (staat niet in GitHub, draait bij Cloudflare op `hetkoershuis.replay-et.workers.dev`). Geeft live koersen van Brent en WTI terug voor de Vernieuwen-knop. Geen GitHub-token nodig.
 
 - `bitcoin.html`: Bitcoin-dashboard, zelfde opbouw en stijl als `index.html`. Leest `bitcoin.js` / `bitcoin.json`, gemaakt door `update_btc.py` (BTC-USD en BTC-EUR). Live koersen bij Vernieuwen komen van Coinbase.
+- In app-vorm op een iPhone vervaagt iOS de bovenrand: op alle drie de pagina's staat de kop daarom tot 24px lager (`min(24px,env(safe-area-inset-top))`, in een browser 0).
 - Menu linksboven (hamburger) op alle drie de pagina's: Startpagina, Oliedashboard, Bitcoin-dashboard.
 - `overgang.js`: overgang van de startpagina naar een dashboard (knoppen en menu) en terug naar de startpagina (menu); van dashboard naar dashboard niet: een groen gordijn met een dak en "hetkoershuis." schuift omhoog en op het dashboard verder weg. Niet bij "beweging beperken". Op de startpagina staan hamburger en themaschakelaar vast bovenaan op alle drie de schermen.
 
@@ -35,7 +36,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 ## Startpagina (`index.html`)
 
-Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap`, geen bolletjes (op telefoons schuift de pagina zelf bij vegen, met `touch-action`, zodat de browserbalk niet inklapt), wel een rustig wippend pijltje: scherm 1 onderaan, scherm 2 boven en onder, scherm 3 alleen boven. Geen lijnen of vlakken. Hamburgermenu en themaschakelaar bovenaan het eerste scherm, **geen merknaam in de kop**.
+Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap`, geen bolletjes (op telefoons beweegt er niets met de vinger mee: een veeg gaat precies één scherm verder; vrij scrollen of halverwege blijven hangen mag nooit, en de browserbalk klapt zo niet in), wel een rustig wippend pijltje: scherm 1 onderaan, scherm 2 boven en onder, scherm 3 alleen boven. Geen lijnen of vlakken. Hamburgermenu en themaschakelaar bovenaan het eerste scherm, **geen merknaam in de kop**.
 
 1. Het beeldmerk (pand) met het tekstlogo eronder op 40% van de pandbreedte (zoals de stijlgids), plus de welkomsttekst (desktop ernaast, mobiel eronder). Geen titel "Welkom bij".
 2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag." en twee groene volkleurknoppen "Brent / WTI" en "Bitcoin", onder elkaar.
