@@ -32,7 +32,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 ## Indeling
 
-- **Kop**: geen ondertitel. "Marktmonitor · Olie/Bitcoin" staat op één lijn met Vernieuwen, met daaronder een rustig pulserend groen bolletje en "LIVE". Bij olie zijn bolletje en tekst in het weekend grijs en stil, met "GESLOTEN" in plaats van "LIVE"; Bitcoin is altijd live.
+- **Kop**: geen ondertitel. "Marktmonitor · Olie/Bitcoin" staat op één lijn met Vernieuwen, met daaronder "LIVE" en daarachter een rustig pulserend groen bolletje. Bij olie zijn bolletje en tekst in het weekend grijs en stil, met "GESLOTEN" in plaats van "LIVE"; Bitcoin is altijd live.
 - **Mobiel** (onder 900px), van boven naar beneden: Brent en WTI, sentiment, technische analyse (grafiek), sentiment vs prijs, agenda marktmomenten.
 - **Desktop** (900px en breder), twee kolommen:
   - links: Brent en WTI naast elkaar, één grafiek met de knop om te wisselen, sentiment vs prijs, agenda;
