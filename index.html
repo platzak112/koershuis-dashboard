@@ -164,20 +164,20 @@ header .titelrij{align-items:center;margin-bottom:8px}
 .titel{min-width:0}
 .titel .eyebrow{display:flex;align-items:center;white-space:nowrap;line-height:1}
 .titelrij .actions{min-height:34px}
-.livestip{position:relative;isolation:isolate;--op:.7;--g:#43d6a0;box-sizing:border-box;display:flex;align-items:center;align-self:flex-start;width:max-content;height:19px;gap:6px;margin-top:4.5px;padding:0 calc(6px - .14em) 0 5px;border:1px solid color-mix(in srgb,var(--g) 30%,transparent);border-radius:3px;font-size:10.5px;font-weight:700;letter-spacing:.14em;line-height:1;color:var(--g)}
+.livestip{--op:.7;--g:#43d6a0;box-sizing:border-box;display:flex;align-items:center;align-self:flex-start;width:max-content;height:19px;gap:6px;margin-top:4.5px;padding:0 calc(6px - .14em) 0 5px;border:1px solid color-mix(in srgb,var(--g) 30%,transparent);border-radius:3px;font-size:10.5px;font-weight:700;letter-spacing:.14em;line-height:1;color:var(--g)}
 :root[data-theme="light"] .livestip{--op:.55;--g:#1F8A5B}
 .livestip i{position:relative;width:7px;height:7px;border-radius:50%;background:var(--g);flex:none}
-/* puls: begint als rondje om het bolletje en neemt gaandeweg de vorm van het kader aan */
-.livestip::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:5px;top:5px;width:7px;height:7px;border-radius:10px;background:var(--g);opacity:0;animation:puls 2.6s cubic-bezier(.35,.1,.25,1) infinite}
-@keyframes puls{0%{left:5px;top:5px;width:7px;height:7px;border-radius:10px;opacity:var(--op)}70%{left:-1px;top:-1px;width:calc(100% + 2px);height:calc(100% + 2px);border-radius:3px;opacity:.2}88%,100%{left:-1px;top:-1px;width:calc(100% + 2px);height:calc(100% + 2px);border-radius:3px;opacity:0}}
+.livestip i::before,.livestip i::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--g);opacity:0;animation:radar 2.4s cubic-bezier(.2,.6,.4,1) infinite}
+.livestip i::after{display:none}
+@keyframes radar{0%{transform:scale(1);border-radius:50%;opacity:var(--op)}60%{transform:scale(2.35);border-radius:28%;opacity:.26}82%,100%{transform:scale(2.4);border-radius:25%;opacity:0}}
 @media (max-width:700px){.titelrij #rf{margin-left:auto}}
 @media (max-width:700px){.titel{flex:1 1 0}.titelrij{column-gap:8px}}
 @media (max-width:420px){.titel .eyebrow{letter-spacing:.09em}}
 @media (max-width:374px){.titel .eyebrow{font-size:10px;letter-spacing:.03em;white-space:normal}}
 @media (min-width:701px){.titelrij .actions{height:34px;flex-wrap:nowrap}}
 .livestip.dicht,:root[data-theme="light"] .livestip.dicht{--g:var(--mut)}
-.livestip.dicht::before{display:none}
-@media (prefers-reduced-motion:reduce){.livestip::before{display:none}}
+.livestip.dicht i::before,.livestip.dicht i::after{animation:none}
+@media (prefers-reduced-motion:reduce){.livestip i::before,.livestip i::after{animation:none}}
 </style>
 </head>
 <body><main>
