@@ -50,12 +50,14 @@
    if(open)return;open=true;
    setTimeout(function(){
     if(!g.animate){g.remove();balken(null);return}
+    // op de startpagina staat niets onder het beeld: de balk onderin bleef dan te lang groen
+    if(startpagina)setTimeout(function(){balken(null)},480);
     naam(g).animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-30px)'}],{duration:380,easing:'ease-in',fill:'forwards'});
     g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove();balken(null)};
    },220);
   };
   // de startpagina wacht op de tekeningen, de dashboards op de opbouw van de pagina
-  if(startpagina){addEventListener('load',openen);setTimeout(openen,1800)}
+  if(startpagina){addEventListener('load',openen);setTimeout(openen,700)}
   else{document.addEventListener('DOMContentLoaded',openen);setTimeout(openen,2500)}
  }
 
