@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:40+01:00",
+ "updated": "2026-12-29T18:55+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -162,6 +162,12 @@
    "score": 43,
    "usd": 48151.41,
    "eur": 45286.15
+  },
+  {
+   "t": "2026-12-29T18:55+01:00",
+   "score": 43,
+   "usd": 48014.94,
+   "eur": 45159.99
   }
  ],
  "candles": [
@@ -1024,13 +1030,13 @@
    "o": 48965.51,
    "h": 49195.64,
    "l": 47965.48,
-   "c": 48151.41
+   "c": 48014.94
   }
  ],
  "last": {
   "score": 43,
-  "usd": 48151.41,
-  "eur": 45286.15,
+  "usd": 48014.94,
+  "eur": 45159.99,
   "usdSlot": 48965.03,
   "eurSlot": 45878.77
  },
@@ -3634,6 +3640,16 @@
    "bull": false,
    "breaking": true,
    "keus": true
+  },
+  {
+   "t": "2026-12-29T18:45+01:00",
+   "ronde": "2026-12-29T18:55+01:00",
+   "tekst": "Peking breidt verbod op cryptovaluta uit",
+   "bron": "Root-Nation.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWRmS1VYM3FlQnFiajdEUFdNSV8waS1LZGV4U0ZkOWtYcWI2T2VPOHdPQWFjMmZ2WlFjX2NDUnBPdVZOLUw2STdTSU90TjhEbUpleTk5WlNyeV9VMHRNU2lJdGwtOHdjZkFTUk5qdUJZdE9YQnJJa3pudWR5a2Q3bmRsS0pIY2syUGFB?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": false
   }
  ],
  "interp": {
@@ -3645,11 +3661,53 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-08T18:22+01:00",
-  "wijziging": 12.1,
-  "halving": "2028-04-13T14:55+02:00"
+  "aanpassing": "2027-01-08T15:37+01:00",
+  "wijziging": 13.5,
+  "halving": "2028-04-13T15:05+02:00"
  },
  "tr2": {
+  "Paying with Bitcoin in El Salvador, from a beach town to the capital": {
+   "nl": "Betalen met Bitcoin in El Salvador, van een strandstadje tot de hoofdstad",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Mitchell Bend, Texas, Fought a Bitcoin Mine and Lost by 21 Votes. Now a Full-Scale Data Center Invasion Is Coming.": {
+   "nl": "Mitchell Bend, Texas, vocht tegen een Bitcoin-mijn en verloor met 21 stemmen. Nu komt er een grootschalige invasie van datacenters aan.",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin price Today at 1:00 pm ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoinprijs vandaag om 13:00 uur ET voorspelling en kansen - Bitcoin",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin faces $45K downside risk as US Treasury yields climb": {
+   "nl": "Bitcoin staat voor neerwaarts risico van $45K nu de Amerikaanse staatsleningen stijgen",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Beijing expands its cryptocurrency ban": {
+   "nl": "Peking breidt verbod op cryptovaluta uit",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Bitcoin Whales Accumulate $15.2B in December as $51K Breakout Comes Into Focus": {
+   "nl": "Bitcoin-whales accumuleren $ 15,2 miljard in december terwijl uitbraak naar $ 51.000 in zicht komt",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials": {
+   "nl": "De voorgestelde crypto-regelgeving van de SEC citeert een \"onderzoek\" van twee niet-bestaande auteurs met frauduleuze academische kwalificaties",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Best Bitcoin Stocks To Add to Your Watchlist - December 29th": {
    "nl": "Beste Bitcoin-aandelen om toe te voegen aan uw watchlist - 29 december",
    "r": "neutraal",
@@ -3659,12 +3717,6 @@
   "Bitcoin Price Forecast — BTC-USD ($48,311) $55,000 Upside Target on $449M ETF Inflow Streak and 5.1% Yield": {
    "nl": "Bitcoin koersverwachting — BTC-USD ($48.311) $55.000 opwaarts koersdoel bij $449M ETF-instroomreeks en 5,1% rendement",
    "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin price Today at 12:10 pm ET Prediction & Odds - Bitcoin": {
-   "nl": "Bitcoin koers vandaag om 12:10 uur ET Voorspelling & Kansen - Bitcoin",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -3695,12 +3747,6 @@
   "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore": {
    "nl": "Crypto-voorspellingen voor 2027: Zeven regels die beleggers niet mogen negeren",
    "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin faces $45K downside risk as US Treasury yields climb": {
-   "nl": "Bitcoin staat voor neerwaarts risico van $45K nu de Amerikaanse staatsleningen stijgen",
-   "r": "neerwaarts",
    "breaking": false,
    "v": 2
   },
@@ -3776,15 +3822,15 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft": {
-   "nl": "Kwantumupgrade van Bitcoin heeft wallet-regels nodig, en er is nu een voorontwerp",
-   "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "BlackRock’s IBIT Dominated the Bitcoin ETF Boom. Now It’s Leading the $7.4B 2026 Exodus": {
    "nl": "BlackRock's IBIT domineerde de Bitcoin ETF-hausse. Nu leidt het de uitstroom van $ 7,4 miljard in 2026",
    "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft": {
+   "nl": "Kwantumupgrade van Bitcoin heeft wallet-regels nodig, en er is nu een voorontwerp",
+   "r": "opwaarts",
    "breaking": false,
    "v": 2
   },
@@ -4028,6 +4074,12 @@
    "breaking": true,
    "v": 2
   },
+  "Bitcoin Price Rebounds as Futures Buyers Lead 17 of 23 Days": {
+   "nl": "Bitcoinprijs veert op doordat futureskopers op 17 van de 23 dagen de leiding nemen",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Indonesia Prepares Sharia-Compliant Crypto Regulations": {
    "nl": "Indonesië bereidt sharia-conforme cryptoregelgeving voor",
    "r": "opwaarts",
@@ -4196,12 +4248,6 @@
    "breaking": true,
    "v": 2
   },
-  "Bitcoin Recovers Spot Buying, but Outflows Persist; Break Above $51,000 Seen as Key": {
-   "nl": "Bitcoin herstelt spot-aankopen, maar uitstromen houden aan; doorbraak boven $51.000 gezien als sleutel",
-   "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh": {
    "nl": "Bitcoin vastgepind onder $ 49.000 door zwakke spot-vraag en ETF-uitstroom",
    "r": "neerwaarts",
@@ -4274,6 +4320,12 @@
    "breaking": true,
    "v": 2
   },
+  "Digital Assets News – Crypto, Stablecoins & Tokenisation": {
+   "nl": "Nieuws over digitale activa – crypto, stablecoins en tokenisatie",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "What a prolonged US conflict with Cuba could mean for Bitcoin in 2027": {
    "nl": "Wat een langdurig conflict tussen de VS en Cuba kan betekenen voor Bitcoin in 2027",
    "r": "neutraal",
@@ -4338,6 +4390,12 @@
    "nl": "Australische ETF-bewegers voor dinsdag | IShares Bitcoin ETF was de grootste stijger",
    "r": "opwaarts",
    "breaking": false,
+   "v": 2
+  },
+  "Saylor’s Strategy (MSTR) Halts Bitcoin Buying for $243M Preferred Buyback as Paper Losses Hit $23 Billion": {
+   "nl": "Saylor's Strategy (MSTR) stopt Bitcoin-aankopen voor inkoop preferente aandelen van $ 243 miljoen nu papieren verliezen $ 23 miljard bereiken",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax": {
@@ -4514,12 +4572,6 @@
    "breaking": false,
    "v": 2
   },
-  "Starknet No Longer Waits for Ethereum: Plans to Build Its Own Quantum-Resistant L1, Brings in Bitcoin Miners for Securi…": {
-   "nl": "Starknet wacht niet langer op Ethereum: plant eigen quantumresistente L1 te bouwen, schakelt Bitcoin-miners in voor beveiliging...",
-   "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "On the Chain: Bitcoin slips below US$48,000 as year-end uncertainty weighs on crypto": {
    "nl": "On the Chain: Bitcoin zakt onder US$ 48.000 nu eindejaarsonzekerheid op crypto drukt",
    "r": "neerwaarts",
@@ -4576,12 +4628,6 @@
   },
   "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further": {
    "nl": "Cryptomarkt vandaag, 28 dec: Bitcoin en Ethereum dalen doordat Amerikaanse aanvallen op Cuba de geopolitieke spanningen verder opvoeren",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "Michael Saylor’s Strategy Pauses Bitcoin Buying": {
-   "nl": "Michael Saylor's Strategy pauzeert Bitcoin-aankopen",
    "r": "neerwaarts",
    "breaking": true,
    "v": 2
@@ -4661,6 +4707,12 @@
   "BTC Market Pulse: Week 53": {
    "nl": "BTC Market Pulse: Week 53",
    "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin": {
+   "nl": "Michael Saylor's Strategy haalt $ 300 miljoen op, koopt nul Bitcoin",
+   "r": "neerwaarts",
    "breaking": false,
    "v": 2
   },
@@ -4904,12 +4956,6 @@
    "breaking": true,
    "v": 2
   },
-  "Coinbase Exec Cracks Bitcoin Whitepaper PDFs, Finds No Name": {
-   "nl": "Coinbase-topman kraakt Bitcoin-whitepaper-PDF's, vindt geen naam",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks": {
    "nl": "Shortrente op Bitcoin-ETF van BlackRock bereikt record, stijgt met 55% in twee weken",
    "r": "neerwaarts",
@@ -5105,8 +5151,8 @@
   },
   "2026-12-29": {
    "score": 43,
-   "usd": 48151.41,
-   "eur": 45286.15
+   "usd": 48014.94,
+   "eur": 45159.99
   }
  }
 }

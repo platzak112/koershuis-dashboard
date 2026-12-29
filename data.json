@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:39+01:00",
+ "updated": "2026-12-29T18:54+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -408,6 +408,12 @@
    "score": 73,
    "brent": 87.58,
    "wti": 79.31
+  },
+  {
+   "t": "2026-12-29T18:54+01:00",
+   "score": 73,
+   "brent": 87.49,
+   "wti": 79.26
   }
  ],
  "candles": [
@@ -997,17 +1003,17 @@
    "o": 87.97,
    "h": 89.13,
    "l": 87.31,
-   "c": 87.58
+   "c": 87.49
   }
  ],
  "correctie": {
-  "brent": 0.01,
-  "wti": -0.03
+  "brent": 0.0,
+  "wti": 0.03
  },
  "last": {
   "score": 73,
-  "brent": 87.58,
-  "wti": 79.31,
+  "brent": 87.49,
+  "wti": 79.26,
   "brentSlot": 87.99,
   "wtiSlot": 79.89
  },
@@ -9569,6 +9575,21 @@
    "nl": "Olieprijsverwachting — WTI ($79,59) $85 en Brent ($89,58) $94 opwaartse doelen bij Iran-gesprekken en Hormuz-aanvallen",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Oil Price Forecast — WTI ($79.98) $86.70, Brent ($90.07) $95 Upside Targets on New Hormuz Tanker Attacks": {
+   "nl": "Olieweersverwachting — WTI ($79,98) $86,70, Brent ($90,07) $95 Opwaartse doelen bij nieuwe aanvallen op tankers in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "NGL Energy Partners LP Announces Sale of Grand Mesa Pipeline": {
+   "nl": "NGL Energy Partners LP kondigt verkoop aan van Grand Mesa Pipeline",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil climbs to $91 on Strait of Hormuz tensions": {
+   "nl": "Olie stijgt naar $91 door spanningen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -9609,8 +9630,8 @@
   },
   "2026-12-29": {
    "score": 73,
-   "brent": 87.58,
-   "wti": 79.31
+   "brent": 87.49,
+   "wti": 79.26
   }
  }
 }
