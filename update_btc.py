@@ -11,23 +11,39 @@ GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
 MODEL = "gemini-flash-latest"
 GURL = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent?key="
 
+# Gemini is geregeld overbelast (503) of traag. Daarom een rij reservemodellen en een tweede ronde.
+MODELLEN = [MODEL, "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
+GEMINI_TOT = []   # moment waarop het Gemini-tijdbudget van deze ronde op is
+
 def gemini(prompt, want_json=True):
     import time
     cfg = {"responseMimeType": "application/json"} if want_json else {}
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}).encode()
-    last = None
-    for wacht, model in [(0, MODEL), (15, "gemini-flash-lite-latest"), (40, MODEL), (0, "gemini-flash-lite-latest")]:
+    if not GEMINI_TOT:
+        GEMINI_TOT.append(time.monotonic() + 8 * 60)
+    last = RuntimeError("geen Gemini-model beschikbaar")
+    for wacht in (0, 20, 45):
         if wacht:
+            if time.monotonic() + wacht >= GEMINI_TOT[0]:
+                break
             time.sleep(wacht)
-        try:
-            url = "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent?key=" + GEMINI_KEY
-            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                resp = json.loads(r.read())
-            return json.loads(resp["candidates"][0]["content"]["parts"][0]["text"])
-        except Exception as e:
-            last = e
-            print("Gemini mislukt met", model, repr(e))
+        for model in list(MODELLEN):
+            try:
+                url = "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent?key=" + GEMINI_KEY
+                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=75) as r:
+                    resp = json.loads(r.read())
+                uit = json.loads(resp["candidates"][0]["content"]["parts"][0]["text"])
+                # wat werkt gaat vooraan, zodat de volgende vraag daar begint
+                MODELLEN.remove(model); MODELLEN.insert(0, model)
+                return uit
+            except Exception as e:
+                last = e
+                print("Gemini mislukt met", model, repr(e))
+                if getattr(e, "code", None) == 404:
+                    MODELLEN.remove(model)   # model bestaat niet (meer)
+            if time.monotonic() >= GEMINI_TOT[0]:
+                raise last
     raise last
 
 def candles(ticker):
@@ -136,8 +152,8 @@ def classify_missing(titles, cache):
     if not GEMINI_KEY:
         return cache
     # alle nieuwe koppen, in porties zodat het antwoord compleet blijft
-    for begin in range(0, len(todo), 80):
-        classificeer(todo[begin:begin + 80], cache)
+    for begin in range(0, len(todo), 40):
+        classificeer(todo[begin:begin + 40], cache)
     return cache
 
 def classificeer(todo, cache):
