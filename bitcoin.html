@@ -127,7 +127,7 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
 </style><style>
 /* menu linksboven */
 header{z-index:30}
-.menu-wrap{position:absolute;top:-3px;left:0}
+.menu-wrap{position:absolute;top:-3px;left:0;z-index:40}
 .menu-knop{display:flex;align-items:center;width:40px;height:32px;padding:0;cursor:pointer;border:0;background:transparent;color:var(--text)}
 .menu{position:absolute;top:40px;left:0;display:grid;gap:6px;width:230px;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--panel);box-shadow:0 12px 30px rgba(0,0,0,.28)}
 .menu[hidden]{display:none}
@@ -444,15 +444,19 @@ function render(){
  ul.querySelectorAll('li.nieuw').forEach(x=>x.classList.remove('nieuw'));
  ul.querySelectorAll('li.live').forEach(x=>x.remove());
 
+ // Uitgelicht is alleen wat dit toestel nog niet eerder heeft getoond; na verversen is dat dus weg.
+ let gezien=null;try{gezien=JSON.parse(localStorage.getItem('gezien-btc'))}catch(e){}
+ const getoond=[];
  // Geen emoticons in nieuwsberichten.
  const schoon=t=>String(t||'').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{23E9}-\u{23FA}\u{FE0F}\u{200D}\u{20E3}]+/gu,' ').replace(/\s+/g,' ').trim();
  // Nieuws van 3 kalenderdagen: vandaag en de 2 dagen ervoor (Nederlandse tijd).
  const dagNL=t=>new Date(t).toLocaleDateString('en-CA',{timeZone:'Europe/Amsterdam'}),vanafNieuws=new Date(Date.parse(dagNL(Date.now())+'T12:00:00Z')-2*864e5).toISOString().slice(0,10);
  data.items.filter(x=>dagNL(x.t)>=vanafNieuws&&!/[?？]["'”’)\s]*$/.test(x.tekst)&&!/blog|substack|medium|seeking alpha|motley fool|fool\.com|zerohedge/i.test(x.bron||'')&&!/blog/i.test(x.tekst)).sort((a,b)=>new Date(a.t)-new Date(b.t)).forEach(x=>{
-  const li=el('li','',x.ronde===now.t?'live nieuw':'live');
+  const sl=x.url||x.tekst,li=el('li','',gezien&&!gezien.includes(sl)?'live nieuw':'live');getoond.push(sl);
   li.append(el('b',nl(x.t)+' '),(()=>{const t=el('span',x.bull?'bullish':'bearish');t.className='tag '+(x.bull?'up':'dn');return t;})(),el('br'));
   const a=el(/^https:\/\//.test(x.url)?'a':'span',schoon(x.tekst)+' ↗');if(a.tagName==='A'){a.href=x.url;a.target='_blank';a.rel='noopener'}
   li.append(a);ul.prepend(li)});
+ try{localStorage.setItem('gezien-btc',JSON.stringify([...new Set([...(gezien||[]),...getoond])].slice(-600)))}catch(e){}
 }
 btn.hidden=false;setTimeout(()=>{try{render();rolOpbouw()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.innerHTML='<span class="laatste-meting">Laatste meting: '+nl(data.updated)+'</span>';document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;setTimeout(()=>li.classList.add('go'),60*i);});},0);
 const BASE_LAST='2026-12-17';const CANDLES_DONE=new Set();
