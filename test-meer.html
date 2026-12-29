@@ -213,7 +213,9 @@ var soorten=[
  ['C: vervagend bericht','vC',function(k){k.textContent='Toon meer'},'fade'],
  ['D: met aantal','vD',function(k,rest){k.textContent='Nog '+rest+(rest===1?' bericht':' berichten')+' \u2193'}],
  ['E: teller en knop','vE',function(k,rest,n,alle){k.innerHTML='<span>'+n+' van '+alle+'</span><b>Meer</b>'}],
- ['F: drie puntjes','vF',function(k){k.textContent='\u00b7\u00b7\u00b7'}]
+ ['F: drie puntjes','vF',function(k){k.textContent='\u00b7\u00b7\u00b7'}],
+ ['G: pijltje met vervaging','vB',function(k){k.innerHTML=pijl},'fade'],
+ ['H: puntjes met vervaging','vF vC',function(k){k.textContent='\u00b7\u00b7\u00b7'},'fade']
 ];
 soorten.forEach(function(v){
  var s=el('section','sent'),h=el('h2','',v[0]),ul=el('ul','tl'),k=el('button','meer '+v[1]),n=0;
