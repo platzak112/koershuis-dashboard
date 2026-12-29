@@ -213,21 +213,17 @@ body main.start:has(form:focus-within){scroll-snap-type:none}
 :root[data-theme="light"] .knoppen a,:root[data-theme="light"] #contact button{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
 .dak.contact{padding-top:calc(18px + env(safe-area-inset-top,0px));padding-bottom:12px;flex:1;display:flex;flex-direction:column;justify-content:center}
 .dak.contact>*{width:100%}
-#contact{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:center;max-width:480px;margin:14px auto 0;text-align:left}
-#contact label{font-size:14px}
+#contact{display:flex;flex-direction:column;align-items:stretch;gap:4px;max-width:480px;margin:14px auto 0;text-align:left}
+#contact label{font-size:14px;margin-top:6px}
 #contact input,#contact textarea{width:100%;font:450 16px/1.35 "Wix Madefor Text",system-ui,sans-serif;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
 #contact textarea{resize:none;height:64px}
 #contact input:focus,#contact textarea:focus{outline:2px solid var(--lijn);outline-offset:-1px}
-#contact button{grid-column:2;justify-self:start;padding:10px 22px}
-#melding{grid-column:1/-1;margin:0;font-size:13px;min-height:18px}
-.rit{position:relative;flex:none;height:min(24vh,200px);height:min(24dvh,200px);margin-top:auto;overflow:hidden;color:var(--lijn)}
+#contact button{align-self:flex-start;margin-top:10px;padding:10px 22px}
+#melding{margin:0;font-size:13px;min-height:18px}
+.rit{position:relative;flex:none;height:min(34vh,300px);height:min(34dvh,300px);margin-top:auto;overflow:hidden;color:var(--lijn)}
 #baan{display:block;width:100%;height:100%}
 .rit svg{stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;display:block;overflow:visible}
 .auto{position:absolute;bottom:0;left:50%}
-.bollen{position:fixed;left:4px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;z-index:20}
-.bollen button{width:22px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
-.bollen button::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid var(--lijn);box-sizing:border-box;transition:background .25s}
-.bollen button[aria-current="true"]::before{background:var(--lijn)}
 .start header{position:relative;z-index:30}
 @media (max-height:600px){.beeldmerk{height:46vh;height:46dvh}.welkom{gap:14px}}
 @media (min-width:900px){
@@ -236,8 +232,7 @@ body main.start:has(form:focus-within){scroll-snap-type:none}
  .welkom p{line-height:1.7;margin-bottom:12px}
  .dak.contact{padding-top:40px}
  #contact textarea{height:90px}
- .bollen{left:14px}
-}
+ }
 </style>
 </head>
 <body><main class="start" id="pager">
@@ -275,7 +270,6 @@ body main.start:has(form:focus-within){scroll-snap-type:none}
 </div>
 </div>
 </main>
-<nav class="bollen" aria-label="Onderdelen van de pagina"><button type="button" data-doel="s1" aria-label="Start" aria-current="true"></button><button type="button" data-doel="s2" aria-label="Dashboards"></button><button type="button" data-doel="s3" aria-label="Contact"></button></nav>
 <script>
 (function(){
  var d=document.documentElement;
@@ -285,14 +279,6 @@ body main.start:has(form:focus-within){scroll-snap-type:none}
  knop.addEventListener('click',function(){zet(menu.hidden)});
  document.addEventListener('pointerdown',function(e){if(!menu.contains(e.target)&&!knop.contains(e.target))zet(false)});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')zet(false)});
-})();
-// Drie schermen: het bolletje van het zichtbare scherm is gevuld.
-(function(){
- var pager=document.getElementById('pager'),bollen=document.querySelectorAll('.bollen button');
- bollen.forEach(function(b){b.addEventListener('click',function(){document.getElementById(b.dataset.doel).scrollIntoView({behavior:'smooth'})})});
- new IntersectionObserver(function(lijst){lijst.forEach(function(x){if(x.isIntersecting)bollen.forEach(function(b){b.setAttribute('aria-current',b.dataset.doel===x.target.id)})})},{root:pager,threshold:.55}).observe(document.getElementById('s1'));
- var kijker=new IntersectionObserver(function(lijst){lijst.forEach(function(x){if(x.isIntersecting)bollen.forEach(function(b){b.setAttribute('aria-current',b.dataset.doel===x.target.id)})})},{root:pager,threshold:.55});
- ['s2','s3'].forEach(function(id){kijker.observe(document.getElementById(id))});
 })();
 // Contactformulier. Zolang er geen ontvangstadres is, wordt er niets verstuurd en zegt de pagina dat ook.
 (function(){

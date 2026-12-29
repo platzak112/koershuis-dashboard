@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Test - drie pagina's</title>
+<style>
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#FFEADB;color:#1C4F3C;font:450 14px/1.4 "Wix Madefor Text",system-ui,sans-serif}
+.balk{display:flex;gap:6px;padding:8px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid #1C4F3C}
+.balk button{font:inherit;font-weight:700;min-width:40px;padding:8px 10px;border-radius:10px;border:1px solid #1C4F3C;background:transparent;color:#1C4F3C;cursor:pointer}
+.balk button[aria-pressed="true"]{background:#1C4F3C;color:#FFEADB}
+#naam{width:100%;text-align:center}
+iframe{flex:1;border:0;width:100%}
+</style>
+</head>
+<body>
+<div class="balk" id="balk"><div id="naam"></div></div>
+<iframe id="kijk" title="Startpagina"></iframe>
+<script>
+(function(){
+var soorten=[
+ ['A','Pijltje onderaan',
+  '.pijl{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:none;border:0;color:var(--lijn);cursor:pointer;padding:6px;animation:wip 2s ease-in-out infinite}@keyframes wip{50%{margin-bottom:6px}}',
+  function(d,s,ga){s.slice(0,2).forEach(function(x,i){var k=d.createElement('button');k.className='pijl';k.setAttribute('aria-label','Volgende');k.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';k.onclick=function(){ga(i+1)};x.appendChild(k)})}],
+ ['B','Dun lijntje rechts',
+  '.spoor{position:fixed;right:6px;top:35%;height:30%;width:2px;background:var(--line);z-index:20;border-radius:2px}.spoor i{position:absolute;left:0;width:2px;height:33.3%;background:var(--lijn);border-radius:2px;transition:top .3s}',
+  function(d,s,ga,bij){var l=d.createElement('div');l.className='spoor';l.innerHTML='<i></i>';d.body.appendChild(l);bij(function(n){l.firstChild.style.top=(n*33.33)+'%'})}],
+ ['C','Paginanummer',
+  '.teller{position:fixed;right:16px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:right center;font:600 13px "Source Serif Pro",Georgia,serif;letter-spacing:.2em;color:var(--lijn);z-index:20;margin-right:-22px}',
+  function(d,s,ga,bij){var t=d.createElement('div');t.className='teller';d.body.appendChild(t);bij(function(n){t.textContent='0'+(n+1)+' / 03'})}],
+ ['D','Volgende pagina piept in beeld',
+  '.scherm{min-height:92%!important}#s3{min-height:100%!important}',
+  function(){}],
+ ['E','Middelste pagina in andere tint',
+  ':root[data-theme="light"] #s2{background:#FFEADB}:root[data-theme="dark"] #s2{background:#121a2d}',
+  function(){}],
+ ['F','Namen onderin',
+  '.namen{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:4px;z-index:20;background:var(--vlak);border:1px solid var(--line);border-radius:999px;padding:3px}.namen button{font:700 12px "Wix Madefor Text",system-ui,sans-serif;border:0;background:none;color:var(--lijn);padding:6px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}.namen button[aria-current="true"]{background:var(--lijn);color:var(--vlak)}#s3 .rit{margin-bottom:52px}',
+  function(d,s,ga,bij){var n=d.createElement('div');n.className='namen';['Start','Dashboards','Contact'].forEach(function(t,i){var k=d.createElement('button');k.textContent=t;k.onclick=function(){ga(i)};n.appendChild(k)});d.body.appendChild(n);bij(function(nu){[].forEach.call(n.children,function(k,i){k.setAttribute('aria-current',i===nu)})})}]
+];
+var kijk=document.getElementById('kijk'),balk=document.getElementById('balk'),kies=0;
+soorten.forEach(function(v,i){var k=document.createElement('button');k.textContent=v[0];k.onclick=function(){kies=i;laad()};balk.insertBefore(k,document.getElementById('naam'))});
+function laad(){
+ [].forEach.call(balk.querySelectorAll('button'),function(k,i){k.setAttribute('aria-pressed',i===kies)});
+ document.getElementById('naam').textContent=soorten[kies][0]+': '+soorten[kies][1];
+ kijk.src='index.html?proef='+kies+'&t='+Date.now();
+}
+kijk.onload=function(){
+ var d=kijk.contentDocument;if(!d||!d.getElementById('pager'))return;
+ var v=soorten[kies],pager=d.getElementById('pager'),s=[].slice.call(d.querySelectorAll('.scherm'));
+ var st=d.createElement('style');st.textContent='.scherm{position:relative}'+v[2];d.head.appendChild(st);
+ var luister=[];
+ function ga(n){s[n].scrollIntoView({behavior:'smooth'})}
+ function nu(){var n=0;s.forEach(function(x,i){if(pager.scrollTop>=x.offsetTop-pager.clientHeight/2)n=i});luister.forEach(function(f){f(n)})}
+ v[3](d,s,ga,function(f){luister.push(f)});
+ pager.addEventListener('scroll',nu);nu();
+};
+laad();
+})();
+</script>
+</body>
+</html>
