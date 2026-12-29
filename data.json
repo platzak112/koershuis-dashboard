@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:04+01:00",
+ "updated": "2026-12-29T18:39+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -402,6 +402,12 @@
    "score": 73,
    "brent": 88.27,
    "wti": 80.07
+  },
+  {
+   "t": "2026-12-29T18:39+01:00",
+   "score": 73,
+   "brent": 87.58,
+   "wti": 79.31
   }
  ],
  "candles": [
@@ -990,18 +996,18 @@
    "d": "2026-12-29",
    "o": 87.97,
    "h": 89.13,
-   "l": 87.72,
-   "c": 88.27
+   "l": 87.31,
+   "c": 87.58
   }
  ],
  "correctie": {
-  "brent": -0.02,
-  "wti": -0.01
+  "brent": 0.01,
+  "wti": -0.03
  },
  "last": {
   "score": 73,
-  "brent": 88.27,
-  "wti": 80.07,
+  "brent": 87.58,
+  "wti": 79.31,
   "brentSlot": 87.99,
   "wtiSlot": 79.89
  },
@@ -1890,6 +1896,16 @@
    "keus6": true
   },
   {
+   "t": "2026-12-29T05:26+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Dubbele productie: Kazachstan gaat door met uitbreiding Shymkent-raffinaderij",
+   "bron": "jiji press",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XYWROVEFMWDdEVzdMWWxmN1JteTBGc1lGMDJhZ2taLUVaUHU2VWNHUmpIWGh4d1pLM1I4WDE2UUhYbms0ZElKNWdDY0h0NVktQkMxLUVyRk1VQzRIVEs4SnhYNUdYcGRNTkMwb3FhMDFBdXpFV0tLanBxZFNSQQ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-29T09:20+01:00",
    "ronde": "2026-12-29T14:41+01:00",
    "tekst": "Iran is van plan olie-experts op ambassades te plaatsen om olie-export uit te breiden, aldus minister van Buitenlandse Zaken",
@@ -1985,6 +2001,36 @@
    "tekst": "Drie olietankers geraakt door zeemijnen nabij Hormuz, claimt Iran",
    "bron": "Caspian Post",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcUJwZFY1VHlqVHFvZzlvQ2FWcURsejlOUjlnbUhDTk5VMG9yQUtLa3ZsQTN0eG1vLVg2bVRqQktHbG5oRFh4b0pCOG9OYlhFWXFTRUZLOTREWkNGZUFTMkRPU0ozckh3a2pEOF9zZzhwcGZtelRtNGZMaUV6TUZjaHVkTl9rYldFZEtvbg?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-29T16:40+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Egyptische ruwe olie-import in januari stijgt met 48% te midden van stijgende kosten",
+   "bron": "المنصة | ما رواه الناس",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhSEI1RGRaU1JHVmpRNDVoUmxWUGpGNWo5OUVwVDhtS0JISDJDUndjb2l4anE0MUVqaWtZcEpDd1FQUmF3XzFkTENR?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-29T18:25+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Pemex vermindert olieverkopen aan Cuba",
+   "bron": "MEXICONOW",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sXy0zOXc1akFwcGU0aXF6bGM1UDd0UzlMVU1pa3J4WUk1b0NCWjdiMG9qRGVHVVNfaFZFUUFIbHY3M1hnRXFBYjdHV0ZTWVlnVC15VVFZeFM3WWtHemloZURGU1Y3UQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-29T18:27+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Staking op Cuba vergroot risico voor scheepvaartroutes voor Amerikaanse olie- en gasexport",
+   "bron": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanVpTGZEZVhBc0w5YzF4V29uTV9UemU1ZXZoUUZFN0tDaTJfSXpRLVRFYVhacFpIYTZObHItdzVLTGpmUjI4S25PTElRZGZiOFFPUnF2QVBfVEg1SE5SU3M4THg2bjluOXRyWHVSR3Mta0o0VUFuc2Jnb3d1YjdmdmgxZlN4a2pnOGdWSnBwTjI?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -3739,6 +3785,16 @@
    "keus6": false
   },
   {
+   "t": "2026-12-28T16:49+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Olieprijzen breiden winst uit door escalerende vijandelijkheden in het Midden-Oosten",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkhhUjAwdlB6ckdSaEtIT2Q4ODRtdU1aeXZuVy1KZzF4SmZYdVh4RUh2eVl1em5oRURJMVgwcEp3SFJfU25ZU1o2OW9lS1FVQVVaalZwdGJOVlU1eTdoZ2RoV0gtb0VweEpoN0ZYU2NCX21MYTF2M2lESnM1WEJhWHc2VVhpR20yaEtHbFpraVoyMnF6VElF?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-28T17:04+01:00",
    "ronde": "2026-12-28T20:41+01:00",
    "tekst": "Dow verliest 190 punten, olieprijzen stijgen licht nu VS Cuba aanvalt",
@@ -3893,6 +3949,15 @@
    "breaking": true
   },
   {
+   "t": "2026-12-28T23:39+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Olieprijzen dalen nadat VS en Iran voorstel voor een staakt-het-vuren ontvangen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2EzT2V0SWZFdVQ5QlZsMWtnNjhxMjF5RTFJNmNmZkZ5d2VFcFBjX21mQ1lDRG5XYk5XUHVTZWo1RlhYcThmOWZjU2k4WXZNVXBNTFoxeGdWRVQ2YndtS2tqdHNJcGlzdjIwMjctdG0tMGFBQkpVQkxXQ3pJUWVOV29qaUdMLXNGZGctOU0zNDB6bkliTGI3dHNoUGJwaEFvRGxV?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-29T00:01+01:00",
    "ronde": "2026-12-29T03:37+01:00",
    "tekst": "IRGC beweert dat nog eens 2 olietankers zijn ontploft na het raken van zeemijnen bij de Straat van Hormuz",
@@ -3984,6 +4049,16 @@
    "bron": "Firstpost",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmctLTZxRHdQWW9HZFQ5NTFZa2I4YmxmX2FlNldzQ3VrN3MxRlVJbFliX1FJaVFwMHNFdWxXLXVOQkdtaGdxQl9sUGYySE0zc3RzRDVnbzhxblVQc2VvVmU1T0JlOXZ1RmJqNFZBa19COFdqSG1xc196VDJ3NnZBa0dvbFNUbkQ0T0lRUGlNc0NvSFpWZ09Ga25DdUNvbjUwOS1KY2p5V0huYU9vOEF0bdIBtgFBVV95cUxQLVZEekFjRWpKTk5jZkZDdHZrRkdvR3FLaFBfVUdmaTNlQzlNT3ozZldNVW9ZTlB5QXdYS2ttU2U0RHJNeHYwY1dicmhPZ2E2NHV6LVZHMGpLejVYN2pJY1JxN2FMUEZrSkdSNWVPZVloWnFMZjVzTFlwZGp4aHBkVm5Edk5UazVjVmF0eUtnNF9WOTViTjM1SlNDM21HcFF3R0NRTzlHM2VhWE9hdTBjVDJ4YTRSQQ?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-29T05:26+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Dubbele productie: Kazachstan gaat door met uitbreiding Shymkent-raffinaderij",
+   "bron": "jiji press",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XYWROVEFMWDdEVzdMWWxmN1JteTBGc1lGMDJhZ2taLUVaUHU2VWNHUmpIWGh4d1pLM1I4WDE2UUhYbms0ZElKNWdDY0h0NVktQkMxLUVyRk1VQzRIVEs4SnhYNUdYcGRNTkMwb3FhMDFBdXpFV0tLanBxZFNSQQ?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   },
@@ -4111,6 +4186,15 @@
    "bull": true,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2026-12-29T10:04+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Olieprijzen stijgen met meer dan 4% nu VS-Iran gesprekken op afbreken staan en Houthi's andere raffinaderij raken",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVVJDNjEwOUUwWjJ4RXRLYUIwd1c2ZUlhek01RXFhNXBLckVyRmRrREkxbVBpLWQ5OHV4bDlMMFNCNXEzaDdDN3JvbEhXTGhrMEFTOVF0UWVKSjhVUzRNLURYazVfb1BLVG8xVnUxSEFPMGp4SFE?oc=5",
+   "bull": true,
+   "breaking": true
   },
   {
    "t": "2026-12-29T10:37+01:00",
@@ -4338,6 +4422,16 @@
    "keus6": false
   },
   {
+   "t": "2026-12-29T16:40+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Egyptische ruwe olie-import in januari stijgt met 48% te midden van stijgende kosten",
+   "bron": "المنصة | ما رواه الناس",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhSEI1RGRaU1JHVmpRNDVoUmxWUGpGNWo5OUVwVDhtS0JISDJDUndjb2l4anE0MUVqaWtZcEpDd1FQUmF3XzFkTENR?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-29T16:51+01:00",
    "ronde": "2026-12-29T17:04+01:00",
    "tekst": "Argentinië maakt zich op voor eerste ruwe olie-import sinds 2018 te midden van recordexport",
@@ -4346,6 +4440,46 @@
    "bull": false,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2026-12-29T17:43+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Drone-aanvallen in Hormuz houden Brent-olie boven $90 nabij jaareinde",
+   "bron": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQkEyNEdSMWh6VDZteTNidU9MdkdXcWdNRzdCdlpxaklUQkxoWEhXbFRXS1MzcUhGdVNDU25LTHdwbklUb0YyZnVtOWx3RkVKVlZhSGdhTmIwSzZXREY4TXpvMGdQSjN3Q3VyWVdGdUQ2bVpmUEN5eWhwTUxFYVFEX2d0dkg3ZmlObC1EUGw5Wlg2dw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-29T17:57+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Duitse aandelen stijgen licht doordat spanningen in de Golf de olieprijzen opstuwen",
+   "bron": "Finimize",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTdXNXFZWC1Vbmd4TlVjX3JhT000YWRKUC12VnFkQ1J5TklJclN5cXl3cnJmcHZrMWc2eXg5d0lvMGZBcm9CQ2NGenExRXcxWmVqMV8wYnNPNXUwM2Q5YlBfOHNzcmZkYTllOVRWazhCbVBZN2MtX3FVUVp0OV9xQVh4am1JZHJ6aUpEdE9nRUE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-29T18:25+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Pemex vermindert olieverkopen aan Cuba",
+   "bron": "MEXICONOW",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sXy0zOXc1akFwcGU0aXF6bGM1UDd0UzlMVU1pa3J4WUk1b0NCWjdiMG9qRGVHVVNfaFZFUUFIbHY3M1hnRXFBYjdHV0ZTWVlnVC15VVFZeFM3WWtHemloZURGU1Y3UQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-29T18:27+01:00",
+   "ronde": "2026-12-29T18:39+01:00",
+   "tekst": "Staking op Cuba vergroot risico voor scheepvaartroutes voor Amerikaanse olie- en gasexport",
+   "bron": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanVpTGZEZVhBc0w5YzF4V29uTV9UemU1ZXZoUUZFN0tDaTJfSXpRLVRFYVhacFpIYTZObHItdzVLTGpmUjI4S25PTElRZGZiOFFPUnF2QVBfVEg1SE5SU3M4THg2bjluOXRyWHVSR3Mta0o0VUFuc2Jnb3d1YjdmdmgxZlN4a2pnOGdWSnBwTjI?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -9250,6 +9384,191 @@
    "nl": "Olieprijzen blijven stabiel terwijl VS aandringt op directe gesprekken met Iran",
    "r": "neutraal",
    "breaking": false
+  },
+  "United States Brent Oil Fund issues November account statement": {
+   "nl": "United States Brent Oil Fund geeft rekeningoverzicht van november uit",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Nigeria Meets OPEC Oil Production Quota For Seven Consecutive Months – NUPRC -": {
+   "nl": "Nigeria haalt OPEC-olieproductiequota voor zevende achtereenvolgende maand – NUPRC",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records": {
+   "nl": "Brent nabij $90, Russische olie onder $50 nu kortingen records bereiken",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Cuba Strike Raises Risk to Shipping Lanes for U.S. Oil and Gas Exports": {
+   "nl": "Staking op Cuba vergroot risico voor scheepvaartroutes voor Amerikaanse olie- en gasexport",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Pemex Reduces Oil Sales to Cuba": {
+   "nl": "Pemex vermindert olieverkopen aan Cuba",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Ship Attacks Surge Around the Strait of Hormuz... Chinese Firm Offers 33 Million Won in Hazard Pay per Round Trip": {
+   "nl": "Schipaanvallen nemen toe rond de Straat van Hormuz... Chinees bedrijf biedt 33 miljoen won aan gevarengeld per retourtje",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "German Shares Edge Higher As Gulf Tensions Lift Oil Prices": {
+   "nl": "Duitse aandelen stijgen licht doordat spanningen in de Golf de olieprijzen opstuwen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Largest oil producers in Africa: Nigeria leads at 1.7mn b/d": {
+   "nl": "Grootste olieproducenten in Afrika: Nigeria leidt met 1,7 miljoen vaten per dag",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Trump Claims U.S. Control over Hormuz Amid Spate of Tanker Attacks": {
+   "nl": "Trump claimt Amerikaanse controle over Hormuz te midden van golf van tanker-aanvallen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Hormuz drone strikes keep Brent crude above $90 near year-end": {
+   "nl": "Drone-aanvallen in Hormuz houden Brent-olie boven $90 nabij jaareinde",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Diesel prices fall for 9th straight week to close 2026 at $4.71, despite Strait of Hormuz tanker strikes": {
+   "nl": "Dieselprices dalen voor 9e week op rij om 2026 af te sluiten op $4,71, ondanks tanker-aanvallen in de Straat van Hormuz",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Analysts See Weekly Decline in U.S. Crude Oil Stockpiles": {
+   "nl": "Analisten zien wekelijkse daling in Amerikaanse ruwe olivoorraden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Dollar Strength and Robust Middle East Crude Supplies Weigh on Oil Prices": {
+   "nl": "Sterke dollar en robuuste olievoorraden uit het Midden-Oosten drukken de olieprijzen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude": {
+   "nl": "Dangote-raffinaderij steunt steeds meer op binnenlandse Nigeriaanse olie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts": {
+   "nl": "Rusland overweegt snoei in biljoenen roebels aan raffinaderijsubsidies",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Evening update for Crude oil -29-12-2026": {
+   "nl": "Avond-update voor ruwe olie - 29-12-2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Unanimously Bearish Oil Consensus Could Be a Trap, Energy Consultant Warns of 2027 Short-Covering Risk": {
+   "nl": "Eensgezind pessimistische olieconsensus kan een valstrik zijn, energieconsultant waarschuwt voor short-covering risico in 2027",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Egypt’s January crude oil imports jump 48% amid rising costs": {
+   "nl": "Egyptische ruwe olie-import in januari stijgt met 48% te midden van stijgende kosten",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Stable Tuesday Morning Despite Attacks on Oil Tankers in The Middle East": {
+   "nl": "Olieprijzen stabiel dinsdagochtend ondanks aanvallen op olietankers in het Midden-Oosten",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "British report of a tanker being hit by a projectile outside the Strait of Hormuz": {
+   "nl": "Brits rapport over een tanker die is geraakt door een projectiel buiten de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices steady, though Hormuz tanker attacks revive supply concerns": {
+   "nl": "Olieprijzen stabiel, hoewel aanvallen op tankers in Hormuz aanvoer zorgen nieuw leven inblazen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "‘Sell every fear-driven rally': PL Capital sees crude oil prices falling up to 30% in 2027": {
+   "nl": "'Verkoop elke door angst gedreven rally': PL Capital ziet olieprijzen tot 30% dalen in 2027",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel": {
+   "nl": "Daling van olieprijzen duwt sommige Russische olieprijzen onder $50 per vat",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil Prices Surge Over 4% as US-Iran Talks Near Collapse and Houthis Strike Another Refinery": {
+   "nl": "Olieprijzen stijgen met meer dan 4% nu VS-Iran gesprekken op afbreken staan en Houthi's andere raffinaderij raken",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "WTI OIl steadies around $80 with Hormuz attacks limiting losses": {
+   "nl": "WTI-olie stabiliseert rond $80 waarbij aanvallen in Hormuz verliezen beperken",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Japan futures gain on higher oil prices, weak yen": {
+   "nl": "Japanse futures stijgen door hogere olieprijzen, zwakke yen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Energy Substantiation WTI Crude Oil Price in Indian Rupee (WTIC/INR): Live Chart & Market Cap": {
+   "nl": "Energie-onderbouwing WTI ruwe olieprijs in Indiase roepie (WTIC/INR): Live grafiek & marktkapitalisatie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Price Forecast: Crude Rebounds as Hormuz Attacks Fuel Supply Fears": {
+   "nl": "Olieprijsverwachting: Ruwe olie herstelt doordat aanvallen in Hormuz aanvoerangst aanwakkeren",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Double the output: Kazakhstan moves ahead with Shymkent Refinery expansion": {
+   "nl": "Dubbele productie: Kazachstan gaat door met uitbreiding Shymkent-raffinaderij",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Mark H Anderson, Pipeline Transportation Inc: Profile and Biography": {
+   "nl": "Mark H Anderson, Pipeline Transportation Inc: Profiel en biografie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Two More Tankers Struck in Strait of Hormuz Near Oman": {
+   "nl": "Twee nieuwe tankers geraakt in Straat van Hormuz nabij Oman",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "NUPENG President Hails Tinubu Over Nigeria’s Rising OPEC Oil Output": {
+   "nl": "NUPENG-voorzitter prijst Tinubu om stijgende OPEC-olieproductie van Nigeria",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday": {
+   "nl": "Voorspelling ruwe olie: WTI bedreigt trendbreuk te midden van overschotvrees voor 2027 | Technische Dinsdag",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil Prices Extend Gains on Escalating Middle East Hostilities": {
+   "nl": "Olieprijzen breiden winst uit door escalerende vijandelijkheden in het Midden-Oosten",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "WTI: Elliott Wave Analysis and Forecast for 28.12.26–04.01.27": {
+   "nl": "WTI: Elliott Wave analyse en verwachting voor 28.12.26–04.01.27",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Goldman Sachs Raises 2026 Brent Crude Average Price Forecast by $8 to $85 a Barrel, WTI to $79 a Barrel": {
+   "nl": "Goldman Sachs verhoogt prognose voor gemiddelde Brent-olieprijs 2026 met $8 tot $85 per vat, WTI tot $79 per vat",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Price Forecast — WTI ($79.59) $85 and Brent ($89.58) $94 Upside Targets on Iran Talks and Hormuz Attacks": {
+   "nl": "Olieprijsverwachting — WTI ($79,59) $85 en Brent ($89,58) $94 opwaartse doelen bij Iran-gesprekken en Hormuz-aanvallen",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -9290,8 +9609,8 @@
   },
   "2026-12-29": {
    "score": 73,
-   "brent": 88.27,
-   "wti": 80.07
+   "brent": 87.58,
+   "wti": 79.31
   }
  }
 }
