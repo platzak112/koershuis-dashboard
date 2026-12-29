@@ -52,10 +52,11 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
    if(open)return;open=true;
    setTimeout(function(){
     if(!g.animate){g.remove();balken(null);return}
-    // op de startpagina staat niets onder het beeld: de balk onderin bleef dan te lang groen
-    if(startpagina)setTimeout(function(){balken(null)},480);
+    // Safari doet zelf even over de kleurwissel van de balken: daarom al terug terwijl het gordijn nog
+    // onderweg is, zodat ze tegelijk met het gordijn klaar zijn.
+    setTimeout(function(){balken(null)},480);
     naam(g).animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-30px)'}],{duration:380,easing:'ease-in',fill:'forwards'});
-    g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove();balken(null)};
+    g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove()};
    },220);
   };
   // de startpagina wacht op de tekeningen, de dashboards op de opbouw van de pagina
@@ -74,7 +75,7 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
   var g=gordijn();document.body.appendChild(g);
   naam(g).animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'none'}],{duration:450,delay:280,easing:'ease-out',fill:'both'});
   g.animate([{transform:g.onder},{transform:g.bedekt}],{duration:650,easing:ZACHT,fill:'forwards'});
-  setTimeout(function(){balken(g)},660);
+  setTimeout(function(){balken(g)},380); // ook hier voorlopen op de trage kleurwissel
   setTimeout(function(){
    try{sessionStorage.setItem(SLEUTEL,Date.now())}catch(x){}
    location.href=a.href;
