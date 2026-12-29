@@ -6,6 +6,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 ## Bestanden
 
 - `index.html`: de startpagina (hetkoershuis.nl). Zie "Startpagina".
+- `beeldmerk-licht.svg`, `beeldmerk-donker.svg`, `straat.svg`: de tekeningen van de startpagina als losse afbeeldingen. Niet als losse lijnen in de pagina zetten: Safari op iPhone schilderde de pagina dan niet. De loop wordt op een canvas getekend.
 - `olie.html`: het oliedashboard, de hele pagina (HTML, CSS en JS in één bestand, geen build). Leest de gegevens uit `window.DATA`, geladen uit `data.js`.
 - `update.py`: draait via GitHub Actions. Haalt WTI en Brent op met yfinance (van elk één maandcontract, `CL??.NYM` en `BZ??.NYM`, dat met de meeste handel over 5 dagen; `CL=F` en `BZ=F` alleen als terugval, want die plakken contracten aan elkaar), nieuws via RSS (Google News, daarna Bing News, daarna OilPrice.com als terugval), vertaalt en classificeert koppen met Gemini, berekent de sentimentscore en schrijft `data.json` en `data.js`.
 - `.github/workflows/update.yml`: draait `update.py` elke 5 minuten. Het secret `GEMINI_API_KEY` staat in de repository-instellingen.
