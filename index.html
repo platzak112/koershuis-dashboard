@@ -189,6 +189,8 @@ button.meer[hidden]{display:none}
 <style>
 /* startpagina: drie volle schermen, alleen door witruimte gescheiden */
 :root{--vlak:var(--bg);--lijn:var(--text)}
+/* app op het beginscherm van een iPhone: iOS vervaagt de bovenrand, dus alles daar iets lager. In een browser is dit 0. */
+:root{--app:min(24px,env(safe-area-inset-top,0px))}
 :root[data-theme="light"]{--lijn:#1C4F3C}
 body{margin:0;padding:0;overflow:hidden}
 /* het scrollen gebeurt binnen dit blok: de browserbalken klappen niet in en elk scherm past precies */
@@ -196,9 +198,9 @@ body main.start{display:block;max-width:none;margin:0;padding:0;height:100vh;hei
 body main.start:has(form:focus-within){scroll-snap-type:none}
 @media (pointer:coarse){body main.start{scroll-snap-type:none;touch-action:pinch-zoom}}
 .scherm{min-height:100%;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
-body>header{position:fixed;left:0;right:0;top:calc(14px + env(safe-area-inset-top,0px));width:calc(100% - 32px);max-width:1418px;margin:0 auto;height:34px;z-index:30;pointer-events:none}
+body>header{position:fixed;left:0;right:0;top:calc(14px + env(safe-area-inset-top,0px) + var(--app));width:calc(100% - 32px);max-width:1418px;margin:0 auto;height:34px;z-index:30;pointer-events:none}
 body>header>*{pointer-events:auto}
-#s1{padding-top:calc(48px + env(safe-area-inset-top,0px))}
+#s1{padding-top:calc(48px + env(safe-area-inset-top,0px) + var(--app))}
 .laag{width:100%;max-width:1100px;margin:0 auto;padding:0 30px}
 .welkom{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding-bottom:4vh}
 .beeldmerk{height:min(56vh,120vw);height:min(56dvh,120vw);width:auto;max-width:100%;display:block}
@@ -216,7 +218,7 @@ body>header>*{pointer-events:auto}
 .knoppen a,#contact button{text-decoration:none;font-family:inherit;font-weight:700;font-size:14px;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer}
 .knoppen a{text-align:center}
 :root[data-theme="light"] .knoppen a,:root[data-theme="light"] #contact button{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
-.dak.contact{padding-top:calc(44px + env(safe-area-inset-top,0px));padding-bottom:12px;flex:1;display:flex;flex-direction:column;justify-content:center}
+.dak.contact{padding-top:calc(44px + env(safe-area-inset-top,0px) + var(--app));padding-bottom:12px;flex:1;display:flex;flex-direction:column;justify-content:center}
 .dak.contact>*{width:100%}
 #contact{display:flex;flex-direction:column;align-items:stretch;gap:4px;max-width:480px;margin:32px auto 0;text-align:left}
 #contact label{font-size:14px;margin-top:18px}
@@ -226,14 +228,14 @@ body>header>*{pointer-events:auto}
 #contact input:focus,#contact textarea:focus{outline:2px solid var(--lijn);outline-offset:-1px}
 #contact button{align-self:flex-start;margin-top:22px;padding:10px 22px}
 #melding{margin:0;font-size:13px;min-height:18px}
-.rit{position:relative;flex:none;height:min(37.4vh,330px);height:min(37.4dvh,330px);margin-top:auto;overflow:hidden;color:var(--lijn)}
+.rit{position:relative;flex:none;height:min(calc(37.4vh - var(--app) / 2),330px);height:min(calc(37.4dvh - var(--app) / 2),330px);margin-top:auto;overflow:hidden;color:var(--lijn)}
 #baan{display:block;width:100%;height:100%}
 .rit svg{stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;display:block;overflow:visible}
 .auto{position:absolute;bottom:0;left:50%}
 .scherm{position:relative}
 .pijl{position:absolute;left:50%;transform:translateX(-50%);z-index:25;display:flex;background:none;border:0;padding:5px 14px;color:var(--lijn);cursor:pointer;-webkit-tap-highlight-color:transparent}
 .pijl.onder{bottom:calc(6px + env(safe-area-inset-bottom,0px));animation:wipOnder 2s ease-in-out infinite}
-.pijl.boven{top:calc(4px + env(safe-area-inset-top,0px));animation:wipBoven 2s ease-in-out infinite}
+.pijl.boven{top:calc(4px + env(safe-area-inset-top,0px) + var(--app));animation:wipBoven 2s ease-in-out infinite}
 @keyframes wipOnder{50%{margin-bottom:5px}}
 @keyframes wipBoven{50%{margin-top:5px}}
 @media (prefers-reduced-motion:reduce){.pijl.onder,.pijl.boven{animation:none}}
@@ -247,7 +249,7 @@ body>header>*{pointer-events:auto}
  #contact textarea{height:90px}
  }
 @media (max-height:700px){
- .dak.contact{padding-top:calc(38px + env(safe-area-inset-top,0px));padding-bottom:4px}
+ .dak.contact{padding-top:calc(38px + env(safe-area-inset-top,0px) + var(--app));padding-bottom:4px}
  .dak.contact h2.serif{font-size:clamp(20px,5.6vw,32px)}
  #contact{margin-top:20px;gap:2px}
  #contact label{margin-top:12px}
@@ -258,7 +260,7 @@ body>header>*{pointer-events:auto}
  #melding{min-height:16px}
 }
 @media (max-height:600px){
- .dak.contact{padding-top:calc(44px + env(safe-area-inset-top,0px))}
+ .dak.contact{padding-top:calc(44px + env(safe-area-inset-top,0px) + var(--app))}
  #contact{margin-top:16px}
  #contact label{margin-top:9px}
  #contact textarea{height:34px}
