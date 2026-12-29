@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:37+01:00",
+ "updated": "2026-12-29T11:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -378,16 +378,15 @@
    "score": 71,
    "brent": 88.75,
    "wti": 80.7
+  },
+  {
+   "t": "2026-12-29T11:01+01:00",
+   "score": 72,
+   "brent": 88.86,
+   "wti": 80.89
   }
  ],
  "candles": [
-  {
-   "d": "2026-08-28",
-   "o": 80.93,
-   "h": 81.23,
-   "l": 80.93,
-   "c": 81.23
-  },
   {
    "d": "2026-08-31",
    "o": 82.81,
@@ -964,22 +963,29 @@
   },
   {
    "d": "2026-12-28",
+   "o": 88.4,
+   "h": 89.4,
+   "l": 87.14,
+   "c": 87.99
+  },
+  {
+   "d": "2026-12-29",
    "o": 87.97,
-   "h": 88.95,
+   "h": 89.13,
    "l": 87.94,
-   "c": 88.75
+   "c": 88.86
   }
  ],
  "correctie": {
-  "brent": -0.02,
-  "wti": -0.04
+  "brent": -0.05,
+  "wti": -0.05
  },
  "last": {
-  "score": 71,
-  "brent": 88.75,
-  "wti": 80.7,
-  "brentSlot": 88.22,
-  "wtiSlot": 80.93
+  "score": 72,
+  "brent": 88.86,
+  "wti": 80.89,
+  "brentSlot": 87.99,
+  "wtiSlot": 79.89
  },
  "items": [
   {
@@ -1616,6 +1622,16 @@
    "keus6": true
   },
   {
+   "t": "2026-12-28T06:50+01:00",
+   "ronde": "2026-12-29T11:01+01:00",
+   "tekst": "Tankerbranden Hormuz: Iraanse marine zegt dat nog twee vaartuigen mijnen hebben geraakt",
+   "bron": "Oil & Gas Middle East",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-28T07:23+01:00",
    "ronde": "2026-12-28T09:52+01:00",
    "tekst": "Irak bereikt akkoord met VS om olie-export via Straat van Hormuz te hervatten nu oorlogsschade $60 miljard bereikt",
@@ -1701,6 +1717,16 @@
    "tekst": "IRAN HEEFT DE CONTRÔLE: Iran zegt dat de Straat van Hormuz gesloten blijft tot aan de voorwaarden is voldaan",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnh1U08wWE5DdnNueUtJX29mYzNhVUxQUlV1TUxxX3NHWEliaEVaeV9vdC1MUjNSLUVBVUdjWUkwTlI4a2ZRTl9NYjBTOFYyRG1qaVpWdV8zQ3I5a0V5Smt4ZGN6UTBrNjE0RnZwS09qRWRZTmJjLVB0Um43MmNLdjRoOXNHNjIydFRQMWNBZWpIT3hqXzhGVUdqYnQxUG1iT0pfMDZoelJUOWdmQnlwc09MQTZYYTRa?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-28T12:46+01:00",
+   "ronde": "2026-12-29T11:01+01:00",
+   "tekst": "Brand uitgebroken op nog eens drie olietankers in Straat van Hormuz",
+   "bron": "Apa.az",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONlNENFNjTXduRVA4RnJxd0xtaDBfVWVNZ09VdXZsOTBaSmU1QW12Z0ExVFMyLXZuSk93Qm5Ib2tJcXBtdWRpc1BwN1Y3a2R3RDFqRmpHU0h3Z25VZ2tJVEwxQndKTWVMNWx2SXJNSzFpdF9NTWlCNFdtNkEzUTFCN3U5TGlIYllPWnpqWFV1cWlOTDR3ZFE?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -3289,6 +3315,16 @@
    "keus5": false
   },
   {
+   "t": "2026-12-28T06:50+01:00",
+   "ronde": "2026-12-29T11:01+01:00",
+   "tekst": "Tankerbranden Hormuz: Iraanse marine zegt dat nog twee vaartuigen mijnen hebben geraakt",
+   "bron": "Oil & Gas Middle East",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LU1dJZVBiVXl6S2d2d1RQMDdvVDVvUVhEem5kWWlHTURvYXgwUVZNcVh5NWlGT3o2NEo1VElvWFVBd292N1lhZmQxUzgyZFZPYm1Nc0I1SThyMGJKSjhEMGJOWUpJNkVuc3F6TlNXQks2ZTd3VWw2Wjln?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-28T07:03+01:00",
    "ronde": "2026-12-28T09:52+01:00",
    "tekst": "Palmolieprijzen stijgen in India, 28 dec 2026",
@@ -3347,6 +3383,15 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-28T08:47+01:00",
+   "ronde": "2026-12-29T11:01+01:00",
+   "tekst": "WTI stijgt voorbij $81,00 doordat aanvallen in Hormuz samenkomen met Cubaanse aanval",
+   "bron": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjVVV0h6NVItM3NlVERlbktwVDAtM0FWU3NiTEZZeVN5TWpJU21QNld3Tk9RVEExTW5VS20xY0FMd1Rsdk9EWUpsUmFyYUtRRTZHV1JvVEhPeDhJN21kWFFIWS11OHdlSm53M1F2SHBaMGJtdU5qWW1XWUFMTjNlM01HMG9CMHFnTkJuUTdDUDJzUkRnT09fbkI4ZHpIYjZGR19mbG5NYnhjaGpEbk5fSXVlcHk?oc=5",
+   "bull": true,
+   "breaking": true
   },
   {
    "t": "2026-12-28T08:52+01:00",
@@ -3444,6 +3489,26 @@
    "tekst": "IEA verlaagt leveringsprognose 2026 fors doordat heropening Hormuz onvindbaar blijft",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcG1iLTVtMXZRdklSMENMOHdXQkRwWk00elVVc0NCUEoxYUo5dU9EcmdWd1RMNWRvVHdHVFZUU1FjYTFjNS16c2swbklEZV9DZ3UxczY5bHZ1bTR0TjNYdkFuLWFtRE5qQTY1YUdtaGRLdmRVMlo5WjRUd2s1RzNDNFBXWkppRFo4bFJiNDBpRThjeXc5WlpHZng4dUhleUFx?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-28T12:46+01:00",
+   "ronde": "2026-12-29T11:01+01:00",
+   "tekst": "Brand uitgebroken op nog eens drie olietankers in Straat van Hormuz",
+   "bron": "Apa.az",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONlNENFNjTXduRVA4RnJxd0xtaDBfVWVNZ09VdXZsOTBaSmU1QW12Z0ExVFMyLXZuSk93Qm5Ib2tJcXBtdWRpc1BwN1Y3a2R3RDFqRmpHU0h3Z25VZ2tJVEwxQndKTWVMNWx2SXJNSzFpdF9NTWlCNFdtNkEzUTFCN3U5TGlIYllPWnpqWFV1cWlOTDR3ZFE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-28T13:02+01:00",
+   "ronde": "2026-12-29T11:01+01:00",
+   "tekst": "Olietermijncontracten stabiliseren na piek door Amerikaanse aanval op Cuba; tankers geraakt door projectiel, mijnen in Straat van Hormuz in het weekend",
+   "bron": "The Star",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNGhaWmQyREplRTBvRHZSWUxvamoxdERPdWliTEZWSW9rTkZuY2N3QU1YcEo4TlVWM2RncHdfQ1hjWjY3ZmIyRndKNHMzUi13a1k1WFVoLXVhX2dPSkhERVVXbmNxQ01lZERZZjQ0Ylo1aWpqZkhfSFBleE9JTVdtVFFCUjhqTDNGbVRYVmk1anJrUG5xZ2FaZkUzSndfc1djVGRCVVkwcEYwOGFSRDNIaWdlN3BmdnlVMkk2b0ZvSl9EWURkb3doekRkSjNudXAtVnZRelhVdWRFVUtXRGxSUWpXOEFfdHdCa29PSFV1RWRWNS1DTUU5QnJLM2pBTDFLNzAwQ1hGeEZiNXJXczF2NXhB?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": false
@@ -3757,11 +3822,11 @@
   }
  ],
  "interp": {
-  "kort_trend": "De koers laat in de laatste veertien dagen herstel zien na een eerdere daling tot een laagste punt van 81.35, met een slot rond 88.23.",
-  "kort_scenario": "Bij een doorbraak boven de weerstand van 92.02 kan de koers verder stijgen richting de 92.66. Als de steun van 81.35 breekt, betekent dit een hervatting van de neerwaartse druk.",
-  "lang_trend": "Over de hele periode is er sprake van een duidelijke neerwaartse trend, beginnend bij een hoogste stand van 106.88 en dalend naar eilandjes rond de lage 80.",
-  "lang_scenario": "Wanneer de koers onder de 81.35 zakt, bevestigt dit de langdurige daling. Een stijging voorbij de 93.82 markeert een significante trendbreuk naar boven.",
-  "for": "2026-12-28",
+  "kort_trend": "De koers beweegt in de laatste veertien dagen zijwaarts tot licht herstellend met uitschieters naar boven en beneden, na een eerdere scherpe daling. De slotkoersen stabiliseren zich grotendeels rond het niveau van 87 tot 88.",
+  "kort_scenario": "Bij een doorbraak boven het recente hoogste niveau van 92.02 kan verdere stijging richting de 92.66 of hoger worden ingezet. Als de koers echter onder de 81.35 zakt, wijst dit op een hervatting van de neerwaartse druk richting eerdere dieptepunten.",
+  "lang_trend": "Over de gehele periode is sprake van een duidelijke neergang, waarbij de koers is gedaald vanaf niveaus boven de 104 naar de zone rond de 88. Hogere koppen en bodems uit de beginfase zijn opgevolgd door lagere toppen en bodems.",
+  "lang_scenario": "Indien de koers erin slaagt om boven de weerstand rond 93.82 te sluiten, kan dit een sterkere herstelfase inluiden richting de 104.78. Wanneer de steun bij 81.35 echter breekt, betekent dit dat de neerwaartse trend intact blijft met risico op verdere dalingen richting de 82.02 en daaronder.",
+  "for": "2026-12-29",
   "sym": "BZ=F",
   "v": 2
  },
@@ -7653,6 +7718,96 @@
    "nl": "Olie breidt winst uit tot 5,6% stijging na Iraanse aanvallen op Golf-energiefaciliteiten",
    "r": "opwaarts",
    "breaking": true
+  },
+  "DAILY OIL PRICE: December 28, 2026": {
+   "nl": "DAGELIJKSE OLIEPRIJS: 28 december 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Foreign fund inflows into India may pick up in 2027 if crude oil prices fall, says EPFR Global": {
+   "nl": "Buitenlandse kapitaalinstromen naar India kunnen in 2027 aantrekken als de ruwe olieprijs daalt, aldus EPFR Global",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Sailor injured after oil tanker struck by projectile off Strait of Hormuz": {
+   "nl": "Zeeman gewond nadat olietanker is geraakt door projectiel bij Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "KEO Energy designated as offtaker under PetroUrdaneta crude oil swap arrangement with PDVSA": {
+   "nl": "KEO Energy aangewezen als afnemer onder PetroUrdaneta ruwe olie swap-arrangement met PDVSA",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Mercuria Set to Bring First Oil Imports to Argentina Since 2018": {
+   "nl": "Mercuria zet zich schrap om eerste olie-import naar Argentinië te brengen sinds 2018",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit": {
+   "nl": "Trump's LNG-strategie om Irak uit de invloedssfeer van Iran te trekken",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "WTI Oil retreats below $80 as surplus fears cap Cuba strike rally": {
+   "nl": "WTI-olie trekt zich terug onder $80 nu angst voor overschot de rally door Cubaanse aanval tempert",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Stocks, oil prices slip as US strikes Cuba": {
+   "nl": "Aandelen en olieprijzen dalen door Amerikaanse aanvallen op Cuba",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "SUSPICIOUS TRADING: Oil-Price Bets Ahead of Iran War News Totalled $7 Billion, Reporting Shows": {
+   "nl": "VERDACHTE HANDEL: Weddenschappen op olieprijs voorafgaand aan Iran-oorlogsnieuws bedroegen in totaal 7 miljard dollar, toont rapportage",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Two oil tankers explode near Oman on Strait of Hormuz: IRGC": {
+   "nl": "Twee olietankers ontploffen nabij Oman bij Straat van Hormuz: IRGC",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil futures stabilise after spike from US strike on Cuba; tankers hit by projectile, mines in Strait of Hormuz over weekend": {
+   "nl": "Olietermijncontracten stabiliseren na piek door Amerikaanse aanval op Cuba; tankers geraakt door projectiel, mijnen in Straat van Hormuz in het weekend",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Fires break out on three more oil tankers in Strait of Hormuz": {
+   "nl": "Brand uitgebroken op nog eens drie olietankers in Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows": {
+   "nl": "Russische olie-export buiten China en India blijft beperkt in 2026 ondanks nieuwe marktplannen, blijkt uit LSEG-data",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Global | 2026: a year of ups and downs for oil": {
+   "nl": "Wereldwijd | 2026: een jaar van hoogte- en dieptepunten voor olie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "WTI rallies beyond $81.00 as Hormuz attacks meet Cuba strike": {
+   "nl": "WTI stijgt voorbij $81,00 doordat aanvallen in Hormuz samenkomen met Cubaanse aanval",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Hormuz tanker fires: Iran navy says two more vessels hit mines": {
+   "nl": "Tankerbranden Hormuz: Iraanse marine zegt dat nog twee vaartuigen mijnen hebben geraakt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent Crude Oil Price Today: $90.75 (28 Dec 2026) | GOS": {
+   "nl": "Brent Ruwe Olie Prijs Vandaag: $90,75 (28 dec 2026) | GOS",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "STAYING THE COURSE: OPEC+ Keeps Oil Output Policy Unchanged for October": {
+   "nl": "KOERS HOUDEN: OPEC+ houdt olieproductiebeleid ongewijzigd voor oktober",
+   "r": "neutraal",
+   "breaking": true
   }
  },
  "dagen": {
@@ -7692,9 +7847,9 @@
    "wti": 80.0
   },
   "2026-12-29": {
-   "score": 71,
-   "brent": 88.75,
-   "wti": 80.7
+   "score": 72,
+   "brent": 88.86,
+   "wti": 80.89
   }
  }
 }
