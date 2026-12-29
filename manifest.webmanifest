@@ -1,0 +1,20 @@
+{
+ "name": "Het Koershuis",
+ "short_name": "Het Koershuis",
+ "lang": "nl",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FBE4D4",
+ "icons": [
+  {
+   "src": "icoon-180.png?v=2",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icoon-512.png?v=2",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
