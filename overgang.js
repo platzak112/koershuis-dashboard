@@ -8,15 +8,16 @@
  // Alle maten in pixels van het zichtbare beeld: 100vh is op telefoons hoger dan wat je ziet,
  // waardoor de naam niet in het midden stond.
  function gordijn(){
-  var donker=document.documentElement.getAttribute('data-theme')==='dark';
-  var H=window.innerHeight,dak=Math.round(H*.14),hoog=H+2*dak+160;
+  var donker=document.documentElement.getAttribute('data-theme')==='dark',kleur=donker?'#1a2440':'#1C4F3C';
+  var H=window.innerHeight,dak=Math.round(H*.14),hoog=H+2*dak+240;
   var d=document.createElement('div');
   d.id='gordijn';d.setAttribute('aria-hidden','true');
   var vorm='polygon(0 '+dak+'px,50% 0,100% '+dak+'px,100% 100%,0 100%)';
-  d.style.cssText='position:fixed;left:0;right:0;top:0;height:'+hoog+'px;z-index:1000;'
-   +'background:'+(donker?'#1a2440':'#1C4F3C')+';color:'+(donker?'#edf2fb':'#FFEADB')+';-webkit-clip-path:'+vorm+';clip-path:'+vorm+';will-change:transform';
+  d.style.cssText='position:absolute;left:0;right:0;top:'+(window.pageYOffset||0)+'px;height:'+hoog+'px;z-index:1000;'
+   +'background:'+kleur+';color:'+(donker?'#edf2fb':'#FFEADB')+';-webkit-clip-path:'+vorm+';clip-path:'+vorm+';will-change:transform';
   d.innerHTML='<div style="position:absolute;left:0;right:0;top:'+(dak+H/2)+'px;height:0;display:flex;align-items:center;justify-content:center">'
    +'<span style="font:200 clamp(30px,8vw,46px)/1 \'Source Serif Pro\',Georgia,serif;white-space:nowrap">het<b style="font-weight:600">koershuis.</b></span></div>';
+  d.kleur=kleur;
   d.onder='translateY('+H+'px)';
   d.bedekt='translateY('+(-dak)+'px)';
   d.weg='translateY('+(-hoog-2)+'px)';
@@ -24,14 +25,26 @@
  }
  function naam(d){return d.firstChild.firstChild}
 
+ // De balken van de browser (boven en onder) krijgen de kleur van de pagina zelf, niet van het gordijn.
+ // Zolang het gordijn het beeld bedekt kleurt de achtergrond daarom mee.
+ var kleurMeta=null;
+ function balken(d){
+  var els=[document.documentElement,document.body];
+  els.forEach(function(x){if(!x)return;if(d)x.style.setProperty('background',d.kleur,'important');else x.style.removeProperty('background')});
+  if(d&&!kleurMeta){kleurMeta=document.createElement('meta');kleurMeta.name='theme-color';kleurMeta.content=d.kleur;(document.head||document.documentElement).appendChild(kleurMeta)}
+  if(!d&&kleurMeta){kleurMeta.remove();kleurMeta=null}
+ }
+
  // Aankomst: kwamen we hier met de overgang, dan schuift het gordijn verder weg.
  var aankomst=null;
  try{aankomst=sessionStorage.getItem(SLEUTEL);sessionStorage.removeItem(SLEUTEL)}catch(e){}
  if(aankomst&&!rustig&&Date.now()-aankomst<5000){
-  var g=gordijn();g.style.transform=g.bedekt;document.documentElement.appendChild(g);
-  var open=false,openen=function(){
+  var g=gordijn();g.style.top='0px';g.style.transform=g.bedekt;document.documentElement.appendChild(g);balken(g);
+  document.addEventListener('DOMContentLoaded',function(){if(g.isConnected&&!gelicht)balken(g)});
+  var gelicht=false,open=false,openen=function(){
    if(open)return;open=true;
    setTimeout(function(){
+    gelicht=true;balken(null);
     if(!g.animate){g.remove();return}
     naam(g).animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-30px)'}],{duration:380,easing:'ease-in',fill:'forwards'});
     g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove()};
@@ -53,11 +66,12 @@
   var g=gordijn();document.body.appendChild(g);
   naam(g).animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'none'}],{duration:450,delay:280,easing:'ease-out',fill:'both'});
   g.animate([{transform:g.onder},{transform:g.bedekt}],{duration:650,easing:ZACHT,fill:'forwards'});
+  setTimeout(function(){balken(g)},660);
   setTimeout(function(){
    try{sessionStorage.setItem(SLEUTEL,Date.now())}catch(x){}
    location.href=a.href;
   },820);
  });
  // terug met de knop van de browser: gordijn weghalen
- addEventListener('pageshow',function(e){if(!e.persisted)return;bezig=false;var g=document.getElementById('gordijn');if(g)g.remove()});
+ addEventListener('pageshow',function(e){if(!e.persisted)return;bezig=false;balken(null);var g=document.getElementById('gordijn');if(g)g.remove()});
 })();
