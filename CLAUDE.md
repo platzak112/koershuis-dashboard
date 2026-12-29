@@ -5,13 +5,14 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 ## Bestanden
 
-- `index.html`: de hele pagina (HTML, CSS en JS in één bestand, geen build). Leest de gegevens uit `window.DATA`, geladen uit `data.js`.
+- `index.html`: de startpagina (hetkoershuis.nl). Zie "Startpagina".
+- `olie.html`: het oliedashboard, de hele pagina (HTML, CSS en JS in één bestand, geen build). Leest de gegevens uit `window.DATA`, geladen uit `data.js`.
 - `update.py`: draait via GitHub Actions. Haalt WTI en Brent op met yfinance (van elk één maandcontract, `CL??.NYM` en `BZ??.NYM`, dat met de meeste handel over 5 dagen; `CL=F` en `BZ=F` alleen als terugval, want die plakken contracten aan elkaar), nieuws via RSS (Google News, daarna Bing News, daarna OilPrice.com als terugval), vertaalt en classificeert koppen met Gemini, berekent de sentimentscore en schrijft `data.json` en `data.js`.
 - `.github/workflows/update.yml`: draait `update.py` elke 5 minuten. Het secret `GEMINI_API_KEY` staat in de repository-instellingen.
 - `worker.js`: Cloudflare Worker (staat niet in GitHub, draait bij Cloudflare op `hetkoershuis.replay-et.workers.dev`). Geeft live koersen van Brent en WTI terug voor de Vernieuwen-knop. Geen GitHub-token nodig.
 
 - `bitcoin.html`: Bitcoin-dashboard, zelfde opbouw en stijl als `index.html`. Leest `bitcoin.js` / `bitcoin.json`, gemaakt door `update_btc.py` (BTC-USD en BTC-EUR). Live koersen bij Vernieuwen komen van Coinbase.
-- Menu linksboven (hamburger) op beide pagina's wisselt tussen de dashboards.
+- Menu linksboven (hamburger) op alle drie de pagina's: Startpagina, Oliedashboard, Bitcoin-dashboard.
 
 **Een wijziging aan opmaak of werking van het ene dashboard geldt ook voor het andere**, tenzij de gebruiker er één noemt.
 
@@ -27,8 +28,16 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
    - de JS-syntax van elk `<script>`-blok met `node --check`.
 5. **Geen vaste getallen of datums in tekst of grafieken.** Alles komt uit de data (zie "Dynamische onderdelen").
 6. Bij twijfel over iets dat de gebruiker niet vroeg: vraag eerst.
-7. **Wijzigingen direct doorvoeren in `index.html`** (en de andere betrokken bestanden), committen en pushen naar `main`, zodat ze meteen live staan. Geen aparte branch of pull request, tenzij de gebruiker daar om vraagt. Vraagt de gebruiker om een test, voorbeeld of testomgeving, maak dan een apart bestand (bijvoorbeeld `test.html`) en blijf van `index.html` af tot de gebruiker zegt dat het erin moet.
+7. **Wijzigingen direct doorvoeren in de pagina zelf** (en de andere betrokken bestanden), committen en pushen naar `main`, zodat ze meteen live staan. Geen aparte branch of pull request, tenzij de gebruiker daar om vraagt. Vraagt de gebruiker om een test, voorbeeld of testomgeving, maak dan een apart bestand (bijvoorbeeld `test.html`) en blijf van de echte pagina's af tot de gebruiker zegt dat het erin moet.
 8. Omdat wijzigingen direct live gaan, is stap 4 (testen) verplicht voordat je pusht. Schrijf in de commitbericht kort wat er veranderd is, zodat de gebruiker het in de geschiedenis kan terugdraaien.
+
+## Startpagina (`index.html`)
+
+Drie lagen, alleen gescheiden door witruimte (geen lijnen of vlakken). Zelfde menu en kop als de dashboards (zonder "Marktmonitor"-regel).
+
+1. Links het beeldmerk (pand) met het tekstlogo eronder, rechts de welkomsttekst. Op mobiel onder elkaar.
+2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag." en twee knoppen naast elkaar: "Brent / WTI" en "Bitcoin".
+3. Animatie: de auto blijft in het midden, de straat met herkenbare gebouwen schuift eindeloos van rechts naar links. De auto stopt 3 seconden voor het koershuis. Bij "verminder beweging" staat alles stil.
 
 ## Indeling
 
@@ -93,7 +102,7 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 - Lettertype: Wix Madefor Text, broodtekst gewicht 450, vet maximaal 700.
 - Tijden altijd in Nederlandse tijd (Europe/Amsterdam, met zomer- en wintertijd).
-- Bij `data.js` een cache-buster in de URL (`?t=`), en `index.html` heeft meta-tags tegen cachen.
+- Bij `data.js` een cache-buster in de URL (`?t=`), en de pagina's hebben meta-tags tegen cachen.
 - Op mobiel staat de regel "Laatste meting: …" niet in beeld (desktop wel).
 
 ## Huisstijl (bevroren op 29 december 2026)
