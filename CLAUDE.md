@@ -94,3 +94,13 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 - Tijden altijd in Nederlandse tijd (Europe/Amsterdam, met zomer- en wintertijd).
 - Bij `data.js` een cache-buster in de URL (`?t=`), en `index.html` heeft meta-tags tegen cachen.
 - Op mobiel staat de regel "Laatste meting: …" niet in beeld (desktop wel).
+
+## Huisstijl (bevroren op 29 december 2026)
+
+De stijlgids staat in `stijlgids.pdf` (openbaar op de site, zonder link in het menu). Niet aanpassen tenzij de gebruiker daar om vraagt.
+
+- Het pand is het logo en blijft altijd heel: geen uitsnedes. Enige uitzondering is de omslagfoto met alleen de daklijn.
+- De naam hetkoershuis. is 40% van de pandbreedte, ook in posters en reclame.
+- Crème is de standaard, groen de variant. Geen kaders, zegels of versieringen.
+- App- en tabblad-icoon: groene "k." op crème (`icoon-32.png`, `icoon-180.png`, `icoon-512.png`).
+- Geen webbanners en geen pagina briefpapier/e-mail.
