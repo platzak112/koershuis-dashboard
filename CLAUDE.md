@@ -38,7 +38,7 @@ Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap
 
 1. Het beeldmerk (pand) met het tekstlogo eronder op 40% van de pandbreedte (zoals de stijlgids), plus de welkomsttekst (desktop ernaast, mobiel eronder). Geen titel "Welkom bij".
 2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag." en twee groene volkleurknoppen "Brent / WTI" en "Bitcoin".
-3. Titel "Neem contact met ons op.", formulier (Naam, E-mail, Bericht met het label boven het veld, knop Versturen), daaronder de animatie: de kleine auto blijft in het midden op de stoep, de straat schuift van rechts naar links en de auto stopt 3 seconden voor het koershuis. Precies 5 gebouwen (koershuis, café, bakkerij, kerk, boekhandel) in koershuisstijl, direct op de stoep; geen weg, bomen of vliegtuig. De onderkant van de stoep is de onderkant van de pagina.
+3. Titel "Neem contact met ons op.", formulier (Volledige naam, E-mailadres, Bericht met het label boven het veld, knop "Verstuur bericht"), daaronder de animatie: de kleine auto blijft in het midden op de stoep, de straat schuift van rechts naar links en de auto stopt 3 seconden voor het koershuis. Precies 5 gebouwen (koershuis, café, bakkerij, kerk, boekhandel) in koershuisstijl, direct op de stoep; geen weg, bomen of vliegtuig. De onderkant van de stoep is de onderkant van de pagina.
    Het formulier heeft nog geen ontvangstadres (`ADRES` in `index.html`); zolang dat leeg is meldt het dat er niets verzonden is.
 
 ## Indeling
