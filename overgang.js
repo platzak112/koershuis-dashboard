@@ -1,52 +1,63 @@
-// Overgang van de startpagina naar een dashboard: een gordijn met een dak schuift omhoog
-// over de pagina en schuift op het dashboard verder omhoog weg.
+// Overgang tussen de startpagina en een dashboard (heen en terug): een gordijn met een dak
+// schuift omhoog over de pagina en schuift op de volgende pagina verder omhoog weg.
 (function(){
  var SLEUTEL='overgang',ZACHT='cubic-bezier(.76,0,.24,1)';
  var rustig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ var startpagina=!/(olie|bitcoin)(\.html)?$/.test(location.pathname);
+
+ // Alle maten in pixels van het zichtbare beeld: 100vh is op telefoons hoger dan wat je ziet,
+ // waardoor de naam niet in het midden stond.
  function gordijn(){
   var donker=document.documentElement.getAttribute('data-theme')==='dark';
-  var d=document.createElement('div'),dak='14vh';
+  var H=window.innerHeight,dak=Math.round(H*.14),hoog=H+2*dak+160;
+  var d=document.createElement('div');
   d.id='gordijn';d.setAttribute('aria-hidden','true');
-  d.style.cssText='position:fixed;left:0;right:0;top:0;height:calc(100vh + '+dak+' + '+dak+');z-index:1000;display:flex;align-items:flex-start;justify-content:center;'
-   +'background:'+(donker?'#1a2440':'#1C4F3C')+';color:'+(donker?'#edf2fb':'#FFEADB')+';-webkit-clip-path:polygon(0 '+dak+',50% 0,100% '+dak+',100% 100%,0 100%);clip-path:polygon(0 '+dak+',50% 0,100% '+dak+',100% 100%,0 100%);will-change:transform';
-  d.innerHTML='<span style="margin-top:calc(50vh + '+dak+' - 24px);font:200 clamp(30px,8vw,46px)/1 \'Source Serif Pro\',Georgia,serif">het<b style="font-weight:600">koershuis.</b></span>';
+  var vorm='polygon(0 '+dak+'px,50% 0,100% '+dak+'px,100% 100%,0 100%)';
+  d.style.cssText='position:fixed;left:0;right:0;top:0;height:'+hoog+'px;z-index:1000;'
+   +'background:'+(donker?'#1a2440':'#1C4F3C')+';color:'+(donker?'#edf2fb':'#FFEADB')+';-webkit-clip-path:'+vorm+';clip-path:'+vorm+';will-change:transform';
+  d.innerHTML='<div style="position:absolute;left:0;right:0;top:'+(dak+H/2)+'px;height:0;display:flex;align-items:center;justify-content:center">'
+   +'<span style="font:200 clamp(30px,8vw,46px)/1 \'Source Serif Pro\',Georgia,serif;white-space:nowrap">het<b style="font-weight:600">koershuis.</b></span></div>';
+  d.onder='translateY('+H+'px)';
+  d.bedekt='translateY('+(-dak)+'px)';
+  d.weg='translateY('+(-hoog-2)+'px)';
   return d;
  }
- var OP='translateY(-14vh)';   // het hele scherm bedekt
+ function naam(d){return d.firstChild.firstChild}
+
+ // Aankomst: kwamen we hier met de overgang, dan schuift het gordijn verder weg.
  var aankomst=null;
  try{aankomst=sessionStorage.getItem(SLEUTEL);sessionStorage.removeItem(SLEUTEL)}catch(e){}
- var startpagina=!/(olie|bitcoin)\.html$/.test(location.pathname);
-
- if(!startpagina){
-  if(!aankomst||rustig||Date.now()-aankomst>5000)return;
-  var g=gordijn();g.style.transform=OP;document.documentElement.appendChild(g);
-  var weg=false,open=function(){
-   if(weg)return;weg=true;
+ if(aankomst&&!rustig&&Date.now()-aankomst<5000){
+  var g=gordijn();g.style.transform=g.bedekt;document.documentElement.appendChild(g);
+  var open=false,openen=function(){
+   if(open)return;open=true;
    setTimeout(function(){
     if(!g.animate){g.remove();return}
-    g.firstChild.animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-30px)'}],{duration:380,easing:'ease-in',fill:'forwards'});
-    g.animate([{transform:OP},{transform:'translateY(calc(-100% - 2px))'}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove()};
+    naam(g).animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-30px)'}],{duration:380,easing:'ease-in',fill:'forwards'});
+    g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove()};
    },220);
   };
-  document.addEventListener('DOMContentLoaded',open);
-  setTimeout(open,2500);
-  return;
+  // de startpagina wacht op de tekeningen, de dashboards op de opbouw van de pagina
+  if(startpagina){addEventListener('load',openen);setTimeout(openen,1800)}
+  else{document.addEventListener('DOMContentLoaded',openen);setTimeout(openen,2500)}
  }
 
+ // Vertrek: van de startpagina naar een dashboard, en van een dashboard naar de startpagina.
+ var doelen=startpagina?'a[href="olie.html"],a[href="bitcoin.html"]':'a[href="index.html"]';
  var bezig=false;
  document.addEventListener('click',function(e){
-  var a=e.target.closest&&e.target.closest('a[href="olie.html"],a[href="bitcoin.html"]');
+  var a=e.target.closest&&e.target.closest(doelen);
   if(!a||rustig||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||!document.body.animate)return;
   e.preventDefault();
   if(bezig)return;bezig=true;
   var g=gordijn();document.body.appendChild(g);
-  g.firstChild.animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'none'}],{duration:450,delay:280,easing:'ease-out',fill:'both'});
-  g.animate([{transform:'translateY(100vh)'},{transform:OP}],{duration:650,easing:ZACHT,fill:'forwards'});
+  naam(g).animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'none'}],{duration:450,delay:280,easing:'ease-out',fill:'both'});
+  g.animate([{transform:g.onder},{transform:g.bedekt}],{duration:650,easing:ZACHT,fill:'forwards'});
   setTimeout(function(){
    try{sessionStorage.setItem(SLEUTEL,Date.now())}catch(x){}
    location.href=a.href;
   },820);
  });
  // terug met de knop van de browser: gordijn weghalen
- addEventListener('pageshow',function(){bezig=false;var g=document.getElementById('gordijn');if(g)g.remove()});
+ addEventListener('pageshow',function(e){if(!e.persisted)return;bezig=false;var g=document.getElementById('gordijn');if(g)g.remove()});
 })();

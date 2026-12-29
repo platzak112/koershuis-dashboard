@@ -80,7 +80,7 @@ section.go:nth-child(4){animation-delay:.36s,.5s}
 .kl{font-weight:700}
 .kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
 ul.tl li{color:#edf2fb}
-</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><script src="overgang.js?v=1"></script><style>
+</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><script src="overgang.js?v=2"></script><style>
 .tabs button:not([aria-pressed="true"]){background:transparent !important}
 header{position:relative}header .merk{display:block;width:100%;text-align:center}
 .thema-wrap{position:absolute;top:-3px;right:0}
@@ -194,6 +194,7 @@ body{margin:0;padding:0;overflow:hidden}
 /* het scrollen gebeurt binnen dit blok: de browserbalken klappen niet in en elk scherm past precies */
 body main.start{display:block;max-width:none;margin:0;padding:0;height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain}
 body main.start:has(form:focus-within){scroll-snap-type:none}
+@media (pointer:coarse){body main.start{scroll-snap-type:none;touch-action:pinch-zoom}}
 .scherm{min-height:100%;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
 body>header{position:fixed;left:0;right:0;top:calc(14px + env(safe-area-inset-top,0px));width:calc(100% - 32px);max-width:1418px;margin:0 auto;height:34px;z-index:30;pointer-events:none}
 body>header>*{pointer-events:auto}
@@ -315,6 +316,55 @@ body>header>*{pointer-events:auto}
 })();
 // Pijltjes: naar het scherm erboven of eronder.
 document.querySelectorAll('.pijl').forEach(function(k){k.addEventListener('click',function(){document.getElementById(k.dataset.doel).scrollIntoView({behavior:'smooth'})})});
+// Vegen op telefoon en tablet: de pagina schuift zelf. Zo klapt de browserbalk niet in,
+// waardoor het beeld na het vegen nog een stukje doorschoof (Samsung Internet).
+(function(){
+ if(!matchMedia('(pointer:coarse)').matches)return;
+ var pager=document.getElementById('pager'),schermen=pager.querySelectorAll('.scherm');
+ var begin=null,beweging=0,huidig=0;
+ function boven(i){return schermen[i].offsetTop-schermen[0].offsetTop}
+ function onder(i){return boven(i)+Math.max(0,schermen[i].offsetHeight-pager.clientHeight)}
+ function welk(){var n=0;for(var i=1;i<schermen.length;i++)if(pager.scrollTop>=boven(i)-pager.clientHeight/2)n=i;return n}
+ function schuif(doel){
+  var van=pager.scrollTop,t0=null,mijn=++beweging;
+  requestAnimationFrame(function stap(t){
+   if(mijn!==beweging)return;
+   if(t0===null)t0=t;
+   var p=Math.min(1,(t-t0)/420);
+   pager.scrollTop=van+(doel-van)*(1-Math.pow(1-p,3));
+   if(p<1)requestAnimationFrame(stap);
+  });
+ }
+ pager.addEventListener('touchstart',function(e){
+  beweging++;
+  if(e.touches.length>1){begin=null;return}
+  var i=welk(),y=e.touches[0].clientY;
+  begin={i:i,y:y,top:pager.scrollTop,laatsteY:y,t:e.timeStamp,snel:0};
+ },{passive:true});
+ pager.addEventListener('touchmove',function(e){
+  if(!begin||e.touches.length>1)return;
+  var y=e.touches[0].clientY,dt=e.timeStamp-begin.t;
+  if(dt>0)begin.snel=(begin.laatsteY-y)/dt;
+  begin.laatsteY=y;begin.t=e.timeStamp;
+  var min=boven(Math.max(0,begin.i-1)),max=onder(Math.min(schermen.length-1,begin.i+1));
+  pager.scrollTop=Math.max(min,Math.min(max,begin.top+begin.y-y));
+ },{passive:true});
+ function los(){
+  if(!begin)return;
+  var i=begin.i,nu=pager.scrollTop,snel=begin.snel;
+  begin=null;
+  if(i<schermen.length-1&&nu>onder(i)&&(nu-onder(i)>60||snel>.3))schuif(boven(i+1));
+  else if(i>0&&nu<boven(i)&&(boven(i)-nu>60||snel<-.3))schuif(onder(i-1));
+  else if(nu>onder(i))schuif(onder(i));
+  else if(nu<boven(i))schuif(boven(i));
+ }
+ pager.addEventListener('touchend',los);
+ pager.addEventListener('touchcancel',los);
+ pager.addEventListener('scroll',function(){huidig=welk()},{passive:true});
+ addEventListener('resize',function(){
+  if(!document.activeElement||!/INPUT|TEXTAREA/.test(document.activeElement.tagName))pager.scrollTop=boven(huidig);
+ });
+})();
 // Contactformulier. Zolang er geen ontvangstadres is, wordt er niets verstuurd en zegt de pagina dat ook.
 (function(){
  var ADRES='';

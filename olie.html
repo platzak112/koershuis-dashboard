@@ -83,7 +83,7 @@ section.go:nth-child(4){animation-delay:.36s,.5s}
 .kl{font-weight:700}
 .kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
 ul.tl li{color:#edf2fb}
-</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><script src="overgang.js?v=1"></script><style>
+</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><style>.wacht main section{opacity:0}</style><script>(function(h){h.classList.add("wacht");setTimeout(function(){h.classList.remove("wacht")},2500)})(document.documentElement)</script><script src="overgang.js?v=2"></script><style>
 .tabs button:not([aria-pressed="true"]){background:transparent !important}
 header{position:relative}header .merk{display:block;width:100%;text-align:center}
 .thema-wrap{position:absolute;top:-3px;right:0}
@@ -474,7 +474,7 @@ function render(){
  meerLaden(ul,10);
  try{localStorage.setItem('gezien-olie',JSON.stringify([...new Set([...(gezien||[]),...getoond])].slice(-600)))}catch(e){}
 }
-btn.hidden=false;setTimeout(()=>{try{render();rolOpbouw()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.innerHTML='<span class="laatste-meting">Laatste meting: '+nl(data.updated)+'</span>';document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;setTimeout(()=>li.classList.add('go'),60*i);});},0);
+btn.hidden=false;setTimeout(()=>{try{render();rolOpbouw()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.innerHTML='<span class="laatste-meting">Laatste meting: '+nl(data.updated)+'</span>';document.documentElement.classList.remove('wacht');document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;li.style.animationDelay=Math.min(i*60,900)+'ms';li.classList.add('go');});},0);
 const BASE_LAST='2026-12-17';const CANDLES_DONE=new Set();
 function checkCandle(base,d,v){if(!/^\d{4}-\d{2}-\d{2}$/.test(d||''))return'ongeldige datum';if(d<=base)return'dag bestaat al';if(!Array.isArray(v)||v.length!==4||v.some(x=>typeof x!=='number'||!isFinite(x)))return'geen 4 geldige getallen';const[o,h,l,c]=v;if(!(l<=o&&o<=h&&l<=c&&c<=h))return'waarden kloppen niet';return null;}
 function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).forEach(c=>{if(CANDLES_DONE.has(c.d))return;CANDLES_DONE.add(c.d);k.push([c.o,c.h,c.l,c.c]);L.push([c.o,c.h,c.l,c.c]);});}
