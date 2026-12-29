@@ -449,7 +449,10 @@ function meerLaden(ul,tot){
  erbij.forEach(li=>{li.classList.remove('go');li.style.animationDelay=''});
  schuifUit(erbij);
  const rest=Math.max(0,alle.length-tot);k.hidden=!rest;k.textContent='Nog '+rest+(rest===1?' bericht':' berichten')+' \u2193';
- k.onclick=()=>meerLaden(ul,tot+10);
+ // Blijf op je leesplek: de browser mag niet meeschuiven, de nieuwe berichten komen eronder bij.
+ k.onclick=()=>{const h=document.documentElement,y=scrollY,terug=()=>scrollTo({top:y,behavior:'instant'});
+  h.style.overflowAnchor='none';k.blur();meerLaden(ul,tot+10);terug();requestAnimationFrame(terug);
+  clearTimeout(h._anker);h._anker=setTimeout(()=>h.style.overflowAnchor='',1600)};
 }
 function render(){
  const d=data.last;if(!d)return;
