@@ -33,11 +33,11 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 
 ## Startpagina (`index.html`)
 
-Drie lagen, alleen gescheiden door witruimte (geen lijnen of vlakken). Zelfde menu en kop als de dashboards (zonder "Marktmonitor"-regel).
+Drie lagen, alleen gescheiden door witruimte (geen lijnen of vlakken). Hamburgermenu en themaschakelaar als op de dashboards, maar **geen merknaam in de kop**.
 
-1. Links het beeldmerk (pand) met het tekstlogo eronder, rechts de welkomsttekst. Op mobiel onder elkaar.
-2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag." en twee knoppen naast elkaar: "Brent / WTI" en "Bitcoin".
-3. Animatie: de auto blijft in het midden, de straat met herkenbare gebouwen schuift eindeloos van rechts naar links. De auto stopt 3 seconden voor het koershuis. Bij "verminder beweging" staat alles stil.
+1. Vult altijd het hele scherm: links het beeldmerk (pand, **zonder naam eronder**), rechts "Welkom bij" + het tekstlogo hetkoershuis. (op mobiel op 1 regel) en de welkomsttekst. Op mobiel onder elkaar.
+2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag." en twee knoppen "Brent / WTI" en "Bitcoin", met rand en zonder achtergrondkleur.
+3. Titel "Neem contact met ons op." (zelfde lettertype als de andere titels), daaronder de animatie: de auto blijft in het midden, de straat schuift van rechts naar links en de auto stopt 3 seconden voor het koershuis. Precies 5 gebouwen (koershuis, molen, grachtenpand, kerk, vuurtoren), verder niets (geen bomen of vliegtuig). Gebouwen, auto en weg in dezelfde tekenstijl als het beeldmerk. **De onderkant van de weg is de onderkant van de pagina.** Bij "verminder beweging" staat alles stil.
 
 ## Indeling
 
