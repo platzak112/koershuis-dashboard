@@ -196,7 +196,7 @@ body{margin:0;padding:0;overflow:hidden}
 /* het scrollen gebeurt binnen dit blok: de browserbalken klappen niet in en elk scherm past precies */
 body main.start{display:block;max-width:none;margin:0;padding:0;height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain}
 body main.start:has(form:focus-within){scroll-snap-type:none}
-@media (pointer:coarse){body main.start{scroll-snap-type:none;touch-action:pinch-zoom}}
+@media (pointer:coarse){body main.start{scroll-snap-type:none}body main.start,body main.start *{touch-action:pinch-zoom}}
 .scherm{min-height:100%;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
 body>header{position:fixed;left:0;right:0;top:calc(14px + env(safe-area-inset-top,0px) + var(--app));width:calc(100% - 32px);max-width:1418px;margin:0 auto;height:34px;z-index:30;pointer-events:none}
 body>header>*{pointer-events:auto}
@@ -345,12 +345,13 @@ document.querySelectorAll('.pijl').forEach(function(k){k.addEventListener('click
  },{passive:true});
  pager.addEventListener('touchmove',function(e){
   if(!begin||e.touches.length>1)return;
+  if(e.cancelable)e.preventDefault(); // nooit ook nog zelf laten scrollen (bijvoorbeeld vanaf een invoerveld)
   var y=e.touches[0].clientY,dt=e.timeStamp-begin.t;
   if(dt>0)begin.snel=(begin.laatsteY-y)/dt;
   begin.laatsteY=y;begin.t=e.timeStamp;
   var min=boven(Math.max(0,begin.i-1)),max=onder(Math.min(schermen.length-1,begin.i+1));
   pager.scrollTop=Math.max(min,Math.min(max,begin.top+begin.y-y));
- },{passive:true});
+ },{passive:false});
  function los(){
   if(!begin)return;
   var i=begin.i,nu=pager.scrollTop,snel=begin.snel;
@@ -362,7 +363,14 @@ document.querySelectorAll('.pijl').forEach(function(k){k.addEventListener('click
  }
  pager.addEventListener('touchend',los);
  pager.addEventListener('touchcancel',los);
- pager.addEventListener('scroll',function(){huidig=welk()},{passive:true});
+ // Vangnet: komt de pagina zonder vinger erop toch tussen twee schermen tot stilstand, dan schuift hij door.
+ var wacht=0;
+ function rechtzetten(){
+  if(begin||/INPUT|TEXTAREA/.test(document.activeElement&&document.activeElement.tagName))return;
+  var i=welk(),nu=pager.scrollTop;
+  if(nu<boven(i)-2)schuif(boven(i));else if(nu>onder(i)+2)schuif(onder(i));
+ }
+ pager.addEventListener('scroll',function(){huidig=welk();clearTimeout(wacht);wacht=setTimeout(rechtzetten,200)},{passive:true});
  addEventListener('resize',function(){
   if(!document.activeElement||!/INPUT|TEXTAREA/.test(document.activeElement.tagName))pager.scrollTop=boven(huidig);
  });
