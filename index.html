@@ -80,7 +80,7 @@ section.go:nth-child(4){animation-delay:.36s,.5s}
 .kl{font-weight:700}
 .kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
 ul.tl li{color:#edf2fb}
-</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><script src="overgang.js?v=5"></script><style>
+</style><script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('thema')==='dark'?'dark':'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script><script src="overgang.js?v=6"></script><style>
 .tabs button:not([aria-pressed="true"]){background:transparent !important}
 header{position:relative}header .merk{display:block;width:100%;text-align:center}
 .thema-wrap{position:absolute;top:-3px;right:0}
@@ -189,8 +189,9 @@ button.meer[hidden]{display:none}
 <style>
 /* startpagina: drie volle schermen, alleen door witruimte gescheiden */
 :root{--vlak:var(--bg);--lijn:var(--text)}
-/* app op het beginscherm van een iPhone: iOS vervaagt de bovenrand, dus alles daar iets lager. In een browser is dit 0. */
-:root{--app:min(24px,env(safe-area-inset-top,0px))}
+/* app op het beginscherm van een iPhone: iOS vervaagt de bovenrand, dus alles daar lager (klasse uit overgang.js) */
+:root{--app:0px}
+:root.ios-app{--app:34px}
 :root[data-theme="light"]{--lijn:#1C4F3C}
 body{margin:0;padding:0;overflow:hidden}
 /* het scrollen gebeurt binnen dit blok: de browserbalken klappen niet in en elk scherm past precies */

@@ -1,5 +1,7 @@
 // Overgang tussen de startpagina en een dashboard (heen en terug): een gordijn met een dak
 // schuift omhoog over de pagina en schuift op de volgende pagina verder omhoog weg.
+// In de app op het beginscherm van een iPhone vervaagt iOS de bovenrand: de kop moet daar lager.
+if(navigator.standalone)document.documentElement.classList.add('ios-app');
 (function(){
  var SLEUTEL='overgang',ZACHT='cubic-bezier(.76,0,.24,1)';
  var rustig=matchMedia('(prefers-reduced-motion:reduce)').matches;
