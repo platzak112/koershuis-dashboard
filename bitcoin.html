@@ -541,7 +541,11 @@ btn.onclick=async function(){
  if(vers&&vers.last&&vers.hist&&vers.items)data=Object.assign({},data,vers,{candles:DATA.candles});
  var liveOk=live&&isFinite(live.usd)&&isFinite(live.eur)&&live.usd>0&&live.eur>0;
  if(liveOk){data.last=Object.assign({},data.last,{usd:live.usd,eur:live.eur});}
- try{render();rolOpbouw();telScore()}catch(e){st.textContent='Weergave mislukt: '+e.message;btn.disabled=false;return;}
+ try{render();rolOpbouw();telScore();
+  // blokken en berichten bouwen op hetzelfde moment op als de tellers, zodat alles maar één keer beweegt
+  document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go')});
+  document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;li.style.animationDelay=Math.min(i*60,900)+'ms';li.classList.add('go')});
+ }catch(e){st.textContent='Weergave mislukt: '+e.message;btn.disabled=false;return;}
  st.innerHTML=(liveOk?'<span class="laatste-meting">Ververst: '+nl(new Date())+'</span>':'Koersen niet live op te halen; laatste bekende koersen getoond.');
  btn.disabled=false;
 };
@@ -570,15 +574,6 @@ setTimeout(toonPrijs,4000);
 <script>
 (function(){
  var btn=document.getElementById('rf'); if(!btn)return;
- // bij vernieuwen: blokken bewegen opnieuw zodra de gegevens er zijn (de score telt mee via telScore)
- btn.addEventListener('click',function(){
-  var wait=setInterval(function(){
-   if(!btn.disabled){clearInterval(wait);
-    document.querySelectorAll('section').forEach(function(s){s.classList.remove('go');void s.offsetWidth;s.classList.add('go');});
-    document.querySelectorAll('ul.tl li').forEach(function(li,i){li.classList.remove('go');void li.offsetWidth;setTimeout(function(){li.classList.add('go')},60*i);});
-   }
-  },300);
- });
 })();
 </script><script>
 (function(){
