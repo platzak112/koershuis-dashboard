@@ -24,11 +24,17 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      # Goud-dashboard: idem
+      - run: python update_goud.py
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
           git add data.json data.js
           if [ -f bitcoin.js ]; then git add bitcoin.json bitcoin.js; fi
+          if [ -f goud.js ]; then git add goud.json goud.js; fi
           git commit -m "update data" || exit 0
           git pull --rebase -X theirs
           git push
