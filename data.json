@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:00+01:00",
+ "updated": "2026-12-31T00:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -504,6 +504,12 @@
    "score": 69,
    "brent": 85.44,
    "wti": 77.43
+  },
+  {
+   "t": "2026-12-31T00:30+01:00",
+   "score": 69,
+   "brent": 85.46,
+   "wti": 77.42
   }
  ],
  "candles": [
@@ -1099,8 +1105,8 @@
    "d": "2026-12-30",
    "o": 87.18,
    "h": 87.18,
-   "l": 85.44,
-   "c": 85.44
+   "l": 85.46,
+   "c": 85.46
   }
  ],
  "correctie": {
@@ -1109,8 +1115,8 @@
  },
  "last": {
   "score": 69,
-  "brent": 85.44,
-  "wti": 77.43,
+  "brent": 85.46,
+  "wti": 77.42,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -12670,6 +12676,36 @@
    "nl": "Amerikaanse ruwe olie sluit 3,3% lager op $76,36 door een voorraadstijging van 5 miljoen vat",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Twilight in the Permian: US oil nears its peak": {
+   "nl": "Schemering in de Permian: Amerikaanse olie nadert haar piek",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Market Braces for 2027 Surplus After a Year Beset by Crises": {
+   "nl": "Oliemarkt bereidt zich voor op overschot in 2027 na een jaar vol crises",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Dangote Refinery received 179 million barrels of crude oil in 2026, says NUPRC": {
+   "nl": "Dangote-raffinaderij ontving 179 miljoen vat ruwe olie in 2026, aldus NUPRC",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "World shares stay down after hawkish Fed minutes, oil drops": {
+   "nl": "Wereldwijde aandelen blijven laag na havikachtige notulen Fed, olie daalt",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "US Crude Oil Prices Fall Over 3% as Rising Inventories Overshadow Middle East Supply Risks": {
+   "nl": "Amerikaanse WTI-olieprijzen dalen met ruim 3% doordat stijgende voorraden de aanbodsrisico's in het Midden-Oosten overschaduwen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Opinion | Why the Iran war oil shock didn’t shock the economy": {
+   "nl": "Opinie | Waarom de olieschok door de oorlog met Iran de economie niet schokte",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -12720,8 +12756,8 @@
   },
   "2026-12-31": {
    "score": 69,
-   "brent": 85.44,
-   "wti": 77.43
+   "brent": 85.46,
+   "wti": 77.42
   }
  }
 }
