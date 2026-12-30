@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:00+01:00",
+ "updated": "2026-12-30T23:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -492,6 +492,12 @@
    "score": 68,
    "brent": 85.1,
    "wti": 77.07
+  },
+  {
+   "t": "2026-12-30T23:30+01:00",
+   "score": 69,
+   "brent": 85.44,
+   "wti": 77.43
   }
  ],
  "candles": [
@@ -1087,8 +1093,8 @@
    "d": "2026-12-30",
    "o": 87.18,
    "h": 87.18,
-   "l": 85.1,
-   "c": 85.1
+   "l": 85.44,
+   "c": 85.44
   }
  ],
  "correctie": {
@@ -1096,9 +1102,9 @@
   "wti": 0.0
  },
  "last": {
-  "score": 68,
-  "brent": 85.1,
-  "wti": 77.07,
+  "score": 69,
+  "brent": 85.44,
+  "wti": 77.43,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -2443,6 +2449,16 @@
    "bron": "Crude Oil Prices Today | OilPrice.com",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2lPTHl2RG1kWHFsdi1DZXNRRF9VWDlQVFZrRkRfbFNpcnViYWF1d3pQNTZ0ZUh3WlEtUTQ0UTFYck1sUWg2YnllSnZ2cWVGLW10ZVRvdzNQUHoxZzZ6blNSdExGMW9CcWJ6Zm9ZdzlobE9vaUIxUmhXVURYS0RWWVNBLUlSUHllajJnYnJVeU92MzRVYzhsTEFBZTfSAaIBQVVfeXFMT3RSaE1oOW9UMVh5akhvclpyakVkTjNlaFptYWpRVEN0UkVpV2xjc3dqeFBQczFlb3FDaTQtcGdZMGl1SFJyanhzNFJQM25kRzJVODJBMGRRQzJXb2NIMTlCU2Zib2EzZnZwYm9WcnVKckNkbmphdHFYaGd5N0lWUlhra1g0UVRWa25jVUF0NlpuTGdfU0VpRWp2ZXl2TERmSS1B?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T21:49+01:00",
+   "ronde": "2026-12-30T23:30+01:00",
+   "tekst": "Iraanse oliedepotcertificaten bieden beperkte verlichting nu zeeblokkade de ruwe olie-export verstoort",
+   "bron": "Iran News Update",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMGptSGhfUFNMMUZIOF90LWlzSGgwdmQ3RjJYZUp2Z2JYNFRCeGgyTEMxTnA3amJPQjRyaExacUFDY0hNWC1MZng1UXk2ekVUa2JYZ0pSVDFYMUVCNmE4RVZuNHZzcC1WUjZzOFlQeUhXdWFxRmVUdDhORHZ6VDdtU2Y5SzlzbmRVNkpJUlcwSHNMd3RVZnUxejk2TzVIRTNXRE13OUhfczRGVkZvbDl4TVYteDhaRHNtT0FPOXFHVTlmZ2o4aGM3V1UyRmpGUdIBzgFBVV95cUxOMGptSGhfUFNMMUZIOF90LWlzSGgwdmQ3RjJYZUp2Z2JYNFRCeGgyTEMxTnA3amJPQjRyaExacUFDY0hNWC1MZng1UXk2ekVUa2JYZ0pSVDFYMUVCNmE4RVZuNHZzcC1WUjZzOFlQeUhXdWFxRmVUdDhORHZ6VDdtU2Y5SzlzbmRVNkpJUlcwSHNMd3RVZnUxejk2TzVIRTNXRE13OUhfczRGVkZvbDl4TVYteDhaRHNtT0FPOXFHVTlmZ2o4aGM3V1UyRmpGUQ?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   }
@@ -5707,6 +5723,25 @@
    "tekst": "Olie daalt door opleving Amerikaanse ruwe olievoorraden",
    "bron": "Rigzone",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdktGWVF0bTNEX1IyWWdUbzd6X0Z2Xzh2ZW1yT3NyclJrSE1sdXM0RGtweWQxeV9SRUk5NDFkTFFaNTNYT0NjVFh0eDR6emxESHo1OHVEaUVUNjJ1RXZ2SjlqZ2psOG1OMDM2MnFOX1BVTzhVaG85bXJMcWVEUFBpQUhJWHZQR2dDaDEzWWloU2t5QkFURlFDWUN0N0NjNjRrM25n?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-30T21:49+01:00",
+   "ronde": "2026-12-30T23:30+01:00",
+   "tekst": "Iraanse oliedepotcertificaten bieden beperkte verlichting nu zeeblokkade de ruwe olie-export verstoort",
+   "bron": "Iran News Update",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMGptSGhfUFNMMUZIOF90LWlzSGgwdmQ3RjJYZUp2Z2JYNFRCeGgyTEMxTnA3amJPQjRyaExacUFDY0hNWC1MZng1UXk2ekVUa2JYZ0pSVDFYMUVCNmE4RVZuNHZzcC1WUjZzOFlQeUhXdWFxRmVUdDhORHZ6VDdtU2Y5SzlzbmRVNkpJUlcwSHNMd3RVZnUxejk2TzVIRTNXRE13OUhfczRGVkZvbDl4TVYteDhaRHNtT0FPOXFHVTlmZ2o4aGM3V1UyRmpGUdIBzgFBVV95cUxOMGptSGhfUFNMMUZIOF90LWlzSGgwdmQ3RjJYZUp2Z2JYNFRCeGgyTEMxTnA3amJPQjRyaExacUFDY0hNWC1MZng1UXk2ekVUa2JYZ0pSVDFYMUVCNmE4RVZuNHZzcC1WUjZzOFlQeUhXdWFxRmVUdDhORHZ6VDdtU2Y5SzlzbmRVNkpJUlcwSHNMd3RVZnUxejk2TzVIRTNXRE13OUhfczRGVkZvbDl4TVYteDhaRHNtT0FPOXFHVTlmZ2o4aGM3V1UyRmpGUQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T23:26+01:00",
+   "ronde": "2026-12-30T23:30+01:00",
+   "tekst": "Brent ruwe olie daalt 4,78% tot $85,10 nu de rentes op staatsleningen over de hele linie dalen",
+   "bron": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOE5LdDlhcFYzeFFaX1pLWnNWaVNWRzFjNFVLemw5dE41MHM4MnNneXgzRHFadUxwVXRhbWUtUXZpMTIyc3hIX0Y2Z1ZSUUtCMEdUUm5CX1BpTDZIRWhVR2Ffc04?oc=5",
    "bull": false,
    "breaking": true
   }
@@ -12594,6 +12629,36 @@
    "nl": "Olieprijzen schommelen te midden van bezorgdheid over de vraag",
    "r": "neutraal",
    "breaking": false
+  },
+  "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve": {
+   "nl": "Brent ruwe olie daalt 4,78% tot $85,10 nu de rentes op staatsleningen over de hele linie dalen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "From oil supply disruptions to AI investment, the forces that shaped 2026": {
+   "nl": "Van verstoringen in de olievoorziening tot AI-investeringen, de krachten die 2026 vormgaven",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery": {
+   "nl": "Houthi's zeggen dat ze vier Saudische locaties hebben aangevallen nadat tanker werd geraakt bij Aramco-raffinaderij",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Powerful California oil tycoon unveils major plans to get black gold gushing back into the state": {
+   "nl": "Invloedrijke oliemagnaat uit Californië onthult grote plannen om zwarte goud weer in de staat te laten stromen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran’s Oil Deposit Certificates Offer Limited Relief as Naval Blockade Disrupts Crude Exports": {
+   "nl": "Iraanse oliedepotcertificaten bieden beperkte verlichting nu zeeblokkade de ruwe olie-export verstoort",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Crude Oil Brent (ICE/EU: CBM27) Quote - Price Performance": {
+   "nl": "Koersinformatie Ruwe Olie Brent (ICE/EU: CBM27) - Prijsontwikkeling",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -12638,9 +12703,9 @@
    "wti": 79.26
   },
   "2026-12-30": {
-   "score": 68,
-   "brent": 85.1,
-   "wti": 77.07
+   "score": 69,
+   "brent": 85.44,
+   "wti": 77.43
   }
  }
 }
