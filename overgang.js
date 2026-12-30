@@ -10,7 +10,9 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
  // Alle maten in pixels van het zichtbare beeld: 100vh is op telefoons hoger dan wat je ziet,
  // waardoor de naam niet in het midden stond.
  function gordijn(){
-  var donker=document.documentElement.getAttribute('data-theme')==='dark',kleur=donker?'#1a2440':'#1C4F3C';
+  // de kleur volgt het thema dat op de dashboards gekozen is, ook van en naar de (altijd lichte) startpagina
+  var thema=null;try{thema=localStorage.getItem('thema')}catch(e){thema=document.documentElement.getAttribute('data-theme')}
+  var donker=thema==='dark',kleur=donker?'#1a2440':'#1C4F3C';
   var H=window.innerHeight,dak=Math.round(H*.14),hoog=H+2*dak+240;
   var d=document.createElement('div');
   d.id='gordijn';d.setAttribute('aria-hidden','true');
