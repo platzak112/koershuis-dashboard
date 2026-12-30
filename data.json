@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:30+01:00",
+ "updated": "2026-12-31T00:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -495,6 +495,12 @@
   },
   {
    "t": "2026-12-30T23:30+01:00",
+   "score": 69,
+   "brent": 85.44,
+   "wti": 77.43
+  },
+  {
+   "t": "2026-12-31T00:00+01:00",
    "score": 69,
    "brent": 85.44,
    "wti": 77.43
@@ -12659,6 +12665,11 @@
    "nl": "Koersinformatie Ruwe Olie Brent (ICE/EU: CBM27) - Prijsontwikkeling",
    "r": "neutraal",
    "breaking": false
+  },
+  "US crude settles down 3.3% at $76.36 as stocks rise 5 million barrels": {
+   "nl": "Amerikaanse ruwe olie sluit 3,3% lager op $76,36 door een voorraadstijging van 5 miljoen vat",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -12703,6 +12714,11 @@
    "wti": 79.26
   },
   "2026-12-30": {
+   "score": 69,
+   "brent": 85.44,
+   "wti": 77.43
+  },
+  "2026-12-31": {
    "score": 69,
    "brent": 85.44,
    "wti": 77.43
