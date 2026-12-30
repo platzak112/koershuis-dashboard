@@ -237,10 +237,12 @@ button.meer[hidden]{display:none}
 <script>document.write('<script src="bitcoin.js?t='+Date.now()+'"><\/script>')</script>
 <script>if(!window.DATA)document.getElementById('st').textContent='Nog geen Bitcoin-gegevens; de eerste meting volgt binnen enkele minuten.';</script>
 <script>
+// Een top bestaat alleen na een stijging (de topcandle of die ervoor sluit omhoog) en is bevestigd als de volgende
+// omlaag sluit; een bodem is het spiegelbeeld.
 // Een top of dal ligt altijd op de body (open of slot), nooit op een lont. Geldt voor trendlijnen, steun en weerstand.
 function trendInfo(C){const n=C.length,s0=Math.max(0,n-60);const O=C.map(c=>c[0]),Cl=C.map(c=>c[3]);
 const BH=C.map(c=>Math.max(c[0],c[3])),BL=C.map(c=>Math.min(c[0],c[3]));
-const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(BH[i]>=BH[i-1]&&BH[i]>=BH[i+1]&&Cl[i+1]<O[i+1])tops.push(i);if(BL[i]<=BL[i-1]&&BL[i]<=BL[i+1]&&Cl[i+1]>O[i+1])bots.push(i);}
+const tops=[],bots=[];for(let i=s0+1;i<n-1;i++){if(BH[i]>=BH[i-1]&&BH[i]>=BH[i+1]&&(Cl[i]>O[i]||Cl[i-1]>O[i-1])&&Cl[i+1]<O[i+1])tops.push(i);if(BL[i]<=BL[i-1]&&BL[i]<=BL[i+1]&&(Cl[i]<O[i]||Cl[i-1]<O[i-1])&&Cl[i+1]>O[i+1])bots.push(i);}
 const tol=C.slice(s0).reduce((t,c)=>t+c[1]-c[2],0)/(n-s0)/2;
 return{n,tops,bots,down:lineOf(BH,Cl,tops,s0,n,tol),up:lineOf(BL.map(v=>-v),Cl.map(v=>-v),bots,s0,n,tol)};}
 // Een trendlijn mag wel door lonten, nooit door de body van een candle.
