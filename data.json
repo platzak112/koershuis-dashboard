@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:31+01:00",
+ "updated": "2026-12-30T23:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -484,6 +484,12 @@
   {
    "t": "2026-12-30T22:31+01:00",
    "score": 69,
+   "brent": 85.1,
+   "wti": 77.07
+  },
+  {
+   "t": "2026-12-30T23:00+01:00",
+   "score": 68,
    "brent": 85.1,
    "wti": 77.07
   }
@@ -1090,7 +1096,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 69,
+  "score": 68,
   "brent": 85.1,
   "wti": 77.07,
   "brentSlot": 87.18,
@@ -2347,6 +2353,16 @@
    "bron": "Newsquawk",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONm9LeE1aVjBtLXF1eHBXM1VQNElOaF9jMnlZWjRJbUFENWF1MnBLdG1PWGN0X3VCc1hFTWozTExoaHk3cmd0ZEFuaVEzMHJOZ09sY1hCb3BvSWZHYUdYWlIxLWluZUM1eTJvV2lzU1NnMGJ2clo5TzdKQ3plQVBNckY3ODBXTjhsRmVuQlc3Z04zSmVDOVdlcmNlYw?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T16:52+01:00",
+   "ronde": "2026-12-30T23:00+01:00",
+   "tekst": "Olieproductie Nigeria stijgt 1% door betere naleving quota",
+   "bron": "TOKENPOST",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sXzZuOEVZNFJqa09zdEg0TTRwWEJjd2VQNzRyeTlpaFl4eEtCcGU3X01kTy1GN2lTUmZ0YU1Eb2dBM0l5N3pDeml1V1RvRUxieVNmZkhlLUNuQQ?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   },
@@ -5385,6 +5401,16 @@
    "bron": "Newsquawk",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONm9LeE1aVjBtLXF1eHBXM1VQNElOaF9jMnlZWjRJbUFENWF1MnBLdG1PWGN0X3VCc1hFTWozTExoaHk3cmd0ZEFuaVEzMHJOZ09sY1hCb3BvSWZHYUdYWlIxLWluZUM1eTJvV2lzU1NnMGJ2clo5TzdKQ3plQVBNckY3ODBXTjhsRmVuQlc3Z04zSmVDOVdlcmNlYw?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T16:52+01:00",
+   "ronde": "2026-12-30T23:00+01:00",
+   "tekst": "Olieproductie Nigeria stijgt 1% door betere naleving quota",
+   "bron": "TOKENPOST",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sXzZuOEVZNFJqa09zdEg0TTRwWEJjd2VQNzRyeTlpaFl4eEtCcGU3X01kTy1GN2lTUmZ0YU1Eb2dBM0l5N3pDeml1V1RvRUxieVNmZkhlLUNuQQ?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   },
@@ -12498,6 +12524,76 @@
    "nl": "Indiase olieraffinaderijen kunnen het herstel van de roepie doen ontsporen",
    "r": "neutraal",
    "breaking": false
+  },
+  "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report": {
+   "nl": "Goud en zilver breiden verliezen uit doordat havikachtige notulen van de Fed Wall Street naar beneden trekken, ruwe olie duikelt – Kitco PM Report",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "[Oil Prices] Brent Falls 2.62% to $87.03 as Oil Prices Drop Around 3%": {
+   "nl": "[Olieprijzen] Brent daalt 2,62% tot $87,03 nu olieprijzen met ongeveer 3% dalen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil tanker hits naval mine and catches fire in Strait of Hormuz, Iranian Navy says": {
+   "nl": "Olietanker raakt zeemijn en vat vlam in Straat van Hormuz, aldus Iraanse marine",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil falls 3%, with Brent near $87, as US crude stocks jump by 5 million barrels": {
+   "nl": "Olie daalt 3%, met Brent rond $87, doordat Amerikaanse ruwe olivoorraad met 5 miljoen vaten stijgt",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Uganda Crude Oil": {
+   "nl": "Oegandese ruwe olie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Dutch industrial producer prices fall for first time since June as oil prices ease": {
+   "nl": "Nederlandse industriële producentenprijzen dalen voor het eerst sinds juni nu olieprijzen dalen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East": {
+   "nl": "Olieprijzen dalen doordat Amerikaanse voorraadopbouw opweegt tegen risico's in het Midden-Oosten",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil Prices Fall More Than 2 Percent": {
+   "nl": "Olieprijzen dalen meer dan 2 procent",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil extends losses, WTI falls over 3%": {
+   "nl": "Olie breidt verliezen uit, WTI daalt meer dan 3%",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Nigeria’s Oil Output Rises 1% as Quota Compliance Improves": {
+   "nl": "Olieproductie Nigeria stijgt 1% door betere naleving quota",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Germany blames Russia for foiled arson attack on key defence supplier": {
+   "nl": "Duitsland geeft Rusland de schuld van verijdelde brandstichting bij belangrijke defensieleverancier",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Forecast update for Brent -30-12-2026": {
+   "nl": "Prognoseupdate voor Brent - 30-12-2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz": {
+   "nl": "Amerikaans leger valt Iraanse seendrone aan die mogelijk 'mijnen probeerde te leggen' in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices waver amid demand concerns": {
+   "nl": "Olieprijzen schommelen te midden van bezorgdheid over de vraag",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -12542,7 +12638,7 @@
    "wti": 79.26
   },
   "2026-12-30": {
-   "score": 69,
+   "score": 68,
    "brent": 85.1,
    "wti": 77.07
   }
