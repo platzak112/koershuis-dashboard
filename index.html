@@ -414,7 +414,8 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
    location.href='mailto:'+ADRES+'?subject='+encodeURIComponent('Bericht van '+naam)+'&body='+encodeURIComponent(tekst+'\n\n'+naam+'\n'+mail);
    m.textContent='Verstuur het bericht via je mailprogramma.';
   }
-  knop.disabled=true;m.textContent='Versturen\u2026';
+  // de knop zegt zelf dat hij bezig is, en blijft even breed
+  var label=knop.textContent;knop.style.minWidth=knop.offsetWidth+'px';knop.textContent='Versturen\u2026';knop.disabled=true;m.textContent='';
   var stop=window.AbortController?new AbortController():null,klok=setTimeout(function(){if(stop)stop.abort()},12000);
   fetch('https://formsubmit.co/ajax/'+ADRES,{method:'POST',signal:stop&&stop.signal,
     headers:{'Content-Type':'application/json','Accept':'application/json'},
@@ -425,7 +426,7 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
     else zelfMailen();
    })
    .catch(zelfMailen)
-   .then(function(){clearTimeout(klok);knop.disabled=false});
+   .then(function(){clearTimeout(klok);knop.textContent=label;knop.style.minWidth='';knop.disabled=false});
  });
 })();
 // De rit: de auto staat stil in het midden, de straat schuift van rechts naar links.
