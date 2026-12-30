@@ -48,6 +48,7 @@ ul.tl li>br+a,ul.tl li>br+span{display:block;width:fit-content;margin-top:2px}
 ul.tl li{color:#c3cde0;font-size:14px;border-top:1px solid var(--line);padding:9px 10px}
 ul.tl li.nieuw{color:#edf2fb;background:rgba(121,169,255,.13);border-radius:0;padding:9px 10px;}
 ul.tl li a{color:inherit}
+#ag a{display:block;color:inherit}
 ul.tl li a:hover{text-decoration:underline}
 .tabs{display:flex;gap:8px;margin:6px 0 10px}
 .tabs button,button#rf{font:inherit;font-size:14px;font-weight:700;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text);cursor:pointer}
@@ -358,11 +359,14 @@ function agendaMomenten(nu){const uit=[];
  // van de dagelijkse fixing alleen de eerstvolgende
  const op=uit.filter(m=>m[0]>nu).sort((a,b)=>a[0]-b[0]);
  return op.filter((m,i)=>!/fixing/.test(m[1])||op.findIndex(x=>/fixing/.test(x[1]))===i);}
+// Elk marktmoment opent de bijbehorende pagina op Investing.com.
+const AGENDA_PAGINA=[[/werkloosheid/,'https://www.investing.com/economic-calendar/initial-jobless-claims-294'],[/banenrapport/,'https://www.investing.com/economic-calendar/nonfarm-payrolls-227'],[/CFTC/,'https://www.investing.com/economic-calendar/cftc-gold-speculative-positions-1618'],[/fixing/,'https://www.investing.com/currencies/xau-usd'],[/./,'https://www.investing.com/commodities/gold']];
+function agendaItem(naam,binnen){const p=AGENDA_PAGINA.find(x=>x[0].test(naam));return p?`<li><a href="${p[1]}" target="_blank" rel="noopener">${binnen}</a></li>`:`<li>${binnen}</li>`}
 function agenda(){const nu=Date.now(),tz='Europe/Amsterdam';
  const li=agendaMomenten(nu).map(([t,n,ver])=>{const m=Math.floor((t-nu)/60000),d=Math.floor(m/1440),u=Math.floor(m%1440/60);
   let w=t.toLocaleDateString('nl-NL',ver?{timeZone:tz,month:'long',year:'numeric'}:{timeZone:tz,weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'');w=w.charAt(0).toUpperCase()+w.slice(1);
   if(!ver)w+=', '+t.toLocaleTimeString('nl-NL',{timeZone:tz,hour:'2-digit',minute:'2-digit'});
-  return`<li><b>${n}</b><br>${w} <span class="mut">(over ${ver?d+' d':(d?d+' d ':'')+u+' u '+m%60+' min'})</span></li>`}).join('');
+  return agendaItem(n,`<b>${n} ↗</b><br>${w} <span class="mut">(over ${ver?d+' d':(d?d+' d ':'')+u+' u '+m%60+' min'})</span>`)}).join('');
  document.getElementById('ag').innerHTML=li||'<li>Geen momenten meer. Vraag om een update.</li>'}
 agenda();setInterval(agenda,60000);
 </script>

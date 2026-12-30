@@ -104,6 +104,10 @@ Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap
 - De scoreteller en balk blijven op de oude waarde tot de verversing klaar is, en tellen dan van 0 op naar de nieuwe waarde.
 - Het wisselen van thema speelt dezelfde opbouw-animatie af.
 
+## Agenda marktmomenten
+
+- Elk moment is een link (↗, nieuw tabblad) naar de bijbehorende pagina op Investing.com (`AGENDA_PAGINA` per dashboard). Heeft een moment daar geen eigen pagina, dan de algemene koerspagina (goud of bitcoin).
+
 ## Overig
 
 - Lettertype: Wix Madefor Text, broodtekst gewicht 450, vet maximaal 700.
