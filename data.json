@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:00+01:00",
+ "updated": "2026-12-30T22:31+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -480,6 +480,12 @@
    "score": 69,
    "brent": 84.39,
    "wti": 76.35
+  },
+  {
+   "t": "2026-12-30T22:31+01:00",
+   "score": 69,
+   "brent": 85.1,
+   "wti": 77.07
   }
  ],
  "candles": [
@@ -1075,8 +1081,8 @@
    "d": "2026-12-30",
    "o": 87.18,
    "h": 87.18,
-   "l": 84.39,
-   "c": 84.39
+   "l": 85.1,
+   "c": 85.1
   }
  ],
  "correctie": {
@@ -1085,8 +1091,8 @@
  },
  "last": {
   "score": 69,
-  "brent": 84.39,
-  "wti": 76.35,
+  "brent": 85.1,
+  "wti": 77.07,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -12482,6 +12488,16 @@
    "nl": "WTI ruwe olie futures vallen onder $80, meer dan 1,2% intraday omlaag",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Oil prices fall as US inventory build outweighs Middle East risks": {
+   "nl": "Olieprijzen dalen doordat Amerikaanse voorraadopbouw zwaarder weegt dan risico's in het Midden-Oosten",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "India’s Oil Refiners Could Derail the Rupee’s Recovery": {
+   "nl": "Indiase olieraffinaderijen kunnen het herstel van de roepie doen ontsporen",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -12527,8 +12543,8 @@
   },
   "2026-12-30": {
    "score": 69,
-   "brent": 84.39,
-   "wti": 76.35
+   "brent": 85.1,
+   "wti": 77.07
   }
  }
 }
