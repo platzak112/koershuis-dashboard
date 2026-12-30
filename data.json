@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:11+01:00",
+ "updated": "2026-12-30T04:33+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -420,6 +420,12 @@
    "score": 75,
    "brent": 87.08,
    "wti": 78.79
+  },
+  {
+   "t": "2026-12-30T04:33+01:00",
+   "score": 75,
+   "brent": 86.47,
+   "wti": 78.4
   }
  ],
  "candles": [
@@ -1008,18 +1014,18 @@
    "d": "2026-12-29",
    "o": 87.04,
    "h": 87.14,
-   "l": 87.04,
-   "c": 87.08
+   "l": 86.24,
+   "c": 86.47
   }
  ],
  "correctie": {
   "brent": 0.0,
-  "wti": 0.0
+  "wti": 0.01
  },
  "last": {
   "score": 75,
-  "brent": 87.08,
-  "wti": 78.79,
+  "brent": 86.47,
+  "wti": 78.4,
   "brentSlot": 87.99,
   "wtiSlot": 79.89
  },
@@ -4613,6 +4619,25 @@
    "keus6": false
   },
   {
+   "t": "2026-12-29T21:35+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "Prijzen van ruwe olie stijgen door vernieuwde wereldwijde leveringszorgen",
+   "bron": "MarketForces Africa",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVoyaVRyampVcWpRaVhzU2Q2TlZ2VlUtU2VBbW1SR2dYYU4wYWNwODJkb2JKUW5LRUJnX2NtVUhmZ2hfX1Y5blk3VlpRa0dSMFNGRnVDY2d1YUltcndSeGFYQld5c0FnWWYxTU5pSDI5a1RtTGJpM005UmZ1RF82d2dGZWI1Rk9CVWd3?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-29T22:36+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "[Internationale olieprijzen] Daling zet door ondanks harde opstelling Iran ... Brent ruwe olie valt onder $90",
+   "bron": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cFNJcHNXb01lMG4wTjRaSnR6S05oTE1sbkl4Q2pSeDJmTjFFWTE5TlFaUUV6TlVVckFHNHlBeVNZZ1Q3OGd6aWxpbGV3cUE4RFI5RnI2Qm4?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-29T22:48+01:00",
    "ronde": "2026-12-30T00:11+01:00",
    "tekst": "Projectiel explodeert nabij olietanker voor de zuid-Iraakse kust",
@@ -4641,6 +4666,61 @@
    "bull": false,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-30T00:59+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "Brent eindigt onder US$90 op 29 dec ondanks tanker要在Golf aanvallen",
+   "bron": "Nation Thailand",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUlN5NlowYXI2dkw5ekxaS3R4ZHk2cjRaOWhaVGJmZlJyZjJOaGU2U1hZMmh6WXVKd3J0VlhMeUtESGFEUmJxQldzZEVhQmNxdDVyNmg2Tm96cVlPYnI0?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-30T01:18+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "Olieprijzen stijgen door nieuwe tanker要在Hormuz aanvallen",
+   "bron": "Qatar Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ09VNk1POVNObkkyX2lXbExxbUxWWlVvVUhhNHh4TE5wbE1oZzl2WGRMZThwc20zaDlUVklxc0V6eF9CbDRfZ2o2OTMzYi1xaVMzM2FPOWlkdGRYZGE2UmtUYXgxYUNORklqbVJJWUVUWU05Y3hrVVdUOHh0Z3NKV29oOFpsYjRfZEFvLWhSU09lMVFoOTM0a1loNVBnNzNnakE?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-30T02:46+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "WTI zakt onder $78,50 door verrassende Amerikaanse voorraadopbouw ondanks risico's rond Straat van Hormuz",
+   "bron": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM3ZkYTVaQjNKSWhwb2p3ZUNfQ0x1MEdnV2x0TmZGdV9Nc3EzSXQ1UXhKQXVFb3N1eXJVT1JjQzZhTzRMbFBhOTUtQkxxTENjcUZpcmhNc0pFTXMwUmFJWmswQUItOW9OU25pcVY1WHFiQkR6cy1nUkRuRlk3Rks4b3I5Z1RGbEl5QlZDeng2dTNyb2ZYYVkxVTNqWllLVFRhTEY2V25PZ09PdHczTVBsUjRzcE5HYWdmRElJdmFmYUNidUE?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-30T03:17+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "Olieprijzen zakken ondanks nieuwe spanningen in het Midden-Oosten; WTI duikelt onder de $80, Brent-olie handelt onder de $9",
+   "bron": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPb0xTTXpIVkJmZTJYeF9MaFdrSEJ0QXlsNzlfeVVkSHJ6MnJyYVYzOWo0X3NGWDROdENnbWlqekdZN08wdWFuQzBDSUl5TnJEOEZhZk1ZMjB2NW5FYW1HREh4YUFoMUswUjI3cFNNWEZIS3JhQnpiN21Sc09DbWhjUEtRVjV0QVRwWlRNQXF0N0Z5eTRBOW9vSk10enFKdVlVTTZSVkRubklkb1VHaUdQTWJTVDFLM0RMOGU2Zk5aSGw5TTExVzd3U2tFdmlCRDhLd0tnY3VMaGhxNFRlbTZ6NHVpYzVYbmJEY0x2aGJvVG9jOTlHRmEzbUI0M1Nra0V2X1NJQ21jNUpvengxblUta19xNlY4OGRGeWVMMkdCRFplQdIBpwJBVV95cUxNZzdBOHAwSGxpeW9FbGNDWkUyTDhLZE5KZUxqa3k4Z2VLQVh6aExPMFVfZ1N3bS12Qk4zMzdQOVZLd0dUemVHcnJHWFFNSlVtOHJBenBrWjk1TmRLVHM1X2FfeHhJMGJEeGhvMVdDX0h3U2syS2pTZHRpZEM2Y2Y1NDcwc1V2cHE4cGVUU25HSzRwczVXSE1xVERMeWVBbHc1YTFiQUtsSDQxNjZWeTVSWnVrRzUxdDJEYUFIMGtuNTZMbzAxWHRjV01mRTNpUkNoQzk1Yl9UUlMtTnFzMXlVUVFvNElYSUdhcGF3SVYzdEpjWmhmY29OQkNJMEtxNHNDZjdvNmhKTDRuZWx5ZWNHaUN4X2IwcTV1Y1huOHh3UUJDdFFKM1Vr?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-30T03:35+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "Futures op ruwe olie breiden verliezen uit door stijgende Amerikaanse voorraden; spanningen in Midden-Oosten ondersteunen de koopdruk niet",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JcldQM1NQYUlSMmR2YklfYUhoR1JRcTUzUjdFbzdsOFJKc2dVQzRBYm9oRWp0SGVteG9RNjNHektIa1ZrVlRUSTB4MFZ5Z0lIYjVsd2RTZk1CTk42ZGZfWFdIbXdkTWtfb3JVa0ppLWYwZFA3Z3c?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-30T03:58+01:00",
+   "ronde": "2026-12-30T04:33+01:00",
+   "tekst": "Olieprijzen dalen circa 0,9% ondanks aanvallen op Saudische faciliteiten",
+   "bron": "联合早报",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHJoOWVnY2dqOWhncms0YXRCUTZWUlpYaVVEWlBacVEzMi1yNWM5NlRZYVBRQ205YWNaaUsxTE5KNE1fdnd1TTh2UmZwY0JlREJfcE1mUGJ0NGdlOEM1al84WXpjZE5BZklGd1hFZEhhc2dtYmN0d2VtZGlmb2c2bF8xbmJocEdIemlPZzh3bUJIOC1NNktNZWJIajRtbXQxQ3lF?oc=5",
+   "bull": false,
+   "breaking": true
   }
  ],
  "interp": {
@@ -10035,6 +10115,231 @@
    "nl": "Brits agentschap meldt dat olietanker is getroffen in de Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.": {
+   "nl": "Deze analist voorspelde de impact van de oorlog in Iran op olie exact. Dit is wat haar volgende verwachting is.",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices fall about 0.9% despite attacks on Saudi facilities": {
+   "nl": "Olieprijzen dalen circa 0,9% ondanks aanvallen op Saudische faciliteiten",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Crude futures settle lower": {
+   "nl": "Futures op ruwe olie sluiten lager",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Indian Shares Set To Open Higher As Oil Prices Ease": {
+   "nl": "Indiase aandelen openen naar verwachting hoger nu olieprijzen dalen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Crude Oil Futures Extend Losses as Surge in U.S. Inventories Weighs; Middle East Tensions Fail to Sustain Buying": {
+   "nl": "Futures op ruwe olie breiden verliezen uit door stijgende Amerikaanse voorraden; spanningen in Midden-Oosten ondersteunen de koopdruk niet",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say": {
+   "nl": "Indiase staatsolieraffinaderijen verplaatsen groot deel van dollarinkopen terug naar de vrije markt, zeggen bronnen",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil price shocks failed to derail global growth in 2026: Julius Baer": {
+   "nl": "Olieprijsschokken wisten de wereldwijde groei in 2026 niet te ontsporen: Julius Baer",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices slip despite fresh tensions in Middle East; WTI tumbles below $80, Brent crude trades below $9": {
+   "nl": "Olieprijzen zakken ondanks nieuwe spanningen in het Midden-Oosten; WTI duikelt onder de $80, Brent-olie handelt onder de $9",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Price Today (December 30): Brent below $90 as rising inventories offset fresh attacks; experts decode": {
+   "nl": "Olieprijs vandaag (30 december): Brent onder $90 door stijgende voorraden en nieuwe aanvallen; experts analyseren",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "NGL Sells Crude Oil Logistics Unit in $500M Deal": {
+   "nl": "NGL verkoopt logistieke eenheid voor ruwe olie in deal ter waarde van $500 miljoen",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus": {
+   "nl": "Olie stabiliseert met scheepsaanvallen in Midden-Oosten en voorraden in de focus",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "WTI slips below $78.50 on surprise US inventory build despite Strait of Hormuz risks": {
+   "nl": "WTI zakt onder $78,50 door verrassende Amerikaanse voorraadopbouw ondanks risico's rond Straat van Hormuz",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "WTI Crude Falls for Fifth Day Below $80 Mark, Hits Near Half-Month Low": {
+   "nl": "WTI-olie daalt voor vijfde dag en komt onder de grens van $80, bereikt laagste punt in bijna een halve maand",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Spain’s Olive Oil Storage Mandate Raises Concerns Over Costs and Payments": {
+   "nl": "Spaanse opslagmandaat voor olijfolie wekt zorgen over kosten en betalingen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil steadies as US crude stockpile build report offsets worries over West Asia conflict": {
+   "nl": "Olie stabiliseert doordat rapport over Amerikaanse olievoorraadopbouw zorgen over conflict in West-Azië compenseert",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Spain's olive oil prices plunge below those of Türkiye as growers raise alarm": {
+   "nl": "Spaanse olijfolieprijzen duikelen onder die van Turkije nu telers alarm slaan",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to": {
+   "nl": "COMMENTAAR: China kan olie in 2027 mogelijk weer redden. OPEC+ wil dat misschien niet",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Price (WTI) on Dec 31, 2026": {
+   "nl": "Olieprijs (WTI) op 31 december 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iraq’s oil crisis creates opening for Nigeria": {
+   "nl": "Iraakse oliecrisis creëert kansen voor Nigeria",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Fuel prices today, December 30, 2026: WTI and Brent crude oil both fall.": {
+   "nl": "Brandstofprijzen vandaag, 30 december 2026: WTI en Brent ruwe olie dalen beide.",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil prices rise on fresh Hormuz tanker attacks": {
+   "nl": "Olieprijzen stijgen door nieuwe tanker要在Hormuz aanvallen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Why is March Brent cheaper than February? Oil's $2 price gap explained": {
+   "nl": "Waarom is maart-Brent goedkoper dan februari? Het prijsverschil van $2 voor olie verklaard",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks": {
+   "nl": "Brent eindigt onder US$90 op 29 dec ondanks tanker要在Golf aanvallen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil shortage scenario: Brent at $166 and US inflation at 4.8%": {
+   "nl": "Olietekortscenario: Brent op $166 en Amerikaanse inflatie op 4,8%",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "API Sees US Crude Inventories Surging": {
+   "nl": "API ziet Amerikaanse olievoorraden fors stijgen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Crude gives back gains as FOMC minutes loom.": {
+   "nl": "Olie levert winst in in afwachting van notulen van de FOMC.",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "[International Oil Prices] Decline Continues Despite Iran's Hard-Line Stance ... Brent Crude Oil Falls Below $90": {
+   "nl": "[Internationale olieprijzen] Daling zet door ondanks harde opstelling Iran ... Brent ruwe olie valt onder $90",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "West of Suez: Brent falls, LSGO cracks slide to 6-mth low": {
+   "nl": "West van Suez: Brent daalt, LSGO-cracks zakken naar laagste punt in 6 maanden",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Nasdaq Falls 0.61%, US Oil Prices Rise Above $78 a Barrel": {
+   "nl": "Nasdaq daalt 0,61%, Amerikaanse olieprijzen stijgen tot boven $78 per vat",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "February WTI Crude Oil Contract Closes Down $0.98, or 1.2%; Settles at $78.93 per Barrel. February Brent Oil Closes Down $0.78, or 0.9%; Settles at $89.37.": {
+   "nl": "Februari WTI ruwe oliecontract sluit $0,98 of 1,2% lager; eindigt op $78,93 per vat. Februari Brent olie sluit $0,78 of 0,9% lager; eindigt op $89,37.",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Crude Oil Prices Surge On Renewed Global Supply Concerns": {
+   "nl": "Prijzen van ruwe olie stijgen door vernieuwde wereldwijde leveringszorgen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent crude futures move lower with US pressure on Iran in focus for supply risk": {
+   "nl": "Brent crude futures bewegen lager met Amerikaanse druk op Iran in focus voor leveringsrisico",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil futures: Crude edges lower as market assesses geopolitical uncertainty": {
+   "nl": "Oliefutures: Ruwe olie noteert iets lager doordat de markt geopolitieke onzekerheid beoordeelt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Stock Market Today Live Updates: Sensex, Nifty likely to open higher as crude prices ease": {
+   "nl": "Live updates aandelenmarkt vandaag: Sensex, Nifty openen waarschijnlijk hoger doordat olieprijzen dalen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Some Russian crude sells below $50 a barrel while Brent trades near $90": {
+   "nl": "Sommige Russische ruwe olie verkoopt voor minder dan $50 per vat terwijl Brent rond $90 handelt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "WTI Crude Oil Stays Below $80 as Slide Extends Into Fifth Session": {
+   "nl": "WTI ruwe olie blijft onder $80 nu daling zich uitstrekt tot vijfde sessie",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria": {
+   "nl": "Irak test omleiding Hormuz met tweede olievracht via Syrië",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Climbs Above $91 as Strait of Hormuz Supply Concerns Intensify": {
+   "nl": "Olie klimt boven $91 na intensivering van leveringszorgen Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Hormuz Reopening Could be OPEC’s Undoing: Bousso": {
+   "nl": "Heropening Hormuz kan de ondergang van OPEC zijn: Bousso",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent Crude Oil Price Today: $89.84 (29 Dec 2026) | GOS": {
+   "nl": "Brent ruwe olieprijs vandaag: $89,84 (29 dec 2026) | GOS",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "NGL Energy Sells Its Crude Oil Logistics Business": {
+   "nl": "NGL Energy verkoopt zijn logistieke bedrijf voor ruwe olie",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil futures: Crude climbs higher on geopolitical uncertainty": {
+   "nl": "Olie-futures: Ruwe olie stijgt door geopolitieke onzekerheid",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Barclays Says Brent Could Test $120/bbl if Middle East Tensions Persist": {
+   "nl": "Barclays zegt dat Brent $120/vat kan testen als de spanningen in het Midden-Oosten aanhouden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba": {
+   "nl": "Olie-futures dalen doordat markt Amerikaanse aanval op Cuba negeert",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "December 28, 2026: WTI Oil 15 min · 11:45–12:00 PM EST Commodities Prediction Market": {
+   "nl": "28 december 2026: WTI-olie 15 min · 11:45–12:00 PM EST Grondstoffen Voorspellingsmarkt",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -10080,8 +10385,8 @@
   },
   "2026-12-30": {
    "score": 75,
-   "brent": 87.08,
-   "wti": 78.79
+   "brent": 86.47,
+   "wti": 78.4
   }
  }
 }
