@@ -305,6 +305,7 @@ body>header>*{pointer-events:auto}
 <label for="naam">Volledige naam:</label><input id="naam" name="naam" type="text" autocomplete="name" required>
 <label for="email">E-mailadres:</label><input id="email" name="email" type="email" autocomplete="email" required>
 <label for="bericht">Bericht:</label><textarea id="bericht" name="bericht" rows="3" required></textarea>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <button type="submit">Verstuur bericht</button>
 <p id="melding" role="status"></p>
 </form>
@@ -397,18 +398,35 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
   if(!typt())pager.scrollTop=schermen[huidig].offsetTop-schermen[0].offsetTop;
  });
 })();
-// Contactformulier. Opent het mailprogramma van de bezoeker met het bericht aan ADRES.
+// Contactformulier. FormSubmit mailt het bericht naar ADRES. Lukt dat niet, dan opent het
+// mailprogramma van de bezoeker, zodat het bericht niet verloren gaat.
 // (Het adres staat in twee delen, zodat spamrobots het minder makkelijk oppikken.)
 (function(){
  var ADRES=['kevinammerlaan','hotmail.com'].join('@');
- var f=document.getElementById('contact'),m=document.getElementById('melding');
+ var f=document.getElementById('contact'),m=document.getElementById('melding'),knop=f.querySelector('button');
  f.addEventListener('submit',function(e){
   e.preventDefault();
+  if(knop.disabled)return;
   var fout=[].find.call(f.elements,function(x){return x.required&&!x.checkValidity()||x.required&&!x.value.trim()});
   if(fout){m.textContent=fout.type==='email'&&fout.value?'Vul een geldig e-mailadres in.':'Vul alle velden in.';fout.focus();return}
-  if(!ADRES){m.textContent='Versturen kan nog niet: je bericht is niet verzonden.';return}
-  location.href='mailto:'+ADRES+'?subject='+encodeURIComponent('Bericht van '+f.naam.value)+'&body='+encodeURIComponent(f.bericht.value+'\n\n'+f.naam.value+'\n'+f.email.value);
-  m.textContent='Je mailprogramma opent met het bericht.';
+  var naam=f.naam.value.trim(),mail=f.email.value.trim(),tekst=f.bericht.value.trim();
+  function zelfMailen(){
+   location.href='mailto:'+ADRES+'?subject='+encodeURIComponent('Bericht van '+naam)+'&body='+encodeURIComponent(tekst+'\n\n'+naam+'\n'+mail);
+   m.textContent='Verstuur het bericht via je mailprogramma.';
+  }
+  knop.disabled=true;m.textContent='Versturen\u2026';
+  var stop=window.AbortController?new AbortController():null,klok=setTimeout(function(){if(stop)stop.abort()},12000);
+  fetch('https://formsubmit.co/ajax/'+ADRES,{method:'POST',signal:stop&&stop.signal,
+    headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({Naam:naam,email:mail,Bericht:tekst,_subject:'Bericht van '+naam+' via hetkoershuis.',_template:'table',_honey:f._honey.value})})
+   .then(function(r){return r.json()})
+   .then(function(u){
+    if(String(u.success)==='true'){f.reset();m.textContent='Bedankt, je bericht is verzonden.'}
+    else if(/activat/i.test(u.message||''))m.textContent='Nog niet geactiveerd; probeer het later.';
+    else zelfMailen();
+   })
+   .catch(zelfMailen)
+   .then(function(){clearTimeout(klok);knop.disabled=false});
  });
 })();
 // De rit: de auto staat stil in het midden, de straat schuift van rechts naar links.
