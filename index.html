@@ -422,7 +422,6 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
    .then(function(r){return r.json()})
    .then(function(u){
     if(String(u.success)==='true'){f.reset();m.textContent='Bedankt, je bericht is verzonden.'}
-    else if(/activat/i.test(u.message||''))m.textContent='Nog niet geactiveerd; probeer het later.';
     else zelfMailen();
    })
    .catch(zelfMailen)
