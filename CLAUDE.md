@@ -1,7 +1,7 @@
 # Dashboard Crude - WTI ("hetkoershuis.")
 
 Publiek olie-dashboard van een olie-trader. Taal van de pagina en van de gebruiker: Nederlands.
-Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
+Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root) op het eigen domein `hetkoershuis.nl` (bestand `CNAME`; DNS en registratie bij mijn.host). Niet verwijderen. De worker staat alle adressen toe (`Access-Control-Allow-Origin: *`).
 
 ## Bestanden
 
