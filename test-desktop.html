@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Test: computerversie op de telefoon</title>
+<style>
+body{margin:0;padding:32px 20px;background:#FBE4D4;color:#1C4F3C;font:450 16px/1.5 "Wix Madefor Text",system-ui,sans-serif;max-width:480px;margin:auto}
+h1{font:600 26px/1.2 "Source Serif Pro",Georgia,serif}
+button{display:block;width:100%;margin:10px 0;font:700 15px "Wix Madefor Text",system-ui,sans-serif;padding:14px;border-radius:10px;border:1px solid #1C4F3C;background:transparent;color:#1C4F3C}
+button.vol{background:#1C4F3C;color:#FFEADB}
+</style>
+</head>
+<body>
+<h1>Computerversie op je telefoon</h1>
+<p>Draai je telefoon eerst een kwartslag (liggend). Alles is klein, maar werkt zoals op een computer: tik bovenaan op Goud of Bitcoin om het vegen te zien.</p>
+<button class="vol" data-naar="olie.html">Start op het oliedashboard</button>
+<button data-naar="index.html">Start op de startpagina</button>
+<button data-naar="">Weer de gewone telefoonversie</button>
+<p id="stand" role="status"></p>
+<script>
+document.querySelectorAll('button').forEach(function(k){k.addEventListener('click',function(){
+ try{
+  if(k.dataset.naar){sessionStorage.setItem('desktoptest','1');location.href=k.dataset.naar}
+  else{sessionStorage.removeItem('desktoptest');document.getElementById('stand').textContent='Dit tabblad toont weer de gewone telefoonversie.'}
+ }catch(e){document.getElementById('stand').textContent='Dit werkt niet in privémodus.'}
+})});
+</script>
+</body>
+</html>

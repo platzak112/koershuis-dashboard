@@ -1,6 +1,8 @@
 // Overgang tussen de startpagina en een dashboard (heen en terug): een gordijn met een dak
 // schuift omhoog over de pagina en schuift op de volgende pagina verder omhoog weg.
 // In de app op het beginscherm van een iPhone vervaagt iOS de bovenrand: de kop moet daar lager.
+// Alleen voor test-desktop.html: in dat tabblad de computerversie tonen, ook op een telefoon.
+try{if(sessionStorage.getItem('desktoptest'))document.querySelector('meta[name=viewport]').content='width=1280'}catch(e){}
 if(navigator.standalone)document.documentElement.classList.add('ios-app');
 (function(){
  var SLEUTEL='overgang',ZACHT='cubic-bezier(.76,0,.24,1)';
@@ -50,6 +52,38 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
  var voorbij=true,wachtenden=[];
  window.naGordijn=function(f){if(voorbij)f();else wachtenden.push(f)};
  function vrij(){if(voorbij)return;voorbij=true;wachtenden.splice(0).forEach(function(f){f()})}
+
+ // Desktop: van dashboard naar dashboard veegt alleen het dashboard; de kop (naam, menu, Vernieuwen) blijft staan.
+ // Later in de rij (olie, goud, bitcoin) komt het nieuwe van rechts, eerder in de rij van links. Niet op mobiel.
+ // Dit gebruikt de paginaovergang van de browser; kent die dat niet, dan verschijnt de pagina gewoon.
+ var DASH=/\/(olie|goud|bitcoin)(\.html)?$/,RIJ=['olie','goud','bitcoin'];
+ var hier=(location.pathname.match(DASH)||[])[1],daar;
+ if(hier){
+  var B='::view-transition-',Z='cubic-bezier(.76,0,.24,1) both',v=document.createElement('style');
+  v.textContent='@media (min-width:900px) and (prefers-reduced-motion:no-preference){'
+   +'@view-transition{navigation:auto}'
+   +'main{view-transition-name:dashboard}main>header{view-transition-name:kop}'
+   +B+'group(*){animation:none}'+B+'old(*){display:none}'+B+'new(*){animation:none;mix-blend-mode:normal}'
+   +B+'old(dashboard){display:block;mix-blend-mode:normal;animation:veeg-uit .52s '+Z+'}'
+   +B+'new(dashboard){animation:veeg-in .52s '+Z+'}'
+   +'html[data-veeg="terug"]'+B+'old(dashboard){animation-name:veeg-uit-terug}html[data-veeg="terug"]'+B+'new(dashboard){animation-name:veeg-in-terug}}'
+   +'@keyframes veeg-uit{to{transform:translateX(-100vw)}}@keyframes veeg-in{from{transform:translateX(100vw)}}'
+   +'@keyframes veeg-uit-terug{to{transform:translateX(100vw)}}@keyframes veeg-in-terug{from{transform:translateX(-100vw)}}';
+  document.head.appendChild(v);
+  // naar een andere pagina (startpagina, verversen): niet vegen
+  addEventListener('pageswap',function(e){try{var h=(new URL(e.activation.entry.url).pathname.match(DASH)||[])[1];
+   if(e.viewTransition&&(!h||h===hier))e.viewTransition.skipTransition()}catch(x){}});
+  // ook bij de terug-knop (pagina uit het geheugen) de richting opnieuw bepalen
+  addEventListener('pagereveal',function(){try{var h=(new URL(navigation.activation.from.url).pathname.match(DASH)||[])[1];
+   if(h&&h!==hier)document.documentElement.setAttribute('data-veeg',RIJ.indexOf(hier)>RIJ.indexOf(h)?'vooruit':'terug')}catch(e){}});
+  try{var van='';try{van=navigation.activation.from.url}catch(e){van=document.referrer}
+   daar=(new URL(van).pathname.match(DASH)||[])[1]}catch(e){}
+  if(daar&&daar!==hier&&!rustig&&'onpagereveal' in window&&matchMedia('(min-width:900px)').matches){
+   window.veeg=true;voorbij=false;setTimeout(vrij,4000);
+   document.documentElement.setAttribute('data-veeg',RIJ.indexOf(hier)>RIJ.indexOf(daar)?'vooruit':'terug');
+   addEventListener('pagereveal',function(e){if(e.viewTransition)e.viewTransition.finished.then(vrij,vrij);else vrij()});
+  }
+ }
 
  // Aankomst: kwamen we hier met de overgang, dan schuift het gordijn verder weg.
  var aankomst=null;
