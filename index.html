@@ -217,9 +217,13 @@ body>header>*{pointer-events:auto}
 #s2 .dak{width:-webkit-fit-content;width:fit-content;max-width:100%}
 #s2 .dak h2.serif{white-space:nowrap}
 .knoppen{display:flex;flex-direction:column;gap:12px}
-.knoppen a,#contact button{text-decoration:none;font-family:inherit;font-weight:700;font-size:14px;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer}
+.knoppen a,.klant,#contact button{text-decoration:none;font-family:inherit;font-weight:700;font-size:14px;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer}
 .knoppen a{text-align:center}
-:root[data-theme="light"] .knoppen a,:root[data-theme="light"] #contact button{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
+:root[data-theme="light"] .klant,:root[data-theme="light"] #contact button{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
+/* dashboardknoppen: secundair (alleen een rand); daaronder een dun lijntje en de groene knop */
+.knoppen a{background:transparent}
+.scheiding{border-top:1px solid var(--line);margin:18px 0}
+.klant{display:block;width:100%}
 .dak.contact{padding-top:calc(44px + env(safe-area-inset-top,0px) + var(--app));padding-bottom:12px;flex:1;display:flex;flex-direction:column;justify-content:center}
 .dak.contact>*{width:100%}
 #contact{display:flex;flex-direction:column;align-items:stretch;gap:4px;max-width:480px;margin:32px auto 0;text-align:left}
@@ -287,6 +291,8 @@ body>header>*{pointer-events:auto}
 <h2 class="serif">Alle koersen onder één dak.</h2>
 <p>Bekijk de stand van vandaag in een van onze dashboards.</p>
 <nav class="knoppen" aria-label="Dashboards"><a href="olie.html">Olie (Brent/WTI)</a><a href="goud.html">Goud</a><a href="bitcoin.html">Bitcoin</a></nav>
+<div class="scheiding"></div>
+<button type="button" class="klant" data-doel="s3">Ik wil klant worden</button>
 </div>
 <button type="button" class="pijl onder" data-doel="s3" aria-label="Volgende: contact"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
 </div>
@@ -317,8 +323,8 @@ body>header>*{pointer-events:auto}
  document.addEventListener('pointerdown',function(e){if(!menu.contains(e.target)&&!knop.contains(e.target))zet(false)});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')zet(false)});
 })();
-// Pijltjes: naar het scherm erboven of eronder.
-document.querySelectorAll('.pijl').forEach(function(k){k.addEventListener('click',function(){document.getElementById(k.dataset.doel).scrollIntoView({behavior:'smooth'})})});
+// Pijltjes: naar het scherm erboven of eronder. "Ik wil klant worden": naar het contactformulier.
+document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener('click',function(){document.getElementById(k.dataset.doel).scrollIntoView({behavior:'smooth'})})});
 // Vegen op telefoon en tablet: er schuift niets met de vinger mee. Een veeg gaat precies een stap
 // verder, zodat de pagina nooit halverwege blijft hangen. Ook klapt de browserbalk zo niet in.
 (function(){
