@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:36+01:00",
+ "updated": "2026-12-30T10:50+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -432,6 +432,12 @@
    "score": 77,
    "brent": 86.0,
    "wti": 77.84
+  },
+  {
+   "t": "2026-12-30T10:50+01:00",
+   "score": 77,
+   "brent": 85.85,
+   "wti": 77.73
   }
  ],
  "candles": [
@@ -1027,18 +1033,18 @@
    "d": "2026-12-30",
    "o": 87.04,
    "h": 87.14,
-   "l": 85.79,
-   "c": 86.0
+   "l": 85.72,
+   "c": 85.85
   }
  ],
  "correctie": {
-  "brent": 0.0,
-  "wti": -0.04
+  "brent": -0.01,
+  "wti": 0.0
  },
  "last": {
   "score": 77,
-  "brent": 86.0,
-  "wti": 77.84,
+  "brent": 85.85,
+  "wti": 77.73,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -4816,6 +4822,15 @@
    "breaking": true
   },
   {
+   "t": "2026-12-30T04:55+01:00",
+   "ronde": "2026-12-30T10:50+01:00",
+   "tekst": "Olieprijzen vandaag, 30 december 2026: Ruwe olie daalt bijna 1% tot $88,5 per vat te midden van aanvallen op Saoedi-Arabië",
+   "bron": "HDFC Sky",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUhoczZWQks3Q2Z6MkFnT2VnOVREWTM0NDNjZkROYUd2Xzh1cXV6XzFXVWlVTld6czVtaF9IQnBvRjJ5UDVydkJOY0xJVzhQTTAwWlVvVTg4ejhGMlZWcG16SFdiZWpveG1mbEtTN05sb1VhS3lsTTJseXU2akVCbHpET1FMMXlNRXRmdWdaOUNvZi1iVjZvbzZtUjZPLWJUbXo5bnE0NVhIVkdiWlhoZEtIaTVzX3ptb3BLYlhOckdjX2dYUk1BY1NfVjV5NUI3ZXJpWg?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-30T06:08+01:00",
    "ronde": "2026-12-30T10:36+01:00",
    "tekst": "Explosies aan boord van 2 olietankers in de Straat van Hormuz - IRGC Marine",
@@ -4968,6 +4983,15 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-30T10:48+01:00",
+   "ronde": "2026-12-30T10:50+01:00",
+   "tekst": "Brent en WTI dalen na grote opbouw van Amerikaanse ruwe olievoorraden",
+   "bron": "Invezz",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX09QdW13ZEotXzM1VTVSNlpOa3IzS0NvX1pMRzA5U182TVFMUlFKaTlyN0ljNlAtWXQtaXRBY2JjUVlRb2NBZ25pNEkxZ19VNDdrUlpXMEhhby1jYVNsVHlwOTBQMHU4UGt6TjEzbWQ2V1ItNUlrT1pYN2dmSlY4cjBGRGdLaHU2Ny13LVc2Zkl2N3Nz?oc=5",
+   "bull": false,
+   "breaking": true
   }
  ],
  "interp": {
@@ -10882,6 +10906,91 @@
    "nl": "Twee tankers geraakt nabij Oman in de Straat van Hormuz, wat de kalmte op de oliemarkt op de proef stelt",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Brent and WTI fall after large US crude stock build": {
+   "nl": "Brent en WTI dalen na grote opbouw van Amerikaanse ruwe olievoorraden",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Russia's January oil exports from western ports seen down 10%, sources say": {
+   "nl": "Russische olie-export vanuit westelijke havens in januari naar verwachting 10% gedaald, zeggen bronnen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "What Oil Futures Spreads Say About Supply": {
+   "nl": "Wat oliefutures-spreads zeggen over het aanbod",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Heating Oil Prices Jumped 52% in a Year. 7 Ways to Pay Less": {
+   "nl": "Stookolieprijzen stegen met 52% in een jaar. 7 manieren om minder te betalen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "WTI crude oil price outlook: Sellers remain dominant as downside momentum persists": {
+   "nl": "WTI ruwe olie prijsvooruitzicht: Verkopers blijven dominant aangezien neerwaarts momentum aanhoudt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Russia prepares to launch mass production of LNG carrier containment systems": {
+   "nl": "Rusland bereidt zich voor op massaproductie van LNG-tanker-containmentsystemen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "LNG Tankers Change Course After Trump’s Strikes on Cuba": {
+   "nl": "LNG-tankers wijzigen koers na aanvallen van Trump op Cuba",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Crude Oil Tanker Risk Meets Glut Talk as Brent and WTI Close Out 2026": {
+   "nl": "Risico's voor ruwe-olietankers ontmoeten overaanbodpraat nu Brent en WTI 2026 afsluiten",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil slides to $88 amid rising US stockpiles, supply concerns": {
+   "nl": "Olie daalt tot $88 te midden van stijgende Amerikaanse voorraden en aanbod zorgen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Below $78.00: WTI retreats as US crude inventories jump despite Saudi attacks and Cuba tensions": {
+   "nl": "Onder $78,00: WTI trekt zich terug na sprong Amerikaanse ruwe olievoorraden ondanks aanvallen op Saoedi-Arabië en spanningen rond Cuba",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "FG Moves to Restore 788,000 Idle Oil Barrels to Hit 2mbpd in 2027": {
+   "nl": "Federale regering onderneemt stappen om 788.000 inactieve olievaten te herstellen om 2mbpd te bereiken in 2027",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "2027 outlook: Brent crude prices at $70-75, gold and silver may rebound, says Peter McGuire": {
+   "nl": "Vooruitzicht 2027: Brent olieprijzen op $70-75, goud en zilver kunnen herstellen, zegt Peter McGuire",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Today, December 30, 2026: Crude Falls Nearly 1% To $88.5 Per Barrel Amid Attacks On Saudi": {
+   "nl": "Olieprijzen vandaag, 30 december 2026: Ruwe olie daalt bijna 1% tot $88,5 per vat te midden van aanvallen op Saoedi-Arabië",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Prices Rise as Middle East Supply Concerns Persist": {
+   "nl": "Olieprijzen stijgen naarmate zorgen over aanbod in het Midden-Oosten aanhouden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Indian markets may perform better in 2027; crude oil, central bank actions key triggers: Expert": {
+   "nl": "Indiase markten presteren mogelijk beter in 2027; ruwe olie, acties van centrale banken belangrijke triggers: Expert",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Crude Oil WTI Micro (NYMEX: CYH27) Quote - Price Performance": {
+   "nl": "Ruwe olie WTI Micro (NYMEX: CYH27) koers - Prijsontwikkeling",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices edge higher as Hormuz attacks keep Gulf supply risks in focus": {
+   "nl": "Olieprijzen stijgen licht doordat aanvallen op Straat van Hormuz risico's voor Golfaanbod in de schijnwerpers houden",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -10927,8 +11036,8 @@
   },
   "2026-12-30": {
    "score": 77,
-   "brent": 86.0,
-   "wti": 77.84
+   "brent": 85.85,
+   "wti": 77.73
   }
  }
 }

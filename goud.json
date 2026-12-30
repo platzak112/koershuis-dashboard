@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-30T10:38+01:00",
+ "updated": "2026-12-30T10:52+01:00",
  "hist": [
   {
    "t": "2026-12-30T10:38+01:00",
    "score": 36,
    "usd": 3561.0,
    "eur": 3355.53
+  },
+  {
+   "t": "2026-12-30T10:52+01:00",
+   "score": 44,
+   "usd": 3566.7,
+   "eur": 3361.97
   }
  ],
  "candles": [
@@ -599,26 +605,30 @@
   },
   {
    "d": "2026-12-30",
-   "o": 3558.7,
-   "h": 3582.9,
-   "l": 3541.3,
-   "c": 3561.0
+   "o": 0.0,
+   "h": 0.0,
+   "l": 0.0,
+   "c": 3566.7
   }
  ],
  "correctie": {
-  "usd": 10.76,
-  "eur": 9.81,
+  "usd": 18.45,
+  "eur": 16.48,
   "metingen": [
    [
     10.76,
     9.81
+   ],
+   [
+    18.45,
+    16.48
    ]
   ]
  },
  "last": {
-  "score": 36,
-  "usd": 3561.0,
-  "eur": 3355.53,
+  "score": 44,
+  "usd": 3566.7,
+  "eur": 3361.97,
   "usdSlot": 3564.2,
   "eurSlot": 3338.59
  },
@@ -629,16 +639,6 @@
    "tekst": "Goudprijsdaling veroorzaakt margin calls op de Indiase goudleningenmarkt van 100 miljard dollar",
    "bron": "Traders Union",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRzNDSG5hNHUtQUhVaXBONWVWZ3hBOWQxOE1iLUZ6SHF0bS1GUW81dFdwYld0b2tMcDl1bEVfbkl2TVFBaXU3MVpBYWh1NXhMR1NWR0dTd0ZaQ3hKZGZFQjM3ODROS1lqYU5jVEd2NHFrZ3BzN1FsWml1dHM4LVYyZG1BNGZyWlNPOV9QYlJUZGhoRGZr?oc=5",
-   "bull": false,
-   "breaking": true,
-   "keus6": true
-  },
-  {
-   "t": "2026-12-28T15:58+01:00",
-   "ronde": "2026-12-30T10:38+01:00",
-   "tekst": "Goudprijzen vandaag, maandag 28 december 2026: Goudprijzen aanzienlijk omlaag na luchtaanvallen op Cuba",
-   "bron": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaWk2QWdGdzFWdGpCNWhIRkpaU1YtRTFQZHlkNWxtRXFDcFNfSjZxWWFCS2NNWUpoLWdySkRYUXdqTERZZEVEdWhGdy00RU1taUNVR0VmY2NqVmZwRUxOZWNBTzZtX2J0TzJCTUJzdTA4ZXBJX29GN2NldGFUTFRBSDNnQ0ZHOVlCZTNMMkJ3QjNrRDBHQXAzVEtBRnBHVnFocENES1VTVHdNR045anZkeU0yWTNndzJPNlBGMThXQmQ1VUR4a0FZVFNfTDBfWV9ydGl1dWJZeUZCOEIzaXFBM2x4UDg2aGFtckdiTkx2TnQzcEF6Znp2NnNJVmlSWjcwRm5sTE1iNC0?oc=5",
    "bull": false,
    "breaking": true,
    "keus6": true
@@ -1039,6 +1039,11 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold Rate Today in Bathinda (30 Dec 2026)": {
+   "nl": "Goudprijs Vandaag in Bathinda (30 Dec 2026)",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Gold price outlook 2027: WGC sees possibility of 15% fall or 20% rally": {
    "nl": "Goudprijsvooruitzichten 2027: WGC ziet mogelijkheid van 15% daling of 20% stijging",
    "r": "neutraal",
@@ -1056,11 +1061,6 @@
   },
   "Gold Price Outlook 2027: Looking Back at 2026 and the Road Ahead": {
    "nl": "Goudprijsvooruitzichten 2027: Terugblik op 2026 en de weg vooruit",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Gold Rate Today in Dhanbad (30 Dec 2026)": {
-   "nl": "Goudkoers vandaag in Dhanbad (30 dec 2026)",
    "r": "neutraal",
    "breaking": false
   },
@@ -1319,6 +1319,11 @@
    "r": "neerwaarts",
    "breaking": true
   },
+  "Gold Rate Today in Khordha, 30 Dec 2026 - Live 18K, 22K & 24K Gold Prices": {
+   "nl": "Goudprijs Vandaag in Khordha, 30 Dec 2026 - Live 18K, 22K & 24K Goudprijzen",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Gold Retests $3,500 Level, Hits Nearly One-Month Low": {
    "nl": "Goud test het niveau van $3.500 opnieuw en bereikt een dieptepunt van bijna een maand",
    "r": "neerwaarts",
@@ -1344,11 +1349,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Rate Today in Shahjahanpur, 30 Dec 2026 - Live 18K, 22K & 24K Gold Prices": {
-   "nl": "Goudprijs vandaag in Shahjahanpur, 30 dec 2026 - Live 18K, 22K & 24K goudprijzen",
-   "r": "neutraal",
-   "breaking": false
-  },
   "Gold faces worst year in 13 years as inflation fears drive up US Treasury yields": {
    "nl": "Goud beleeft slechtste jaar in 13 jaar nu inflatieangst de rente op Amerikaanse staatsobligaties opdrijft",
    "r": "neerwaarts",
@@ -1371,6 +1371,11 @@
   },
   "Global gold prices face pressure at the end of the year, awaiting momentum for recovery.": {
    "nl": "Wereldwijde goudprijzen staan aan het eind van het jaar onder druk, wachtend op momentum voor herstel.",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Dubai gold prices steady, 22K trades below Dh400 for first time in over a month": {
+   "nl": "Goudprijzen in Dubai stabiel, 22K verhandeld onder Dh400 voor het eerst in meer dan een maand",
    "r": "neutraal",
    "breaking": false
   },
@@ -1644,11 +1649,6 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold Rate Today in Darjeeling (29 Dec 2026)": {
-   "nl": "Goudprijs vandaag in Darjeeling (29 dec 2026)",
-   "r": "neutraal",
-   "breaking": false
-  },
   "Gold Could Rise Again In 2027—But Not Until Late In The Year, Analysts Say": {
    "nl": "Goud zou in 2027 weer kunnen stijgen — maar pas laat in het jaar, zeggen analisten",
    "r": "neutraal",
@@ -1664,9 +1664,9 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "Agnico Eagle Mines (TSX:AEM) Stock Advances as Gold Production Strength and Precious Metal Demand Support Growth Outlook": {
-   "nl": "Aandeel Agnico Eagle Mines (TSX:AEM) stijgt door sterke goudproductie en groeiende vraag naar edelmetalen",
-   "r": "neutraal",
+  "Franco-Nevada Corporation (TSX:FNV) Stock Advances as Gold Royalty Portfolio and Precious Metals Demand Support Growth Outlook": {
+   "nl": "Franco-Nevada Corporation (TSX:FNV) Aandeel Stijgt doordat Goudroyalty-portefeuille en Vraag naar Edelmetalen Groeivooruitzichten Ondersteunen",
+   "r": "opwaarts",
    "breaking": false
   },
   "Gold price outlook: Technical indicators signal recovery towards $3,825 in 2027; key levels investors should watch": {
@@ -1691,11 +1691,6 @@
   },
   "Equinox Gold (TSX:EQX) Capital-Intensive Development Meets Shifting Bullion Prices": {
    "nl": "Equinox Gold (TSX:EQX) kapitaalintensieve ontwikkeling geconfronteerd met wisselende goudprijzen",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Dubai gold prices steady, 22K trades below Dh400 for first time in over a month": {
-   "nl": "Goudprijzen in Dubai stabiel, 22K verhandeld onder Dh400 voor het eerst in meer dan een maand",
    "r": "neutraal",
    "breaking": false
   },
@@ -2244,13 +2239,13 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold and silver prices decline again, bringing fresh relief to buyers": {
-   "nl": "Goud- en zilverprijzen dalen opnieuw, wat voor verlichting zorgt bij kopers",
+  "Gold and Silver Prices Edge Lower Across Indian Bullion Markets, Dulling Precious Metals’ Shine": {
+   "nl": "Goud- en zilverprijzen dalen licht op Indiase markten, glans van edelmetalen neemt af",
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold and Silver Prices Edge Lower Across Indian Bullion Markets, Dulling Precious Metals’ Shine": {
-   "nl": "Goud- en zilverprijzen dalen licht op Indiase markten, glans van edelmetalen neemt af",
+  "Gold and silver prices decline again, bringing fresh relief to buyers": {
+   "nl": "Goud- en zilverprijzen dalen opnieuw, wat voor verlichting zorgt bij kopers",
    "r": "neerwaarts",
    "breaking": false
   },
@@ -2397,9 +2392,9 @@
    "eur": 3338.59
   },
   "2026-12-30": {
-   "score": 36,
-   "usd": 3561.0,
-   "eur": 3355.53
+   "score": 44,
+   "usd": 3566.7,
+   "eur": 3361.97
   }
  }
 }
