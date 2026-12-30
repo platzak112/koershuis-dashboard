@@ -435,7 +435,7 @@ function zetPrijs(el_,tekst,waarde,beweeg){
   if(p<1)el_._raf=requestAnimationFrame(stap)};
  stap(performance.now());
 }
-// Score en balk tellen op dezelfde manier op als de prijs (variant A): vanaf net onder de stand, 1,6 s, rustig uitlopend.
+// Score en balk tellen op dezelfde manier op als de prijs (variant A): vanaf 0, 1,6 s, rustig uitlopend.
 window.telScore=function(){
  const big=document.querySelector('.sent .big'),bar=document.querySelector('.sent .bar i');
  if(!big||big.dataset.score===undefined)return;
@@ -445,7 +445,7 @@ window.telScore=function(){
  if(document.hidden||matchMedia('(prefers-reduced-motion: reduce)').matches){zet(doel);return}
  if(bar)bar.animate([{left:'0%'},{left:doel+'%'}],{duration:1600,easing:'cubic-bezier(.22,1,.36,1)'});
  let t0=null;
- const stap=t=>{if(t0===null)t0=t;const p=Math.max(0,Math.min(1,(t-t0)/1600));zet(doel*(.97+.03*(1-Math.pow(1-p,3))));if(p<1)big._raf=requestAnimationFrame(stap)};
+ const stap=t=>{if(t0===null)t0=t;const p=Math.max(0,Math.min(1,(t-t0)/1600));zet(doel*(1-Math.pow(1-p,3)));if(p<1)big._raf=requestAnimationFrame(stap)};
  stap(performance.now());
 };
 window.rolOpbouw=function(){document.querySelectorAll('.two section>div').forEach(x=>{if(x.dataset.t!==undefined)zetPrijs(x,x.dataset.t,0,'opbouw')})};

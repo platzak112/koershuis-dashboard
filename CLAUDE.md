@@ -101,7 +101,7 @@ Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap
 - Haalt `data.json` en de live koersen (Worker) op, tekent alles opnieuw met de opbouw-animatie. Maakt geen stempel meer aan.
 - De Worker geeft `BZ=F` en `CL=F`. `update.py` bewaart in `correctie` het verschil met het gekozen contract; de pagina telt dat bij de live prijs op. In het weekend zonder candle van vandaag wordt de live prijs niet gebruikt, zodat er niets verspringt.
 - "Sentiment vs prijs" toont dagstempels uit `data.json` (`dagen`): per Nederlandse kalenderdag de laatste meting van die dag (score, Brent, WTI), 14 dagen bewaard. De tabel toont alle handelsdagen van de laatste 7 kalenderdagen (vandaag meegeteld). Handelsdag = er is een Brent-candle, dus weekenden en feestdagen vallen vanzelf weg. Percentages vergelijken met de vorige handelsdag; zonder meting een streepje. Dezelfde data voor iedereen, geen `localStorage`. De stempels komen uit de automatische updates van GitHub.
-- De scoreteller en balk blijven op de oude waarde tot de verversing klaar is. De score telt dan net als de prijs (variant A, `telScore`): vanaf net onder de stand, 1,6 s, rustig uitlopend; de balk schuift in dezelfde tijd vanaf 0.
+- De scoreteller en balk blijven op de oude waarde tot de verversing klaar is. De score begint bij laden, Vernieuwen en themawissel **altijd op 0** en telt in 1,6 s rustig uitlopend op (`telScore`); de balk schuift in dezelfde tijd mee vanaf 0.
 - Het wisselen van thema speelt dezelfde opbouw-animatie af.
 
 ## Agenda marktmomenten
