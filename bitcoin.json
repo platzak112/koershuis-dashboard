@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:51+01:00",
+ "updated": "2026-12-30T11:29+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -192,6 +192,12 @@
    "score": 34,
    "usd": 48600.57,
    "eur": 45817.71
+  },
+  {
+   "t": "2026-12-30T11:29+01:00",
+   "score": 33,
+   "usd": 48615.39,
+   "eur": 45844.03
   }
  ],
  "candles": [
@@ -1054,13 +1060,13 @@
    "o": 48033.72,
    "h": 48844.4,
    "l": 47681.39,
-   "c": 48600.57
+   "c": 48615.39
   }
  ],
  "last": {
-  "score": 34,
-  "usd": 48600.57,
-  "eur": 45817.71,
+  "score": 33,
+  "usd": 48615.39,
+  "eur": 45844.03,
   "usdSlot": 48033.08,
   "eurSlot": 45196.96
  },
@@ -1965,6 +1971,16 @@
    "tekst": "Bitcoin-ETF's verliezen 12,7 miljoen dollar nu institutionele vraag afneemt voor 2027",
    "bron": "Coinpaper",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTFc0R1ZuTktXM2RJUmtISm5BYVhoeS1qaGZSenVaSm1EVUE3TGJ3ODhqbjNRREZ4UGVPR0JsM2cxa2tlRUxsOFNYS3NaS3F3TkpLSDFmSFhRUUJRSFdwZEs4MjVxSV9EYVp3RmxIYlpUYy1kSGk5ZFZyRDB1T1ljUHk4OUI0ZjBacnRsNnYtQnkzdEp0QTFhSEduQXlWNDJqTEx1UHpR?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": true
+  },
+  {
+   "t": "2026-12-30T11:06+01:00",
+   "ronde": "2026-12-30T11:29+01:00",
+   "tekst": "Coinbase-bestuurder vindt nog eens 20.700 BTC gekoppeld aan Satoshi Nakamoto",
+   "bron": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ09mOW9Nd2pfdm9BTkZBMTlXTURiY21hRXprTXRXcmhhd25jazVaNTQxeDE3UTRFM2VPMUFzdDM0bHo2MWdFSHVqcVVyNTdnVEMzZmk4dlI5M2RSaF9sNHZmazA0eWxaeXlYa3FJOWhNUDRTOFpSSlNIQ2hPczllZnBLZGhLa3lnMWl0TzdEZ050ODRLNEVpV1lyUm1IVzA?oc=5",
    "bull": false,
    "breaking": true,
    "keus": true
@@ -3176,6 +3192,16 @@
    "keus": false
   },
   {
+   "t": "2026-12-28T17:22+01:00",
+   "ronde": "2026-12-30T11:29+01:00",
+   "tekst": "Strategie van Michael Saylor haalt 300 miljoen dollar op, koopt nul Bitcoin",
+   "bron": "Decrypt",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUlM2eXMxbWVDejlTX0V2UGJtV2ZiTVlhOUJyTnR4OFRyWGFhNFN0d0dDenBhNlRNd0dMLW4tZmMyNFdqdVlDMVVhZGR0LTZNLVBJNk5JMUZqalJ3am5wekpHc2dtSGk5NldVTjVOZzZiUXM2eDV1LVU5ZUxReUZOdkE5LUpEM3NOYnMxOWtmaw?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": false
+  },
+  {
    "t": "2026-12-28T17:41+01:00",
    "ronde": "2026-12-29T03:41+01:00",
    "tekst": "Bitcoin-prijs daalt vandaag tot nabij $48.000 na Amerikaanse aanval op Cuba en $1,66 miljard Mt. Gox-verplaatsing roept vragen op",
@@ -4344,6 +4370,16 @@
    "bull": true,
    "breaking": true,
    "keus": false
+  },
+  {
+   "t": "2026-12-30T11:06+01:00",
+   "ronde": "2026-12-30T11:29+01:00",
+   "tekst": "Coinbase-bestuurder vindt nog eens 20.700 BTC gekoppeld aan Satoshi Nakamoto",
+   "bron": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ09mOW9Nd2pfdm9BTkZBMTlXTURiY21hRXprTXRXcmhhd25jazVaNTQxeDE3UTRFM2VPMUFzdDM0bHo2MWdFSHVqcVVyNTdnVEMzZmk4dlI5M2RSaF9sNHZmazA0eWxaeXlYa3FJOWhNUDRTOFpSSlNIQ2hPczllZnBLZGhLa3lnMWl0TzdEZ050ODRLNEVpV1lyUm1IVzA?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": true
   }
  ],
  "interp": {
@@ -4355,11 +4391,59 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T08:12+01:00",
-  "wijziging": 7.0,
-  "halving": "2028-04-13T16:21+02:00"
+  "aanpassing": "2027-01-09T07:16+01:00",
+  "wijziging": 7.3,
+  "halving": "2028-04-13T15:59+02:00"
  },
  "tr2": {
+  "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced": {
+   "nl": "Sommige analisten zien Bitcoin op 100.000 dollar. Wedders zijn niet overtuigd",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent": {
+   "nl": "Zuid-Korea blokkeert overname van 11,3 miljard dollar door Naver van het moederbedrijf van cryptobeurs Upbit",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Bitcoin price on 30 Dec at 5:15 am ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoin prijs op 30 dec om 5:15 uur ET Voorspelling & Kansen - Bitcoin",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Coinbase Exec Finds 20,700 More BTC Tied to Satoshi Nakamoto": {
+   "nl": "Coinbase-bestuurder vindt nog eens 20.700 BTC gekoppeld aan Satoshi Nakamoto",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "BTC price at 6 AM EST on Dec 30, 2026": {
+   "nl": "BTC-prijs om 06:00 uur EST op 30 december 2026",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "BTC price range on Dec 30, 2026 at 6am EST Crypto Prediction Market": {
+   "nl": "BTC-prijsbereik op 30 december 2026 om 06:00 uur EST Crypto Prediction Market",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin loses over a fifth of its value in a month": {
+   "nl": "Bitcoin verliest in een maand tijd meer dan een vijfde van zijn waarde",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto hack losses hit a record $9.04 billion in 2026, DefiLlama data shows": {
+   "nl": "Verliezen door cryptohacks bereiken record van 9,04 miljard dollar in 2026, blijkt uit data van DefiLlama",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin": {
    "nl": "Aave beperkt Chainlink-stortingen en breidt capaciteit uit voor Coinbase's gewrapte Bitcoin",
    "r": "neutraal",
@@ -4396,27 +4480,9 @@
    "breaking": true,
    "v": 2
   },
-  "Bitcoin price on 30 Dec at 4:15 am ET Prediction & Odds - Bitcoin": {
-   "nl": "Bitcoin prijs op 30 dec om 04:15 uur ET Voorspelling & Kansen - Bitcoin",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "BTC/USD Signal: Bitcoin Price Eyes 45,000 On Double Top": {
    "nl": "BTC/USD Signaal: Bitcoin-prijs richt zich op 45.000 bij dubbele top",
    "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "BTC price at 5 AM EST on Dec 30, 2026": {
-   "nl": "BTC prijs om 05:00 uur EST op 30 dec 2026",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced": {
-   "nl": "Sommige analisten zien Bitcoin op 100.000 dollar. Wedders zijn niet overtuigd",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -4432,10 +4498,10 @@
    "breaking": false,
    "v": 2
   },
-  "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama": {
-   "nl": "Verliezen door cryptohacks bereiken een record van 9 miljard dollar in 2026, meer dan een verdrievoudiging van het niveau van 2025: DefiLlama",
-   "r": "neerwaarts",
-   "breaking": true,
+  "Satoshi Mined Bitcoin (BTC) Using PlayStation 3s": {
+   "nl": "Satoshi minde Bitcoin (BTC) met behulp van PlayStation 3-consoles",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify": {
@@ -4444,8 +4510,8 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin Falls 45% in 2026: Quantum Fears, BTC Price": {
-   "nl": "Bitcoin daalt 45% in 2026: Quantumangst, BTC-prijs",
+  "Bitcoin Falls 45% in 2026 as Quantum Fears Hit Price": {
+   "nl": "Bitcoin daalt met 45% in 2026 doordat kwantumangst de prijs raakt",
    "r": "neerwaarts",
    "breaking": false,
    "v": 2
@@ -4453,6 +4519,12 @@
   "Even the Biggest Bitcoin Buyer Is Sitting This One Out": {
    "nl": "Zelfs de grootste Bitcoin-koper doet deze keer niet mee",
    "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Does Buying the Bitcoin Dip Actually Work? for BINANCE:BTCUSDT by CTBResearch": {
+   "nl": "Werkt het kopen van de Bitcoin-dip eigenlijk wel? voor BINANCE:BTCUSDT door CTBResearch",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -4542,12 +4614,6 @@
   },
   "Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m": {
    "nl": "Bitcoin-ETF's beëindigen instroomreeks van 449 miljoen dollar doordat de cryptofondsen van BlackRock 39 miljoen verliezen",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "South Korea blocks Naver's $11 billion takeover of crypto exchange operator": {
-   "nl": "Zuid-Korea blokkeert overname van cryptobeurs-exploitant ter waarde van 11 miljard dollar door Naver",
    "r": "neerwaarts",
    "breaking": true,
    "v": 2
@@ -4642,20 +4708,8 @@
    "breaking": false,
    "v": 2
   },
-  "Russia Turns Up the Heat on Crypto Miners With New Criminal Penalties": {
-   "nl": "Rusland voert druk op cryptominers op met nieuwe strafrechtelijke sancties",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Cryptocurrencies Price Prediction: Ripple, Bitcoin & Ethereum – Asian Wrap 30 December": {
    "nl": "Prijsvoorspelling cryptovaluta: Ripple, Bitcoin & Ethereum – Aziatische ochtendupdate 30 december",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Satoshi Nakamoto’s Bitcoin Fortune May Be $1B Bigger Than Estimated, Coinbase Exec Says": {
-   "nl": "Bitcoin-vermogen van Satoshi Nakamoto is mogelijk 1 miljard dollar groter dan geschat, zegt Coinbase-directeur",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -4810,27 +4864,9 @@
    "breaking": false,
    "v": 2
   },
-  "BTC price range on Dec 29, 2026 at 8pm EST Crypto Prediction Market": {
-   "nl": "Bitcoin-prijsrange op 29 december 2026 om 20:00 uur EST op cryptovoorspellingsmarkt",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin set to close 2 red years in a row for the first time in history": {
-   "nl": "Bitcoin staat op het punt om voor het eerst in de geschiedenis 2 rode jaren op rij af te sluiten",
-   "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "Kazakhstan directs mined Bitcoin into state crypto reserve": {
    "nl": "Kazachstan leidt geminede Bitcoin naar staatsreserves voor crypto",
    "r": "neutraal",
-   "breaking": true,
-   "v": 2
-  },
-  "Brasil Bitcoin hack hits $6.7M as deposits kept flowing after first alert": {
-   "nl": "Brasil Bitcoin-hack bereikt 6,7 miljoen dollar doordat stortingen doorliepen na eerste waarschuwing",
-   "r": "neerwaarts",
    "breaking": true,
    "v": 2
   },
@@ -4838,6 +4874,12 @@
    "nl": "Bitcoin short-side liquiditeitsclusters op 51.000-52.000 dollar, met 45.000-47.000 dollar als potentieel long-doel",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Brasil Bitcoin hack hits $6.7M as deposits kept flowing after first alert": {
+   "nl": "Brasil Bitcoin-hack bereikt 6,7 miljoen dollar doordat stortingen doorliepen na eerste waarschuwing",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "Bitcoin Realized Cap Falls 6.6% as Capital Leaves the Network": {
@@ -4848,12 +4890,6 @@
   },
   "103 Casascius Coins Unlocked in 16 Days, 1,012 BTC (About $49.8 Million) May Have Flowed Out": {
    "nl": "103 Casascius-munten ontgrendeld in 16 dagen, 1.012 BTC (ongeveer 49,8 miljoen dollar) mogelijk weggestroomd",
-   "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin Eyes $45K as Yields Push Higher": {
-   "nl": "Bitcoin koerst af op 45K nu rentes stijgen",
    "r": "neerwaarts",
    "breaking": false,
    "v": 2
@@ -4912,12 +4948,6 @@
    "breaking": true,
    "v": 2
   },
-  "FT Vest Bitcoin Strategy Floor15 - October Getting Very Oversold": {
-   "nl": "FT Vest Bitcoin Strategy Floor15 - Oktober wordt erg oververkocht",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Strategy Pauses Bitcoin Buying, Spends $243 Million on Preferred Stock Buyback": {
    "nl": "Strategy pauzeert Bitcoin-inkoop, besteedt 243 miljoen dollar aan inkoop van preferente aandelen",
    "r": "neerwaarts",
@@ -4928,6 +4958,12 @@
    "nl": "3x Bitcoin ETF (BITH) ETF Prijs en Holdings",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "XRP surges in value as cryptocurrency market recovers after crash": {
+   "nl": "XRP stijgt in waarde naarmate cryptomarkt herstelt van crash",
+   "r": "opwaarts",
+   "breaking": true,
    "v": 2
   },
   "IBIT ETF Price Forecast — IBIT ($27.38) $31.10 Upside Target on $449.4M Three-Day Bitcoin ETF Inflows": {
@@ -5014,10 +5050,10 @@
    "breaking": true,
    "v": 2
   },
-  "3 Altcoins That Could Lead the First Crypto Rally of 2027": {
-   "nl": "3 altcoins die de eerste cryptorally van 2027 zouden kunnen leiden",
-   "r": "opwaarts",
-   "breaking": false,
+  "India shuts door on crypto framework as finance ministry and lawmakers align": {
+   "nl": "India sluit de deur voor cryptokader nu ministerie van Financiën en wetgevers op één lijn liggen",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "Finance panel seeks crypto taxonomy, warns against sweeping regulation": {
@@ -5124,18 +5160,6 @@
   },
   "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials": {
    "nl": "De voorgestelde crypto-regelgeving van de SEC citeert een \"onderzoek\" van twee niet-bestaande auteurs met frauduleuze academische kwalificaties",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "XRP surges in value as cryptocurrency market recovers after crash": {
-   "nl": "XRP stijgt in waarde naarmate cryptomarkt herstelt van crash",
-   "r": "opwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "United States dollar - Wrapped Bitcoin (USD - WBTC) price chart": {
-   "nl": "Amerikaanse dollar - Wrapped Bitcoin (USD - WBTC) prijsgrafiek",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -5332,12 +5356,6 @@
    "breaking": true,
    "v": 2
   },
-  "Gold and Silver Break Out, Joining Copper and Bitcoin": {
-   "nl": "Goud en zilver breken uit en voegen zich bij koper en Bitcoin",
-   "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "Argentina Bars Crypto From Citizenship-by-Investment Payments Starting Dec. 30": {
    "nl": "Argentinië verbiedt crypto voor betalingen bij burgerschap via investering vanaf 30 december",
    "r": "neerwaarts",
@@ -5398,6 +5416,12 @@
    "breaking": true,
    "v": 2
   },
+  "How a sketchy cryptocurrency-mining app got into the Mac App Store": {
+   "nl": "Hoe een schimmige cryptocurrency-mining-app in de Mac App Store terechtkwam",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Artemis shuts down crypto business following acquisition by Token Terminal": {
    "nl": "Artemis beëindigt crypto-activiteiten na overname door Token Terminal",
    "r": "neutraal",
@@ -5414,6 +5438,12 @@
    "nl": "Amerikaanse Bitcoin-ETF's noteren eerste jaarlijkse netto-uitstroom, met 133.500 BTC opgenomen",
    "r": "neerwaarts",
    "breaking": true,
+   "v": 2
+  },
+  "Bitcoin Mining Difficulty Projected to Fall 14.6% in 2026 | WEEX Crypto News": {
+   "nl": "Bitcoin mining-moeilijkheidsgraad zal naar verwachting 14,6% dalen in 2026 | WEEX Crypto News",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "Bitcoin Could Be Near The End Of Crypto Winter, But A Quantum Upgrade May Be Its Next Catalyst, Says VanEck’s Matthew Sigel": {
@@ -5578,6 +5608,12 @@
    "breaking": true,
    "v": 2
   },
+  "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin": {
+   "nl": "Strategie van Michael Saylor haalt 300 miljoen dollar op, koopt nul Bitcoin",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back": {
    "nl": "Fidelity van $7,9 biljoen absorbeert 2.607 Bitcoin (BTC) terwijl de prijs terugvalt",
    "r": "opwaarts",
@@ -5587,12 +5623,6 @@
   "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss": {
    "nl": "Bitcoin daalt na Coinbase-hack en duwt crypto richting historisch verlies",
    "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "EU crypto sanctions: Kyrgyzstan providers banned from January 7": {
-   "nl": "EU-cryptosancties: Kirgizische providers verboden vanaf 7 januari",
-   "r": "neutraal",
    "breaking": true,
    "v": 2
   },
@@ -5650,6 +5680,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin Mining Difficulty Declines for the First Time in History Over a Year": {
+   "nl": "Bitcoin mining-moeilijkheidsgraad daalt voor het eerst in de geschiedenis over een heel jaar",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Ukraine regulates cryptocurrencies and imposes a 23% tax": {
    "nl": "Oekraïne reguleert cryptocurrencies en heft belasting van 23%",
    "r": "neerwaarts",
@@ -5664,12 +5700,6 @@
   },
   "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability": {
    "nl": "Nomura verkoopt cryptodochter Laser Digital aan Brits bedrijf vanwege lage winstgevendheid",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "Bitcoin Mining Difficulty Down 14.6% in 2026 After 14 Cuts": {
-   "nl": "Moeilijkheidsgraad Bitcoin-mining 14,6% omlaag in 2026 na 14 verlagingen",
    "r": "neerwaarts",
    "breaking": true,
    "v": 2
@@ -5698,8 +5728,8 @@
    "breaking": false,
    "v": 2
   },
-  "BTC to GBP | Bitcoin to Great Britian Pound Converter": {
-   "nl": "BTC naar GBP | Bitcoin naar Britse Pond converter",
+  "BTC to USD | Bitcoin to United States Dollar Converter": {
+   "nl": "BTC naar USD | Bitcoin naar Verenigde Staten Dollar Conversietool",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -5784,9 +5814,9 @@
    "eur": 45159.99
   },
   "2026-12-30": {
-   "score": 34,
-   "usd": 48600.57,
-   "eur": 45817.71
+   "score": 33,
+   "usd": 48615.39,
+   "eur": 45844.03
   }
  }
 }

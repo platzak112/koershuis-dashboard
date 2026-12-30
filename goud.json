@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:52+01:00",
+ "updated": "2026-12-30T11:31+01:00",
  "hist": [
   {
    "t": "2026-12-30T10:38+01:00",
@@ -12,6 +12,12 @@
    "score": 44,
    "usd": 3566.7,
    "eur": 3361.97
+  },
+  {
+   "t": "2026-12-30T11:31+01:00",
+   "score": 44,
+   "usd": 3558.4,
+   "eur": 3352.72
   }
  ],
  "candles": [
@@ -605,15 +611,15 @@
   },
   {
    "d": "2026-12-30",
-   "o": 0.0,
-   "h": 0.0,
-   "l": 0.0,
-   "c": 3566.7
+   "o": 3558.7,
+   "h": 3582.9,
+   "l": 3541.3,
+   "c": 3558.4
   }
  ],
  "correctie": {
-  "usd": 18.45,
-  "eur": 16.48,
+  "usd": 10.76,
+  "eur": 9.81,
   "metingen": [
    [
     10.76,
@@ -622,13 +628,17 @@
    [
     18.45,
     16.48
+   ],
+   [
+    10.42,
+    8.62
    ]
   ]
  },
  "last": {
   "score": 44,
-  "usd": 3566.7,
-  "eur": 3361.97,
+  "usd": 3558.4,
+  "eur": 3352.72,
   "usdSlot": 3564.2,
   "eurSlot": 3338.59
  },
@@ -1034,19 +1044,24 @@
   "v": 2
  },
  "tr2": {
+  "Gold outlook 2027: Will the yellow metal shine brighter or stumble? Key indicators to watch": {
+   "nl": "Goudvooruitzichten 2027: Zal het gele metaal feller stralen of struikelen? Belangrijke indicatoren om in de gaten te houden",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold gains on bargain hunting, but firm dollar limits upside": {
+   "nl": "Goud stijgt door koopjesjagers, maar sterke dollar beperkt stijging",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Gold Rate Today in Palakkad (30 Dec 2026)": {
+   "nl": "Goudkoers vandaag in Palakkad (30 dec 2026)",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Syrian gold prices fall as global bullion faces annual decline": {
    "nl": "Syrische goudprijzen dalen nu wereldwijde goudvoorraad jaarlijkse daling tegemoet ziet",
    "r": "neerwaarts",
-   "breaking": false
-  },
-  "Gold Rate Today in Bathinda (30 Dec 2026)": {
-   "nl": "Goudprijs Vandaag in Bathinda (30 Dec 2026)",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Gold price outlook 2027: WGC sees possibility of 15% fall or 20% rally": {
-   "nl": "Goudprijsvooruitzichten 2027: WGC ziet mogelijkheid van 15% daling of 20% stijging",
-   "r": "neutraal",
    "breaking": false
   },
   "Gold Could Rally In 2027, But Record High May Be Out Of Reach": {
@@ -1061,6 +1076,11 @@
   },
   "Gold Price Outlook 2027: Looking Back at 2026 and the Road Ahead": {
    "nl": "Goudprijsvooruitzichten 2027: Terugblik op 2026 en de weg vooruit",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "World gold prices reverse direction, Fed holds decisive signal": {
+   "nl": "Wereldwijde goudprijzen keren om, Fed houdt beslissend signaal achter",
    "r": "neutraal",
    "breaking": false
   },
@@ -1101,6 +1121,11 @@
   },
   "Gold Trades Below VC PMI Means With $3,520 Support in View": {
    "nl": "Goud handelt onder VC PMI-gemiddeldes met $3.520 steun in zicht",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Rate Today December 30: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities": {
+   "nl": "Goudkoers vandaag 30 december: Bekijk de nieuwste goudprijzen in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & andere steden",
    "r": "neutraal",
    "breaking": false
   },
@@ -1189,11 +1214,6 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold Extends Recovery From Monthly Low Beyond $3,550 As USD Bulls Await FOMC Minutes - TalkMarkets": {
-   "nl": "Goud zet herstel voort vanaf laagste punt van de maand boven $3.550 terwijl USD-bulls wachten op FOMC-notulen",
-   "r": "opwaarts",
-   "breaking": false
-  },
   "Gold prices crash over 36% from Jan 2026 record high: Can rates bounce back in 2027? Forecast by expert": {
    "nl": "Goudprijzen crashen ruim 36% vanaf recordhoogte januari 2026: Kunnen koersen herstellen in 2027?",
    "r": "neerwaarts",
@@ -1211,11 +1231,6 @@
   },
   "Gold ETFs correct 29% from January peak. Should investors increase allocation or prepare for more volatili": {
    "nl": "Goud-ETF's corrigeren 29% vanaf piek in januari. Moeten beleggers allocatie verhogen of zich voorbereiden op meer volatiliteit?",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Gold and silver price today, December 28: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other...": {
-   "nl": "Goud- en zilverprijs vandaag, 28 december: Check koersen van 24K, 22K goud in Delhi, Mumbai, Kolkata...",
    "r": "neutraal",
    "breaking": false
   },
@@ -1249,6 +1264,11 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold prices fall again": {
+   "nl": "Goudprijzen dalen opnieuw",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Gold lost about 18% of its value over the year — why even the escalation of international conflicts is not saving the metal": {
    "nl": "Goud verloor ongeveer 18% van zijn waarde over het jaar — waarom zelfs de escalatie van internationale conflicten het metaal niet redt",
    "r": "neutraal",
@@ -1274,11 +1294,6 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold prices fall to 15-month low": {
-   "nl": "Goudprijzen dalen naar een dieptepunt in 15 maanden",
-   "r": "neerwaarts",
-   "breaking": false
-  },
   "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers vs Joyalukkas December 30, Wednesday: How much does 22k gold cost": {
    "nl": "Goudprijs vandaag Tanishq vs Malabar vs Kalyan Jewellers vs Joyalukkas 30 december, woensdag: Hoeveel kost 22k goud",
    "r": "neutraal",
@@ -1286,6 +1301,11 @@
   },
   "Gold reserves by country: Top 20 countries with the most gold in 2026": {
    "nl": "Goudreserves per land: Top 20 landen met het meeste goud in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata": {
+   "nl": "Goud- en zilverprijzen vandaag, 30 december: Bekijk detailhandelsprijzen van 24K, 22K goud, 999 zilver in Delhi, Mumbai en Kolkata",
    "r": "neutraal",
    "breaking": false
   },
@@ -1301,11 +1321,6 @@
   },
   "Evolution Mining (ASX:EVN): ASX 50 Gold Producer Takes Stock as Bullion Eases": {
    "nl": "Evolution Mining (ASX:EVN): ASX 50 goudproducent maakt balans op nu goudprijs daalt",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Gold Price on 29 December 2026": {
-   "nl": "Goudprijs op 29 december 2026",
    "r": "neutraal",
    "breaking": false
   },
@@ -1454,13 +1469,13 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold, Cuba and the Hidden Cost of U.S. Sanctions": {
-   "nl": "Goud, Cuba en de verborgen kosten van Amerikaanse sancties",
+  "Gold Rate Today in Noney (30 Dec 2026)": {
+   "nl": "Goudkoers vandaag in Noney (30 dec 2026)",
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Rate Today in Surguja (30 Dec 2026)": {
-   "nl": "Goudprijs vandaag in Surguja (30 dec 2026)",
+  "Gold, Cuba and the Hidden Cost of U.S. Sanctions": {
+   "nl": "Goud, Cuba en de verborgen kosten van Amerikaanse sancties",
    "r": "neutraal",
    "breaking": false
   },
@@ -1484,11 +1499,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold could rally 20% or tumble 15% in 2027: World Gold Council": {
-   "nl": "Goud kan 20% stijgen of 15% dalen in 2027: World Gold Council",
-   "r": "neutraal",
-   "breaking": false
-  },
   "Rand hits record correlation with gold prices": {
    "nl": "Rand bereikt recordcorrelatie met goudprijzen",
    "r": "neutraal",
@@ -1506,11 +1516,6 @@
   },
   "Gold price slips as US-Cuba conflict pushes yields higher": {
    "nl": "Goudprijs zakt nu het Amerikaans-Cubaans conflict de rente op obligaties opdrijft",
-   "r": "neerwaarts",
-   "breaking": true
-  },
-  "Today’s Gold Rate in India December 30: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru": {
-   "nl": "Goudprijs vandaag in India 30 december: goudprijzen gedaald in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
    "r": "neerwaarts",
    "breaking": true
   },
@@ -1562,6 +1567,11 @@
   "Gold and silver prices crash from January highs, banks forecast 2027 rebound": {
    "nl": "Goud- en zilverprijzen crashen vanaf januari-hoogtepunten, banken voorspellen herstel in 2027",
    "r": "neerwaarts",
+   "breaking": false
+  },
+  "VanEck Gold Miners ETF (GDX.P) | Stock Price & Latest News": {
+   "nl": "VanEck Gold Miners ETF (GDX.P) | Aandelenkoers & het laatste nieuws",
+   "r": "neutraal",
    "breaking": false
   },
   "2027 Reversal of Fortune Potentially in Store for Gold & GDMN": {
@@ -1664,8 +1674,8 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "Franco-Nevada Corporation (TSX:FNV) Stock Advances as Gold Royalty Portfolio and Precious Metals Demand Support Growth Outlook": {
-   "nl": "Franco-Nevada Corporation (TSX:FNV) Aandeel Stijgt doordat Goudroyalty-portefeuille en Vraag naar Edelmetalen Groeivooruitzichten Ondersteunen",
+  "Agnico Eagle Mines (TSX:AEM) Stock Advances as Gold Production Strength and Precious Metal Demand Support Growth Outlook": {
+   "nl": "Aandeel Agnico Eagle Mines (TSX:AEM) stijgt dankzij sterke goudproductie en vraag naar edelmetalen die groeivooruitzichten ondersteunen",
    "r": "opwaarts",
    "breaking": false
   },
@@ -1679,8 +1689,8 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Platinum Soars 4%! Silver Prices Bounce, Can Gold Prices Hold $3,600? | Metals Minute Phil Streible": {
-   "nl": "Platina stijgt 4%! Zilverprijzen veren op, kunnen goudprijzen de $3.600 vasthouden? | Metals Minute Phil Streible",
+  "Gold Rate Today in North West Delhi (29 Dec 2026)": {
+   "nl": "Goudkoers vandaag in Noordwest-Delhi (29 dec 2026)",
    "r": "neutraal",
    "breaking": false
   },
@@ -1709,11 +1719,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory": {
-   "nl": "Goud daalt nu aanhoudende Amerikaanse inflatie verwachtingen voor verdere renteverhogingen door de Fed verhoogt",
-   "r": "neerwaarts",
-   "breaking": false
-  },
   "Gold Prices In Freefall? Emkay Warns Of More Downside As Dollar, Fed Turn Against Bullion": {
    "nl": "Goudprijzen in vrije val? Emkay waarschuwt voor meer neerwaarts risico nu dollar en Fed zich tegen goud keren",
    "r": "neerwaarts",
@@ -1721,11 +1726,6 @@
   },
   "Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates": {
    "nl": "Goudprijs vooruitblik 2027: Prijzen kunnen nieuwe recordhoogtes bereiken naarmate de Amerikaanse Fed geen ruimte meer heeft om de rente te verhogen",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Alamos Gold Inc. (AGI.P) | Stock Price & Latest News": {
-   "nl": "Alamos Gold Inc. (AGI.P) | Aandelenkoers & laatste nieuws",
    "r": "neutraal",
    "breaking": false
   },
@@ -1749,11 +1749,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold and Silver Rate Today, 29 December 2026: Gold Rises by ₹730, Silver Jumps 1.60% in Delhi": {
-   "nl": "Goud- en zilverkoers vandaag, 29 december 2026: Goud stijgt met ₹730, zilver springt 1,60% in Delhi",
-   "r": "opwaarts",
-   "breaking": true
-  },
   "Will gold hit new lows next year? The verdict from precious metals giants: endure the first half, then await a V-shaped rebound.": {
    "nl": "Bereikt goud volgend jaar nieuwe dieptepunten? Het oordeel van de edelmetaalgiganten: doorsta de eerste helft, wacht dan op een V-vormig herstel.",
    "r": "neutraal",
@@ -1769,6 +1764,11 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold Risks Worst Year Since 2013 As Bitcoin Faces Second Annual Loss": {
+   "nl": "Goud riskeert slechtste jaar sinds 2013 terwijl Bitcoin voor tweede jaarlijks verlies staat",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Precious metals open higher as gold, silver rebound in Indian markets": {
    "nl": "Edelmetalen openen hoger nu goud en zilver herstellen op Indiase markten",
    "r": "opwaarts",
@@ -1778,6 +1778,11 @@
    "nl": "Goudfutures klimmen naar 1,25 Lakh roepie per 10 gram door sterke spotvraag; zilver stijgt",
    "r": "opwaarts",
    "breaking": true
+  },
+  "$SPDR Gold ETF (GLD.US)$ slowly falling again.": {
+   "nl": "$SPDR Gold ETF (GLD.US)$ zakt langzaam weer.",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Gold rebounds 0.7% but heads for biggest annual loss since 2013": {
    "nl": "Goud herstelt 0,7% maar is op weg naar grootste jaarlijkse verlies sinds 2013",
@@ -1839,18 +1844,23 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Digital Gold Price, GOLD Price, Live Charts, and Marketcap": {
+   "nl": "Digitale goudprijs, GOUD-prijs, live grafieken en marktkapitalisatie",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Gold rises as US dollar rally pauses": {
    "nl": "Goud stijgt terwijl rally van de Amerikaanse dollar pauzeert",
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold price in India: Rates on December 29": {
-   "nl": "Goudprijs in India: Tarieven op 29 december",
+  "TRX Gold Corp (Pre-Reincorporation) (TRG0.D) | Stock Price & Latest News": {
+   "nl": "TRX Gold Corp (vóór herincorporatie) (TRG0.D) | Aandelenkoers & het laatste nieuws",
    "r": "neutraal",
    "breaking": false
   },
-  "Pantoro Gold Ltd (PNTOF.PK) | Stock Price & Latest News": {
-   "nl": "Pantoro Gold Ltd (PNTOF.PK) | Aandelenkoers & Laatste Nieuws",
+  "Gold price in India: Rates on December 29": {
+   "nl": "Goudprijs in India: Tarieven op 29 december",
    "r": "neutraal",
    "breaking": false
   },
@@ -1869,9 +1879,9 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold falls as dollar firms, traders eye Fed minutes": {
-   "nl": "Goud daalt nu dollar verstevigt, handelaren kijken naar Fed-notulen",
-   "r": "neerwaarts",
+  "Gold, silver prices today, 29 December Tuesday: 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others": {
+   "nl": "Goud- en zilverprijzen vandaag, dinsdag 29 december: 24K, 22K goud, 999 zilverkoersen in Delhi, Mumbai, Kolkata en andere",
+   "r": "neutraal",
    "breaking": false
   },
   "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control": {
@@ -1886,11 +1896,6 @@
   },
   "Standard Chartered sees gold averaging $4,500 in early 2027, but headwinds remain": {
    "nl": "Standard Chartered ziet goud gemiddeld op $4.500 in begin 2027, maar tegenwind blijft",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Gold Rate Today in Ashoknagar (29 Dec 2026)": {
-   "nl": "Goudkoers vandaag in Ashoknagar (29 dec 2026)",
    "r": "neutraal",
    "breaking": false
   },
@@ -1964,6 +1969,11 @@
    "r": "opwaarts",
    "breaking": false
   },
+  "Gold falls as dollar firms, traders eye Fed minutes": {
+   "nl": "Goud daalt nu dollar verstevigt, handelaren kijken naar Fed-notulen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Gold slides below US$3,600 as traders bet on higher US rates": {
    "nl": "Goud glijdt onder de 3.600 dollar nu handelaren wedden op hogere Amerikaanse rentes",
    "r": "neerwaarts",
@@ -1992,6 +2002,11 @@
   "Gold, Silver Retreat as Dollar Strengthens and Rate Bets Rise - News and Statistics": {
    "nl": "Goud en zilver trekken zich terug nu dollar versterkt en renteverwachtingen stijgen - Nieuws en statistieken",
    "r": "neerwaarts",
+   "breaking": false
+  },
+  "Rimrock Gold Corp (RMRK.PK) | Stock Price & Latest News": {
+   "nl": "Rimrock Gold Corp (RMRK.PK) | Aandelenkoers & het laatste nieuws",
+   "r": "neutraal",
    "breaking": false
   },
   "SPDR Gold ETF Options Spot-On: On December 28th, 267.18K Contracts Were Traded, With 4.46 Million Open Interest": {
@@ -2026,11 +2041,6 @@
   },
   "Goldman Sachs offers clear advice to gold investors for 2027": {
    "nl": "Goldman Sachs biedt duidelijk advies aan goudbeleggers voor 2027",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Gold Finder Resources Ltd. (GLDFF.PK) | Stock Price & Latest News": {
-   "nl": "Gold Finder Resources Ltd. (GLDFF.PK) | Aandelenkoers & laatste nieuws",
    "r": "neutraal",
    "breaking": false
   },
@@ -2119,19 +2129,14 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold price in Pakistan extends losing streak as global rates fall": {
-   "nl": "Goudprijs in Pakistan zet daling voort door dalende mondiale tarieven",
-   "r": "neerwaarts",
+  "Alma Gold Inc (ALGLF.PK) | Stock Price & Latest News": {
+   "nl": "Alma Gold Inc (ALGLF.PK) | Aandelenkoers & het laatste nieuws",
+   "r": "neutraal",
    "breaking": false
   },
   "AI Data Centers Could Drive a Silver Demand Surge and Precious Metals Shortages": {
    "nl": "AI-datacenters kunnen zorgen voor een stijging van de vraag naar zilver en tekorten aan edelmetalen",
    "r": "opwaarts",
-   "breaking": false
-  },
-  "Hanking Gold International Ltd (6CH.F) | Stock Price & Latest News": {
-   "nl": "Hanking Gold International Ltd (6CH.F) | Aandelenkoers & laatste nieuws",
-   "r": "neutraal",
    "breaking": false
   },
   "Bengaluru Bullion Rates Dec 28: Gold & Silver Prices": {
@@ -2164,11 +2169,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "List shows 10 ETFs with highest 3-year returns going into 2027 | ICICI Pru Gold ETF ranks 4th at 25.25% | Inshorts": {
-   "nl": "Lijst toont 10 ETF's met hoogste 3-jaarsrendement voorafgaand aan 2027 | ICICI Pru Gold ETF staat 4e met 25,25% | Inshorts",
-   "r": "opwaarts",
-   "breaking": false
-  },
   "Gold Tumbles After Trump Announces Strikes On Cuba": {
    "nl": "Goud keldert nadat Trump aanvallen op Cuba aankondigt",
    "r": "neerwaarts",
@@ -2191,11 +2191,6 @@
   },
   "Gold, silver prices open lower in India as final trading week of 2026 begins": {
    "nl": "Goud- en zilverprijzen openen lager in India nu laatste handelsweek van 2026 begint",
-   "r": "neerwaarts",
-   "breaking": false
-  },
-  "Gold Nears Worst Year Since 2013 As Bitcoin Faces Second Down Year": {
-   "nl": "Goud nadert slechtste jaar sinds 2013 terwijl Bitcoin voor tweede opeenvolgende jaar op verlies staat",
    "r": "neerwaarts",
    "breaking": false
   },
@@ -2239,13 +2234,18 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold and Silver Prices Edge Lower Across Indian Bullion Markets, Dulling Precious Metals’ Shine": {
-   "nl": "Goud- en zilverprijzen dalen licht op Indiase markten, glans van edelmetalen neemt af",
+  "Gold and silver prices decline again, bringing fresh relief to buyers": {
+   "nl": "Goud- en zilverprijzen dalen opnieuw, wat voor verlichting zorgt bij kopers",
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold and silver prices decline again, bringing fresh relief to buyers": {
-   "nl": "Goud- en zilverprijzen dalen opnieuw, wat voor verlichting zorgt bij kopers",
+  "Gold falls 1.3%, on track for its worst year since 2013": {
+   "nl": "Goud daalt met 1,3%, op koers voor slechtste jaar sinds 2013",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold and Silver Prices Edge Lower Across Indian Bullion Markets, Dulling Precious Metals’ Shine": {
+   "nl": "Goud- en zilverprijzen dalen licht op Indiase markten, glans van edelmetalen neemt af",
    "r": "neerwaarts",
    "breaking": false
   },
@@ -2318,6 +2318,11 @@
    "nl": "Goudprijsdaling veroorzaakt margin calls op de Indiase goudleningenmarkt van 100 miljard dollar",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Gold edges lower as Middle East conflict fuels rate hike expectations": {
+   "nl": "Goud zakt iets lager doordat conflict in Midden-Oosten renteverhogingsverwachtingen aanwakkert",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Gold Price Forecast 2027: UBS, Goldman Sachs See $5,000 Upside Target on Stronger Demand - News by FX Leaders": {
    "nl": "Goudprijsverwachting 2027: UBS en Goldman Sachs voorzien koersdoel van $5.000 door grotere vraag - Nieuws van FX Leaders",
@@ -2393,8 +2398,8 @@
   },
   "2026-12-30": {
    "score": 44,
-   "usd": 3566.7,
-   "eur": 3361.97
+   "usd": 3558.4,
+   "eur": 3352.72
   }
  }
 }

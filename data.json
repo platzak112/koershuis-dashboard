@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:50+01:00",
+ "updated": "2026-12-30T11:24+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -438,6 +438,12 @@
    "score": 77,
    "brent": 85.85,
    "wti": 77.73
+  },
+  {
+   "t": "2026-12-30T11:24+01:00",
+   "score": 75,
+   "brent": 85.28,
+   "wti": 77.28
   }
  ],
  "candles": [
@@ -1033,18 +1039,18 @@
    "d": "2026-12-30",
    "o": 87.04,
    "h": 87.14,
-   "l": 85.72,
-   "c": 85.85
+   "l": 85.11,
+   "c": 85.28
   }
  ],
  "correctie": {
-  "brent": -0.01,
-  "wti": 0.0
+  "brent": -0.09,
+  "wti": -0.04
  },
  "last": {
-  "score": 77,
-  "brent": 85.85,
-  "wti": 77.73,
+  "score": 75,
+  "brent": 85.28,
+  "wti": 77.28,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -2199,6 +2205,16 @@
    "bron": "OilPrice.com",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T10:57+01:00",
+   "ronde": "2026-12-30T11:24+01:00",
+   "tekst": "Olienieuws: Verkopers van ruwe olie drukken door nadat API een opbouw van 8,5 miljoen vaten meldt",
+   "bron": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREZyTk5pa0dnczU1VFJoc3dyNEFfeEtWT3B0R2ZmUlpEN1pyWWt6T29zaDZ6SUdYNjdLYUo0WVBpeDdmLXhqRzB5cUpxU04wMGZwS0wxaE5VNVo2V1lQaGd5OWJSSzBpeUd1UEtMeGI4Yk1HUWJqMTc2aFBfaG93OXhxYnJBT3lBb09Pb0VSWUxsQ2lPUFotSEhDLUxFbVNfRzRfR3pVdVRuZE53UGh4NlRVSS0yMjZDdXlFVGFmdldZVWpZ?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   }
@@ -4992,6 +5008,16 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX09QdW13ZEotXzM1VTVSNlpOa3IzS0NvX1pMRzA5U182TVFMUlFKaTlyN0ljNlAtWXQtaXRBY2JjUVlRb2NBZ25pNEkxZ19VNDdrUlpXMEhhby1jYVNsVHlwOTBQMHU4UGt6TjEzbWQ2V1ItNUlrT1pYN2dmSlY4cjBGRGdLaHU2Ny13LVc2Zkl2N3Nz?oc=5",
    "bull": false,
    "breaking": true
+  },
+  {
+   "t": "2026-12-30T10:57+01:00",
+   "ronde": "2026-12-30T11:24+01:00",
+   "tekst": "Olienieuws: Verkopers van ruwe olie drukken door nadat API een opbouw van 8,5 miljoen vaten meldt",
+   "bron": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREZyTk5pa0dnczU1VFJoc3dyNEFfeEtWT3B0R2ZmUlpEN1pyWWt6T29zaDZ6SUdYNjdLYUo0WVBpeDdmLXhqRzB5cUpxU04wMGZwS0wxaE5VNVo2V1lQaGd5OWJSSzBpeUd1UEtMeGI4Yk1HUWJqMTc2aFBfaG93OXhxYnJBT3lBb09Pb0VSWUxsQ2lPUFotSEhDLUxFbVNfRzRfR3pVdVRuZE53UGh4NlRVSS0yMjZDdXlFVGFmdldZVWpZ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -10991,6 +11017,71 @@
    "nl": "Olieprijzen stijgen licht doordat aanvallen op Straat van Hormuz risico's voor Golfaanbod in de schijnwerpers houden",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Brent declines as US crude stocks rise": {
+   "nl": "Brent daalt naarmate de Amerikaanse voorraden ruwe olie stijgen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST Commodities Prediction Market": {
+   "nl": "Brent ruwe olieprijs op 31 dec 2026 om 17:00 EST Grondstoffen Voorspellingsmarkt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Cuban Refineries Barely Functioning": {
+   "nl": "Cubaanse raffinaderijen functioneren nauwelijks",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US oil stockpiles rise, pushing global oil prices lower": {
+   "nl": "Amerikaanse olievoorraden stijgen, wat de wereldwijde olieprijzen omlaag duwt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Iran Says Two More Oil Tankers Exploded Near the Strait of Hormuz": {
+   "nl": "Iran zegt dat er nog twee olietankers zijn geëxplodeerd nabij de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Nasdaq 100, USD/JPY and Brent Crude Technical Analysis": {
+   "nl": "Nasdaq 100, USD/JPY en Brent ruwe olie technische analyse",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil News: Crude Oil Sellers Press After API Reports 8.5 Million-Barrel Build": {
+   "nl": "Olienieuws: Verkopers van ruwe olie drukken door nadat API een opbouw van 8,5 miljoen vaten meldt",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Prices Retreat Despite Fresh Houthi Strikes": {
+   "nl": "Olieprijzen trekken zich terug ondanks nieuwe Houthi-aanvallen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Five new tankers ablaze in Hormuz after following US instructions: Iran's naval forces": {
+   "nl": "Vijf nieuwe tankers in brand in Hormuz na het opvolgen van Amerikaanse instructies: Iraanse marine",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys": {
+   "nl": "Roepie stevent af op slechtste reeks in 25 jaar nu raffinaderijen weer dollars kopen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil extends losses as US inventory build deepens pressure on crude prices": {
+   "nl": "Olie vergroot verliezen naarmate Amerikaanse voorraadopbouw druk op olieprijzen verhoogt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "NGL Energy Partners Unloads Grand Mesa Pipeline, Exits Crude Oil Logistics for Pure-Play Water Focus": {
+   "nl": "NGL Energy Partners verkoopt Grand Mesa-pijpleiding en verlaat logistiek van ruwe olie voor focus op zuiver water",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "The Oil and Gas Market in Africa: Size, Players, Rules and Outlook in 2026": {
+   "nl": "De olie- en gasmarkt in Afrika: omvang, spelers, regels en vooruitzichten in 2026",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -11035,9 +11126,9 @@
    "wti": 79.26
   },
   "2026-12-30": {
-   "score": 77,
-   "brent": 85.85,
-   "wti": 77.73
+   "score": 75,
+   "brent": 85.28,
+   "wti": 77.28
   }
  }
 }
