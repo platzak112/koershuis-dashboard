@@ -378,7 +378,7 @@ body>header>*{pointer-events:auto}
 // Pijltjes: naar het scherm erboven of eronder. "Ik wil klant worden": naar het contactformulier.
 document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener('click',function(){var doel=document.getElementById(k.dataset.doel);
  if(!doel.offsetHeight)doel=document.getElementById(k.closest('.scherm').id==='s1'?'s3':'s1');
- doel.scrollIntoView({behavior:'smooth'})})});
+ if(window.naarScherm)naarScherm(doel);else doel.scrollIntoView({behavior:'smooth'})})});
 // Vegen op telefoon en tablet: er schuift niets met de vinger mee. Een veeg gaat precies een stap
 // verder, zodat de pagina nooit halverwege blijft hangen. Ook klapt de browserbalk zo niet in.
 (function(){
@@ -399,17 +399,20 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
  function dichtst(l,y){var n=0;l.forEach(function(x,i){if(Math.abs(x-y)<Math.abs(l[n]-y))n=i});return n}
  // Dezelfde soepele scroll als de pijltjes: de telefoon schuift zelf, niet een eigen teller per beeld.
  function schuif(doel){
-  var mijn=++beweging,t0=Date.now();
-  bezig=true;
+  var mijn=++beweging,vorige=pager.scrollTop,stil=Date.now();
+  bezig=true;clearTimeout(wacht);
   pager.scrollTo({top:doel,behavior:'smooth'});
   (function wachten(){
    if(mijn!==beweging)return;
-   if(Math.abs(pager.scrollTop-doel)<2){bezig=false;return}
-   // onderbroken (bijvoorbeeld door een tik): alsnog netjes op een scherm zetten
-   if(Date.now()-t0>1200){bezig=false;setTimeout(rechtzetten,50);return}
+   var y=pager.scrollTop;
+   if(Math.abs(y-doel)<2){bezig=false;return}
+   if(y!==vorige){vorige=y;stil=Date.now()}
+   // blijft hij staan (bijvoorbeeld door een tik): alsnog netjes op een scherm zetten; zolang hij beweegt niet ingrijpen
+   if(Date.now()-stil>600){bezig=false;setTimeout(rechtzetten,50);return}
    requestAnimationFrame(wachten);
   })();
  }
+ window.naarScherm=function(s){schuif(s.offsetTop-schermen()[0].offsetTop)};
  function typt(){return /INPUT|TEXTAREA/.test(document.activeElement&&document.activeElement.tagName)}
  // Is een scherm toch hoger dan het beeld, dan krimpt het pand of de straat, zodat er niets te scrollen valt.
  function passend(){
@@ -447,7 +450,8 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
   var z=schermen(),l=z.map(function(s){return s.offsetTop-z[0].offsetTop});huidig=dichtst(l,pager.scrollTop);
   clearTimeout(wacht);wacht=setTimeout(rechtzetten,200);
  },{passive:true});
- pager.addEventListener('focusout',function(){setTimeout(rechtzetten,350)});
+ // alleen na typen (toetsenbord weg), niet als een pijltje of knop de aandacht verliest
+ pager.addEventListener('focusout',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))setTimeout(rechtzetten,350)});
  addEventListener('resize',function(){
   passend();
   var z=schermen();
