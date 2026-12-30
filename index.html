@@ -344,16 +344,18 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
   return l;
  }
  function dichtst(l,y){var n=0;l.forEach(function(x,i){if(Math.abs(x-y)<Math.abs(l[n]-y))n=i});return n}
+ // Dezelfde soepele scroll als de pijltjes: de telefoon schuift zelf, niet een eigen teller per beeld.
  function schuif(doel){
-  var van=pager.scrollTop,t0=null,mijn=++beweging;
+  var mijn=++beweging,t0=Date.now();
   bezig=true;
-  requestAnimationFrame(function stap(t){
+  pager.scrollTo({top:doel,behavior:'smooth'});
+  (function wachten(){
    if(mijn!==beweging)return;
-   if(t0===null)t0=t;
-   var p=Math.min(1,(t-t0)/420);
-   pager.scrollTop=van+(doel-van)*(1-Math.pow(1-p,3));
-   if(p<1)requestAnimationFrame(stap);else bezig=false;
-  });
+   if(Math.abs(pager.scrollTop-doel)<2){bezig=false;return}
+   // onderbroken (bijvoorbeeld door een tik): alsnog netjes op een scherm zetten
+   if(Date.now()-t0>1200){bezig=false;setTimeout(rechtzetten,50);return}
+   requestAnimationFrame(wachten);
+  })();
  }
  function typt(){return /INPUT|TEXTAREA/.test(document.activeElement&&document.activeElement.tagName)}
  // Is een scherm toch hoger dan het beeld, dan krimpt het pand of de straat, zodat er niets te scrollen valt.
