@@ -512,5 +512,14 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
  });
 })();
 </script>
+<script>
+// desktop: de invoervelden op scherm 3 zijn even breed als de knoppen op scherm 2
+(function(){
+ var f=document.getElementById('contact'),k=document.querySelector('.knoppen'),breed=matchMedia('(min-width:900px)');
+ function zet(){f.style.maxWidth=breed.matches&&k.offsetWidth?k.offsetWidth+'px':''}
+ zet();addEventListener('load',zet);addEventListener('resize',zet);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(zet);
+})();
+</script>
 </body>
 </html>
