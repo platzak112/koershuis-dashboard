@@ -489,6 +489,19 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
    .then(function(){clearTimeout(klok);knop.textContent=label;knop.style.minWidth='';knop.disabled=false});
  });
 })();
+// Laptop met een laag scherm: past scherm 3 niet, dan wordt de straat iets kleiner.
+// (Op telefoons en tablets doet "passend" hierboven dat al.)
+(function(){
+ if(document.documentElement.classList.contains('veeg'))return;
+ var rit=document.getElementById('rit'),s=document.getElementById('s3'),pager=document.getElementById('pager');
+ function zet(){
+  rit.style.height='';
+  var teveel=s.offsetHeight-pager.clientHeight;
+  if(teveel>0)rit.style.height=Math.max(90,rit.offsetHeight-teveel)+'px';
+ }
+ zet();addEventListener('load',zet);addEventListener('resize',zet);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(zet);
+})();
 // De rit: de auto staat stil in het midden, de straat schuift van rechts naar links.
 (function(){
  var PERIODE=5760,VOOR=500,HOOG=1315,PX=65,AANZET=1.6,STOP=3;
