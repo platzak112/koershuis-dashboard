@@ -293,7 +293,7 @@ body>header>*{pointer-events:auto}
 <main class="start" id="pager">
 <div class="scherm" id="s1">
 <div class="laag welkom">
-<div class="merkbeeld"><img class="beeldmerk licht" src="beeldmerk-licht.svg?v=2" width="1020" height="1384" alt="Het Koershuis"></div>
+<div class="merkbeeld"><img class="beeldmerk licht" src="beeldmerk-licht.svg?v=3" width="1020" height="1384" alt="Het Koershuis"></div>
 <div>
 <p>Hier volg je de olie-, goud- en bitcoinmarkt op één plek: de koers, het nieuws dat ertoe doet, het sentiment en de technische analyse.</p>
 <p>Rustig en overzichtelijk, zodat je in één oogopslag ziet hoe de markt ervoor staat.</p>
@@ -483,7 +483,7 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
  maat();new ResizeObserver(maat).observe(rit);
  new MutationObserver(maakStrook).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
  new IntersectionObserver(function(l){zichtbaar=l[l.length-1].isIntersecting;if(!zichtbaar&&klaarzetten)klaarzetten()},{root:document.getElementById('pager')}).observe(rit);
- fetch('straat.svg?v=10').then(function(r){return r.text()}).then(function(t){bron=t;maakStrook()});
+ fetch('straat.svg?v=11').then(function(r){return r.text()}).then(function(t){bron=t;maakStrook()});
  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
  // Eén ronde: 3 seconden stil voor het Koershuis, rustig optrekken, rijden en weer afremmen.
  var klok=0,vorige=null,NADEREN=5; // bij binnenkomst rijdt de auto al en stopt hij na zoveel seconden voor het Koershuis

@@ -119,6 +119,7 @@ Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap
 
 De stijlgids staat in `stijlgids.pdf` (openbaar op de site, zonder link in het menu). De losse bestanden (PNG, SVG, PDF) staan in `huisstijl/`, met een downloadpagina. Niet aanpassen tenzij de gebruiker daar om vraagt.
 
+- Op het balkon van het pand staat "k." (met punt), overal waar het pand voorkomt.
 - Het pand is het logo en blijft altijd heel: geen uitsnedes. Enige uitzondering is de omslagfoto met alleen de daklijn.
 - De naam hetkoershuis. is 40% van de pandbreedte, ook in posters en reclame.
 - Crème is de standaard, groen de variant. Geen kaders, zegels of versieringen.
