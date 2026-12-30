@@ -273,39 +273,18 @@ body>header>*{pointer-events:auto}
  #contact label{margin-top:7px}
  #contact textarea{height:34px}
 }
-/* desktop: teksten 30% groter, knoppen 20% groter */
-@media (min-width:900px){
- .welkom p{font-size:18.2px}
- .dak h2.serif,.dak.contact h2.serif{font-size:54.6px}
- .dak p{font-size:18.2px;margin:16px 0 32px}
- #s2 .knoppen,#s2 .scheiding,#s2 .klant{width:92.3%;margin-left:auto;margin-right:auto}
- .knoppen{gap:14px}
- .knoppen a,.klant,#contact button{font-size:18.2px;padding:15px 17px;border-radius:12px}
- #contact{max-width:600px}
- #contact label{font-size:18.2px}
- #contact input,#contact textarea{font-size:20.8px;border-radius:12px}
- #contact textarea{height:104px}
- #melding{font-size:17px;min-height:24px}
- .menu{width:290px}
- .menu a{font-size:18.2px}
-}
-/* lucht op desktop: de witruimte groeit mee met de hoogte van het scherm, zodat elk scherm blijft passen */
+/* lucht op desktop: meer witruimte, die meegroeit met de hoogte van het scherm zodat elk scherm blijft passen */
 @media (min-width:900px){
  .welkom{gap:130px}
  .welkom p{line-height:1.9;margin-bottom:24px}
  .dak p{margin:clamp(14px,2.8vh,30px) 0 clamp(24px,5.4vh,60px)}
  .knoppen{gap:clamp(14px,2.2vh,22px)}
  .scheiding{margin:clamp(24px,4.6vh,48px) 0}
- /* bij 700px hoog compact; alles daarboven wordt deels aan lucht gegeven (de factoren samen ruim onder 0,65, de rest is voor de straat) */
- .dak.contact{padding-top:clamp(36px,calc(36px + (100vh - 700px)*0.08),72px);padding-bottom:clamp(4px,calc(4px + (100vh - 700px)*0.02),30px)}
- .dak.contact h2.serif{font-size:clamp(44px,calc(44px + (100vh - 700px)*0.025),54.6px)}
- #contact{margin-top:clamp(18px,calc(18px + (100vh - 700px)*0.08),54px);gap:clamp(2px,calc(2px + (100vh - 700px)*0.008),9px)}
- #contact label{margin-top:clamp(8px,calc(8px + (100vh - 700px)*0.035),22px)}
+ .dak.contact{padding-top:clamp(48px,calc(48px + (100vh - 820px)*0.08),84px);padding-bottom:clamp(12px,calc(12px + (100vh - 820px)*0.02),36px)}
+ #contact{margin-top:clamp(32px,calc(32px + (100vh - 820px)*0.08),68px);gap:clamp(4px,calc(4px + (100vh - 820px)*0.008),10px)}
+ #contact label{margin-top:clamp(13px,calc(13px + (100vh - 820px)*0.035),27px)}
  #contact label:first-of-type{margin-top:0}
- #contact input,#contact textarea{padding:clamp(5px,calc(5px + (100vh - 700px)*0.012),12px) 14px}
- #contact textarea{height:clamp(60px,calc(60px + (100vh - 700px)*0.16),130px)}
- #contact button{margin-top:clamp(10px,calc(10px + (100vh - 700px)*0.045),28px)}
- #contact button{padding-top:15px;padding-bottom:15px}
+ #contact button{margin-top:clamp(12px,calc(12px + (100vh - 820px)*0.045),30px)}
 }
 </style>
 </head>
