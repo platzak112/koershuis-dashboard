@@ -106,7 +106,7 @@ Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap
 
 ## Agenda marktmomenten
 
-- Elk moment is een link (↗, nieuw tabblad) naar de bijbehorende pagina op Investing.com (`AGENDA_PAGINA` per dashboard). Heeft een moment daar geen eigen pagina, dan de algemene koerspagina (goud of bitcoin).
+- Elk moment is een link (↗, nieuw tabblad) naar de bijbehorende pagina op het Nederlandse nl.investing.com (`AGENDA_PAGINA` per dashboard). Heeft een moment daar geen eigen pagina, dan de algemene koerspagina (goud of bitcoin).
 
 ## Overig
 

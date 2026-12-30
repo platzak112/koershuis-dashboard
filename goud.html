@@ -360,7 +360,7 @@ function agendaMomenten(nu){const uit=[];
  const op=uit.filter(m=>m[0]>nu).sort((a,b)=>a[0]-b[0]);
  return op.filter((m,i)=>!/fixing/.test(m[1])||op.findIndex(x=>/fixing/.test(x[1]))===i);}
 // Elk marktmoment opent de bijbehorende pagina op Investing.com.
-const AGENDA_PAGINA=[[/werkloosheid/,'https://www.investing.com/economic-calendar/initial-jobless-claims-294'],[/banenrapport/,'https://www.investing.com/economic-calendar/nonfarm-payrolls-227'],[/CFTC/,'https://www.investing.com/economic-calendar/cftc-gold-speculative-positions-1618'],[/fixing/,'https://www.investing.com/currencies/xau-usd'],[/./,'https://www.investing.com/commodities/gold']];
+const AGENDA_PAGINA=[[/werkloosheid/,'https://nl.investing.com/economic-calendar/initial-jobless-claims-294'],[/banenrapport/,'https://nl.investing.com/economic-calendar/nonfarm-payrolls-227'],[/CFTC/,'https://nl.investing.com/economic-calendar/cftc-gold-speculative-positions-1618'],[/fixing/,'https://nl.investing.com/currencies/xau-usd'],[/./,'https://nl.investing.com/commodities/gold']];
 function agendaItem(naam,binnen){const p=AGENDA_PAGINA.find(x=>x[0].test(naam));return p?`<li><a href="${p[1]}" target="_blank" rel="noopener">${binnen}</a></li>`:`<li>${binnen}</li>`}
 function agenda(){const nu=Date.now(),tz='Europe/Amsterdam';
  const li=agendaMomenten(nu).map(([t,n,ver])=>{const m=Math.floor((t-nu)/60000),d=Math.floor(m/1440),u=Math.floor(m%1440/60);
