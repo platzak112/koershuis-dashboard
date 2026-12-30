@@ -435,6 +435,19 @@ function zetPrijs(el_,tekst,waarde,beweeg){
   if(p<1)el_._raf=requestAnimationFrame(stap)};
  stap(performance.now());
 }
+// Score en balk tellen op dezelfde manier op als de prijs (variant A): vanaf net onder de stand, 1,6 s, rustig uitlopend.
+window.telScore=function(){
+ const big=document.querySelector('.sent .big'),bar=document.querySelector('.sent .bar i');
+ if(!big||big.dataset.score===undefined)return;
+ const doel=+big.dataset.score,zet=v=>big.textContent=Math.round(v)+' / 100';
+ cancelAnimationFrame(big._raf);big.style.fontVariantNumeric='tabular-nums';
+ if(bar){bar.getAnimations().forEach(a=>a.cancel());bar.style.transition='none';bar.style.left=doel+'%'}
+ if(document.hidden||matchMedia('(prefers-reduced-motion: reduce)').matches){zet(doel);return}
+ if(bar)bar.animate([{left:'0%'},{left:doel+'%'}],{duration:1600,easing:'cubic-bezier(.22,1,.36,1)'});
+ let t0=null;
+ const stap=t=>{if(t0===null)t0=t;const p=Math.max(0,Math.min(1,(t-t0)/1600));zet(doel*(.97+.03*(1-Math.pow(1-p,3))));if(p<1)big._raf=requestAnimationFrame(stap)};
+ stap(performance.now());
+};
 window.rolOpbouw=function(){document.querySelectorAll('.two section>div').forEach(x=>{if(x.dataset.t!==undefined)zetPrijs(x,x.dataset.t,0,'opbouw')})};
 function prijsBlokken(beweeg){
  const d=data.last;if(!d)return;
@@ -467,7 +480,7 @@ function render(){
  prijsBlokken();
  const h=[...document.querySelectorAll('h2')].find(x=>x.textContent.startsWith('Sentiment:')),sec=h.parentElement;
  h.textContent='Sentiment: '+(d.score<45?'bearish':d.score>55?'bullish':'neutraal');
- const big=sec.querySelector('.big');big.textContent=d.score+' / 100';
+ const big=sec.querySelector('.big');big.textContent=d.score+' / 100';big.dataset.score=d.score;
  sec.querySelector('.bar i').style.left=d.score+'%';
  const diff=prev?now.score-prev.score:0;
  const chg=big.nextElementSibling;chg.className='';if(prev){chg.textContent='Laatste 24 uur: ';const val=el('b',(diff>0?'+':diff<0?'−':'')+Math.abs(diff)+' punten ('+pct(now.score,prev.score)+')',diff<0?'dn':diff>0?'up':'');chg.appendChild(val);}else{chg.textContent='Geen meting van vóór vandaag om mee te vergelijken.';}
@@ -496,7 +509,7 @@ function render(){
  meerLaden(ul,10);
  try{localStorage.setItem('gezien-btc',JSON.stringify([...new Set([...(gezien||[]),...getoond])].slice(-600)))}catch(e){}
 }
-btn.hidden=false;setTimeout(()=>{try{render();rolOpbouw()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.innerHTML='<span class="laatste-meting">Laatste meting: '+nl(data.updated)+'</span>';document.documentElement.classList.remove('wacht');document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;li.style.animationDelay=Math.min(i*60,900)+'ms';li.classList.add('go');});},0);
+btn.hidden=false;setTimeout(()=>{try{render();rolOpbouw();telScore()}catch(e){st.textContent='Weergave mislukt: '+e.message}updateAnalysis();if(!st.textContent&&data.updated)st.innerHTML='<span class="laatste-meting">Laatste meting: '+nl(data.updated)+'</span>';document.documentElement.classList.remove('wacht');document.querySelectorAll('section').forEach(x=>{x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});document.querySelectorAll('ul.tl li').forEach((li,i)=>{li.classList.remove('go');void li.offsetWidth;li.style.animationDelay=Math.min(i*60,900)+'ms';li.classList.add('go');});},0);
 const BASE_LAST='2026-12-17';const CANDLES_DONE=new Set();
 function checkCandle(base,d,v){if(!/^\d{4}-\d{2}-\d{2}$/.test(d||''))return'ongeldige datum';if(d<=base)return'dag bestaat al';if(!Array.isArray(v)||v.length!==4||v.some(x=>typeof x!=='number'||!isFinite(x)))return'geen 4 geldige getallen';const[o,h,l,c]=v;if(!(l<=o&&o<=h&&l<=c&&c<=h))return'waarden kloppen niet';return null;}
 function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).forEach(c=>{if(CANDLES_DONE.has(c.d))return;CANDLES_DONE.add(c.d);k.push([c.o,c.h,c.l,c.c]);L.push([c.o,c.h,c.l,c.c]);});}
@@ -527,7 +540,7 @@ btn.onclick=async function(){
  if(vers&&vers.last&&vers.hist&&vers.items)data=Object.assign({},data,vers,{candles:DATA.candles});
  var liveOk=live&&isFinite(live.usd)&&isFinite(live.eur)&&live.usd>0&&live.eur>0;
  if(liveOk){data.last=Object.assign({},data.last,{usd:live.usd,eur:live.eur});}
- try{render();rolOpbouw()}catch(e){st.textContent='Weergave mislukt: '+e.message;btn.disabled=false;return;}
+ try{render();rolOpbouw();telScore()}catch(e){st.textContent='Weergave mislukt: '+e.message;btn.disabled=false;return;}
  st.innerHTML=(liveOk?'<span class="laatste-meting">Ververst: '+nl(new Date())+'</span>':'Koersen niet live op te halen; laatste bekende koersen getoond.');
  btn.disabled=false;
 };
@@ -556,47 +569,23 @@ setTimeout(toonPrijs,4000);
 <script>
 (function(){
  var btn=document.getElementById('rf'); if(!btn)return;
- var bar=document.querySelector('.sent .bar i');
- function big(){return document.querySelector('.sent .big');}
- function show(v){var e=big(); if(e)e.textContent=Math.round(v)+' / 100'; if(bar)bar.style.left=v+'%';}
- function cur(){var e=big(); var m=e&&e.textContent.match(/(\d+)/); return m?+m[1]:0;}
- function anim(from,to){var ms=1000,t0=null;if(bar)bar.style.transition='none';
-  function step(t){if(t0===null)t0=t;var p=Math.min(1,(t-t0)/ms);show(from+(to-from)*p);if(p<1)requestAnimationFrame(step);}
-  requestAnimationFrame(step);}
- // bij openen van de pagina: van 0 naar de laatst bekende score
- var started=false;
- var fallback=cur();
- show(0);
- var poll=setInterval(function(){
-  if(!started && !btn.hidden){started=true;clearInterval(poll);
-   setTimeout(function(){var target=cur()||fallback;show(0);anim(0,target);},400);}
- },200);
- // bij vernieuwen: blokken bewegen direct, score pas na afloop van 0 naar de nieuwe waarde
+ // bij vernieuwen: blokken bewegen opnieuw zodra de gegevens er zijn (de score telt mee via telScore)
  btn.addEventListener('click',function(){
   var wait=setInterval(function(){
    if(!btn.disabled){clearInterval(wait);
     document.querySelectorAll('section').forEach(function(s){s.classList.remove('go');void s.offsetWidth;s.classList.add('go');});
     document.querySelectorAll('ul.tl li').forEach(function(li,i){li.classList.remove('go');void li.offsetWidth;setTimeout(function(){li.classList.add('go')},60*i);});
-    var after=cur();
-    show(0);anim(0,after);
    }
   },300);
  });
 })();
 </script><script>
 (function(){
- var run=0;
  function opbouw(){
-  var mijn=++run;
   if(window.rolOpbouw)rolOpbouw();
   document.querySelectorAll('section').forEach(function(x){x.classList.remove('go');void x.offsetWidth;x.classList.add('go');});
   document.querySelectorAll('ul.tl li').forEach(function(li,i){li.classList.remove('go');void li.offsetWidth;li.style.animationDelay=Math.min(i*60,900)+'ms';li.classList.add('go');});
-  var big=document.querySelector('.sent .big'),bar=document.querySelector('.sent .bar i');
-  var doel=window.DATA&&DATA.last?DATA.last.score:null; if(!big||doel===null)return;
-  var t0=null;
-  function toon(v){big.textContent=Math.round(v)+' / 100';if(bar){bar.style.transition='none';bar.style.left=v+'%';}}
-  toon(0);
-  requestAnimationFrame(function stap(t){if(mijn!==run)return;if(t0===null)t0=t;var p=Math.min(1,(t-t0)/1000);toon(doel*p);if(p<1)requestAnimationFrame(stap);});
+  if(window.telScore)telScore();
  }
  document.getElementById('thema').addEventListener('click',function(){
   var h=document.documentElement,t=h.getAttribute('data-theme')==='light'?'dark':'light';
