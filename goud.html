@@ -163,7 +163,7 @@ header{z-index:30}
 button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;padding:6px 11px!important;border-radius:9px}
 /* goud heeft centen erbij: op telefoons iets kleiner, zodat het bedrag in het blok past */
 @media(max-width:899px){.two .big{font-size:min(28px,6.4vw)}}
-.two section>div{font-variant-numeric:tabular-nums}.vak{display:inline-block;white-space:pre}.vak.cijfer{width:1ch;text-align:center}.woord{display:inline-block;white-space:nowrap}
+.wachtprijs .two section>div{visibility:hidden}.two section>div{font-variant-numeric:tabular-nums}.vak{display:inline-block;white-space:pre}.vak.cijfer{width:1ch;text-align:center}.woord{display:inline-block;white-space:nowrap}
 </style>
 <style>
 /* titelregel: titel op één lijn met Vernieuwen, LIVE eronder */
@@ -407,6 +407,8 @@ hertekenNaLayout();
 const btn=document.getElementById('rf'),st=document.getElementById('st');
 
 let data=DATA;
+// De prijsblokken blijven leeg tot de live koers er is (zie toonPrijs).
+document.documentElement.classList.add('wachtprijs');
 const nl=t=>new Date(t).toLocaleString('nl-NL',{timeZone:'Europe/Amsterdam',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 const pct=(a,b)=>{const v=(a-b)/b*100;return(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1).replace('.',',')+'%'};
 const usd=v=>'$'+v.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -545,7 +547,7 @@ btn.onclick=async function(){
 // Semi-live: alleen de twee prijsblokken, elke 10 seconden. goud.json (vorig slot, contract) eens per 5 minuten.
 var basis=null,basisTijd=0,bezig=false;
 async function liveKoers(){
- if(bezig||btn.disabled||document.hidden)return;
+ if(bezig||btn.disabled||document.hidden&&!document.documentElement.classList.contains('wachtprijs'))return;
  bezig=true;
  try{
   if(Date.now()-basisTijd>3e5){var v=await fetch('goud.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null});if(v&&v.last){basis=v;basisTijd=Date.now()}}
@@ -562,7 +564,11 @@ async function liveKoers(){
 }
 setInterval(liveKoers,10000);
 document.addEventListener('visibilitychange',liveKoers);
-setTimeout(liveKoers,2500);
+// Bij het laden: eerst de live koers ophalen en dan pas de prijs tonen, zodat hij meteen klopt.
+// Komt er binnen 4 seconden niets, dan de laatste meting.
+function toonPrijs(){const h=document.documentElement;if(!h.classList.contains('wachtprijs'))return;h.classList.remove('wachtprijs');rolOpbouw()}
+liveKoers().then(toonPrijs);
+setTimeout(toonPrijs,4000);
 })();
 </script>
 <script>
