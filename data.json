@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:31+01:00",
+ "updated": "2026-12-30T21:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -460,6 +460,12 @@
   {
    "t": "2026-12-30T20:31+01:00",
    "score": 72,
+   "brent": 84.61,
+   "wti": 76.63
+  },
+  {
+   "t": "2026-12-30T21:00+01:00",
+   "score": 71,
    "brent": 84.61,
    "wti": 76.63
   }
@@ -1066,7 +1072,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 72,
+  "score": 71,
   "brent": 84.61,
   "wti": 76.63,
   "brentSlot": 87.18,
@@ -2372,6 +2378,26 @@
    "tekst": "Ruslands grootste Arctische LNG-fabriek vertraagt vóór EU-verbod",
    "bron": "Crude Oil Prices Today | OilPrice.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHRGaldHbHl1Ymd0QlAtX0VSbTVOMTVBOURpcFpEVmFKV3d3ekNtVUo2RFg1SFRtQ1ZTNXRLYkpDVGRrNnN1b3pFZHRFQ0xxclpheHZnS0JsSEVJZjdVRVUwY2NHTjFCdVA2WTdoWXBzZ0RLbkNrOVNueHVqWWt6SlZVQkxydnVwc0w4aXpwRnI0UGh4aXVyV2QzMU1od9IBowFBVV95cUxPaVRTTXNsVlphOHVEdGpHTHhBOXNmRVNYY0NnSVBDQmVCNlBIemUxYjIyeWdYUmM2S1pQakRaTWhGWHV5SzNnRVg4eGFlRHpYNkhKTjlCX1hjU2ZvRXZhYWRxckRqUEN2b0F6aTcybjR1UmRiem1YR0lWOXRkNkRpbUJCemFNRFpucGhKMU5HMHhfRk5wdXlDVF9ZQVBmT19NSXdZ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T19:42+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "EIA: Amerikaanse olievooraad bereikt hoogtepunt in 4 maanden doordat raffinaderijen productie verlagen",
+   "bron": "Quantum Commodity Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjVIVTdKV2QwZjFJbEl3dzhuVFlvNDRveHZVN2VqRFNSTGd5MXZ6Y3c4aEI2THlaeDVUdHRCcUlqWGxNUlNIV21FQ2ZxV1h4VDcyMWVEenhDUnZxRE1oeTFGcE43aVJTUlVKaVBsNERqcndJQTFjZTFjY3Z3dTh4bkQyc2FIcHNGcU0tS0RxMFJfV05qd2pmWjhzMFZGbDgtYVU4?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T20:33+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "EIA: Amerikaanse raffineringscapaciteit daalt met 225.000 vaten per dag",
+   "bron": "Oil & Gas Journal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjZNV1ZGNW04TWtPQlRvN1ZxX3gzemM1cHdfWkFqTlpidkhubkRSUlNKVDB6ZThmZTVCRWRFTE5uQ1NWVEd3Y3dJcGhKdHU5amplYzdORkhWSDlXelo5WkdQNWR2QTNzXzBCb2d2QXJvYXlaYk1mNFU1ZnN3ZDZ5RVN0NHFhRWg0UVlxNUpnRXBjMjRmOGZKTEhPVkd6cjVZbi1zNnJfMmNMUQ?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -5451,6 +5477,16 @@
    "breaking": true
   },
   {
+   "t": "2026-12-30T19:42+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "EIA: Amerikaanse olievooraad bereikt hoogtepunt in 4 maanden doordat raffinaderijen productie verlagen",
+   "bron": "Quantum Commodity Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjVIVTdKV2QwZjFJbEl3dzhuVFlvNDRveHZVN2VqRFNSTGd5MXZ6Y3c4aEI2THlaeDVUdHRCcUlqWGxNUlNIV21FQ2ZxV1h4VDcyMWVEenhDUnZxRE1oeTFGcE43aVJTUlVKaVBsNERqcndJQTFjZTFjY3Z3dTh4bkQyc2FIcHNGcU0tS0RxMFJfV05qd2pmWjhzMFZGbDgtYVU4?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-30T19:43+01:00",
    "ronde": "2026-12-30T20:31+01:00",
    "tekst": "Brent-olie noteert lager door Amerikaanse olievooraadopbouw te midden van aanhoudende spanningen in West-Azië",
@@ -5474,6 +5510,54 @@
    "tekst": "Olieprijzen dalen met meer dan 2% doordat stijgende Amerikaanse voorraden de markten onder druk zetten",
    "bron": "Oil & Gas 360",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUVBM2RVbEVMZFBVcnVPa2hCRTJjSjk0UlBrUXozd1Vuck9ER2FNNmRVMFBhTlFqUjBRTHB2U2E4Z0JPNDhlZkszSEpVYWY0UzlWRnJjVEJEMjN4cWxJd2pIQUpjY2ZJUDNpTGVTRzdQR01mWHJNNTFvdnFvaEYzbnZWSGd2aHgxd3RsN1lZSDBaSTdIQjFJUEptQXd0bllBd1E?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-30T20:33+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "EIA: Amerikaanse raffineringscapaciteit daalt met 225.000 vaten per dag",
+   "bron": "Oil & Gas Journal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjZNV1ZGNW04TWtPQlRvN1ZxX3gzemM1cHdfWkFqTlpidkhubkRSUlNKVDB6ZThmZTVCRWRFTE5uQ1NWVEd3Y3dJcGhKdHU5amplYzdORkhWSDlXelo5WkdQNWR2QTNzXzBCb2d2QXJvYXlaYk1mNFU1ZnN3ZDZ5RVN0NHFhRWg0UVlxNUpnRXBjMjRmOGZKTEhPVkd6cjVZbi1zNnJfMmNMUQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T20:37+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "Suikerprijzen dalen door zwakte in de Braziliaanse real en ruwe olie",
+   "bron": "Barchart.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTgtX2VzSENKdVVwcWIwZXBhT25VRF96SUMzaGl1b0lUVWtidFNIVnlwVzN6cjFnSW9kS3QzWVNUaHEwaHp2WGx2a3dHYXd1cTB5Znd6b0YxaDNZNGdVYzNsUmIwMkhMV0dnRVAzTkNwVVZqNUFVOENIaThHNWNCN2JDellSSzhURDR6MjkyV0JCUVdrLXZDZ25lYkV6dDBKTFpETmdsVmJ2MmJlakE?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-30T20:45+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "Stijging Amerikaanse voorraden veroorzaakt daling van 2% in olie, nu Cubaanse knelpunten nog een potentiële bron van tegenwind zijn",
+   "bron": "Ship & Bunker",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObmdENTVuYzd4Wm1weUJSd1NRSmxWNHFrcEJkVXZZVnp0Njl5eFhDYUR5YmlpbUpkdFJrSjNtQ2NBT05JenRzb3E0Zzd2S2dZcmlTY0V1dmhmM2NkbXg4SThnS0hWUVY2YTl0b3BPVmNGUXVxVDNDOUJqazZ1NEk2ekdOcU9lM2l4bXJTQ29FZG9GU1RSTmEzaG5WdUtwZVNfUXNrR193NFpERTFnakpzcDQ2bDNFMFFJTEF6dUltTWZfN1UxY014X1h2SDhDV1ltcE56bWNNVQ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-30T20:47+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "WTI ruwe olie contract voor februari sluit $2,57 of 3,3% lager op $76,36 per vat. Brent olie voor februari laatst gezien $2,29 of 2,6% lager op $87,08 per vat.",
+   "bron": "www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYjlXWlJRUWpRal8wNjdGdy15OERtTy1XMDNkWGFQYWpITFh1cThuQkc3QjZwSzFHV1NKNl95bV8wdEU5ZENtbGtrUnhQajhpdUpfRUljdDh3dkx2RFhmMk51c2dNNmpBdGpTS0tlVzh6X3F6cnlIT01MODBiUnBUZjFjbjF3cU5XQ3ZkUlYtSkFmbVdvMVZ0aVZfQ1BqRTdLSFVIRlo4cy1CdUJEWDdxX2gtNlRZRVFBY25LVENKYktTbDVlYnNWNnRDQnlTa3lvem13SUdoQ1kzSnVsbzdwbw?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-30T20:55+01:00",
+   "ronde": "2026-12-30T21:00+01:00",
+   "tekst": "CME: WTI ruwe olie futures dalen onder $77 door voorraadopbouw.",
+   "bron": "www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQLV83SWxqeWRESXo3dkNUdVZCdk9ONHhJdWNyWVB4WEFfOGJENzBTcDVKU0Z2QlZObFVxRFBFLXl6VTR1alA5a3pRUVhXTEdYQ2xqdGZQYWVQbTVCNTZPMWxFbVRsZUg5MkZMazZFeVN0dDVRWHUzZGEtQjNlUm1yY0dJbEZkSE92TkNua1RScnRQLVhXX0QzRVJ0N1hiTjVXLWVwSFk0LXhha2lGWjBtcGV4dlNZWHp5d0FPb3dqV0dZUHo0M3VGODJZNTczZDFNbWswZGVlM2JyZklGeHdqUWU4NXRKaEtVcHAxLUVocE1ZdF9LckxhdWFoZmJqSEV2N3JicWwta3VROGdPTGo0bzVmOFZmN2R2UVdQU1hVbjJMUQ?oc=5",
    "bull": false,
    "breaking": true
   }
@@ -12091,6 +12175,66 @@
    "nl": "Indiase import van Russische olie stijgt naar 2,66 miljoen vaten per dag, 40% hoger dan in mei te midden van onzekerheid rond Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "China’s Diesel Exports Set for 40% Jump in January": {
+   "nl": "Chinese diesel-export op weg naar sprong van 40% in januari",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "CME : WTI Crude Oil futures drop below $77 on inventory build.": {
+   "nl": "CME: WTI ruwe olie futures dalen onder $77 door voorraadopbouw.",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil down 3% as US inventories rise, prices still up sharply for year": {
+   "nl": "Olie 3% omlaag door stijgende Amerikaanse voorraden, prijzen nog steeds flink hoger voor het jaar",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "February WTI Crude Oil Contract Settles Down $2.57, or 3.3%, at $76.36 per Barrel. February Brent Oil Last Seen Down $2.29, or 2.6%, at $87.08 per Barrel.": {
+   "nl": "WTI ruwe olie contract voor februari sluit $2,57 of 3,3% lager op $76,36 per vat. Brent olie voor februari laatst gezien $2,29 of 2,6% lager op $87,08 per vat.",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "U.S. Inventory Rise Causes 2% Drop In Oil, As Cuban Chokeholds Still A Potential Source Of Headwinds": {
+   "nl": "Stijging Amerikaanse voorraden veroorzaakt daling van 2% in olie, nu Cubaanse knelpunten nog een potentiële bron van tegenwind zijn",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Sugar Prices Fall on Weakness in the Brazilian Real and Crude Oil": {
+   "nl": "Suikerprijzen dalen door zwakte in de Braziliaanse real en ruwe olie",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "EIA: US refinery rates fall 225,000 b/d": {
+   "nl": "EIA: Amerikaanse raffineringscapaciteit daalt met 225.000 vaten per dag",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "U.S. crude oil stockpiles rise by 5 million barrels, defying forecasts of a decline": {
+   "nl": "Amerikaanse olievoorraden stijgen met 5 miljoen vaten, trotseren voorspellingen van een daling",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "EIA: US crude stocks hit 4-mth high as refiners reduce runs": {
+   "nl": "EIA: Amerikaanse olievooraad bereikt hoogtepunt in 4 maanden doordat raffinaderijen productie verlagen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "WTI falls for fifth straight day as US crude stockpiles surge": {
+   "nl": "WTI daalt voor vijfde achtereenvolgende dag nu Amerikaanse olievoorraden pieken",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Prices Fall Over 1% as US Crude Inventories Rise": {
+   "nl": "Olieprijzen dalen ruim 1% door stijgende Amerikaanse olievoorraden",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil falls more than 2% on rising U.S. inventories": {
+   "nl": "Olie daalt meer dan 2% door stijgende Amerikaanse voorraden",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -12135,7 +12279,7 @@
    "wti": 79.26
   },
   "2026-12-30": {
-   "score": 72,
+   "score": 71,
    "brent": 84.61,
    "wti": 76.63
   }
