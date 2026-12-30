@@ -42,7 +42,7 @@ Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap
 1. Het beeldmerk (pand) met het tekstlogo eronder op 40% van de pandbreedte (zoals de stijlgids), plus de welkomsttekst (desktop ernaast, mobiel eronder). Geen titel "Welkom bij".
 2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag in een van onze dashboards." en drie secundaire knoppen (alleen een rand, geen achtergrond) "Olie (Brent/WTI)", "Goud" en "Bitcoin", onder elkaar. Daaronder een lijntje van 1px en de groene volkleurknop "Ik wil klant worden", die naar het contactformulier (scherm 3) schuift.
 3. Titel "Neem contact met ons op.", formulier (labels "Volledige naam:", "E-mailadres:" en "Bericht:" boven het veld, knop "Verstuur bericht"), daaronder de animatie: de kleine auto blijft in het midden op de stoep, de straat schuift van rechts naar links en de auto stopt 3 seconden voor het koershuis. Bij binnenkomst op scherm 3 rijdt hij al (en staat na 5 seconden voor het koershuis). De dashboardknoppen op scherm 2 zijn even breed als de titel. Precies 5 gebouwen (van links naar rechts: bakkerij, koershuis, boekhandel, café, kerk; alleen in de animatie is de gevelnaam van het koershuis even groot als de andere) in koershuisstijl, direct op de stoep; geen weg, bomen of vliegtuig. De onderkant van de stoep is de onderkant van de pagina.
-   Het formulier heeft nog geen ontvangstadres (`ADRES` in `index.html`); zolang dat leeg is meldt het dat er niets verzonden is.
+   Het formulier opent het mailprogramma van de bezoeker met het bericht aan `ADRES` (in `index.html`); de bezoeker drukt daar zelf op verzenden.
 
 ## Indeling
 

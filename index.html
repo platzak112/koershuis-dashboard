@@ -397,9 +397,10 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
   if(!typt())pager.scrollTop=schermen[huidig].offsetTop-schermen[0].offsetTop;
  });
 })();
-// Contactformulier. Zolang er geen ontvangstadres is, wordt er niets verstuurd en zegt de pagina dat ook.
+// Contactformulier. Opent het mailprogramma van de bezoeker met het bericht aan ADRES.
+// (Het adres staat in twee delen, zodat spamrobots het minder makkelijk oppikken.)
 (function(){
- var ADRES='';
+ var ADRES=['kevinammerlaan','hotmail.com'].join('@');
  var f=document.getElementById('contact'),m=document.getElementById('melding');
  f.addEventListener('submit',function(e){
   e.preventDefault();
