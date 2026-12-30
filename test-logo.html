@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Test - lijnen van het logo</title>
+<style>
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#FFEADB;color:#1C4F3C;font:450 14px/1.4 "Wix Madefor Text",system-ui,sans-serif}
+.balk{display:flex;gap:6px;padding:8px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid #1C4F3C}
+.balk button{font:inherit;font-weight:700;min-width:44px;padding:8px 12px;border-radius:10px;border:1px solid #1C4F3C;background:transparent;color:#1C4F3C;cursor:pointer}
+.balk button[aria-pressed="true"]{background:#1C4F3C;color:#FFEADB}
+#naam{width:100%;text-align:center}
+iframe{flex:1;border:0;width:100%}
+</style>
+</head>
+<body>
+<div class="balk" id="balk"><div id="naam"></div></div>
+<iframe id="kijk" title="Startpagina"></iframe>
+<script>
+(function(){
+var soorten=[
+ ['Nu','Zoals het nu online staat (lijnen 2,3 keer dikker)',null,false],
+ ['A','Originele lijnen, zelfde formaat','origineel',false],
+ ['B','Lijnen iets dikker dan origineel (1,5 keer)','iets-dikker',false],
+ ['C','Originele lijnen, zo groot mogelijk (zonder tekst)','origineel',true]
+];
+var kijk=document.getElementById('kijk'),balk=document.getElementById('balk'),kies=1;
+soorten.forEach(function(v,i){var k=document.createElement('button');k.textContent=v[0];k.onclick=function(){kies=i;laad()};balk.insertBefore(k,document.getElementById('naam'))});
+function laad(){
+ [].forEach.call(balk.querySelectorAll('button'),function(k,i){k.setAttribute('aria-pressed',i===kies)});
+ document.getElementById('naam').textContent=soorten[kies][0]+': '+soorten[kies][1];
+ kijk.src='index.html?proef='+kies+'&t='+Date.now();
+}
+kijk.onload=function(){
+ var d=kijk.contentDocument;if(!d||!d.querySelector('.beeldmerk'))return;
+ var v=soorten[kies];
+ if(v[2]){d.querySelector('.beeldmerk.licht').src='testlogo/'+v[2]+'-licht.svg';d.querySelector('.beeldmerk.donker').src='testlogo/'+v[2]+'-donker.svg'}
+ if(v[3]){var st=d.createElement('style');st.textContent='.welkom p,.welkom>div:not(.merkbeeld){display:none}.welkom .beeldmerk{height:min(82vh,134vw)!important;height:min(82dvh,134vw)!important;max-width:none}.welkom{padding-left:0;padding-right:0}';d.head.appendChild(st)}
+};
+laad();
+})();
+</script>
+</body>
+</html>
