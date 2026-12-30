@@ -440,12 +440,10 @@ function prijsBlokken(beweeg){
  const d=data.last;if(!d)return;
  document.querySelectorAll('.two section').forEach((c,i)=>{const v=i?d.eur:d.usd,b=i?d.eurSlot:d.usdSlot,x=c.children[2],geld=n=>(i?'€':'$')+n.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});zetPrijs(c.children[1],geld(v),v,beweeg,true);zetPrijs(x,(v>=b?'▲ ':'▼ ')+pct(v,b)+' ('+(v>b?'+':v<b?'−':'')+geld(Math.abs(v-b))+')',v-b,beweeg);x.className=v>=b?'up':'dn'});
 }
-// Nieuw geladen berichten schuiven na elkaar open.
+// Nieuw geladen berichten komen na elkaar rustig van onderen omhoog.
 function schuifUit(lijst){
  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
- lijst.forEach((li,i)=>{const s=getComputedStyle(li),h=li.offsetHeight+'px';li.style.boxSizing='border-box';li.style.overflow='hidden';
-  const a=li.animate([{height:'0px',paddingTop:'0px',paddingBottom:'0px',borderTopWidth:'0px',opacity:0,transform:'translateY(-10px)'},{height:h,paddingTop:s.paddingTop,paddingBottom:s.paddingBottom,borderTopWidth:s.borderTopWidth,opacity:1,transform:'none'}],{duration:520,delay:i*70,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'});
-  a.onfinish=()=>{li.style.boxSizing='';li.style.overflow=''};});
+ lijst.forEach((li,i)=>li.animate([{opacity:0,transform:'translateY(28px)'},{opacity:1,transform:'none'}],{duration:560,delay:i*90,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'}));
 }
 // Mobiel: per 10 berichten; de knop toont hoeveel er nog zijn.
 function meerLaden(ul,tot){
