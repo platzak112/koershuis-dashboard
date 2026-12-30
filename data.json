@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:00+01:00",
+ "updated": "2026-12-30T21:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -468,6 +468,12 @@
    "score": 71,
    "brent": 84.61,
    "wti": 76.63
+  },
+  {
+   "t": "2026-12-30T21:30+01:00",
+   "score": 69,
+   "brent": 84.39,
+   "wti": 76.35
   }
  ],
  "candles": [
@@ -1063,8 +1069,8 @@
    "d": "2026-12-30",
    "o": 87.18,
    "h": 87.18,
-   "l": 84.61,
-   "c": 84.61
+   "l": 84.39,
+   "c": 84.39
   }
  ],
  "correctie": {
@@ -1072,9 +1078,9 @@
   "wti": 0.0
  },
  "last": {
-  "score": 71,
-  "brent": 84.61,
-  "wti": 76.63,
+  "score": 69,
+  "brent": 84.39,
+  "wti": 76.35,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -2399,6 +2405,16 @@
    "bron": "Oil & Gas Journal",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjZNV1ZGNW04TWtPQlRvN1ZxX3gzemM1cHdfWkFqTlpidkhubkRSUlNKVDB6ZThmZTVCRWRFTE5uQ1NWVEd3Y3dJcGhKdHU5amplYzdORkhWSDlXelo5WkdQNWR2QTNzXzBCb2d2QXJvYXlaYk1mNFU1ZnN3ZDZ5RVN0NHFhRWg0UVlxNUpnRXBjMjRmOGZKTEhPVkd6cjVZbi1zNnJfMmNMUQ?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T21:00+01:00",
+   "ronde": "2026-12-30T21:30+01:00",
+   "tekst": "Chinese diesel-export op koers voor stijging van 40% in januari",
+   "bron": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2lPTHl2RG1kWHFsdi1DZXNRRF9VWDlQVFZrRkRfbFNpcnViYWF1d3pQNTZ0ZUh3WlEtUTQ0UTFYck1sUWg2YnllSnZ2cWVGLW10ZVRvdzNQUHoxZzZ6blNSdExGMW9CcWJ6Zm9ZdzlobE9vaUIxUmhXVURYS0RWWVNBLUlSUHllajJnYnJVeU92MzRVYzhsTEFBZTfSAaIBQVVfeXFMT3RSaE1oOW9UMVh5akhvclpyakVkTjNlaFptYWpRVEN0UkVpV2xjc3dqeFBQczFlb3FDaTQtcGdZMGl1SFJyanhzNFJQM25kRzJVODJBMGRRQzJXb2NIMTlCU2Zib2EzZnZwYm9WcnVKckNkbmphdHFYaGd5N0lWUlhra1g0UVRWa25jVUF0NlpuTGdfU0VpRWp2ZXl2TERmSS1B?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   }
@@ -4181,6 +4197,15 @@
    "keus6": false
   },
   {
+   "t": "2026-12-28T18:18+01:00",
+   "ronde": "2026-12-30T21:30+01:00",
+   "tekst": "Trump valt Cuba aan; olieprijzen dalen voorlopig",
+   "bron": "Investor's Business Daily",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaC1zVFg1TDFIbVJkRl9ZT19aclBqMDgwSEpjRk9tZFNpZkR6cFpPX2JnUUZHNmllOTN3cGo0a1JEem5RM3M2akVMTTZMUmRMeVFfeU5sVnlYdGVxRTIwcTlOZ290OENnT1RKRE9LM2tHT0s0bGs0N2tZRkxsRFlwcm5SMlZOZXFPeEFyU1phRG9XNHo5OU5qemMtbVlIdkZq?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-28T18:26+01:00",
    "ronde": "2026-12-28T20:41+01:00",
    "tekst": "Olie duikelt na uitspraken van Trump over Iran: Brent-olie daalt naar decemberdieptepunten",
@@ -5524,6 +5549,15 @@
    "keus6": true
   },
   {
+   "t": "2026-12-30T20:33+01:00",
+   "ronde": "2026-12-30T21:30+01:00",
+   "tekst": "Olie breidt verliezen uit, WTI ruim 3% omlaag",
+   "bron": "Breakingthenews.net",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXF0YVhhQ0JFb3BYM2lhQURNUjRJLTY5cGY2OHdZbnAxd0FDaGoyS3NmN2xfNVVsQ3JkTFJKckN3UWc2QzE5eDJja2NEaFUxcURvNXBVbEZnWUVCWEhFdm5Qb2JOWEZlWTREcFF4Q0RaS1Y3ZlhrVGM4dnVWLVktS3J1RFBZUQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-30T20:37+01:00",
    "ronde": "2026-12-30T21:00+01:00",
    "tekst": "Suikerprijzen dalen door zwakte in de Braziliaanse real en ruwe olie",
@@ -5560,6 +5594,26 @@
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQLV83SWxqeWRESXo3dkNUdVZCdk9ONHhJdWNyWVB4WEFfOGJENzBTcDVKU0Z2QlZObFVxRFBFLXl6VTR1alA5a3pRUVhXTEdYQ2xqdGZQYWVQbTVCNTZPMWxFbVRsZUg5MkZMazZFeVN0dDVRWHUzZGEtQjNlUm1yY0dJbEZkSE92TkNua1RScnRQLVhXX0QzRVJ0N1hiTjVXLWVwSFk0LXhha2lGWjBtcGV4dlNZWHp5d0FPb3dqV0dZUHo0M3VGODJZNTczZDFNbWswZGVlM2JyZklGeHdqUWU4NXRKaEtVcHAxLUVocE1ZdF9LckxhdWFoZmJqSEV2N3JicWwta3VROGdPTGo0bzVmOFZmN2R2UVdQU1hVbjJMUQ?oc=5",
    "bull": false,
    "breaking": true
+  },
+  {
+   "t": "2026-12-30T21:00+01:00",
+   "ronde": "2026-12-30T21:30+01:00",
+   "tekst": "Chinese diesel-export op koers voor stijging van 40% in januari",
+   "bron": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2lPTHl2RG1kWHFsdi1DZXNRRF9VWDlQVFZrRkRfbFNpcnViYWF1d3pQNTZ0ZUh3WlEtUTQ0UTFYck1sUWg2YnllSnZ2cWVGLW10ZVRvdzNQUHoxZzZ6blNSdExGMW9CcWJ6Zm9ZdzlobE9vaUIxUmhXVURYS0RWWVNBLUlSUHllajJnYnJVeU92MzRVYzhsTEFBZTfSAaIBQVVfeXFMT3RSaE1oOW9UMVh5akhvclpyakVkTjNlaFptYWpRVEN0UkVpV2xjc3dqeFBQczFlb3FDaTQtcGdZMGl1SFJyanhzNFJQM25kRzJVODJBMGRRQzJXb2NIMTlCU2Zib2EzZnZwYm9WcnVKckNkbmphdHFYaGd5N0lWUlhra1g0UVRWa25jVUF0NlpuTGdfU0VpRWp2ZXl2TERmSS1B?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-30T21:14+01:00",
+   "ronde": "2026-12-30T21:30+01:00",
+   "tekst": "Olieprijzen gekelderd door sterke dollar en afnemende leveringszorgen",
+   "bron": "Barchart.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPejZYVlhKbVpjczgxOEtLeS1iSnZjT2NGWE9CS09oZmpzTURtUzlqN05TdXNWaW9ReGZMeTlNVC1tVnp6Y0t0YWpKb01HY0M4TXczam9PLTRFUEZfMDhsVGd0S2gwOTBRT0NSdHlVb0tTMDBLTFpLUnhqQTZ3dHRwWUdsaW5HRDBkX0N0bFJhRmRhUFdpcGRlWXZ5TUJxcWNMX01FUHNxVmtmdGZweG92WQ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
   }
  ],
  "interp": {
@@ -12235,6 +12289,56 @@
    "nl": "Olie daalt meer dan 2% door stijgende Amerikaanse voorraden",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Crude Prices Crushed as the Dollar Rallies and Supply Concerns Ease": {
+   "nl": "Olieprijzen gekelderd door sterke dollar en afnemende leveringszorgen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "China's Diesel Exports Set for 40% Jump in January": {
+   "nl": "Chinese diesel-export op koers voor stijging van 40% in januari",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil extends losses, WTI down over 3%": {
+   "nl": "Olie breidt verliezen uit, WTI ruim 3% omlaag",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "The Year in Oil & Gas: Global Shocks and Mexico's Reset": {
+   "nl": "Het jaar in olie en gas: wereldwijde schokken en de herstart van Mexico",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil rally, El Niño drive mixed price trends for Brazilian crops": {
+   "nl": "Olierally en El Niño zorgen voor gemengde prijstrends voor Braziliaanse gewassen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Energy Substantiation WTI Crude Oil Price in South Korean Won (WTIC/KRW): Live Chart & Market Cap": {
+   "nl": "Energieonderbouwing WTI ruwe olieprijs in Zuid-Koreaanse won (WTIC/KRW): live grafiek & marktkapitalisatie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Top India State Refiners Shift All Dollar Buying to Open Market": {
+   "nl": "Grote Indiase staatsraffinaderijen verplaatsen alle dollarankopen naar de open markt",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Opec": {
+   "nl": "Opec",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz": {
+   "nl": "Olieprijzen stijgen door nieuwe aanvallen op tankers in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Trump Strikes Cuba; Oil Prices Fall For Now": {
+   "nl": "Trump valt Cuba aan; olieprijzen dalen voorlopig",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -12279,9 +12383,9 @@
    "wti": 79.26
   },
   "2026-12-30": {
-   "score": 71,
-   "brent": 84.61,
-   "wti": 76.63
+   "score": 69,
+   "brent": 84.39,
+   "wti": 76.35
   }
  }
 }
