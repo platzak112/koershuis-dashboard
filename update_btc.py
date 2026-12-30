@@ -46,6 +46,18 @@ def gemini(prompt, want_json=True):
                 raise last
     raise last
 
+def herstel(rijen):
+    """Yahoo geeft soms (vooral voor de dag van vandaag) alleen een slotkoers en 0 voor open, hoog of laag.
+    Zo'n candle zou tot nul doorlopen: open wordt dan het vorige slot, hoog en laag volgen uit open en slot."""
+    vorige = None
+    for r in rijen:
+        if min(r["o"], r["h"], r["l"]) <= 0 < r["c"]:
+            if r["o"] <= 0:
+                r["o"] = vorige or r["c"]
+            r["h"] = max(r["h"], r["o"], r["c"])
+            r["l"] = min(v for v in (r["l"], r["o"], r["c"]) if v > 0)
+        vorige = r["c"]
+
 def candles(ticker):
     df = yf.download(ticker, period="4mo", interval="1d", progress=False, auto_adjust=False)
     df.columns = [c[0] if isinstance(c, tuple) else c for c in df.columns]
@@ -55,6 +67,7 @@ def candles(ticker):
         out.append({"d": idx.strftime("%Y-%m-%d"),
                     "o": round(float(row["Open"]), 2), "h": round(float(row["High"]), 2),
                     "l": round(float(row["Low"]), 2), "c": round(float(row["Close"]), 2)})
+    herstel(out)
     return out
 
 from urllib.parse import quote_plus
