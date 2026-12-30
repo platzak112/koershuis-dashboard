@@ -469,7 +469,7 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
  maat();new ResizeObserver(maat).observe(rit);
  new MutationObserver(maakStrook).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
  new IntersectionObserver(function(l){zichtbaar=l[l.length-1].isIntersecting;if(!zichtbaar&&klaarzetten)klaarzetten()},{root:document.getElementById('pager')}).observe(rit);
- fetch('straat.svg?v=5').then(function(r){return r.text()}).then(function(t){bron=t;maakStrook()});
+ fetch('straat.svg?v=6').then(function(r){return r.text()}).then(function(t){bron=t;maakStrook()});
  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
  // Eén ronde: 3 seconden stil voor het Koershuis, rustig optrekken, rijden en weer afremmen.
  var klok=0,vorige=null,NADEREN=5; // bij binnenkomst rijdt de auto al en stopt hij na zoveel seconden voor het Koershuis
