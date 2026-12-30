@@ -5,7 +5,7 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
 (function(){
  var SLEUTEL='overgang',ZACHT='cubic-bezier(.76,0,.24,1)';
  var rustig=matchMedia('(prefers-reduced-motion:reduce)').matches;
- var startpagina=!/(olie|bitcoin)(\.html)?$/.test(location.pathname);
+ var startpagina=!/(olie|goud|bitcoin)(\.html)?$/.test(location.pathname);
 
  // Alle maten in pixels van het zichtbare beeld: 100vh is op telefoons hoger dan wat je ziet,
  // waardoor de naam niet in het midden stond.
@@ -67,7 +67,7 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
  }
 
  // Vertrek: van de startpagina naar een dashboard, en van een dashboard naar de startpagina.
- var doelen=startpagina?'a[href="olie.html"],a[href="bitcoin.html"]':'a[href="index.html"]';
+ var doelen=startpagina?'a[href="olie.html"],a[href="goud.html"],a[href="bitcoin.html"]':'a[href="index.html"]';
  var bezig=false;
  document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest(doelen);

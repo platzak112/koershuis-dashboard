@@ -13,11 +13,12 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 - `worker.js`: Cloudflare Worker (staat niet in GitHub, draait bij Cloudflare op `hetkoershuis.replay-et.workers.dev`). Geeft live koersen van Brent en WTI terug voor de Vernieuwen-knop. Geen GitHub-token nodig.
 
 - `bitcoin.html`: Bitcoin-dashboard, zelfde opbouw en stijl als `index.html`. Leest `bitcoin.js` / `bitcoin.json`, gemaakt door `update_btc.py` (BTC-USD en BTC-EUR). Live koersen bij Vernieuwen komen van Coinbase.
-- In app-vorm op een iPhone vervaagt iOS de bovenrand: op alle drie de pagina's staat de kop daarom lager (klasse `ios-app` via `navigator.standalone`, gezet in `overgang.js`; `env(safe-area-inset-top)` is daar 0).
-- Menu linksboven (hamburger) op alle drie de pagina's: Het Koershuis (de startpagina), Oliedashboard, Bitcoin-dashboard.
+- `goud.html`: goud-dashboard, zelfde opbouw en stijl. Leest `goud.js` / `goud.json`, gemaakt door `update_goud.py` (zelfde nieuwsselectie als olie). Prijzen per troy ounce in USD en EUR; candles van het meest verhandelde COMEX-maandcontract (`GC??.CMX`), euro via `EURUSD=X`. Live koers van Coinbase (`XAU-USD`, `XAU-EUR`, spot); `correctie` rekent die om naar het contract. In het weekend "GESLOTEN".
+- In app-vorm op een iPhone vervaagt iOS de bovenrand: op alle pagina's staat de kop daarom lager (klasse `ios-app` via `navigator.standalone`, gezet in `overgang.js`; `env(safe-area-inset-top)` is daar 0).
+- Menu linksboven (hamburger) op alle pagina's: Het Koershuis (de startpagina), Oliedashboard, Gouddashboard, Bitcoin-dashboard. **Volgorde altijd: olie, goud, bitcoin.**
 - `overgang.js`: overgang van de startpagina naar een dashboard (knoppen en menu) en terug naar de startpagina (menu); van dashboard naar dashboard niet: een groen gordijn met een dak en "hetkoershuis." schuift omhoog en op het dashboard verder weg. Niet bij "beweging beperken". De kleur van het gordijn volgt het op de dashboards gekozen thema (groen bij licht, donkerblauw bij donker), ook van en naar de startpagina. Op de startpagina staat de hamburger vast bovenaan op alle drie de schermen.
 
-**Een wijziging aan opmaak of werking van het ene dashboard geldt ook voor het andere**, tenzij de gebruiker er één noemt.
+**Een wijziging aan opmaak of werking van het ene dashboard geldt ook voor de andere twee**, tenzij de gebruiker er één noemt.
 
 ## Regels die altijd gelden
 
@@ -39,13 +40,13 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root).
 Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap`, geen bolletjes (op telefoons beweegt er niets met de vinger mee: een veeg gaat precies één scherm verder; vrij scrollen of halverwege blijven hangen mag nooit, en de browserbalk klapt zo niet in), wel een rustig wippend pijltje: scherm 1 onderaan, scherm 2 boven en onder, scherm 3 alleen boven. Geen lijnen of vlakken. De startpagina is er **alleen in het lichte thema**, zonder themaschakelaar (de gebruiker wilde dat); de keuze op de dashboards (`thema` in `localStorage`) blijft daarbij bewaard. Hamburgermenu bovenaan het eerste scherm, **geen merknaam in de kop**.
 
 1. Het beeldmerk (pand) met het tekstlogo eronder op 40% van de pandbreedte (zoals de stijlgids), plus de welkomsttekst (desktop ernaast, mobiel eronder). Geen titel "Welkom bij".
-2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag." en twee groene volkleurknoppen "Brent / WTI" en "Bitcoin", onder elkaar.
+2. Gecentreerd: "Alle koersen onder één dak." (Source Serif Pro), "Bekijk de stand van vandaag in een van onze dashboards." en drie groene volkleurknoppen "Olie (Brent/WTI)", "Goud" en "Bitcoin", onder elkaar.
 3. Titel "Neem contact met ons op.", formulier (labels "Volledige naam:", "E-mailadres:" en "Bericht:" boven het veld, knop "Verstuur bericht"), daaronder de animatie: de kleine auto blijft in het midden op de stoep, de straat schuift van rechts naar links en de auto stopt 3 seconden voor het koershuis. Bij binnenkomst op scherm 3 rijdt hij al (en staat na 5 seconden voor het koershuis). De dashboardknoppen op scherm 2 zijn even breed als de titel. Precies 5 gebouwen (van links naar rechts: bakkerij, koershuis, boekhandel, café, kerk; alleen in de animatie is de gevelnaam van het koershuis even groot als de andere) in koershuisstijl, direct op de stoep; geen weg, bomen of vliegtuig. De onderkant van de stoep is de onderkant van de pagina.
    Het formulier heeft nog geen ontvangstadres (`ADRES` in `index.html`); zolang dat leeg is meldt het dat er niets verzonden is.
 
 ## Indeling
 
-- **Kop**: geen ondertitel. "Marktmonitor · Olie/Bitcoin" staat op één lijn met Vernieuwen, met daaronder een rustig pulserend groen bolletje (ronde puls) en "LIVE". Gewone tekst: geen rand, achtergrond of knopuitstraling. Bij olie zijn bolletje en tekst in het weekend grijs en stil, met "GESLOTEN" in plaats van "LIVE"; Bitcoin is altijd live.
+- **Kop**: geen ondertitel. "Marktmonitor · Olie/Goud/Bitcoin" staat op één lijn met Vernieuwen, met daaronder een rustig pulserend groen bolletje (ronde puls) en "LIVE". Gewone tekst: geen rand, achtergrond of knopuitstraling. Bij olie en goud zijn bolletje en tekst in het weekend grijs en stil, met "GESLOTEN" in plaats van "LIVE"; Bitcoin is altijd live.
 - **Mobiel** (onder 900px), van boven naar beneden: Brent en WTI, sentiment, technische analyse (grafiek), sentiment vs prijs, agenda marktmomenten.
 - **Desktop** (900px en breder), twee kolommen:
   - links: Brent en WTI naast elkaar, één grafiek met de knop om te wisselen, sentiment vs prijs, agenda;
@@ -95,7 +96,7 @@ Drie volle schermen (pager): het scrollen gebeurt binnen `main` met `scroll-snap
 
 ## Vernieuwen-knop
 
-- Semi-live prijzen: alleen de twee prijsblokken verversen vanzelf (olie elke 30 s via de Worker, Bitcoin elke 10 s via Coinbase), zonder tijdstip erbij; bij een wijziging telt het bedrag in 1,6 s rustig door naar de nieuwe stand (`zetPrijs`), zonder schuiven of oplichten (de gebruiker wilde het rustiger); niet in een verborgen tabblad, olie niet in het weekend. Bij laden, Vernieuwen en themawissel telt het op dezelfde manier op vanaf net onder de stand (`rolOpbouw`).
+- Semi-live prijzen: alleen de twee prijsblokken verversen vanzelf (olie elke 30 s via de Worker, goud en Bitcoin elke 10 s via Coinbase), zonder tijdstip erbij; bij een wijziging telt het bedrag in 1,6 s rustig door naar de nieuwe stand (`zetPrijs`), zonder schuiven of oplichten (de gebruiker wilde het rustiger); niet in een verborgen tabblad, olie niet in het weekend. Bij laden, Vernieuwen en themawissel telt het op dezelfde manier op vanaf net onder de stand (`rolOpbouw`).
 - Haalt `data.json` en de live koersen (Worker) op, tekent alles opnieuw met de opbouw-animatie. Maakt geen stempel meer aan.
 - De Worker geeft `BZ=F` en `CL=F`. `update.py` bewaart in `correctie` het verschil met het gekozen contract; de pagina telt dat bij de live prijs op. In het weekend zonder candle van vandaag wordt de live prijs niet gebruikt, zodat er niets verspringt.
 - "Sentiment vs prijs" toont dagstempels uit `data.json` (`dagen`): per Nederlandse kalenderdag de laatste meting van die dag (score, Brent, WTI), 14 dagen bewaard. De tabel toont alle handelsdagen van de laatste 7 kalenderdagen (vandaag meegeteld). Handelsdag = er is een Brent-candle, dus weekenden en feestdagen vallen vanzelf weg. Percentages vergelijken met de vorige handelsdag; zonder meting een streepje. Dezelfde data voor iedereen, geen `localStorage`. De stempels komen uit de automatische updates van GitHub.

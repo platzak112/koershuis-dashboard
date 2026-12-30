@@ -94,7 +94,6 @@ FEEDS = [("Google News", gnews(z), "") for z in [
     "site:reuters.com gold", "site:apnews.com gold", "site:cnbc.com gold", "site:bloomberg.com gold", "site:ft.com gold",
 ]] + [
     ("Bing News", "https://www.bing.com/news/search?q=gold+price&format=rss", ""),
-    ("Kitco", "https://www.kitco.com/news/category/commodities/gold/rss", "Kitco"),
 ]
 # Alleen koppen die over goud of de goudmarkt gaan (dus niet "Goldman" of "golden").
 GOUD = re.compile(r"\bgold\b(?![- ](medal|coast|glove|globe|cup))|\bbullion\b|\bxau\b|precious metal|\bcomex\b", re.I)
@@ -212,12 +211,12 @@ KOERSBERICHT = re.compile(
     r"(\bgoudprij(s|zen)\b|\bgoudkoers\b|\bspotgoud\b|\bprij(s|zen) van (het )?goud\b|"
     r"^(het )?goud\b(?!-| ?(reserve|voorraad|voorraden|mijn|import|export|vraag|aankoop|aankopen|productie)))"
     r".{0,60}?(\b(daal[td]|dalen|stijgt|stijgen|zakt|zakken|klimt|klimmen|springt|keldert|kelderen|wint|verliest|"
-    r"levert winst|trekt zich terug|op weg naar|raakt|hoger|lager|slot|sluit)\b|\d+([.,]\d+)?\s?%)", re.I)
+    r"levert winst|trekt zich terug|op weg naar|raakt|hoger|lager|omhoog|omlaag|slot|sluit)\b|\d+([.,]\d+)?\s?%)", re.I)
 
 # Beurzen, koersprognoses en opinie: nooit breaking nieuws.
 GEEN_NIEUWS = re.compile(
     r"\b(sensex|nifty|futures|analyse|opinie|terugblik|koersdoel)\b|\brs ?\d|"
-    r"goudprijs(prognose|verwachting|voorspelling)|goudtarie(f|ven) (van )?vandaag", re.I)
+    r"goudprij(s|zen) vandaag|goudprijs(prognose|verwachting|voorspelling)|goudtarie(f|ven) (van )?vandaag", re.I)
 
 def selecteer(archive):
     """Tweede selectie (veld "keus"): feitelijk nieuws dat voor de goudprijs telt. Niet samenvoegen tot verhalen:
