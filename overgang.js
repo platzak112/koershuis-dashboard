@@ -45,20 +45,27 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
   if(!d&&kleurStijl){kleurStijl.remove();kleurMeta.remove();kleurStijl=kleurMeta=null}
  }
 
+ // naGordijn(f): voert f uit zodra het gordijn helemaal weg is (zonder overgang meteen).
+ // De dashboards beginnen daarmee pas dan met opbouwen en tellen.
+ var voorbij=true,wachtenden=[];
+ window.naGordijn=function(f){if(voorbij)f();else wachtenden.push(f)};
+ function vrij(){if(voorbij)return;voorbij=true;wachtenden.splice(0).forEach(function(f){f()})}
+
  // Aankomst: kwamen we hier met de overgang, dan schuift het gordijn verder weg.
  var aankomst=null;
  try{aankomst=sessionStorage.getItem(SLEUTEL);sessionStorage.removeItem(SLEUTEL)}catch(e){}
  if(aankomst&&!rustig&&Date.now()-aankomst<5000){
   var g=gordijn();g.style.top='0px';g.style.transform=g.bedekt;document.documentElement.appendChild(g);balken(g);
+  voorbij=false;setTimeout(vrij,4000); // vangnet
   var open=false,openen=function(){
    if(open)return;open=true;
    setTimeout(function(){
-    if(!g.animate){g.remove();balken(null);return}
+    if(!g.animate){g.remove();balken(null);vrij();return}
     // Safari doet zelf even over de kleurwissel van de balken: daarom al terug terwijl het gordijn nog
     // onderweg is, zodat ze tegelijk met het gordijn klaar zijn.
     setTimeout(function(){balken(null)},480);
     naam(g).animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-30px)'}],{duration:380,easing:'ease-in',fill:'forwards'});
-    g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove()};
+    g.animate([{transform:g.bedekt},{transform:g.weg}],{duration:750,delay:120,easing:ZACHT,fill:'forwards'}).onfinish=function(){g.remove();vrij()};
    },220);
   };
   // de startpagina wacht op de tekeningen, de dashboards op de opbouw van de pagina
