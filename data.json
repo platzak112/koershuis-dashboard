@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:30+01:00",
+ "updated": "2026-12-31T09:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -604,6 +604,12 @@
   {
    "t": "2026-12-31T08:30+01:00",
    "score": 70,
+   "brent": 87.86,
+   "wti": 79.72
+  },
+  {
+   "t": "2026-12-31T09:00+01:00",
+   "score": 69,
    "brent": 87.86,
    "wti": 79.72
   }
@@ -1217,7 +1223,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 70,
+  "score": 69,
   "brent": 87.86,
   "wti": 79.72,
   "brentSlot": 84.32,
@@ -2634,6 +2640,26 @@
    "bron": "NewsCord",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONDlqM3ZzMVJMM3hFZkxIeVR6OVpQdG9BcU9QYVQzaDdxb2dxT09RdkotQXJqVEs2aXdzRlk3SHNxQi0wWHJteF9vN2oyTE1kbExvTkE2OUtxVndxSTdjOTBOWm1vSjNMZGtuY3VIZHFVOC0xVHdwVThnb2NjbjRwdEIxWEwzU2x5d0dUalFRaWJSRlRjR3pKbWlVOUJtTXI4OEF6bTAtSkdWTmduNDBfSElKMFZBVk5aT25YZjVubEJxRFByWWE0Y1ZkRFpJU0pLNWZNa3VTMEwyVjA?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T08:19+01:00",
+   "ronde": "2026-12-31T09:00+01:00",
+   "tekst": "Zeven olietankers raken mijnen en vlammen in brand in Straat van Hormuz: Iraanse staatsmedia",
+   "bron": "联合早报",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0UyWHFIeWtQbUVNX25hYXVxU1RIRjhyQmNBcThLMGtRRFBCUWt4Z3hvVUZORFEyNXhrX2RJVDVnenhNM0h5eFZxY0dMMUZydFRndkhrSHFZUjBBR05od0c4eGF6RWR0Q2gtQ2xUQmNrc3hBbFhoUktLelBtTEI3cDRlNkpWM1IwdXRfNGhhVHN3ek9BU1VSb2pMZXpUVTY5Z2FHT2hSLTk0T3ZQNDV5YUhMMlBKVWs?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T08:50+01:00",
+   "ronde": "2026-12-31T09:00+01:00",
+   "tekst": "Amerikaanse ruwe olievoorraden stijgen met 1,2% in de week eindigend op 25 dec.",
+   "bron": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGJzeUdXV3ctalQ3VjFEdVBQZWhqbUw1aTIyWGZLQTZsQ0oxb3lCWnUzOGl2bzJxZW5YczF6SUVOVl9xdnZxWV9NNU0wSm5IdjBMV25DUGV3dFZJbGtxT3hYaWoxRS1LY2w3c0RJZ09KQkRUVFJ3Y1dWRkd4N0dvOHVQR09MMWtSSEtmTGN3TE51U3BteHJvLUJR?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   }
@@ -6233,6 +6259,26 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUhJdXJiMklyQ295V0FhY2gxTm5oRGRxTE5XdHhDUTlkY3EyVEFTc2w3eGhWdkF4WURBM183SkV3SWhKRVJZcGVSTmRqd1pDT040VFEzSG5iR2FBbU1FS1l2NFlzNDRMVjdEZDdUQ0NxQllaN3B1OTZTM0QzMWdXdzVWcW90U0wzS1EtZ1JjM1A4OGVYVzdiQ1BZczE1SnJ0OWV3NWxR?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2026-12-31T08:19+01:00",
+   "ronde": "2026-12-31T09:00+01:00",
+   "tekst": "Zeven olietankers raken mijnen en vlammen in brand in Straat van Hormuz: Iraanse staatsmedia",
+   "bron": "联合早报",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0UyWHFIeWtQbUVNX25hYXVxU1RIRjhyQmNBcThLMGtRRFBCUWt4Z3hvVUZORFEyNXhrX2RJVDVnenhNM0h5eFZxY0dMMUZydFRndkhrSHFZUjBBR05od0c4eGF6RWR0Q2gtQ2xUQmNrc3hBbFhoUktLelBtTEI3cDRlNkpWM1IwdXRfNGhhVHN3ek9BU1VSb2pMZXpUVTY5Z2FHT2hSLTk0T3ZQNDV5YUhMMlBKVWs?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T08:50+01:00",
+   "ronde": "2026-12-31T09:00+01:00",
+   "tekst": "Amerikaanse ruwe olievoorraden stijgen met 1,2% in de week eindigend op 25 dec.",
+   "bron": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGJzeUdXV3ctalQ3VjFEdVBQZWhqbUw1aTIyWGZLQTZsQ0oxb3lCWnUzOGl2bzJxZW5YczF6SUVOVl9xdnZxWV9NNU0wSm5IdjBMV25DUGV3dFZJbGtxT3hYaWoxRS1LY2w3c0RJZ09KQkRUVFJ3Y1dWRkd4N0dvOHVQR09MMWtSSEtmTGN3TE51U3BteHJvLUJR?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -13698,6 +13744,61 @@
    "nl": "LNG-import van China op weg naar laagste niveau in acht jaar door oorlog die vraag remt",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "Oil Ends 2026 On Iran Fears As Traders Brace For 2027 Glut": {
+   "nl": "Olie sluit 2026 af door Iran-angst terwijl handelaren zich schrap zetten voor overschot in 2027",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "US crude oil inventories up 1.2% in week ending Dec. 25": {
+   "nl": "Amerikaanse ruwe olievoorraden stijgen met 1,2% in de week eindigend op 25 dec.",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes": {
+   "nl": "Olieprijzen springen 4,5% omhoog nu Trump nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Rises Over 4% As Reports Of Possible US Strikes On Iran Heighten Supply Fears": {
+   "nl": "Olie stijgt ruim 4% nu berichten over mogelijke Amerikaanse aanvallen op Iran de leveringsangst vergroten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Seven oil tankers hit mines and catch fire in Strait of Hormuz: Iranian state media": {
+   "nl": "Zeven olietankers raken mijnen en vlammen in brand in Straat van Hormuz: Iraanse staatsmedia",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran war fears send oil prices soaring": {
+   "nl": "Oorlogsangst om Iran stuwt olieprijzen flink omhoog",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "In Numbers: From Oil To AI, The Global Economy In 2026": {
+   "nl": "In Cijfers: Van Olie Tot AI, De Wereldeconomie In 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Crude oil prices jump 3% over Saudi-Houthi conflict": {
+   "nl": "Prijzen van ruwe olie springen 3% door conflict tussen Saoedi-Arabië en Houthi's",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Prakash Chawla, Kamani Vegetable Oil Industries Pvt Ltd: Profile and Biography": {
+   "nl": "Prakash Chawla, Kamani Vegetable Oil Industries Pvt Ltd: Profiel en Biografie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Kurten oil facility fire mostly contained; some residents cleared to return home": {
+   "nl": "Brand bij olieinstallatie Kurten grotendeels onder controle; enkele bewoners mogen terug naar huis",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "IRGC Navy said two oil tankers exploded after striking naval mines near Strait of Hormuz": {
+   "nl": "IRGC-marine meldt dat twee olietankers zijn ontploft na het raken van zeemijnen nabij Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -13747,7 +13848,7 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 70,
+   "score": 69,
    "brent": 87.86,
    "wti": 79.72
   }
