@@ -114,6 +114,7 @@ Drie volle schermen op mobiel, twee op desktop (900px en breder: scherm 1 en 2 z
 
 ## Overig
 
+- Tabbladtitels: "Het Koershuis - alle koersen onder één dak" en "Het Koershuis - marktmonitor olie/goud/bitcoin", met vaste spaties (`&nbsp;-&nbsp;`) rond het streepje: met gewone spaties laat Safari "Het Koershuis" weg in het tabblad.
 - Lettertype: Wix Madefor Text, broodtekst gewicht 450, vet maximaal 700.
 - Tijden altijd in Nederlandse tijd (Europe/Amsterdam, met zomer- en wintertijd).
 - Bij `data.js` een cache-buster in de URL (`?t=`), en de pagina's hebben meta-tags tegen cachen.
