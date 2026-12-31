@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:00+01:00",
+ "updated": "2026-12-31T20:31+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -750,6 +750,12 @@
    "score": 68,
    "brent": 89.49,
    "wti": 80.56
+  },
+  {
+   "t": "2026-12-31T20:31+01:00",
+   "score": 68,
+   "brent": 90.25,
+   "wti": 80.98
   }
  ],
  "candles": [
@@ -1351,9 +1357,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 89.49,
+   "h": 90.25,
    "l": 84.32,
-   "c": 89.49
+   "c": 90.25
   }
  ],
  "correctie": {
@@ -1362,8 +1368,8 @@
  },
  "last": {
   "score": 68,
-  "brent": 89.49,
-  "wti": 80.56,
+  "brent": 90.25,
+  "wti": 80.98,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -15840,6 +15846,11 @@
    "nl": "Olieprijzen springen 6% omhoog door bericht dat Trump nieuwe grote aanvallen op Iran overwogen, koerst af op grootste jaarwinst in 5 jaar",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil Prices Rise Over 5% as Trump Weighs Iran Strikes": {
+   "nl": "Olieprijzen stijgen meer dan 5% nu Trump Iraanse aanvallen overweegt",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -15890,8 +15901,8 @@
   },
   "2026-12-31": {
    "score": 68,
-   "brent": 89.49,
-   "wti": 80.56
+   "brent": 90.25,
+   "wti": 80.98
   }
  }
 }
