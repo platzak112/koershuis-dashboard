@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:01+01:00",
+ "updated": "2026-12-31T13:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -660,6 +660,12 @@
    "score": 67,
    "brent": 89.42,
    "wti": 81.06
+  },
+  {
+   "t": "2026-12-31T13:30+01:00",
+   "score": 68,
+   "brent": 89.08,
+   "wti": 80.69
   }
  ],
  "candles": [
@@ -1261,9 +1267,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 89.42,
+   "h": 89.08,
    "l": 84.32,
-   "c": 89.42
+   "c": 89.08
   }
  ],
  "correctie": {
@@ -1271,9 +1277,9 @@
   "wti": 0.0
  },
  "last": {
-  "score": 67,
-  "brent": 89.42,
-  "wti": 81.06,
+  "score": 68,
+  "brent": 89.08,
+  "wti": 80.69,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -2712,11 +2718,11 @@
    "keus6": true
   },
   {
-   "t": "2026-12-31T08:19+01:00",
-   "ronde": "2026-12-31T09:00+01:00",
-   "tekst": "Zeven olietankers raken mijnen en vlammen in brand in Straat van Hormuz: Iraanse staatsmedia",
-   "bron": "联合早报",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0UyWHFIeWtQbUVNX25hYXVxU1RIRjhyQmNBcThLMGtRRFBCUWt4Z3hvVUZORFEyNXhrX2RJVDVnenhNM0h5eFZxY0dMMUZydFRndkhrSHFZUjBBR05od0c4eGF6RWR0Q2gtQ2xUQmNrc3hBbFhoUktLelBtTEI3cDRlNkpWM1IwdXRfNGhhVHN3ek9BU1VSb2pMZXpUVTY5Z2FHT2hSLTk0T3ZQNDV5YUhMMlBKVWs?oc=5",
+   "t": "2026-12-31T08:22+01:00",
+   "ronde": "2026-12-31T13:30+01:00",
+   "tekst": "Iran zegt dat zeven tankers vlam hebben gevat na het raken van zeemijnen in Hormuz",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -6405,6 +6411,16 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0UyWHFIeWtQbUVNX25hYXVxU1RIRjhyQmNBcThLMGtRRFBCUWt4Z3hvVUZORFEyNXhrX2RJVDVnenhNM0h5eFZxY0dMMUZydFRndkhrSHFZUjBBR05od0c4eGF6RWR0Q2gtQ2xUQmNrc3hBbFhoUktLelBtTEI3cDRlNkpWM1IwdXRfNGhhVHN3ek9BU1VSb2pMZXpUVTY5Z2FHT2hSLTk0T3ZQNDV5YUhMMlBKVWs?oc=5",
    "bull": true,
    "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-31T08:22+01:00",
+   "ronde": "2026-12-31T13:30+01:00",
+   "tekst": "Iran zegt dat zeven tankers vlam hebben gevat na het raken van zeemijnen in Hormuz",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
+   "bull": true,
+   "breaking": true,
    "keus6": true
   },
   {
@@ -6575,6 +6591,34 @@
    "bull": false,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T12:50+01:00",
+   "ronde": "2026-12-31T13:30+01:00",
+   "tekst": "Dow Jones-futures dalen doordat olieprijzen en rentes stijgen door risico op nieuwe Iraanse aanvallen",
+   "bron": "Investor's Business Daily",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3FYaWtuQ0FJaDJqQ19IMWpPRGE2d0QyeUhodzRST2x2QW1PMGFRQUNJX2RJZWNJVG44ZmhCbF9oRi1hSDFDUG93aU1ZVVl1T1lLTVFZWlpyZEt6MVlkMEtRbjk5MExMVTZROF9YbHRoRU5EajI5Z0FkYmMyU000eUpHcXF4WGY3UUQ1OExrN2FRNWdmWjBEeVh4b2V5ejJxWmxNemJlY1g1MjByS0JQbmZENFFQMHp4NzhEXzNHRQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T13:04+01:00",
+   "ronde": "2026-12-31T13:30+01:00",
+   "tekst": "Naar verluidt vatten nog eens 13 olijftankers vlam in de Straat van Hormuz",
+   "bron": "TodayPress.tv",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN24zU0d4amg4ZkxqcUJFdXdzdHFieWdYTGlLWXR4SXlfZHFQN2JfaHVMVkdPWmlqRlg0NnJ4aTZ0LVFHUHo1N085bHhYMFJ4T2Y5NW56T2ctVWE0Mk5GZTNJcTJGZHlEZnQxa08taFdsQmx6dEQ2RGlMNFl0b1dubDR5VzBKOHl5Zl9KSngxVlVXcmtrZ2tmaUVHUQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-31T13:25+01:00",
+   "ronde": "2026-12-31T13:30+01:00",
+   "tekst": "Olieprijzen stijgen fors door zorgen over Iran, aandelen hebben het moeilijk aan het einde van het jaar",
+   "bron": "Geo News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmFUTk1oQUZqYUJSdFFyaVNFcGxiZmY0RVN0eEdIQmlCV3A0ai1CcHpDaU5hRFVDWER1aGE4bS15d0VQMUk2dTd5djZuMUhzZEtkWmhZSE83VHA0dG8xcVpyX05HdHVOa3R3a2daTlZxYTRwZ2tzR1Z0blBxQkJfdjh0bnViMW54NUtoNHpTV2trRHE0bkJjTg?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -14555,6 +14599,111 @@
    "nl": "Olie stijgt nu Trump nieuwe aanvallen op Iran overwogen",
    "r": "opwaarts",
    "breaking": true
+  },
+  "10-year Treasury yield tops 5.1% as oil jumps on a report Trump is weighing Iran strikes": {
+   "nl": "10-jaars staatsleningsrente overstijgt 5,1% doordat olie stijgt na een bericht dat Trump Iraanse aanvallen overweegt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices surge on Iran worries, stocks struggle at year-end": {
+   "nl": "Olieprijzen stijgen fors door zorgen over Iran, aandelen hebben het moeilijk aan het einde van het jaar",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Aragón Growers Demand Action Against Below-Cost Bulk Olive Oil Purchases": {
+   "nl": "Telers in Aragón eisen actie tegen onder de kostprijs ingekochte bulkolijfolie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent crude climbs around 5.5% as trading remains below key moving averages for the session": {
+   "nl": "Brent-olie stijgt circa 5,5% terwijl de handel onder de belangrijke voortschrijdende gemiddelden blijft gedurende de sessie",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Analysts Explain Oil Price Rebound": {
+   "nl": "Analisten verklaren herstel van de olieprijzen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Another 13 oil tankers reportedly catch fire in Strait of Hormuz": {
+   "nl": "Naar verluidt vatten nog eens 13 olijftankers vlam in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "An end to the Iran war could set up a Texas oil and gas bust in 2027": {
+   "nl": "Een einde aan de Iran-oorlog zou in 2027 kunnen leiden tot een ineenstorting van de Texaanse olie- en gassector",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Uganda to start crude oil production on January 22, first shipment in April": {
+   "nl": "Oeganda start ruwe olieproductie op 22 januari, eerste lading in april",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Dow Jones Futures Fall As Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks": {
+   "nl": "Dow Jones-futures dalen doordat olieprijzen en rentes stijgen door risico op nieuwe Iraanse aanvallen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Massive crude oil facility fire in Brazos County extinguished | What we know": {
+   "nl": "Enorme brand in ruwe oliefaciliteit in Brazos County geblust | Wat we weten",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil prices spike as Trump reportedly weighs fresh strikes on Iran": {
+   "nl": "Olieprijzen schieten omhoog nu Trump naar verluidt nieuwe aanvallen op Iran overwegend",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent climbs above $89 and bitcoin tops $51,000 as the dollar rallies into year-end": {
+   "nl": "Brent stijgt boven de $89 en bitcoin overstijgt $51.000 terwijl de dollar opleeft richting het jaareinde",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices seen easing in 2027 as supply set to grow: Reuters poll By Reuters": {
+   "nl": "Olieprijzen zullen naar verwachting dalen in 2027 doordat aanbod groeit: Reuters-peiling door Reuters",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk": {
+   "nl": "Opkomende aandelen op weg naar vierde winstjaar terwijl olie risico aankondigt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices expected to fall in 2027 despite risk of a spike": {
+   "nl": "Olieprijzen naar verwachting dalen in 2027 ondanks risico op een piek",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil prices jump more than 4% as crude heads for biggest annual gain in five years": {
+   "nl": "Olieprijzen springen meer dan 4% omhoog terwijl ruwe olie afstevent op grootste jaarwinst in vijf jaar",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices jump 4% amid mounting Middle East supply concerns": {
+   "nl": "Olieprijzen springen 4% omhoog te midden van toenemende zorgen over het aanbod in het Midden-Oosten",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran says seven tankers caught fire after hitting naval mines in Hormuz": {
+   "nl": "Iran zegt dat zeven tankers vlam hebben gevat na het raken van zeemijnen in Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Jump on Prospect of U.S. Strikes on Iran": {
+   "nl": "Olieprijzen springen omhoog door vooruitzicht op Amerikaanse aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Energy Substantiation WTI Crude Oil Price in Euro (WTIC/EUR): Live Chart & Market Cap": {
+   "nl": "Energie-onderbouwing WTI Crude Oil Price in Euro (WTIC/EUR): Livegrafiek & Marktkapitalisatie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brazos County oil tank fire: Highway 21 reopens; some residents allowed to return home": {
+   "nl": "Brand in olietank Brazos County: Highway 21 heropent; sommige bewoners mogen terugkeren naar huis",
+   "r": "neutraal",
+   "breaking": true
   }
  },
  "dagen": {
@@ -14604,9 +14753,9 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 67,
-   "brent": 89.42,
-   "wti": 81.06
+   "score": 68,
+   "brent": 89.08,
+   "wti": 80.69
   }
  }
 }
