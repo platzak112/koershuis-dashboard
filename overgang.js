@@ -14,7 +14,7 @@ addEventListener('DOMContentLoaded',function(){
  g.id='glij';g.setAttribute('aria-hidden','true');m.appendChild(g);
  function weg(){g.style.opacity='0'}
  function naar(a){var eerst=g.style.opacity!=='1';if(eerst&&!stil)g.style.transition='opacity .25s';
-  g.style.top=(balk?43:a.offsetTop+a.offsetHeight-2)+'px';g.style.width=a.offsetWidth+'px';g.style.transform='translateX('+a.offsetLeft+'px)';
+  g.style.top=(balk?42:a.offsetTop+a.offsetHeight-1)+'px';g.style.width=a.offsetWidth+'px';g.style.transform='translateX('+a.offsetLeft+'px)';
   if(eerst&&!stil){void g.offsetWidth;g.style.transition=''}g.style.opacity='1'}
  [].forEach.call(m.querySelectorAll('a'),function(a){a.addEventListener('mouseenter',function(){naar(a)});a.addEventListener('focus',function(){if(a.matches(':focus-visible'))naar(a)})});
  m.addEventListener('mouseleave',weg);m.addEventListener('focusout',weg);addEventListener('pageshow',weg);
