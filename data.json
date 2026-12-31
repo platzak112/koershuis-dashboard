@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:30+01:00",
+ "updated": "2026-12-31T06:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -570,6 +570,12 @@
    "score": 69,
    "brent": 87.32,
    "wti": 77.01
+  },
+  {
+   "t": "2026-12-31T06:00+01:00",
+   "score": 69,
+   "brent": 84.32,
+   "wti": 76.36
   }
  ],
  "candles": [
@@ -1163,22 +1169,22 @@
   },
   {
    "d": "2026-12-30",
-   "o": 87.18,
-   "h": 87.32,
-   "l": 87.18,
-   "c": 87.32
+   "o": 87.04,
+   "h": 87.14,
+   "l": 84.11,
+   "c": 84.32
   }
  ],
  "correctie": {
-  "brent": 0.0,
-  "wti": 0
+  "brent": -2.71,
+  "wti": 0.0
  },
  "last": {
   "score": 69,
-  "brent": 87.32,
-  "wti": 77.01,
+  "brent": 84.32,
+  "wti": 76.36,
   "brentSlot": 87.18,
-  "wtiSlot": 74.55
+  "wtiSlot": 78.93
  },
  "items": [
   {
@@ -2565,11 +2571,11 @@
    "keus6": true
   },
   {
-   "t": "2026-12-31T05:16+01:00",
-   "ronde": "2026-12-31T05:30+01:00",
-   "tekst": "Explosie veroorzaakt enorme olietankbrand en evacuaties in Brazos County",
-   "bron": "cbs19.tv",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0V4Qjk2eWxLWkZQSlpqMVFjXzRYZ3NPcDItbEg5YXRPY3VRREk3OHl4S210ZkI0X3BJUVd3ekNTanlmeE81TVd1SjRGUDNpOGNoRUwxeWVKUTBYRnNwUTJ3dmMxM1lGT29ZTzFVQm9NaG1zRXZJLW5jM1d6emFJNGFXcXZMbG5NSm1YWUc0NTZlMHNnR0g1aE8wYTFHSzMxYUhpS1dR?oc=5",
+   "t": "2026-12-31T05:51+01:00",
+   "ronde": "2026-12-31T06:00+01:00",
+   "tekst": "GulfMex Energy Service-faciliteit met ruwe olieopslagtanks vat woensdag vlam in Brazos Co., aldus BCSO",
+   "bron": "ABC13 Houston",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQl81WWxOTDlGRHNCQVZRaWhDMGFBaXRod3RLM0YweFVZWnpuRW11d3BuUG5PdllKdnRYUmdiR2x6Z0FwZ2NUX2E0eElZUHhjX0FabGhuVE1jcjJhcmVlaXdtVGptbFJ6akZPVGpMR3BDS2YzX1RXZnZMTGpSQ1FhZW5yblhveGVhVDhqRHlqSUY1enZGNy1JVUJUNG1fY1F0YWl1V2lDc2M?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -6054,6 +6060,44 @@
    "tekst": "Explosie veroorzaakt enorme olietankbrand en evacuaties in Brazos County",
    "bron": "cbs19.tv",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0V4Qjk2eWxLWkZQSlpqMVFjXzRYZ3NPcDItbEg5YXRPY3VRREk3OHl4S210ZkI0X3BJUVd3ekNTanlmeE81TVd1SjRGUDNpOGNoRUwxeWVKUTBYRnNwUTJ3dmMxM1lGT29ZTzFVQm9NaG1zRXZJLW5jM1d6emFJNGFXcXZMbG5NSm1YWUc0NTZlMHNnR0g1aE8wYTFHSzMxYUhpS1dR?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-31T05:34+01:00",
+   "ronde": "2026-12-31T06:00+01:00",
+   "tekst": "Olieprijzen bijna 4% hoger na bericht dat VS nieuwe aanvallen op Iran overwogen",
+   "bron": "The Lufkin Daily News",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeHZUZm92dVRkUzdFbjFneHhNVUVXMkw0SlVKLUVWRnltOHZYNW1YYnR2OThaU3k5aVVCV3k1MGVSWExaMkFEVjZKRGZtOEVqV28xUkNGaE9qc2NPQmVDRkcwZmx6a1lPTi1xMUhkNVdlUDlZRjBUSUJsNkdscFVIQVUtVHBHVVhOV3FXVWlXT3dkM3dfRy02aXRTaEIyam53Nnl5ektRd0NDaTVGUzBtUFdocUgxck15X0R6b1lOamRUSm9PMGE3eEtLSXJybzMtX2R0YVJtTmJzbkwtR2tYRk5mNm9NdTZEekFuWm9oSEFWSzFwblQwemEwWExIU1BaRlhLNUkzQQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T05:39+01:00",
+   "ronde": "2026-12-31T06:00+01:00",
+   "tekst": "Evacuaties gelast na brand bij faciliteit voor ruwe olie",
+   "bron": "WFAA",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdzdjeVhFUGJtS0x5Z3MzQlRFdlZJQ2RfTGNZR0NRZXpDTmh1R1J5QXFjMTVnaWtzUmZjZjY1U0RCQWFrRHgtX254QkZ3VHF5M19TMUE1My0xdWZjdTFzZ0hSVVptLWFJd21ZVlpsWTNmXzB3Q0JjbnJYSHNyUHFwTE1VV1dZdDRqZ1RmNEVydU9LS19IWDVYMV9wN1BXaDFEaldjaXpiWGl6NW5DaW5pd042QXN2QWs2bndqTDk2czVwVkRtdlNNUmZjVWxpbDZxamlz?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-31T05:42+01:00",
+   "ronde": "2026-12-31T06:00+01:00",
+   "tekst": "Olie leidt grondstoffenwinsten terwijl goud daalt",
+   "bron": "Finimize",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04aGFqeHlCLUNGX3lrYXNWdFBHTTFkcTJwalBZcEVtdjlZSXF6akVSQWt6bHZzelhqOXRrQjByYnZhR3pnY25PbEZlVkY3QXhNUU9MTHZSU1NSMmpkSzhSbktGaDFFZWNQSko3eTYtUlVjMW1IUFlj?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T05:51+01:00",
+   "ronde": "2026-12-31T06:00+01:00",
+   "tekst": "GulfMex Energy Service-faciliteit met ruwe olieopslagtanks vat woensdag vlam in Brazos Co., aldus BCSO",
+   "bron": "ABC13 Houston",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQl81WWxOTDlGRHNCQVZRaWhDMGFBaXRod3RLM0YweFVZWnpuRW11d3BuUG5PdllKdnRYUmdiR2x6Z0FwZ2NUX2E0eElZUHhjX0FabGhuVE1jcjJhcmVlaXdtVGptbFJ6akZPVGpMR3BDS2YzX1RXZnZMTGpSQ1FhZW5yblhveGVhVDhqRHlqSUY1enZGNy1JVUJUNG1fY1F0YWl1V2lDc2M?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -13292,6 +13336,61 @@
    "nl": "Olieprijzen vandaag: Brent zakt onder $90 ondanks spanningen rond Straat van Hormuz, Amerikaanse olievoorraden stijgen",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "Oil Price Forecast: Houthi Attacks Lift Prices Despite US Crude Build": {
+   "nl": "Olieprijsvoorspelling: Houthi-aanvallen stuwen prijzen op ondanks Amerikaanse olievoorraad",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "GulfMex Energy Service facility housing crude oil tanks catches fire Wednesday in Brazos Co., BCSO says": {
+   "nl": "GulfMex Energy Service-faciliteit met ruwe olieopslagtanks vat woensdag vlam in Brazos Co., aldus BCSO",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "China expects records for oil, gas and electricity in 2026": {
+   "nl": "China verwacht records voor olie, gas en elektriciteit in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "The latest details from the Brazos County press conference about crude oil facility fire": {
+   "nl": "De laatste details van de persconferentie in Brazos County over de brand bij de oliefaciliteit",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil top gainer among commodities in 2026, precious metals take a beating": {
+   "nl": "Olie grootste stijger onder grondstoffen in 2026, edelmetalen krijgen klappen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Leads Commodity Gains As Gold Falls": {
+   "nl": "Olie leidt grondstoffenwinsten terwijl goud daalt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Fall as U.S. Crude Stocks Rise by 5 Million Barrels": {
+   "nl": "Olieprijzen dalen doordat Amerikaanse ruwe olievoorraden stijgen met 5 miljoen vat",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Evacuations ordered after fire at crude oil facility": {
+   "nl": "Evacuaties gelast na brand bij faciliteit voor ruwe olie",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices up nearly 4% following report that US is weighing new Iran strikes": {
+   "nl": "Olieprijzen bijna 4% hoger na bericht dat VS nieuwe aanvallen op Iran overwogen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent Crude Oil Rebounds Following December Retreat": {
+   "nl": "Brent ruwe olie veert op na decemberdaling",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US Crude Oil Turns Higher After Recent Declines as Brent Gains": {
+   "nl": "Amerikaanse ruwe olie veert op na recente dalingen terwijl Brent stijgt",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -13342,8 +13441,8 @@
   },
   "2026-12-31": {
    "score": 69,
-   "brent": 87.32,
-   "wti": 77.01
+   "brent": 84.32,
+   "wti": 76.36
   }
  }
 }
