@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:00+01:00",
+ "updated": "2026-12-31T15:19+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -684,6 +684,12 @@
    "score": 67,
    "brent": 89.03,
    "wti": 80.71
+  },
+  {
+   "t": "2026-12-31T15:19+01:00",
+   "score": 67,
+   "brent": 88.99,
+   "wti": 80.39
   }
  ],
  "candles": [
@@ -1285,9 +1291,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 89.03,
+   "h": 88.99,
    "l": 84.32,
-   "c": 89.03
+   "c": 88.99
   }
  ],
  "correctie": {
@@ -1296,8 +1302,8 @@
  },
  "last": {
   "score": 67,
-  "brent": 89.03,
-  "wti": 80.71,
+  "brent": 88.99,
+  "wti": 80.39,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -6704,6 +6710,15 @@
    "tekst": "Olie stijgt nu het risico op een nieuwe Iraanse aanval terugkeert naar de markten",
    "bron": "PRESS Insider",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85Z3BQV200TVlGME9sNFM1SGFZbkgwQUUxUmYzYXhtMW5vZkNzUmVkTzlKN0E4d3dteXJPZjB0bGRzT2tlZC1LRjdHNV9RZzByYXB6V0tyMlVpUFFxeXhXN3hOMDhnVUstQUtrenZVbTJ3NzJUTm52aXhVOTdQZw?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T15:11+01:00",
+   "ronde": "2026-12-31T15:19+01:00",
+   "tekst": "Olie breidt winst uit tot meer dan 5% nu Iran zegt dat 7 tankers vlam hebben gevat",
+   "bron": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0tVWHpoRTI1WjJxZ0ctQzRyNS1OTTI5TWMzOUYxR1poY0VWMy10WG4wWmp3RTJtRHNOZTZTcFpnclZjMEYwNmNpWnN6ekxsMGJURk16TUtZaUpUcHl0SGNka2o0blJ1Tk1qTWJpTUFHQ0hJbU53bVVYUTYyOWFtMjAtbWFtWXMxcUJsZjZSZlJQS0M1aHdhOEgxNjVSVjIwbnFFWkp4SmM3X0U4?oc=5",
    "bull": true,
    "breaking": true
   }
@@ -14936,6 +14951,46 @@
    "nl": "Canadese dollar versterkt doordat olieprijzen herstellen en USD-bulls even op adem komen",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Texas oil and gas activity grows, but executives see a slower pace": {
+   "nl": "Texaanse olie- en gasactiviteit groeit, maar leidinggevenden zien een langzamer tempo",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil extends gains to more than 5% as Iran says 7 tankers caught fire": {
+   "nl": "Olie breidt winst uit tot meer dan 5% nu Iran zegt dat 7 tankers vlam hebben gevat",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil and Copper Surge as Wall Street Faces Year-End Pressure": {
+   "nl": "Olie en koper stijgen hard terwijl Wall Street te maken heeft met eindejaarsdruk",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026": {
+   "nl": "Vergeet AI. Dit ETF dat olieverzendkosten volgt was de beste handel van 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Current price of oil as of Dec. 31, 2026": {
+   "nl": "Huidige prijs van olie per 31 dec 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Soaring Crude Oil Prices May Weigh On Wall Street": {
+   "nl": "Stijgende ruwe olieprijzen kunnen Wall Street belasten",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Strait of Hormuz explained: how the crisis raises costs in Africa": {
+   "nl": "Straat van Hormuz uitgelegd: hoe de crisis de kosten in Afrika opveert",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran says seven \"violating\" oil tankers ablaze in Hormuz Strait": {
+   "nl": "Iran zegt dat zeven \"overtredende\" olietankers in brand staan in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -14986,8 +15041,8 @@
   },
   "2026-12-31": {
    "score": 67,
-   "brent": 89.03,
-   "wti": 80.71
+   "brent": 88.99,
+   "wti": 80.39
   }
  }
 }
