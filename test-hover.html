@@ -330,21 +330,30 @@ body>header>*{pointer-events:auto}
  #s1 .bovenmenu a::after{display:none}
  #s1 .bovenmenu a::before{content:"";position:absolute;pointer-events:none;opacity:0}
  #s1 .bovenmenu a:focus-visible{outline:1px solid #FFEADB;outline-offset:-6px}
- /* 1. lijntje dat vanuit het midden uitgroeit */
+ /* 1. vanuit het midden */
  [data-h="1"] #s1 .bovenmenu a::before{left:4px;right:4px;bottom:14px;height:2px;background:#FFEADB;opacity:1;transform:scaleX(0);transition:transform .35s cubic-bezier(.22,1,.36,1)}
  [data-h="1"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{transform:scaleX(1)}
- /* 2. dakje boven het woord, zoals op het koershuis */
- [data-h="2"] #s1 .bovenmenu a::before{left:50%;top:8px;width:10px;height:10px;border-left:2px solid #FFEADB;border-top:2px solid #FFEADB;transform:translate(-50%,6px) rotate(45deg);transition:opacity .25s,transform .35s cubic-bezier(.22,1,.36,1)}
- [data-h="2"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{opacity:1;transform:translate(-50%,0) rotate(45deg)}
- /* 3. vak over de hele hoogte van de balk licht op */
- [data-h="3"] #s1 .bovenmenu a::before{inset:0 -22px;background:#FFEADB;transition:opacity .25s;z-index:-1}
- [data-h="3"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{opacity:.13}
- /* 4. de andere twee vervagen */
- [data-h="4"] #s1 .bovenmenu:has(a:is(:hover,:focus-visible)) a:not(:hover,:focus-visible){opacity:.45}
- /* 5. crème lipje: het woord komt op een licht vlak */
- [data-h="5"] #s1 .bovenmenu a::before{inset:11px -16px;background:#FFEADB;border-radius:8px;z-index:-1;transition:opacity .2s}
- [data-h="5"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{opacity:1}
- [data-h="5"] #s1 .bovenmenu a:is(:hover,:focus-visible){color:#1C4F3C}
+ /* 2. van links naar rechts: komt links op, verdwijnt naar rechts */
+ [data-h="2"] #s1 .bovenmenu a::before{left:4px;right:4px;bottom:14px;height:2px;background:#FFEADB;opacity:1;transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+ [data-h="2"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{transform:scaleX(1);transform-origin:left}
+ /* 3. een lijntje dat meeglijdt van woord naar woord */
+ #glij{display:none;position:absolute;left:0;bottom:14px;height:2px;width:0;background:#FFEADB;opacity:0;pointer-events:none;transition:transform .4s cubic-bezier(.22,1,.36,1),width .4s cubic-bezier(.22,1,.36,1),opacity .25s}
+ [data-h="3"] #glij{display:block}
+ /* 4. dik lijntje op de onderrand van de balk, van links naar rechts */
+ [data-h="4"] #s1 .bovenmenu a::before{left:-22px;right:-22px;bottom:0;height:4px;background:#FFEADB;opacity:1;transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+ [data-h="4"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{transform:scaleX(1);transform-origin:left}
+ /* 5. van links en rechts naar elkaar toe */
+ [data-h="5"] #s1 .bovenmenu a::before,[data-h="5"] #s1 .bovenmenu a span{position:absolute;bottom:14px;height:2px;width:calc(50% - 4px);background:#FFEADB;opacity:1;transform:scaleX(0);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+ [data-h="5"] #s1 .bovenmenu a::before{left:4px;transform-origin:left}
+ #s1 .bovenmenu a span{display:none}
+ [data-h="5"] #s1 .bovenmenu a span{display:block;right:4px;transform-origin:right}
+ [data-h="5"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before,[data-h="5"] #s1 .bovenmenu a:is(:hover,:focus-visible) span{transform:scaleX(1)}
+ /* 6. alleen een crème rand */
+ [data-h="6"] #s1 .bovenmenu a::before{inset:11px -16px;border:1px solid #FFEADB;border-radius:8px;transition:opacity .25s,transform .25s;transform:scale(.94)}
+ [data-h="6"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{opacity:1;transform:none}
+ /* 7. crème rand die zich van links naar rechts tekent */
+ [data-h="7"] #s1 .bovenmenu a::before{inset:11px -16px;border:1px solid #FFEADB;border-radius:8px;opacity:1;clip-path:inset(0 100% 0 0);transition:clip-path .4s cubic-bezier(.22,1,.36,1)}
+ [data-h="7"] #s1 .bovenmenu a:is(:hover,:focus-visible)::before{clip-path:inset(0 0 0 0)}
 }
 @media (prefers-reduced-motion:reduce){#s1 .bovenmenu a::before{transition:none!important}}
 #kies{display:none;position:fixed;right:16px;bottom:16px;z-index:60;gap:6px;flex-direction:column;background:#FFEADB;border:1px solid #1C4F3C;border-radius:12px;padding:10px}
@@ -622,9 +631,14 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(zet);
 })();
 </script>
-<div id="kies"><button type="button" data-v="1" aria-pressed="true">1. Lijntje</button><button type="button" data-v="2" aria-pressed="false">2. Dakje</button><button type="button" data-v="3" aria-pressed="false">3. Oplichtend vak</button><button type="button" data-v="4" aria-pressed="false">4. Andere vervagen</button><button type="button" data-v="5" aria-pressed="false">5. Crème lipje</button></div>
+<div id="kies"><button type="button" data-v="1" aria-pressed="true">1. Vanuit het midden</button><button type="button" data-v="2" aria-pressed="false">2. Van links naar rechts</button><button type="button" data-v="3" aria-pressed="false">3. Glijdt mee</button><button type="button" data-v="4" aria-pressed="false">4. Onderrand van de balk</button><button type="button" data-v="5" aria-pressed="false">5. Van twee kanten</button><button type="button" data-v="6" aria-pressed="false">6. Crème rand</button><button type="button" data-v="7" aria-pressed="false">7. Rand tekent zich</button></div>
 <script>
 document.documentElement.setAttribute('data-h','1');
+(function(){var m=document.querySelector('#s1 .bovenmenu'),g=document.createElement('i');g.id='glij';g.setAttribute('aria-hidden','true');m.appendChild(g);
+ function naar(a){var eerst=g.style.opacity!=='1';if(eerst)g.style.transition='opacity .25s';g.style.width=a.offsetWidth-8+'px';g.style.transform='translateX('+(a.offsetLeft+4)+'px)';if(eerst){void g.offsetWidth;g.style.transition=''}g.style.opacity='1'}
+ [].forEach.call(m.querySelectorAll('a'),function(a){a.appendChild(document.createElement('span'));a.addEventListener('mouseenter',function(){naar(a)});a.addEventListener('focus',function(){naar(a)})});
+ m.addEventListener('mouseleave',function(){g.style.opacity='0'});m.addEventListener('focusout',function(){g.style.opacity='0'});
+})();
 document.getElementById('kies').addEventListener('click',function(e){var k=e.target.closest('button');if(!k)return;
  document.documentElement.setAttribute('data-h',k.dataset.v);
  [].forEach.call(this.children,function(x){x.setAttribute('aria-pressed',x===k)})});
