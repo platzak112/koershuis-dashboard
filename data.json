@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:31+01:00",
+ "updated": "2026-12-31T18:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -717,6 +717,12 @@
   },
   {
    "t": "2026-12-31T17:31+01:00",
+   "score": 69,
+   "brent": 89.95,
+   "wti": 81.16
+  },
+  {
+   "t": "2026-12-31T18:00+01:00",
    "score": 69,
    "brent": 89.95,
    "wti": 81.16
@@ -15468,6 +15474,36 @@
   "Oil surge dents stocks and bonds into year-end": {
    "nl": "Oliestijging treft aandelen en obligaties richting jaareinde",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Two oil tankers collide with naval mines in Strait of Hormuz: Iranian army": {
+   "nl": "Twee olietankers botsen op zeemijnen in de Straat van Hormuz: Iraans leger",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "ICE Canola Midday : Crude Oil Underpinning Increases": {
+   "nl": "ICE Canola Midday: Ondersteuning door ruwe olie neemt toe",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Midday Need to Know: Oil prices spike, copper surges & more": {
+   "nl": "Midday Need to Know: Olieprijzen schieten omhoog, koper stijgt sterk en meer",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Crude Prices Soar as the US May Resume Attacks on Iran": {
+   "nl": "Prijzen ruwe olie schieten omhoog nu de VS mogelijk aanvallen op Iran hervat",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran": {
+   "nl": "Olieprijzen stijgen 6% — bereiken $89 per vat terwijl Trump nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Iran warns US against renewed strikes as oil prices jump": {
+   "nl": "Iran waarschuwt VS voor nieuwe aanvallen terwijl olieprijzen springen",
+   "r": "opwaarts",
    "breaking": false
   }
  },
