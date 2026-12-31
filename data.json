@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:01+01:00",
+ "updated": "2026-12-31T07:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -588,6 +588,12 @@
    "score": 70,
    "brent": 87.27,
    "wti": 79.19
+  },
+  {
+   "t": "2026-12-31T07:30+01:00",
+   "score": 70,
+   "brent": 87.54,
+   "wti": 79.39
   }
  ],
  "candles": [
@@ -1189,9 +1195,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 87.27,
+   "h": 87.54,
    "l": 84.32,
-   "c": 87.27
+   "c": 87.54
   }
  ],
  "correctie": {
@@ -1200,8 +1206,8 @@
  },
  "last": {
   "score": 70,
-  "brent": 87.27,
-  "wti": 79.19,
+  "brent": 87.54,
+  "wti": 79.39,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -5731,6 +5737,16 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-30T19:10+01:00",
+   "ronde": "2026-12-31T07:30+01:00",
+   "tekst": "Amerikaanse olievorming overtroeft oorlogsangst nu olieprijzen tuimelen",
+   "bron": "Baird Maritime",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXdlWUlCMDlveENmVV96U3YxSTI2V0R1MW95RmQxMmpYb090TU90eGxQMGZKVkg5RTEwbVIwZ2NGdUJjd0prNTdRQl9uM1YyRTMtTmlqamtvb0JtajZ3SjBEdzQxejNxMTFMMjZBZjVXSm02ZE1QY0hld3N5Xy1VOXlFQjY0U3hhekIzSndvOXVhY0pGeXJsellZX2hCb0R2M1VJ0gGwAUFVX3lxTFBsekZCNTBGT0R4LVhKSjdvWVpiOFdRVjZObWpXQWJ6dzhiTUR0dUxTSnVobmI5MVZ4SGtzR0JwMWNkeVQwZkRWcFVuT3U2aDIyaFVIdHdMbkRjb1ZJdHp3NDRER29ZalVVWTc3TVprMUdTMHNnZUExbWdaYVQ4VjhNdWRTdVZwSGk4cW1wZkVhcTQ2SnJCUGUwRnlGMFczNHJKQTFjTUkxX2pYVGVOSFp5?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2026-12-30T19:16+01:00",
@@ -13556,6 +13572,41 @@
    "nl": "FUJAIRAH-DATA: Voorraden olieproducten sluiten 2026 af met recorddaling op jaarbasis",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Oil Prices Fall 3% as US Crude Inventories Rise": {
+   "nl": "Olieprijzen dalen 3% door stijgende Amerikaanse ruwe olievoorraden",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Russia's gasoline prices climb 18% despite heavy subsidies to oil companies": {
+   "nl": "Russische benzineprijzen stijgen 18% ondanks zware subsidies aan oliebedrijven",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "From Hormuz to Huang: the global economy in 2026": {
+   "nl": "Van Hormuz tot Huang: de wereldeconomie in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oman to double capacity of Ras Markaz Crude Oil Storage Terminal": {
+   "nl": "Oman verdubbelt capaciteit van Ras Markaz ruwe olie opslagterminal",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US crude buildup trumps war fears as oil prices tumble": {
+   "nl": "Amerikaanse olievorming overtroeft oorlogsangst nu olieprijzen tuimelen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Global Oil Demand to Rise More Slowly as Prices Rally, IEA Says": {
+   "nl": "Wereldwijde olievraag stijgt langzamer naarmate prijzen stijgen, zegt IEA",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil prices fall more than 1% due to increased US crude stockpiles": {
+   "nl": "Olieprijzen dalen meer dan 1% door toegenomen Amerikaanse olievoorraden",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -13606,8 +13657,8 @@
   },
   "2026-12-31": {
    "score": 70,
-   "brent": 87.27,
-   "wti": 79.19
+   "brent": 87.54,
+   "wti": 79.39
   }
  }
 }
