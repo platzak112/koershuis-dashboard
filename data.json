@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:01+01:00",
+ "updated": "2026-12-31T01:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -516,6 +516,12 @@
    "score": 68,
    "brent": 85.46,
    "wti": 77.42
+  },
+  {
+   "t": "2026-12-31T01:30+01:00",
+   "score": 68,
+   "brent": 85.3,
+   "wti": 77.24
   }
  ],
  "candles": [
@@ -1111,8 +1117,8 @@
    "d": "2026-12-30",
    "o": 87.18,
    "h": 87.18,
-   "l": 85.46,
-   "c": 85.46
+   "l": 85.3,
+   "c": 85.3
   }
  ],
  "correctie": {
@@ -1121,8 +1127,8 @@
  },
  "last": {
   "score": 68,
-  "brent": 85.46,
-  "wti": 77.42,
+  "brent": 85.3,
+  "wti": 77.24,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -2486,6 +2492,16 @@
    "tekst": "Iraanse oliedepotcertificaten bieden beperkte verlichting nu zeeblokkade de ruwe olie-export verstoort",
    "bron": "Iran News Update",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMGptSGhfUFNMMUZIOF90LWlzSGgwdmQ3RjJYZUp2Z2JYNFRCeGgyTEMxTnA3amJPQjRyaExacUFDY0hNWC1MZng1UXk2ekVUa2JYZ0pSVDFYMUVCNmE4RVZuNHZzcC1WUjZzOFlQeUhXdWFxRmVUdDhORHZ6VDdtU2Y5SzlzbmRVNkpJUlcwSHNMd3RVZnUxejk2TzVIRTNXRE13OUhfczRGVkZvbDl4TVYteDhaRHNtT0FPOXFHVTlmZ2o4aGM3V1UyRmpGUdIBzgFBVV95cUxOMGptSGhfUFNMMUZIOF90LWlzSGgwdmQ3RjJYZUp2Z2JYNFRCeGgyTEMxTnA3amJPQjRyaExacUFDY0hNWC1MZng1UXk2ekVUa2JYZ0pSVDFYMUVCNmE4RVZuNHZzcC1WUjZzOFlQeUhXdWFxRmVUdDhORHZ6VDdtU2Y5SzlzbmRVNkpJUlcwSHNMd3RVZnUxejk2TzVIRTNXRE13OUhfczRGVkZvbDl4TVYteDhaRHNtT0FPOXFHVTlmZ2o4aGM3V1UyRmpGUQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T01:06+01:00",
+   "ronde": "2026-12-31T01:30+01:00",
+   "tekst": "Explosies op ruwe-olietanker dwingen tot noodevacuaties ten noordoosten van Bryan, zeggen functionarissen",
+   "bron": "KHOU",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVmc2allTR3hfNlBKT3dNMlk0SVo1U1JmYmlRSFlHeUU5dDhXVS1DZG9fbmxqd2NJWUZ1SW1EZGNQNXhsQjdXaGlWTWVpMkZHQm80U094VjlETlZJeFNiRGtoUmh6WTl4azdtYk03bVVlWWNuZjAzb3hlSmczTlNkY0FOY1pYRFBkaE5nTnc5cVlmWVBrcUpHWjZBTW80UDVZRXNZbi1sQ091QkRCdU5LTGlvazVDRllzMDE1Y3ltZlhzbzU0cWNFS3UtQ1lwTDhqa05wYUNXNGtFbGVYM0w1YUNORkRPQTZjUUhma0owdjk3SDhjSlhONzlaZw?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -5756,6 +5772,16 @@
    "keus6": false
   },
   {
+   "t": "2026-12-30T21:26+01:00",
+   "ronde": "2026-12-31T01:30+01:00",
+   "tekst": "CBOT-maïs sluit lager doordat ruwe olie daalt en dollar aansterkt",
+   "bron": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEE0eFhfdmF0dW95UHB1RTFxYUo5VmpWa3hiUEw5RS0yX1RRMDJfMDF0VW9DQmxZZ1A2ZjVLVXl3eXp5WVNUWWsyR2ZYMzBPNUtXM2ZQa1ZxQlpZSURiaDV0MWloUk5WLUE2STEzREFUQVV6bjJJRXNVMnFwdnp4Uk05YkVhODU3eGxTWElKQS11dkpqNUNIb1htdlp4eUE2bGtjT3UzX1ZRMnNhU0FSZmhBd05YSHE4WFBUeDZB?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-30T21:41+01:00",
    "ronde": "2026-12-30T22:00+01:00",
    "tekst": "Olie daalt door opleving Amerikaanse ruwe olievoorraden",
@@ -5782,6 +5808,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOE5LdDlhcFYzeFFaX1pLWnNWaVNWRzFjNFVLemw5dE41MHM4MnNneXgzRHFadUxwVXRhbWUtUXZpMTIyc3hIX0Y2Z1ZSUUtCMEdUUm5CX1BpTDZIRWhVR2Ffc04?oc=5",
    "bull": false,
    "breaking": true
+  },
+  {
+   "t": "2026-12-31T01:06+01:00",
+   "ronde": "2026-12-31T01:30+01:00",
+   "tekst": "Explosies op ruwe-olietanker dwingen tot noodevacuaties ten noordoosten van Bryan, zeggen functionarissen",
+   "bron": "KHOU",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVmc2allTR3hfNlBKT3dNMlk0SVo1U1JmYmlRSFlHeUU5dDhXVS1DZG9fbmxqd2NJWUZ1SW1EZGNQNXhsQjdXaGlWTWVpMkZHQm80U094VjlETlZJeFNiRGtoUmh6WTl4azdtYk03bVVlWWNuZjAzb3hlSmczTlNkY0FOY1pYRFBkaE5nTnc5cVlmWVBrcUpHWjZBTW80UDVZRXNZbi1sQ091QkRCdU5LTGlvazVDRllzMDE1Y3ltZlhzbzU0cWNFS3UtQ1lwTDhqa05wYUNXNGtFbGVYM0w1YUNORkRPQTZjUUhma0owdjk3SDhjSlhONzlaZw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -12752,6 +12788,31 @@
    "nl": "Gemiddelde productie van ruwe olie over de week bereikt een recordhoogte, aldus de EIA",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Crude oil tanker explosions force emergency evacuations northeast of Bryan, officials say": {
+   "nl": "Explosies op ruwe-olietanker dwingen tot noodevacuaties ten noordoosten van Bryan, zeggen functionarissen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "How Exxon and Chevron Could Rewrite Iraq's Oil Future": {
+   "nl": "Hoe Exxon en Chevron de olietoekomst van Irak kunnen herschrijven",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil falls 3% on Dec 30 as US crude stocks rise unexpectedly": {
+   "nl": "Olie daalt 3% op 30 dec doordat Amerikaanse olieprijzen onverwacht stijgen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "CBOT corn ends lower as crude oil sags, dollar firms": {
+   "nl": "CBOT-maïs sluit lager doordat ruwe olie daalt en dollar aansterkt",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Brent Oil Fund Suffers $305 Million Monthly Earnings Reversal as Investors Pull $132 Million": {
+   "nl": "Brent Oil Fund lijdt maandelijks winstverlies van 305 miljoen dollar nu beleggers 132 miljoen dollar terugtrekken",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -12802,8 +12863,8 @@
   },
   "2026-12-31": {
    "score": 68,
-   "brent": 85.46,
-   "wti": 77.42
+   "brent": 85.3,
+   "wti": 77.24
   }
  }
 }
