@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:00+01:00",
+ "updated": "2026-12-31T19:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -738,6 +738,12 @@
    "score": 68,
    "brent": 89.99,
    "wti": 80.94
+  },
+  {
+   "t": "2026-12-31T19:30+01:00",
+   "score": 68,
+   "brent": 89.49,
+   "wti": 80.56
   }
  ],
  "candles": [
@@ -1339,9 +1345,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 89.99,
+   "h": 89.49,
    "l": 84.32,
-   "c": 89.99
+   "c": 89.49
   }
  ],
  "correctie": {
@@ -1350,8 +1356,8 @@
  },
  "last": {
   "score": 68,
-  "brent": 89.99,
-  "wti": 80.94,
+  "brent": 89.49,
+  "wti": 80.56,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -2911,18 +2917,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-24T19:20+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "West van Suez: Brent daalt tot onder $90/vat, LSGO-cracks raken nieuwe dieptepunten",
-   "bron": "Quantum Commodity Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTNmZzcwUDN1LW5iWFNVampObm9pVGZROGRHLWZUZEs2OE1Bb0lCVDZFeG5EWUdQZXpEelhhd0tVaW8wOGZ2eWVROUF5cnR3MHZ0T3RqMXJpaFFaRktzU3Z2ZU1wSTFQdlZMajlzaTZBRnBmazduUkt5ZWF4OGdHNE10QkgxT1B0WncxV0F5S29sUE5PcWVWRXFPTGI4akJyZXVLcmVvX2I?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true
-  },
   {
    "t": "2026-12-24T20:37+01:00",
    "ronde": "2026-12-27T19:04+01:00",
@@ -15731,6 +15725,61 @@
    "nl": "Sprong in olieprijzen dient als herinnering aan economische tol van de Iraanse oorlog",
    "r": "opwaarts",
    "breaking": false
+  },
+  "CME : WTI Crude Oil futures jump nearly 6% on Iran tensions.": {
+   "nl": "CME: WTI Ruwe Olie futures stijgen bijna 6% door Iran-spanningen.",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Crude Oil Futures Surge Nearly 4% on Report U.S. Weighing New Strikes on Iran and Houthi Attacks": {
+   "nl": "Ruwe Olie Futures stijgen bijna 4% door rapport dat VS nieuwe aanvallen op Iran en Houthi-aanvallen overweegt.",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Potential US strikes and Middle East conflict deepen supply risk for Brent crude oil futures": {
+   "nl": "Mogelijke VS-aanvallen en Midden-Oosten-conflict verdiepen aanbodrisico voor Brent ruwe olie futures.",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Price Analysis — WTI Rips 6.2% to $81.12, Brent $89.46; $85 and $92 Targets as Iran Risk Returns": {
+   "nl": "Olieprijs Analyse — WTI knalt 6,2% naar $81,12, Brent $89.46; $85 en $92 doelen nu Iran risico terugkeert.",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Trump reportedly considering major strikes on Iran as oil prices rise more than 5%": {
+   "nl": "Trump overweegt naar verluidt grote aanvallen op Iran terwijl olieprijzen met meer dan 5% stijgen.",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Markets Dip, Oil Prices Soar and Treasury Yields Rise to Close Out a Turbulent 2026": {
+   "nl": "Markten dalen, olieprijzen schieten omhoog en staatsobligatierendementen stijgen om een turbulent 2026 af te sluiten.",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "ICE Canada Morning Comment: Strong upswing in crude oil pushes up canola, veg oils": {
+   "nl": "ICE Canada Ochtendcommentaar: Sterke opwaartse trend in ruwe olie duwt canola en plantaardige oliën omhoog.",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Iraq Denies Intention to Suspend OPEC Membership, Dispute With Saudi Arabia": {
+   "nl": "Irak ontkent intentie om OPEC-lidmaatschap en geschil met Saoedi-Arabië op te schorten.",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil Prices Jump, On Track For Biggest Annual Gain In 5 Years": {
+   "nl": "Olieprijzen springen omhoog, op weg naar grootste jaarlijkse stijging in 5 jaar.",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil and Treasury yields jump as Trump weighs new strikes on Iran": {
+   "nl": "Olie en staatsobligatierendementen springen omhoog terwijl Trump nieuwe aanvallen op Iran overweegt.",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "WTI Crude Oil futures drop below $77 on inventory build.": {
+   "nl": "WTI Ruwe Olie futures dalen onder $77 door voorraadopbouw.",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -15781,8 +15830,8 @@
   },
   "2026-12-31": {
    "score": 68,
-   "brent": 89.99,
-   "wti": 80.94
+   "brent": 89.49,
+   "wti": 80.56
   }
  }
 }
