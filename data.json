@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:00+01:00",
+ "updated": "2027-01-01T00:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -801,6 +801,12 @@
   },
   {
    "t": "2027-01-01T00:00+01:00",
+   "score": 68,
+   "brent": 90.26,
+   "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T00:30+01:00",
    "score": 68,
    "brent": 90.26,
    "wti": 80.64
@@ -16273,6 +16279,31 @@
   "RANKED: The World’s Oil Reserves by Country – See How the U.S. Ranks": {
    "nl": "GERANGSCHIKT: De oliereserves van de wereld per land – Bekijk hoe de VS scoort",
    "r": "neutraal",
+   "breaking": false
+  },
+  "NY Crude Rebounds After Six Sessions, Up 5.9% on Fears of Renewed U.S.-Iran Conflict; Copper Surges 10%": {
+   "nl": "Ruwe olie in New York veert op na zes sessies, 5,9% hoger door vrees voor hernieuwd conflict tussen de VS en Iran; koper stijgt met 10%",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Maine heating oil prices continue to dip": {
+   "nl": "Prijzen voor stookolie in Maine blijven dalen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil prices surge on the last trading day of 2026! Brent crude jumps 7% in a single day, while WTI crude rises nearly 6%, both marking their largest annual gains in five years.": {
+   "nl": "Olieprijzen stijgen fors op de laatste handelsdag van 2026! Brent ruwe olie maakt een sprong van 7% op één dag, terwijl WTI ruwe olie bijna 6% stijgt, beide met hun grootste jaarlijkse winst in vijf jaar.",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices seen easing in 2027 as supply set to grow : Reuters poll": {
+   "nl": "Verwachting dat olieprijzen in 2027 dalen door toenemend aanbod: peiling van Reuters",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Chevron (CVX) call put ratio 1.9 calls to 1 put as WTI Crude oil trades up 5.5% to $80.55": {
+   "nl": "Chevron (CVX) call-putratio 1,9 calls op 1 put terwijl WTI ruwe olie 5,5% hoger noteert op $ 80,55",
+   "r": "opwaarts",
    "breaking": false
   }
  },
