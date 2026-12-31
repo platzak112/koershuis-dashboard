@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:30+01:00",
+ "updated": "2026-12-31T23:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -783,6 +783,12 @@
   },
   {
    "t": "2026-12-31T22:30+01:00",
+   "score": 67,
+   "brent": 90.16,
+   "wti": 80.63
+  },
+  {
+   "t": "2026-12-31T23:01+01:00",
    "score": 67,
    "brent": 90.16,
    "wti": 80.63
@@ -2969,19 +2975,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-24T22:42+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Handelaren wedden 430 miljoen dollar op lagere olieprijs vóór verlenging staakt-het-vuren door Trump",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3RlbXpTT2QzcHE5ak0yX3E3Y1hTQ2JPVlhTeXNaNGZIWERyQk94V3E5V3NPOWtxVDdWX3NEaDB6dmVkR1YtRjlGWG5Wby1wb3BVX2hZbFBVUV9Ob3VVZ1NkalBFaUN0RXQ4TF9mMlc3LVlDSFRxSmpOSUFlRFJpaHlKTWVvVE1kYU9uY0NEdFEzWjY4MndIbEY5Q05vb3A1cGpTemZTVmd4S3dkUmFrUHNn?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": false
-  },
   {
    "t": "2026-12-24T23:15+01:00",
    "ronde": "2026-12-27T19:04+01:00",
@@ -16101,6 +16094,21 @@
   "Inflation Adjusted Crude Oil Prices: West Texas Intermediate (WTI), adjusted to today's dollar": {
    "nl": "Voor inflatie gecorrigeerde olieprijzen: West Texas Intermediate (WTI), aangepast aan de dollar van vandaag",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Stocks Settle Lower as Crude Oil Surges on Iran War Fears": {
+   "nl": "Aandelen sluiten lager doordat ruwe olie stijgt door angst voor oorlog met Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices surge over 5% on report US may strike Iran again": {
+   "nl": "Olieprijzen stijgen met meer dan 5% na bericht dat VS Iran opnieuw kan aanvallen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Markets Open Lower And Oil Prices Soar To Close Out A Turbulent 2026": {
+   "nl": "Markten openen lager en olieprijzen schieten omhoog bij afsluiting van turbulent 2026",
+   "r": "opwaarts",
    "breaking": false
   }
  },
