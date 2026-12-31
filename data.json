@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:00+01:00",
+ "updated": "2026-12-31T12:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -648,6 +648,12 @@
    "score": 67,
    "brent": 88.9,
    "wti": 80.55
+  },
+  {
+   "t": "2026-12-31T12:30+01:00",
+   "score": 67,
+   "brent": 89.42,
+   "wti": 81.06
   }
  ],
  "candles": [
@@ -1249,9 +1255,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 88.9,
+   "h": 89.42,
    "l": 84.32,
-   "c": 88.9
+   "c": 89.42
   }
  ],
  "correctie": {
@@ -1260,8 +1266,8 @@
  },
  "last": {
   "score": 67,
-  "brent": 88.9,
-  "wti": 80.55,
+  "brent": 89.42,
+  "wti": 81.06,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -14458,6 +14464,81 @@
    "nl": "Olieprijzen openden 200 punten hoger op MCX op 31 december, te midden van spanningen in het Midden-Oosten: Goud boven 1500 punten",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil prices jump 6% after report says Trump 'seriously weighing' fresh Iran strikes": {
+   "nl": "Olieprijzen springen 6% omhoog na bericht dat Trump serieus overweegt nieuwe aanvallen op Iran uit te voeren",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Chicago soybeans rise with crude oil to cap annual gain": {
+   "nl": "Chicago sojabonen stijgen samen met ruwe olie om jaarwinst te bekronen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Wall Street Futures Slip As Oil Prices Rise": {
+   "nl": "Wall Street futures dalen doordat olieprijzen stijgen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "The rally in crude oil prices, fuelled by US-Iran tensions, is boosting oil stocks; Repsol is performing well in Madrid": {
+   "nl": "De rally in olieprijzen, aangewakkerd door de spanningen tussen de VS en Iran, stuwt olieaandelen; Repsol presteert goed in Madrid",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices Rebound Amid Fears of Renewed US Strikes on Iran": {
+   "nl": "Olieprijzen veren op te midden van angst voor vernieuwde Amerikaanse aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat": {
+   "nl": "Olieprijzen en obligatierentes zetten Wall Street onder druk voor de beursopening; Azië lager, Europa vlak",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices seen easing in 2027 as supply set to grow": {
+   "nl": "Olieprijzen zullen naar verwachting dalen in 2027 doordat het aanbod naar verwachting zal groeien",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil's War Premium Returns With a Vengeance": {
+   "nl": "De oorlogspremie op olie keert met kracht terug",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Funds' US gasoline bets outstrip WTI by widest margin in a year": {
+   "nl": "Amerikaanse benzine-weddenschappen van fondsen overtreffen WTI met grootste marge in een jaar",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Hormuz, AI And Power: My 2026 In Ten Numbers": {
+   "nl": "Hormuz, AI en energie: Mijn 2026 in tien cijfers",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices post biggest daily gain since September amid Iran war fears": {
+   "nl": "Olieprijzen noteren grootste dagelijkse stijging sinds september te midden van angsten voor Iran-oorlog",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Seoul to lift gasoline price cap from January": {
+   "nl": "Seoul heft maximumprijs voor benzine op vanaf januari",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Egypt’s petroleum exports surge 53.4% to $8.1bn in 2026": {
+   "nl": "Egyptische aardolie-export stijgt met 53,4% tot $8,1 miljard in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Trump Reportedly Weighs New Strikes on Iran; Oil Surges Over 5% at Year-End, Brent Tops $88": {
+   "nl": "Trump overweegt naar verluidt nieuwe aanvallen op Iran; olie stijgt ruim 5% aan einde van het jaar, Brent overstijgt $88",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "U.S. crude oil inventories increase by 0.8 million barrels": {
+   "nl": "Amerikaanse ruwe olievoorraden stijgen met 0,8 miljoen vat",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -14508,8 +14589,8 @@
   },
   "2026-12-31": {
    "score": 67,
-   "brent": 88.9,
-   "wti": 80.55
+   "brent": 89.42,
+   "wti": 81.06
   }
  }
 }
