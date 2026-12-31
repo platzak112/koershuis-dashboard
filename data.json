@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:01+01:00",
+ "updated": "2026-12-31T23:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -792,6 +792,12 @@
    "score": 67,
    "brent": 90.16,
    "wti": 80.63
+  },
+  {
+   "t": "2026-12-31T23:30+01:00",
+   "score": 68,
+   "brent": 90.26,
+   "wti": 80.64
   }
  ],
  "candles": [
@@ -1393,9 +1399,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 90.16,
+   "h": 90.26,
    "l": 84.32,
-   "c": 90.16
+   "c": 90.26
   }
  ],
  "correctie": {
@@ -1403,26 +1409,13 @@
   "wti": 0.0
  },
  "last": {
-  "score": 67,
-  "brent": 90.16,
-  "wti": 80.63,
+  "score": 68,
+  "brent": 90.26,
+  "wti": 80.64,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-24T23:15+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Saoedische export van ruwe olie bereikt hoogste punt in acht maanden in oktober, tonen gegevens",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWZMTUxUbHlON1gxa0dyMXNUQ3BYa1RxVmxYX20xWEx0MGhYeVZHUXd6SlNJSktJdHVQNHgxa0ZLNFBzSEhlOXRjSDRFdUpSRWE0VXhGS28xbndDRW1KYlFNNGNsY2g4SjlSLXdXOUlDaGdldTIyYVJ5M2dWYmlDS2JlNEJQWFc3bnphTzVuQmNGMWJQQUdwRzFuNjNKdw?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T05:57+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -2972,22 +2965,19 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T22:28+01:00",
+   "ronde": "2026-12-31T23:30+01:00",
+   "tekst": "Twee Indiase zeelieden vermist nadat olietanker is aangevallen in de Straat van Hormuz",
+   "bron": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmczYVBDcmFVM2NReUdUVm1LdVVXaUFqNUR6Z01IOHkwZnNGb0RsRS01Z3JCYnpDQ3ZXODRLUkxJMmROS0RncG5UMGtvTl9wSkxPQS1UOG5fWmtSQWJxaFM5ZXlYZHZlMHg0YTNWRDVYVGFNV3ZmUTBXVG82bE52MFdOVXJDVDlic0t5VGZOVjZEakx5azdXTmszYUJPRlpmLUtDVkpscU1Mc1RpMklRS29wS0hZU0ZxaFREOWMzV0dMMzDSAcgBQVVfeXFMTTAxVXJtLTlDOEppZnowQnVuU0ZFUXZjdElZb2F5TUUtY3Z2UFBZb1dvYUp5NkY2WHJ1REdZbnM4OHJpc0NTdUpZQTJadW5tS0VQZ1F3VURicmRkckhPdVFOdEVhS1hab1g2RkdRNkZVamlsdEZPLUppZjRBTEtxY3lqbTZvNU5UWnZYSGQ3X0UyNVNwYktvRTNhUDFHcks0YmN6QlpweHVFNjhNcnpOZTA3VWphSkFTUXpuZVZyMXpUTmxjVGV5Q0Y?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-24T23:15+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Saoedische export van ruwe olie bereikt hoogste punt in acht maanden in oktober, tonen gegevens",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWZMTUxUbHlON1gxa0dyMXNUQ3BYa1RxVmxYX20xWEx0MGhYeVZHUXd6SlNJSktJdHVQNHgxa0ZLNFBzSEhlOXRjSDRFdUpSRWE0VXhGS28xbndDRW1KYlFNNGNsY2g4SjlSLXdXOUlDaGdldTIyYVJ5M2dWYmlDS2JlNEJQWFc3bnphTzVuQmNGMWJQQUdwRzFuNjNKdw?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T01:43+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -6903,6 +6893,16 @@
    "keus6": true
   },
   {
+   "t": "2026-12-31T15:56+01:00",
+   "ronde": "2026-12-31T23:30+01:00",
+   "tekst": "Handelaren wedden 430 miljoen dollar op lagere olieprijs vóór verlenging staakt-het-vuren door Trump",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3RlbXpTT2QzcHE5ak0yX3E3Y1hTQ2JPVlhTeXNaNGZIWERyQk94V3E5V3NPOWtxVDdWX3NEaDB6dmVkR1YtRjlGWG5Wby1wb3BVX2hZbFBVUV9Ob3VVZ1NkalBFaUN0RXQ4TF9mMlc3LVlDSFRxSmpOSUFlRFJpaHlKTWVvVE1kYU9uY0NEdFEzWjY4MndIbEY5Q05vb3A1cGpTemZTVmd4S3dkUmFrUHNn?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-31T15:58+01:00",
    "ronde": "2026-12-31T17:31+01:00",
    "tekst": "Olie-futures: Ruwe olie stijgt meer dan 5% nu VS aanvallen op Iran overwogen",
@@ -7063,6 +7063,25 @@
    "tekst": "WTI-oliecontract voor februari sluit $4,51 (of 5,9%) hoger op $80,87 per vat. Brent-olie voor maart laatst gezien $5,97 (of 7,1%) hoger op $90,29 per vat.",
    "bron": "www.marketscreener.com",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXFleTRHaFRZZkF3cjdoaGlrbW9zcVZGRjAySTRtRHVtRW1kZjNvRlBseTR0M0VpYldielRwVkstbXA3WkdHR0FWSUtVNXU2VkhlTXNYTmh0OUt2eXVzclV0bHNzcVNPOG9HQkZyODk5WERzaFBrUl9ka01sR3BXMUFKWjR5T0VleHFWV1J3d2pxcUV0NFRILVl1dEtFU3FMT0JWNDRfVHlyM1VNblhGVGhPVkpqRHdPMzBJbUtrdDREZG1TdS1GM1lxb0tsQmVGdXY2UE5YUVA2VklCZm1FXw?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T22:28+01:00",
+   "ronde": "2026-12-31T23:30+01:00",
+   "tekst": "Twee Indiase zeelieden vermist nadat olietanker is aangevallen in de Straat van Hormuz",
+   "bron": "ETV Bharat",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmczYVBDcmFVM2NReUdUVm1LdVVXaUFqNUR6Z01IOHkwZnNGb0RsRS01Z3JCYnpDQ3ZXODRLUkxJMmROS0RncG5UMGtvTl9wSkxPQS1UOG5fWmtSQWJxaFM5ZXlYZHZlMHg0YTNWRDVYVGFNV3ZmUTBXVG82bE52MFdOVXJDVDlic0t5VGZOVjZEakx5azdXTmszYUJPRlpmLUtDVkpscU1Mc1RpMklRS29wS0hZU0ZxaFREOWMzV0dMMzDSAcgBQVVfeXFMTTAxVXJtLTlDOEppZnowQnVuU0ZFUXZjdElZb2F5TUUtY3Z2UFBZb1dvYUp5NkY2WHJ1REdZbnM4OHJpc0NTdUpZQTJadW5tS0VQZ1F3VURicmRkckhPdVFOdEVhS1hab1g2RkdRNkZVamlsdEZPLUppZjRBTEtxY3lqbTZvNU5UWnZYSGQ3X0UyNVNwYktvRTNhUDFHcks0YmN6QlpweHVFNjhNcnpOZTA3VWphSkFTUXpuZVZyMXpUTmxjVGV5Q0Y?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T23:20+01:00",
+   "ronde": "2026-12-31T23:30+01:00",
+   "tekst": "Olieprijzen stijgen te midden van oplopende spanningen met Iran",
+   "bron": "iHeart",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHVaaXJROFVlOWF2UzByQW5jUkVhaV9lbkQzS2p3Z05hVTNjektZVjRYWWlEUF9tZWdXcXZOdG51TllDdzg5OTllMGFObVBvSFl0LVU1QUt0bFBhOEZNTnhZRkJuNk84ak81Z1piVDlsN1FVWEMyYUtvTF81eWstSmZGM3VQWklrdFBhYVJvSVRYNWZj0gGcAUFVX3lxTE5uQlUxUnpZZE5yb3JNYzV0R0tIb3BJRVdQQVA0LTJkZXZRdUdtbVcySWpSYkhYOWZiRTBPNXFteEdkdG5TXzJTazFFRFJYRllvNldhelVNZVNyRzU1SVdpcHVRV2dEY3p6ZENGbDdOQ0IxU2hMa0xlbUdIdkdfOVhsV2tMYzZIOEZTZmFRZ0hGaGNqWk9FSzRuRW9ZaA?oc=5",
    "bull": true,
    "breaking": true
   }
@@ -16110,6 +16129,46 @@
    "nl": "Markten openen lager en olieprijzen schieten omhoog bij afsluiting van turbulent 2026",
    "r": "opwaarts",
    "breaking": false
+  },
+  "WTI Price Forecast: Year-End Bounce Tests Bulls’ Resolve at Key Resistance": {
+   "nl": "WTI Prijsvoorspelling: Eindejaarsstijging test de vastberadenheid van stieren op belangrijke weerstand",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Surge Amid Rising Tensions With Iran": {
+   "nl": "Olieprijzen stijgen te midden van oplopende spanningen met Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Middle East oil pipelines face rising security threats amid Houthi warnings": {
+   "nl": "Oliedijpleidingen in het Midden-Oosten worden geconfronteerd met toenemende beveiligingsdreigingen te midden van Houthi-waarschuwingen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026": {
+   "nl": "Markten dalen, olieprijzen schieten omhoog en obligatierentes lopen op om een turbulent 2026 af te sluiten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "ProShares Ultra Bloomberg Crude Oil Breaks Above 200-Day Moving Average - Bullish for UCO": {
+   "nl": "ProShares Ultra Bloomberg Crude Oil breekt boven 200-daags voortschrijdend gemiddelde - Bullish voor UCO",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Dow Falls 441 Points for Fourth Straight Loss as Rising Crude Oil and Higher Yields Weigh": {
+   "nl": "Dow 441 punten gedaald voor vierde verlies op rij door stijgende ruwe olie en hogere rentes",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Two Indian Seafarers Missing After Oil Tanker Attacked In Strait Of Hormuz": {
+   "nl": "Twee Indiase zeelieden vermist nadat olietanker is aangevallen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "U.S. Stocks Extending Recent Pullback As Crude Oil Prices Spike": {
+   "nl": "Amerikaanse aandelen breiden recente correctie uit door piek in olieprijzen",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -16159,9 +16218,9 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 67,
-   "brent": 90.16,
-   "wti": 80.63
+   "score": 68,
+   "brent": 90.26,
+   "wti": 80.64
   }
  }
 }
