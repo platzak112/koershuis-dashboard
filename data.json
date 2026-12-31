@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:30+01:00",
+ "updated": "2026-12-31T16:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -693,6 +693,12 @@
   },
   {
    "t": "2026-12-31T15:30+01:00",
+   "score": 68,
+   "brent": 88.99,
+   "wti": 80.39
+  },
+  {
+   "t": "2026-12-31T16:00+01:00",
    "score": 68,
    "brent": 88.99,
    "wti": 80.39
@@ -6731,6 +6737,15 @@
    "keus6": false
   },
   {
+   "t": "2026-12-31T13:53+01:00",
+   "ronde": "2026-12-31T16:00+01:00",
+   "tekst": "Brent ruwe olie springt 5% naar $88,77 te midden van dreigingen van Iraanse aanvallen terwijl FTSE 100 historisch record herhaalt",
+   "bron": "UkrMedia News",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RalhzWGtrZ0lyZzE5X0hpRkNFd1ZFLXlnc2lxVTItd05ScnNVVVBjaEZRZ3U3SnltWnAwUkxKeHVva0NVTkRKM05PMnhEdnh6SE1LaTJRZHAwcTAwclhCdG5aT3BEb09TVjBsRThkZnVIczJBeWtCbUptS2g?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
    "t": "2026-12-31T14:55+01:00",
    "ronde": "2026-12-31T15:00+01:00",
    "tekst": "Olie stijgt nu het risico op een nieuwe Iraanse aanval terugkeert naar de markten",
@@ -6757,6 +6772,24 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T15:27+01:00",
+   "ronde": "2026-12-31T16:00+01:00",
+   "tekst": "Olieprijs vandaag: WTI springt bijna 6% boven USD 80 nu VS aanvallen op Iran overweegt, 41% gestegen in 2026",
+   "bron": "kalkine.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzh5SmZXVm1ZaHhfd1lfYk5RekNobXpYdlB5SkpXMUtkSGhQSExUaHgzSHpNUGc4SzIxazREQUlITjFoaTVuNGNkaWJpcHZ5bFJvam5hcDc0U0lTYWZDVTRGb2xHZkc0REV0YW9pRXNGZmY3R2JjYXRCQlk2QmVtNFlIT0djbUhnRVRHc3RzRURNekNTeVo5ZElER2U4Tl9DNTE0TXV3aG9ib0xJVHpfenNIZ1FQOGJ0TGZyeFB5NUw?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T15:36+01:00",
+   "ronde": "2026-12-31T16:00+01:00",
+   "tekst": "Zuid-Korea verplaatst marine dichter naar de Straat van Hormuz nu aandeel van de Golf in olieprijzen stijgt naar 68%",
+   "bron": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGxyMkdwVVU2M2JLYy1DUFZYZi1sODFXUHY2OXJxZFZka3VjV3BZSFpESHZaZ2F6OGJmc3paTXZCcmtyUVY5X0VBc1Nuek1FRFpZZERsSC1RTXA5SU1MeFY0VGVGb0JHRFBmNnNhX2ZQc0hqdFRCWldtOW4ydDgxbFBNV0ZITkpHY0V1bkZPbw?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -15045,6 +15078,51 @@
   },
   "Iran: Seven Oil Tankers on Fire in the Strait of Hormuz. Media: \"Trump Is Considering a New Wave of Airstrikes\"": {
    "nl": "Iran: Zeven olietankers in brand in de Straat van Hormuz. Media: \"Trump overwogen een nieuwe golf luchtaanvallen\"",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil futures: Crude surges over 5% as US considers strikes on Iran": {
+   "nl": "Olie-futures: Ruwe olie stijgt meer dan 5% nu VS aanvallen op Iran overwogen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026": {
+   "nl": "Markten openen lager, olieprijzen schieten omhoog en staatsobligatierentekesten stijgen om een turbulente 2026 af te sluiten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "South Korea moves navy closer to Hormuz as Gulf share of its oil climbs back to 68%": {
+   "nl": "Zuid-Korea verplaatst marine dichter naar de Straat van Hormuz nu aandeel van de Golf in olieprijzen stijgt naar 68%",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices up over 5% after report that US is weighing new Iran strikes": {
+   "nl": "Olieprijzen meer dan 5% hoger na bericht dat VS nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "ICE Canada Morning Comment : Strong Upswing in Crude Oil Pushes Up Canola, Veg Oils": {
+   "nl": "ICE Canada Ochtendcommentaar: Sterke opleving in ruwe olie duwt canola- en plantaardige oliën omhoog",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Price Today: WTI Jumps Near 6% Above USD 80 as US Weighs Iran Strikes, Up 41% in 2026": {
+   "nl": "Olieprijs vandaag: WTI springt bijna 6% boven USD 80 nu VS aanvallen op Iran overweegt, 41% gestegen in 2026",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk": {
+   "nl": "Oliemarkt bereidt zich voor op overschot nu het jaar eindigt met vers Iran-risico",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent crude jumps 5% to $88.77 amid Iran strike threats as FTSE 100 repeats historic record": {
+   "nl": "Brent ruwe olie springt 5% naar $88,77 te midden van dreigingen van Iraanse aanvallen terwijl FTSE 100 historisch record herhaalt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Number of oil Tankers catching Fire east of Strait of Hormuz rises to 13 over two nights": {
+   "nl": "Aantal olietankers dat vlam vat ten oosten van de Straat van Hormuz stijgt tot 13 in twee nachten",
    "r": "opwaarts",
    "breaking": true
   }
