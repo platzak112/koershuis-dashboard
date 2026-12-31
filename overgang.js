@@ -3,6 +3,22 @@
 // In de app op het beginscherm van een iPhone vervaagt iOS de bovenrand: de kop moet daar lager.
 // Alleen voor test-desktop.html: in dat tabblad de computerversie tonen, ook op een telefoon.
 try{if(sessionStorage.getItem('desktoptest'))document.querySelector('meta[name=viewport]').content='width=1280'}catch(e){}
+// Menu op de computer (startpagina en dashboards): bij hover glijdt een lijntje van 1px mee van woord naar woord.
+addEventListener('DOMContentLoaded',function(){
+ var m=document.querySelector('.bovenmenu');if(!m)return;
+ var balk=!!m.closest('#s1'),g=document.createElement('i'),v=document.createElement('style'),stil=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ v.textContent='.bovenmenu{position:relative}#glij{position:absolute;left:0;top:0;height:1px;width:0;background:'+(balk?'#FFEADB':'var(--text)')+';opacity:0;pointer-events:none;transition:'
+  +(stil?'none':'transform .4s cubic-bezier(.22,1,.36,1),width .4s cubic-bezier(.22,1,.36,1),opacity .25s')+'}';
+ // vooraan in de head: de regels van de pagina zelf (zoals de plek van het menu) gaan voor
+ document.head.insertBefore(v,document.head.firstChild);
+ g.id='glij';g.setAttribute('aria-hidden','true');m.appendChild(g);
+ function weg(){g.style.opacity='0'}
+ function naar(a){var eerst=g.style.opacity!=='1';if(eerst&&!stil)g.style.transition='opacity .25s';
+  g.style.top=(balk?43:a.offsetTop+a.offsetHeight-2)+'px';g.style.width=a.offsetWidth+'px';g.style.transform='translateX('+a.offsetLeft+'px)';
+  if(eerst&&!stil){void g.offsetWidth;g.style.transition=''}g.style.opacity='1'}
+ [].forEach.call(m.querySelectorAll('a'),function(a){a.addEventListener('mouseenter',function(){naar(a)});a.addEventListener('focus',function(){if(a.matches(':focus-visible'))naar(a)})});
+ m.addEventListener('mouseleave',weg);m.addEventListener('focusout',weg);addEventListener('pageshow',weg);
+});
 if(navigator.standalone)document.documentElement.classList.add('ios-app');
 (function(){
  var SLEUTEL='overgang',ZACHT='cubic-bezier(.76,0,.24,1)';
