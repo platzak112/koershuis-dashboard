@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:00+01:00",
+ "updated": "2026-12-31T22:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -780,6 +780,12 @@
    "score": 67,
    "brent": 90.16,
    "wti": 80.7
+  },
+  {
+   "t": "2026-12-31T22:30+01:00",
+   "score": 67,
+   "brent": 90.16,
+   "wti": 80.63
   }
  ],
  "candles": [
@@ -1393,7 +1399,7 @@
  "last": {
   "score": 67,
   "brent": 90.16,
-  "wti": 80.7,
+  "wti": 80.63,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -2963,19 +2969,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-24T22:30+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Handelaren bouwen wat risicopremie op in olieprijzen",
-   "bron": "Energy Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MUmxCTzVBMWNwbTBMYURsM0ZoSFFzQlI1SnBSMktwX3ZlQ0NnSWVLbTJmS0plWVhCMUJ0QnZCaDVWYlpBWUkycHBwOVRMMmdLcklaOHF4QS0ySm9WZlhDaDFycTNsYkJoYXlHdUJSclhJUQ?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": false
-  },
   {
    "t": "2026-12-24T22:42+01:00",
    "ronde": "2026-12-27T19:04+01:00",
@@ -16079,6 +16072,36 @@
    "nl": "Drie olietankers geraakt door mijnen in de Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Brent crude jumps 7% to $90.33 as Trump weighs renewed Iran strikes": {
+   "nl": "Brent-olie stijgt 7% tot $90,33 nu Trump nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared.": {
+   "nl": "S&P 500 steeg 6% in 2026. Zo verging het aandelen, de dollar, olie, bitcoin en staatsleningen.",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Ten-Year Yield Spikes To Two-Month High As Crude Oil Prices Soar": {
+   "nl": "Tienjaars rente stijgt naar hoogste punt in twee maanden door exploderende olieprijzen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Soybeans Posting New Years Eve Gains, with Bean Oil Strength": {
+   "nl": "Sojabonen boeken winst op Oude Jaarsdag, dankzij sterkte van boonolie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "S&P 500 slides on final day of 2026 as oil prices and Treasury yields jump": {
+   "nl": "S&P 500 daalt op laatste dag van 2026 door stijgende olieprijzen en rentes op staatsleningen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Inflation Adjusted Crude Oil Prices: West Texas Intermediate (WTI), adjusted to today's dollar": {
+   "nl": "Voor inflatie gecorrigeerde olieprijzen: West Texas Intermediate (WTI), aangepast aan de dollar van vandaag",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -16130,7 +16153,7 @@
   "2026-12-31": {
    "score": 67,
    "brent": 90.16,
-   "wti": 80.7
+   "wti": 80.63
   }
  }
 }
