@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:00+01:00",
+ "updated": "2026-12-31T14:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -672,6 +672,12 @@
    "score": 68,
    "brent": 89.08,
    "wti": 80.69
+  },
+  {
+   "t": "2026-12-31T14:30+01:00",
+   "score": 67,
+   "brent": 89.03,
+   "wti": 80.71
   }
  ],
  "candles": [
@@ -1273,9 +1279,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 89.08,
+   "h": 89.03,
    "l": 84.32,
-   "c": 89.08
+   "c": 89.03
   }
  ],
  "correctie": {
@@ -1283,9 +1289,9 @@
   "wti": 0.0
  },
  "last": {
-  "score": 68,
-  "brent": 89.08,
-  "wti": 80.69,
+  "score": 67,
+  "brent": 89.03,
+  "wti": 80.71,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -2779,6 +2785,16 @@
    "tekst": "Braziliaanse ruwe olieproductie herstelt ondanks stilleggen Bacalhau",
    "bron": "Quantum Commodity Intelligence",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1B6bEoxOGdrQklsdmhXVEQzTHA4RzZ5NE41OHJhRnVLYjJEVkRQWFhOSjl3ZFB2YzBLT3hMbTBSWUpGdEctVmtVWFRkc3FiSzJqZXJlTS1CVGtQSHRyZDVZd3cxNTFBUlFneEQ4REJwREFHUzdSTGVzTmY3NU13cmRrVkphbzhlbTA2cXREMExBc1llSnFrVHZseXlyUQ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T13:18+01:00",
+   "ronde": "2026-12-31T14:30+01:00",
+   "tekst": "Amerikaanse voorraden ruwe olie en distillaten stijgen, benzinevoorraden dalen, meldt EIA",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXBESjAtS1IwZWFWRkdqdFg4cXA0VnZrbEwxUlNMODlaNHRYZDhwZUFFd3V5UXRQWEw5WXJCVEhNRjJLVjI1aEhONDdrV2gyREZjaVd6Z0dkWU9FQ3pvVkE0QlBsemxodzZ3T2NvQnljaXFtMTdaRE0xNmlaLWxvYlF5MDU1bW5DVEV3N3lyZ0VIQjI2Z2dKdXI2ZG9WYmI3Q3U0WDhMalhud1VFaEZTTlN0OA?oc=5",
    "bull": false,
    "breaking": true,
    "keus6": true
@@ -6619,6 +6635,16 @@
    "keus6": true
   },
   {
+   "t": "2026-12-31T12:16+01:00",
+   "ronde": "2026-12-31T14:30+01:00",
+   "tekst": "Europees gas stijgt met 3% doordat tankbranden bij Straat van Hormuz bijdragen aan jaarlijkse stijging van 132%",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jdkFYVWlTTnl5V1dlREhiVE9XZ25BMGpvazFkR2JxNXFSZXk2US1Lb0VkZllkY0FSUE1vQ0ZodEhKRE1MSG5zS0lpaGJSLVB6ZVRsZDNUUnpEcjNtRWd3TklCZkhVRkw5WGlPTzlGOWNPMU1nNFE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-31T12:50+01:00",
    "ronde": "2026-12-31T13:30+01:00",
    "tekst": "Dow Jones-futures dalen doordat olieprijzen en rentes stijgen door risico op nieuwe Iraanse aanvallen",
@@ -6636,6 +6662,26 @@
    "bull": true,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2026-12-31T13:16+01:00",
+   "ronde": "2026-12-31T14:30+01:00",
+   "tekst": "Olie en koper stijgen door invoering nieuwe tarieven door Trump en toenemende speculatie over Iran",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-31T13:18+01:00",
+   "ronde": "2026-12-31T14:30+01:00",
+   "tekst": "Amerikaanse voorraden ruwe olie en distillaten stijgen, benzinevoorraden dalen, meldt EIA",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXBESjAtS1IwZWFWRkdqdFg4cXA0VnZrbEwxUlNMODlaNHRYZDhwZUFFd3V5UXRQWEw5WXJCVEhNRjJLVjI1aEhONDdrV2gyREZjaVd6Z0dkWU9FQ3pvVkE0QlBsemxodzZ3T2NvQnljaXFtMTdaRE0xNmlaLWxvYlF5MDU1bW5DVEV3N3lyZ0VIQjI2Z2dKdXI2ZG9WYmI3Q3U0WDhMalhud1VFaEZTTlN0OA?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
   },
   {
    "t": "2026-12-31T13:25+01:00",
@@ -14745,6 +14791,76 @@
    "nl": "Zeven tankers geraakt door zeemijnen in Straat van Hormuz vannacht; Iraanse marine waarschuwt voor nieuwe explosies",
    "r": "opwaarts",
    "breaking": true
+  },
+  "NO CRACKS, JUST SPREADS: US Refiners Shine in 2026": {
+   "nl": "GEEN CRACKS, ALLEEN SPREADS: Amerikaanse raffinadeurs schitteren in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Mexico Pushes to Revive Cuba Oil Shipments": {
+   "nl": "Mexico dringt aan op hervatting van olieleveranties aan Cuba",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices jump on US-Iran worries, stocks mixed at year-end | Daily Sabah": {
+   "nl": "Olieprijzen stijgen door zorgen over VS en Iran, aandelen wisselvallig aan het einde van het jaar | Daily Sabah",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil News: Crude Oil Surges as Traders Price In Risk of New Iran Strikes": {
+   "nl": "Olienieuws: Ruwe olie stijgt fors terwijl handelaren risico op nieuwe aanvallen op Iran inprijzen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "OPEC Holds Host of Energy Dialogues in December": {
+   "nl": "OPEC houdt reeks energiedialogen in december",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US Oil Prices Surge 6% as Trump Weighs Iran Strikes, Clouding 2027 Market Outlook": {
+   "nl": "Amerikaanse olieprijzen stijgen met 6% nu Trump aanvallen op Iran overweegt, wat de marktvooruitzichten voor 2027 vertroebelt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US Crude Stocks and Distillate Inventories Rise, Gasoline Inventories Fall, EIA Says": {
+   "nl": "Amerikaanse voorraden ruwe olie en distillaten stijgen, benzinevoorraden dalen, meldt EIA",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran": {
+   "nl": "Olie en koper stijgen door invoering nieuwe tarieven door Trump en toenemende speculatie over Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent crude (OIL) is up 5% 💥": {
+   "nl": "Brent ruwe olie (OIL) staat 5% hoger 💥",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "European Gas Jumps 3% as Hormuz Tanker Fires Add to 132% Annual Surge": {
+   "nl": "Europees gas stijgt met 3% doordat tankbranden bij Straat van Hormuz bijdragen aan jaarlijkse stijging van 132%",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil: Brent Falls Below $90 Despite Tensions in the Strait of Hormuz": {
+   "nl": "Olie: Brent zakt onder de $90 ondanks spanningen in de Straat van Hormuz",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Crude’s wild ride fuels banner 2026 for US oil and gas stocks": {
+   "nl": "Wilde rit van ruwe olie voedt topjaar 2026 voor Amerikaanse olie- en gasaandelen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Surge On Iran Worries, Stocks Struggle At Year-end": {
+   "nl": "Olieprijzen stijgen fors door zorgen om Iran, aandelen hebben het zwaar aan het jaareinde",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap": {
+   "nl": "Oliesprong drukt op aandelen en obligaties richting jaareinde: Marktoverzicht",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -14794,9 +14910,9 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 68,
-   "brent": 89.08,
-   "wti": 80.69
+   "score": 67,
+   "brent": 89.03,
+   "wti": 80.71
   }
  }
 }
