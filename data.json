@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:30+01:00",
+ "updated": "2026-12-31T07:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -579,6 +579,12 @@
   },
   {
    "t": "2026-12-31T06:30+01:00",
+   "score": 69,
+   "brent": 87.27,
+   "wti": 79.19
+  },
+  {
+   "t": "2026-12-31T07:00+01:00",
    "score": 69,
    "brent": 87.27,
    "wti": 79.19
@@ -13500,6 +13506,36 @@
    "nl": "Chevron start goed in opleving van oliewinning voor de kust van Namibië",
    "r": "neutraal",
    "breaking": false
+  },
+  "Canadian Dollar edges higher as oil recovers and USD consolidates": {
+   "nl": "Canadese dollar stijgt doordat olie herstelt en USD consolideert",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Yet another oil tanker hits mine in Strait of Hormuz": {
+   "nl": "Alweer een olietanker raakt mijn in Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Rupee falls 14 paise to 93.85 against US dollar as oil prices, dollar strength weigh": {
+   "nl": "Roepie daalt 14 paise tot 93,85 ten opzichte van Amerikaanse dollar door druk van olieprijzen en sterke dollar",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent crude rises as U.S. weighs renewed strikes on Iran": {
+   "nl": "Brent-olie stijgt nu VS nieuwe aanvallen op Iran overwogen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "FUJAIRAH DATA: Oil product stockpiles end 2026 with record annual drop": {
+   "nl": "FUJAIRAH DATA: Olieproductvoorraden eindigen 2026 met recordjaarname",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil prices fall more than 1% due to increased US crude stockpiles": {
+   "nl": "Olieprijzen dalen meer dan 1% door toegenomen Amerikaanse ruwe olievoorraden",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
