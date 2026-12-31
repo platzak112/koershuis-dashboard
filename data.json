@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:58+01:00",
+ "updated": "2026-12-31T22:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -771,6 +771,12 @@
   },
   {
    "t": "2026-12-31T21:58+01:00",
+   "score": 67,
+   "brent": 90.16,
+   "wti": 80.7
+  },
+  {
+   "t": "2026-12-31T22:00+01:00",
    "score": 67,
    "brent": 90.16,
    "wti": 80.7
@@ -16063,6 +16069,16 @@
    "nl": "Goldman Sachs handhaaft Brent-prognoze van $80/vat voor het vierde kwartaal van 2026",
    "r": "neutraal",
    "breaking": false
+  },
+  "OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say": {
+   "nl": "OPEC+ verhoogt olieproductiedoelstellingen vanaf september waarschijnlijk opnieuw, zeggen bronnen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Three oil tankers struck mines in the Strait of Hormuz": {
+   "nl": "Drie olietankers geraakt door mijnen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
