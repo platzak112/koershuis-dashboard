@@ -421,7 +421,7 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
  document.documentElement.classList.add('veeg');
  var pager=document.getElementById('pager');
  function schermen(){return [].filter.call(pager.querySelectorAll('.scherm'),function(s){return s.offsetHeight})}
- var begin=null,beweging=0,huidig=0,bezig=false,wacht=0;
+ var begin=null,beweging=0,huidig=0,bezig=false,wacht=0,onderweg=0;
  // de plekken waar de pagina mag staan: elk scherm, en de onderkant van een scherm dat niet past
  function stops(){
   var l=[],z=schermen();
@@ -433,20 +433,26 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
  }
  function dichtst(l,y){var n=0;l.forEach(function(x,i){if(Math.abs(x-y)<Math.abs(l[n]-y))n=i});return n}
  // Dezelfde soepele scroll als de pijltjes: de telefoon schuift zelf, niet een eigen teller per beeld.
- function schuif(doel){
+ // Een iPhone stopt die beweging zodra een vinger het scherm raakt. Daarom wordt hij hervat tot de
+ // pagina er echt is; na twee keer mislukken wordt hij er meteen neergezet.
+ function schuif(doel,poging){
   var mijn=++beweging,vorige=pager.scrollTop,stil=Date.now();
-  bezig=true;clearTimeout(wacht);
+  bezig=true;onderweg=doel;clearTimeout(wacht);
   pager.scrollTo({top:doel,behavior:'smooth'});
   (function wachten(){
    if(mijn!==beweging)return;
    var y=pager.scrollTop;
    if(Math.abs(y-doel)<2){bezig=false;return}
-   if(y!==vorige){vorige=y;stil=Date.now()}
-   // blijft hij staan (bijvoorbeeld door een tik): alsnog netjes op een scherm zetten; zolang hij beweegt niet ingrijpen
-   if(Date.now()-stil>600){bezig=false;setTimeout(rechtzetten,50);return}
+   if(y!==vorige||begin){vorige=y;stil=Date.now()} // met de vinger op het scherm nog even wachten
+   if(Date.now()-stil>250){
+    if((poging||0)<2)schuif(doel,(poging||0)+1);else{pager.scrollTop=doel;bezig=false}
+    return;
+   }
    requestAnimationFrame(wachten);
   })();
  }
+ // na een tik of een veegje dat niet telt: de onderbroken beweging afmaken
+ function afmaken(){if(bezig)schuif(onderweg);else rechtzetten()}
  window.naarScherm=function(s){schuif(s.offsetTop-schermen()[0].offsetTop)};
  function typt(){return /INPUT|TEXTAREA/.test(document.activeElement&&document.activeElement.tagName)}
  // Is een scherm toch hoger dan het beeld, dan krimpt het pand of de straat, zodat er niets te scrollen valt.
@@ -475,12 +481,14 @@ document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener
   if(!begin)return;
   var dy=begin.y-e.changedTouches[0].clientY,dx=begin.x-e.changedTouches[0].clientX;
   begin=null;
-  if(Math.abs(dy)<40||Math.abs(dy)<Math.abs(dx)||bezig)return;
+  if(Math.abs(dy)<40||Math.abs(dy)<Math.abs(dx)){afmaken();return}
   if(typt())document.activeElement.blur();
-  var l=stops(),i=dichtst(l,pager.scrollTop);
-  schuif(l[Math.max(0,Math.min(l.length-1,i+(dy>0?1:-1)))]);
+  var l=stops(),i=dichtst(l,bezig?onderweg:pager.scrollTop),richting=dy>0?1:-1;
+  // nog ver van het doel en in dezelfde richting geveegd (te snel achter elkaar): eerst daar aankomen
+  if(bezig&&(onderweg-pager.scrollTop)*richting>pager.clientHeight*.4){schuif(onderweg);return}
+  schuif(l[Math.max(0,Math.min(l.length-1,i+richting))]);
  });
- document.addEventListener('touchcancel',function(){begin=null;rechtzetten()});
+ document.addEventListener('touchcancel',function(){begin=null;afmaken()});
  pager.addEventListener('scroll',function(){
   var z=schermen(),l=z.map(function(s){return s.offsetTop-z[0].offsetTop});huidig=dichtst(l,pager.scrollTop);
   clearTimeout(wacht);wacht=setTimeout(rechtzetten,200);
