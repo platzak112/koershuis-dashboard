@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:00+01:00",
+ "updated": "2026-12-31T21:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -762,6 +762,12 @@
    "score": 67,
    "brent": 90.25,
    "wti": 80.98
+  },
+  {
+   "t": "2026-12-31T21:30+01:00",
+   "score": 67,
+   "brent": 90.16,
+   "wti": 80.7
   }
  ],
  "candles": [
@@ -1363,9 +1369,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 90.25,
+   "h": 90.16,
    "l": 84.32,
-   "c": 90.25
+   "c": 90.16
   }
  ],
  "correctie": {
@@ -1374,8 +1380,8 @@
  },
  "last": {
   "score": 67,
-  "brent": 90.25,
-  "wti": 80.98,
+  "brent": 90.16,
+  "wti": 80.7,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -7065,6 +7071,15 @@
    "bull": true,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2026-12-31T20:45+01:00",
+   "ronde": "2026-12-31T21:30+01:00",
+   "tekst": "WTI-oliecontract voor februari sluit $4,51 (of 5,9%) hoger op $80,87 per vat. Brent-olie voor maart laatst gezien $5,97 (of 7,1%) hoger op $90,29 per vat.",
+   "bron": "www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXFleTRHaFRZZkF3cjdoaGlrbW9zcVZGRjAySTRtRHVtRW1kZjNvRlBseTR0M0VpYldielRwVkstbXA3WkdHR0FWSUtVNXU2VkhlTXNYTmh0OUt2eXVzclV0bHNzcVNPOG9HQkZyODk5WERzaFBrUl9ka01sR3BXMUFKWjR5T0VleHFWV1J3d2pxcUV0NFRILVl1dEtFU3FMT0JWNDRfVHlyM1VNblhGVGhPVkpqRHdPMzBJbUtrdDREZG1TdS1GM1lxb0tsQmVGdXY2UE5YUVA2VklCZm1FXw?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -15960,6 +15975,71 @@
    "nl": "Functionarissen heffen verplichte evacuaties op na massale brand in ruwe-oliefaciliteit in Brazos County",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields": {
+   "nl": "Dollar stijgt door kracht van ruwe olie en stijgende obligatierentes",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes": {
+   "nl": "Brent olieprijs: slotstand $90,33 nu Trump Iraanse aanvallen overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz": {
+   "nl": "Twee Indiase zeevarenden vermist na aanval op olietanker in Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Soybean Futures Rise as Crude Oil Jumps -- Daily Grain Highlights": {
+   "nl": "Sojabonenstermijnmarkten stijgen doordat ruwe olie springt -- Dagelijkse graanhoogtepunten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran": {
+   "nl": "Aandelen dalen doordat olie en obligatierentes stijgen door vooruitzicht op aanval op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Ends Wild Year on High Note as War Drums Resume": {
+   "nl": "Olie sluit wild jaar af in positieve stemming nu oorlogstrommels opnieuw klinken",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "ICE Closing Review: Canola rises with veg oils, crude oil": {
+   "nl": "ICE Sluitingsoverzicht: Koolzaad stijgt met plantaardige oliën, ruwe olie",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Crude Prices Finish Sharply Higher on Iran Risks": {
+   "nl": "Prijzen ruwe olie sluiten flink hoger vanwege Iraanse risico's",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "February WTI Crude Oil Contract Settles Up $4.51, or 5.9%, at $80.87 per Barrel. March Brent Oil Last Seen Up $5.97, or 7.1%, at $90.29 per Barrel.": {
+   "nl": "WTI-oliecontract voor februari sluit $4,51 (of 5,9%) hoger op $80,87 per vat. Brent-olie voor maart laatst gezien $5,97 (of 7,1%) hoger op $90,29 per vat.",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Six more violating tankers suffer explosions, catch fire in Strait of Hormuz": {
+   "nl": "Zes extra overtredende tankers ondergaan explosies en vlammen in Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices jump as Trump reportedly weighs strikes on Iran": {
+   "nl": "Olieprijzen springen doordat Trump naar verluidt aanvallen op Iran overwogen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Brent rises on report that US is weighing new strikes on Iran": {
+   "nl": "Brent stijgt op bericht dat VS nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Bloomberg Strategist: Bitcoin, Silver and WTI Crude Face Downside Risks in 2027": {
+   "nl": "Bloomberg-strateeg: Bitcoin, zilver en WTI-ruwe olie staan in 2027 voor neerwaartse risico's",
+   "r": "neerwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -16010,8 +16090,8 @@
   },
   "2026-12-31": {
    "score": 67,
-   "brent": 90.25,
-   "wti": 80.98
+   "brent": 90.16,
+   "wti": 80.7
   }
  }
 }

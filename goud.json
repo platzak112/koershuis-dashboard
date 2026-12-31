@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:03+01:00",
+ "updated": "2026-12-31T21:32+01:00",
  "hist": [
   {
    "t": "2026-12-30T10:38+01:00",
@@ -336,6 +336,12 @@
    "score": 40,
    "usd": 3590.3,
    "eur": 3403.96
+  },
+  {
+   "t": "2026-12-31T21:32+01:00",
+   "score": 40,
+   "usd": 3587.8,
+   "eur": 3403.03
   }
  ],
  "candles": [
@@ -937,19 +943,15 @@
   {
    "d": "2026-12-31",
    "o": 3533.6,
-   "h": 3590.3,
+   "h": 3587.8,
    "l": 3533.6,
-   "c": 3590.3
+   "c": 3587.8
   }
  ],
  "correctie": {
   "usd": 9.66,
   "eur": 8.23,
   "metingen": [
-   [
-    3.14,
-    2.32
-   ],
    [
     -1.9,
     -2.33
@@ -993,13 +995,17 @@
    [
     10.08,
     8.46
+   ],
+   [
+    7.85,
+    7.27
    ]
   ]
  },
  "last": {
   "score": 40,
-  "usd": 3590.3,
-  "eur": 3403.96,
+  "usd": 3587.8,
+  "eur": 3403.03,
   "usdSlot": 3533.6,
   "eurSlot": 3324.41
  },
@@ -2252,13 +2258,13 @@
   "v": 2
  },
  "tr2": {
-  "Gold Rate Today in Jind, 01 Jan 2027 - Live 18K, 22K & 24K Gold Prices": {
-   "nl": "Goudprijs Vandaag in Jind, 01 Jan 2027 - Live 18K, 22K & 24K Goudprijzen",
+  "Gold Cost Ethiopia’s Central Bank ETB 149 Billion, Dwarfing Its Reported Loss": {
+   "nl": "Goud kost de centrale bank van Ethiopië ETB 149 miljard, wat haar gerapporteerde verlies overschaduwt",
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Rate Today in Kalahandi (31 Dec 2026)": {
-   "nl": "Goudprijs Vandaag in Kalahandi (31 dec 2026)",
+  "Gold Rate Today in Pakur, 31 Dec 2026 - Live 18K, 22K & 24K Gold Prices": {
+   "nl": "Goudprijs vandaag in Pakur, 31 dec 2026 - Live 18K, 22K & 24K goudprijzen",
    "r": "neutraal",
    "breaking": false
   },
@@ -2266,6 +2272,11 @@
    "nl": "Goudprijs vandaag: Goud stijgt 1,62% op 31 december 2026",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Gold Rate Today in Amravati (01 Jan 2027)": {
+   "nl": "Goudprijs vandaag in Amravati (01 jan 2027)",
+   "r": "neutraal",
+   "breaking": false
   },
   "Precious metals market report will not be published on Friday, Jan 1": {
    "nl": "Marktrapport over edelmetalen wordt niet gepubliceerd op vrijdag 1 januari",
@@ -2477,11 +2488,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Themes Gold Miners ETF (AUMI) ETF Price and Holdings": {
-   "nl": "Themas Goudmijners ETF (AUMI) ETF-prijs en participaties",
-   "r": "neutraal",
-   "breaking": false
-  },
   "Gold Price in Qatari Market Falls by 1.91% This Week": {
    "nl": "Goudprijs op Qatarese markt daalt deze week met 1,91%",
    "r": "neerwaarts",
@@ -2582,11 +2588,6 @@
    "r": "neerwaarts",
    "breaking": true
   },
-  "Southern Cross Gold (ASX:SX2) Lifts Its Placement on Strong Global Demand": {
-   "nl": "Southern Cross Gold (ASX:SX2) verhoogt plaatsing door sterke wereldwijde vraag",
-   "r": "opwaarts",
-   "breaking": true
-  },
   "Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council": {
    "nl": "Goud kent tweezijdig risico in 2027, kan 15 procent dalen of 20 procent stijgen: World Gold Council",
    "r": "neutraal",
@@ -2642,11 +2643,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Price Today: Gold Hits One-Month Low, Check 24K, 22K and 18K Rates": {
-   "nl": "Goudprijs vandaag: Goud bereikt laagste punt in een maand, bekijk 24K-, 22K- en 18K-prijzen",
-   "r": "neerwaarts",
-   "breaking": true
-  },
   "Gold Rate Today: Yellow Metal Near 1,24,500, Silver Jumps 3%; Check Key Levels": {
    "nl": "Goudprijs vandaag: Geel metaal nabij 1.24.500, zilver springt 3%; bekijk sleutelniveaus",
    "r": "opwaarts",
@@ -2654,6 +2650,11 @@
   },
   "Gold Price on 30 December 2026": {
    "nl": "Goudprijs op 30 december 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Real Prize promo code: New players get 100,000 Gold Coins and 2 Sweeps Coins just for signing up": {
+   "nl": "Real Prize promo code: Nieuwe spelers krijgen 100.000 Gold Coins en 2 Sweeps Coins alleen al voor het aanmelden",
    "r": "neutraal",
    "breaking": false
   },
@@ -2897,6 +2898,11 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound": {
+   "nl": "Goudprijsverwachting: XAU/USD riskeert hertest van $3.535 nu MA200 een nieuwe herstelterugval afwezen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Lundin Gold Inc. (F1YN.MU) | Stock Price & Latest News": {
    "nl": "Lundin Gold Inc. (F1YN.MU) | Aandelenkoers & Laatste Nieuws",
    "r": "neutraal",
@@ -2985,11 +2991,6 @@
   "Somalia: Elephant Gold Coins Under Review in Germany": {
    "nl": "Somalië: Olifantgoudmunten onder de loep in Duitsland",
    "r": "neutraal",
-   "breaking": false
-  },
-  "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound": {
-   "nl": "Goudprijsverwachting: XAU/USD riskeert hertest van $3.535 nu MA200 een nieuwe herstelterugval afwezen",
-   "r": "neerwaarts",
    "breaking": false
   },
   "India cenbank report sees banks' bad loans stable, flags stress in consumer, gold loans": {
@@ -3092,6 +3093,11 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold prices hold steady": {
+   "nl": "Goudprijzen blijven stabiel",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Gold Rate Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi": {
    "nl": "Goudprijs vandaag: Prijzen van munten vs goudbaar vs sieraden in Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad en Kochi",
    "r": "neutraal",
@@ -3172,11 +3178,6 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "How Gold's Wild Ride in 2026 Created Winners and Losers": {
-   "nl": "Hoe de wilde rit van goud in 2026 winnaars en verliezers creëerde",
-   "r": "neutraal",
-   "breaking": false
-  },
   "BlackRock iShares World Gold ETF Overview (009834)": {
    "nl": "BlackRock iShares World Gold ETF Overzicht (009834)",
    "r": "neutraal",
@@ -3217,6 +3218,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold faces a year of two halves in 2027, with $3,300 as the floor to watch – BCA Research": {
+   "nl": "Goud staat een jaar in twee helften te wachten in 2027, met $3.300 als te bewaken bodem – BCA Research",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Before You Open a Gold IRA, Check the Markup – A Gold ETF Skips It": {
    "nl": "Voordat je een Goud-IRA opent, controleer de opslag - Een Goud-ETF slaat die over",
    "r": "neutraal",
@@ -3224,6 +3230,11 @@
   },
   "Five-year-old watched gold coins rain from a digger in 1966; his four coins fetched £1,075 and nearly 60": {
    "nl": "Vijfjarige zag in 1966 gouden munten uit een graafmachine regenen; zijn vier munten brachten £1.075 op en bijna 60",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Rate Today in West Imphal (30 Dec 2026)": {
+   "nl": "Goudprijs vandaag in West Imphal (30 dec 2026)",
    "r": "neutraal",
    "breaking": false
   },
@@ -3246,11 +3257,6 @@
    "nl": "Goudprijs zakt onder $3.600 nu Amerikaanse dollar nieuw hoogtepunt in 2026 bereikt",
    "r": "neerwaarts",
    "breaking": true
-  },
-  "Gold falls as dollar firms, traders eye Fed minutes": {
-   "nl": "Goud daalt doordat dollar aantrekt, handelaren loeren op Fed-notulen",
-   "r": "neerwaarts",
-   "breaking": false
   },
   "Gold prices have fallen 17% this year. Here's why. - ABC News": {
    "nl": "Goudprijzen zijn dit jaar 17% gedaald. Dit is waarom. - ABC News",
@@ -3297,6 +3303,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold extends losses as firm dollar and Fed rate hike bets weigh on bullion": {
+   "nl": "Goud breidt verliezen uit door sterke dollar en weddenschappen op renteverhoging door de Fed die op edelmetaal wegen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Gold Price Today: Spot Gold Steadies Near $3,542 Ahead of Fed Minutes": {
    "nl": "Goudprijs Vandaag: Spotgoud stabiliseert rond $3.542 in afwachting van notulen Fed",
    "r": "neutraal",
@@ -3324,6 +3335,11 @@
   },
   "Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list": {
    "nl": "Investeren in 2027? 5 investeringsopties waar Indiase beleggers op moeten letten - van beleggingsfondsen tot goud-ETF's; lijst",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold price steady as traders eye Fed minutes; firm dollar, yields cap gains": {
+   "nl": "Goudprijs stabiel terwijl handelaren naar notulen van de Fed kijken; sterke dollar en rendementen beperken winst",
    "r": "neutraal",
    "breaking": false
   },
@@ -3402,6 +3418,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold rises 0.75% after holiday-thinned selloff; Fed minutes, yields and 2027 strategy": {
+   "nl": "Goud stijgt 0,75% na door vakantie uitgedunde koersdaling; notulen van de Fed, rendementen en strategie voor 2027",
+   "r": "opwaarts",
+   "breaking": false
+  },
   "Why ASX:ALK slid on the S&P/ASX 200: gold miners sold off as bullion weakened": {
    "nl": "Waarom ASX:ALK daalde op de S&P/ASX 200: goudmijnbouwers van de hand gedaan naarmate edelmetaal zwakker werd",
    "r": "neerwaarts",
@@ -3444,11 +3465,6 @@
   },
   "Live Order Board; Gold, Silver, Platinum": {
    "nl": "Live Order Board; Goud, Zilver, Platina",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "MyPrize.US Promo Code: Get 10,000 Gold Coins and 5 Free SC": {
-   "nl": "MyPrize.US Promo Code: Ontvang 10.000 gouden munten en 5 gratis SC",
    "r": "neutraal",
    "breaking": false
   },
@@ -3525,6 +3541,11 @@
   "Gold, silver prices today, 29 December Tuesday: 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others": {
    "nl": "Goud- en zilverprijzen vandaag, dinsdag 29 december: 24K, 22K goud, 999 zilverprijzen in Delhi, Mumbai, Kolkata en anderen",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Gold falls as dollar firms, traders eye Fed minutes": {
+   "nl": "Goud daalt doordat dollar aantrekt, handelaren loeren op Fed-notulen",
+   "r": "neerwaarts",
    "breaking": false
   },
   "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control": {
@@ -3676,8 +3697,8 @@
   },
   "2026-12-31": {
    "score": 40,
-   "usd": 3590.3,
-   "eur": 3403.96
+   "usd": 3587.8,
+   "eur": 3403.03
   }
  }
 }
