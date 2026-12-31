@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:01+01:00",
+ "updated": "2026-12-31T05:31+01:00",
  "hist": [
   {
    "t": "2026-12-30T10:38+01:00",
@@ -138,6 +138,12 @@
    "score": 40,
    "usd": 3580.3,
    "eur": 3368.35
+  },
+  {
+   "t": "2026-12-31T05:31+01:00",
+   "score": 47,
+   "usd": 3587.8,
+   "eur": 3375.4
   }
  ],
  "candles": [
@@ -732,19 +738,15 @@
   {
    "d": "2026-12-30",
    "o": 3564.2,
-   "h": 3580.3,
+   "h": 3587.8,
    "l": 3564.2,
-   "c": 3580.3
+   "c": 3587.8
   }
  ],
  "correctie": {
   "usd": 10.14,
   "eur": -0.1,
   "metingen": [
-   [
-    10.5,
-    8.4
-   ],
    [
     10.5,
     8.76
@@ -788,13 +790,17 @@
    [
     7.04,
     -4.75
+   ],
+   [
+    12.91,
+    0.81
    ]
   ]
  },
  "last": {
-  "score": 40,
-  "usd": 3580.3,
-  "eur": 3368.35,
+  "score": 47,
+  "usd": 3587.8,
+  "eur": 3375.4,
   "usdSlot": 3564.2,
   "eurSlot": 3338.59
  },
@@ -926,6 +932,16 @@
    "bron": "GoldSilver",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHlFVV83ZVB4bWJLMmROQUwyazVXYXJlNEVmNG9TNTllUm5TVjZ3cm5kTTl6d0hfX29CR3VJZXJIaXNxYW8wcGlKUFhVN29VMG5aN2o4QkVTcU9YVXh3UEFrQ2hZN0dvN2Y1RTRmU09NTlo2czNPUmd6TnNZNnZ2SFREdlhYdFBHakhWUktEaTZwZFU?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T04:03+01:00",
+   "ronde": "2026-12-31T05:31+01:00",
+   "tekst": "Goudtekort treft Parbat-markt",
+   "bron": "The Rising Nepal",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PaWNUdHdONTJYZER6S2M1NmhRMFBXM01lemM4YUQxQ3IzTmdIZlFNSEVHQW5pWklsM1lqVWRyT1Q5Uk84YU1wQ09tWVIyc2xi?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   }
@@ -1605,6 +1621,16 @@
    "keus6": false
   },
   {
+   "t": "2026-12-31T02:03+01:00",
+   "ronde": "2026-12-31T05:31+01:00",
+   "tekst": "Wereldwijde goudprijzen kelderden aan het einde van het jaar toen de Fed renteverhogingen signaleerde.",
+   "bron": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3hUMHhnaXE4el9LUVdSSEdtUk9fazYzRDEtOWYzbVpXVWNmREcxU1VYWEpka3hYU0VjX1Q4cGJJTDBYd0JraDFSVDNzWFlFc1NseGxrMlV1SGZzZ0RVSThLUGNDZDFYeWkzMzdFeW5HX1V6YWpkWTIyT0tsd0s1NFVnaTlDWF95N2JvbTIxZmxfMGZqdFZuZl9aNnZZbGc?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-31T02:11+01:00",
    "ronde": "2026-12-31T04:31+01:00",
    "tekst": "Fed-notulen signaleren forse renteverhogingen terwijl goud voor de vierde dag daalt om het $3.500-niveau te testen",
@@ -1623,6 +1649,16 @@
    "bull": false,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2026-12-31T04:03+01:00",
+   "ronde": "2026-12-31T05:31+01:00",
+   "tekst": "Goudtekort treft Parbat-markt",
+   "bron": "The Rising Nepal",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PaWNUdHdONTJYZER6S2M1NmhRMFBXM01lemM4YUQxQ3IzTmdIZlFNSEVHQW5pWklsM1lqVWRyT1Q5Uk84YU1wQ09tWVIyc2xi?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -1634,6 +1670,16 @@
   "v": 2
  },
  "tr2": {
+  "Tokenized Gold at 12.6M Ounces: Physical Backing vs. On-Chain Claims": {
+   "nl": "Getokeniseerd goud op 12,6 miljoen ounces: fysieke dekking versus on-chain claims",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Price Today: 2026 Ends With a Bang! 24K, 22K, 18K Rates Fall": {
+   "nl": "Goudprijs vandaag: 2026 eindigt met een knal! Tarieven voor 24K, 22K, 18K dalen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Gold, silver prices today, 31 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata": {
    "nl": "Goud- en zilverprijzen vandaag, 31 december: Bekijk de winkelprijzen van 24K, 22K goud, 999 zilver in Delhi, Mumbai en Kolkata",
    "r": "neutraal",
@@ -1644,15 +1690,25 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "RBI flags rising stress in NBFC gold loans: Bad loans nearly double, overdue payments hit 7.8%": {
-   "nl": "RBI waarschuwt voor toenemende stress bij NBFC-goudleningen: Slechte leningen bijna verdubbeld, achterstallige betalingen bereiken 7,8%",
+  "Gold heads for worst year since 2013 as rate hikes dim its shine": {
+   "nl": "Goud koerst af op slechtste jaar sinds 2013 nu renteverhogingen glans ontnemen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold Rate Today in Raichur (30 Dec 2026)": {
+   "nl": "Goudprijs vandaag in Raichur (30 dec 2026)",
    "r": "neutraal",
-   "breaking": true
+   "breaking": false
   },
   "Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city": {
    "nl": "Goudprijs vandaag Tanishq vs Malabar vs Kalyan vs Joyalukkas 31 december, oudejaarsavond; bekijk de prijs van 22K goud in jouw stad",
    "r": "neutraal",
    "breaking": false
+  },
+  "Gold shortage hits Parbat market": {
+   "nl": "Goudtekort treft Parbat-markt",
+   "r": "opwaarts",
+   "breaking": true
   },
   "BMI Sees Gold Averaging $4,200 in 2027 as Geopolitical Risk and Rate Hikes Dominate the Outlook": {
    "nl": "BMI verwacht dat goud in 2027 gemiddeld $4.200 noteert terwijl geopolitiek risico en renteverhogingen de vooruitzichten domineren",
@@ -1664,13 +1720,18 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold set for worst year since 2013 as war and rate hikes bite": {
-   "nl": "Goud op weg naar slechtste jaar sinds 2013 door oorlog en renteverhogingen",
-   "r": "neerwaarts",
+  "Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council": {
+   "nl": "Goud staat in 2027 voor tweerichtingsrisico, kan 15% dalen of 20% stijgen: World Gold Council",
+   "r": "neutraal",
    "breaking": false
   },
   "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop By Investing.com": {
    "nl": "Goud op weg naar 4e maandelijkse verlies door havikachtige Fed-vooruitzichten, op weg naar jaarlijkse daling Door Investing.com",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold Price Faces Negative Pressure – Analysis –31-12-2026": {
+   "nl": "Goudprijs staat voor negatieve druk – Analyse – 31-12-2026",
    "r": "neerwaarts",
    "breaking": false
   },
@@ -1694,6 +1755,11 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold price prediction 2027: 20% rally or 15% fall? World Gold Council reveals three scenarios": {
+   "nl": "Goudprijsvoorspelling 2027: rally van 20% of daling van 15%? World Gold Council onthult drie scenario's",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Here's why shares of Manappuram, Muthoot, other gold financiers will be in focus today": {
    "nl": "Dit is waarom aandelen van Manappuram, Muthoot en andere goudfinanciers vandaag in de belangstelling staan",
    "r": "neutraal",
@@ -1709,15 +1775,30 @@
    "r": "opwaarts",
    "breaking": false
   },
+  "RBI says NBFCs’ gold loan NPAs nearly doubled in Q2": {
+   "nl": "RBI zegt dat slechte leningen op goudleningen van NBFC's in Q2 bijna zijn verdubbeld",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Stock Market Today: Gift Nifty, US Fed Minutes To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 31": {
    "nl": "Aandelenmarkt vandaag: Gift Nifty, notulen Amerikaanse Fed tot goudprijzen; Vijf sleutelfactoren die Sensex en Nifty 50 op 31 december kunnen drijven",
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Rate Today in Fatehabad, 31 Dec 2026 - Live 18K, 22K & 24K Gold Prices": {
-   "nl": "Goudprijs vandaag in Fatehabad, 31 dec 2026 - Live 18k, 22k & 24k goudprijzen",
-   "r": "neutraal",
-   "breaking": false
+  "Fed Minutes Signal Strong Rate Hikes as Gold Falls for Fourth Day to Test $3,500 Level": {
+   "nl": "Notulen Fed signaleren sterke renteverhogingen terwijl goud voor de vierde dag daalt om $3.500-niveau te testen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Global gold prices plummeted at the end of the year as the Fed signaled interest rate hikes.": {
+   "nl": "Wereldwijde goudprijzen kelderden aan het einde van het jaar toen de Fed renteverhogingen signaleerde.",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Gold prices fall to near a 5-week low as Wall Street comes under pressure following Fed minutes release.": {
+   "nl": "Goudprijzen dalen tot bijna laagste punt in 5 weken nu Wall Street onder druk komt te staan na vrijgave notulen Fed.",
+   "r": "neerwaarts",
+   "breaking": true
   },
   "Gold Falls To More Than One-Month Low Below $3,550 On Hawkish Fed Minutes - TalkMarkets": {
    "nl": "Goud daalt naar laagste punt in meer dan een maand tot onder $3.550 door havikachtige Fed-notulen - TalkMarkets",
@@ -1739,10 +1820,20 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold prices today, December 31st: Gold plummets at the end of the year, strong USD casts a shadow over 2027.": {
+   "nl": "Goudprijzen vandaag, 31 december: Goud kelderde aan het einde van het jaar, sterke dollar werpt schaduw over 2027.",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Australian gold stocks track falling bullion prices": {
    "nl": "Australische goudaandelen volgen dalende goudprijzen",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "RBI rate decision: Lenders flag weak consumption and gold loan stress": {
+   "nl": "Rentebesluit RBI: Kredietverstrekkers wijzen op zwakke consumptie en stress bij goudleningen",
+   "r": "neerwaarts",
+   "breaking": true
   },
   "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000": {
    "nl": "Een monteur kocht elk jaar van april 2005 tot 2015 één gouden munt van zijn belastingteruggave. Nu 70, heeft hij 11 munten die ongeveer $11.700 kostten en ongeveer $40.000 waard zijn",
@@ -1764,11 +1855,6 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold lower as firm dollar limits upside": {
-   "nl": "Goud lager doordat sterke dollar opwaarts potentieel beperkt",
-   "r": "neerwaarts",
-   "breaking": false
-  },
   "Gold Price Forecast: XAU/USD Falls to $3,525 as Fed Minutes Back More Hikes": {
    "nl": "Goudprijsverwachting: XAU/USD daalt naar $3.525 doordat Fed-notulen meer verhogingen ondersteunen",
    "r": "neerwaarts",
@@ -1776,6 +1862,11 @@
   },
   "Gold Slides 1.4% As Rising US Yields, Fed Rate Fears Hit Bullion": {
    "nl": "Goud zakt 1,4% door stijgende Amerikaanse rentes en vrees voor Fed-renteverhogingen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold loses Rs5,900 as dollar strengthens": {
+   "nl": "Goud verliest Rs5.900 door sterker worden van de dollar",
    "r": "neerwaarts",
    "breaking": false
   },
@@ -1799,6 +1890,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold Rate Today in Thoubal (31 Dec 2026)": {
+   "nl": "Goudprijs vandaag in Thoubal (31 dec 2026)",
+   "r": "neutraal",
+   "breaking": false
+  },
   "SOMA GOLD CLOSES SECOND TRANCHE OF SILVER ROYALTY TRANSACTION – Company Announcement": {
    "nl": "SOMA GOLD SLUIT TWEEDE TRANCHE VAN ZILVERROYALTYTRANSACTIE AF – Bedrijfsaankondiging",
    "r": "neutraal",
@@ -1809,29 +1905,24 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Price Today on December 30, 2026": {
-   "nl": "Goudprijs vandaag op 30 december 2026",
-   "r": "neutraal",
-   "breaking": false
-  },
   "Fed Minutes Reveal a Bigger-Hike Risk for Gold and Silver": {
    "nl": "Fed-notulen onthullen risico op forsere renteverhoging voor goud en zilver",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027": {
+   "nl": "Hoe de rentebesluiten van de Fed goud vormgaven in 2026, en wat pensioenbeleggers moeten weten voor 2027",
+   "r": "neutraal",
+   "breaking": false
   },
   "Gold slips as Fed rate hike bets, stronger dollar weigh on bullion": {
    "nl": "Goud daalt doordat weddenschappen op Fed-renteverhoging en een sterkere dollar op het edelmetaal drukken",
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength": {
-   "nl": "Goud blijft steken op dieptepunt van vijf weken door verkappende wending van de Fed en sterke dollar",
+  "Gold Holds Decline as Treasury Yields Climb on Inflation Risk": {
+   "nl": "Goud houdt daling vast nu staatsrente stijgt door inflatierisico",
    "r": "neerwaarts",
-   "breaking": true
-  },
-  "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates": {
-   "nl": "Goud weifelt terwijl handelaren zoeken naar Fed-notulen voor aanwijzingen over rentetarieven",
-   "r": "neutraal",
    "breaking": false
   },
   "Global X Gold Explorers ETF (GOEX) Stock Price | Quotes & News": {
@@ -1839,18 +1930,8 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold holds losses after Fed minutes show more interest rate hikes likely": {
-   "nl": "Goud houdt verliezen vast nadat Fed-notulen aantonen dat meer renteverhogingen waarschijnlijk zijn",
-   "r": "neerwaarts",
-   "breaking": true
-  },
   "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank": {
    "nl": "Goudprijs zal $ 4.500/oz bereiken, koper zal $ 14.500/t bereiken naarmate de structurele vraag naar fysiek goud en elektriciteit toeneemt in 2027 – Deutsche Bank",
-   "r": "opwaarts",
-   "breaking": false
-  },
-  "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key": {
-   "nl": "Wall Street verwacht dat goud en zilver herstellen na crash naar meerjarige dieptepunten — Waarom adempauze Fed-renteverhoging de sleutel kan zijn",
    "r": "opwaarts",
    "breaking": false
   },
@@ -1859,8 +1940,18 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold loans in 2027: How to borrow safely and manage risks as prices fall": {
+   "nl": "Goudleningen in 2027: Hoe veilig lenen en risico's beheren naarmate de prijzen dalen",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Mexican 50 Peso Gold Coin: The Iconic Centenario Known as the Centenario, the Mexican 50 Peso Gold Coin was first issued in 1921 to commemorate 100 years of Mexican independence. Its iconic Winged Victory design, created by Mexican artist Emilio del": {
    "nl": "Mexicaanse 50 Peso gouden munt: de iconische Centenario",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Prices Stabilize": {
+   "nl": "Goudprijzen stabiliseren",
    "r": "neutraal",
    "breaking": false
   },
@@ -1874,14 +1965,9 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Rate Today in Greater Mumbai (30 Dec 2026)": {
-   "nl": "Goudprijs vandaag in Groot-Mumbai (30 dec 2026)",
+  "TRX Gold's Re-Rating Case Rests on Ounces as Buckreef Targets 80,000+ a Year": {
+   "nl": "Herwaarderingsthese van TRX Gold rust op ounces nu Buckreef mikt op 80.000+ per jaar",
    "r": "neutraal",
-   "breaking": false
-  },
-  "Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation’s Morrison": {
-   "nl": "Goud en zilver zullen stijgen in 2027 naarmate economische zwakte Fed-haviken en de dollar verzacht – Morrison van Trade Nation",
-   "r": "opwaarts",
    "breaking": false
   },
   "Gold in 2026: From Record Highs to a Year of Weakness": {
@@ -1894,9 +1980,9 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold slips to fresh monthly low ahead of Fed meeting minutes": {
-   "nl": "Goud daalt naar vers maandelijks dieptepunt voorafgaand aan notulen Fed-vergadering",
-   "r": "neerwaarts",
+  "Gold edges up from one-month low as traders await Fed minutes": {
+   "nl": "Goudkrabbels omhoog vanaf dieptepunt van een maand in afwachting van notulen Fed",
+   "r": "opwaarts",
    "breaking": false
   },
   "East vs. West as China Buys Gold, Australia Sells": {
@@ -1909,28 +1995,23 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold price forecast: Rebound faces resistance at $3,570": {
-   "nl": "Goudprijsverwachting: Herstel stuit op weerstand op $3.570",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Before You Sign a Gold IRA Agreement, Read These 5 Clauses": {
-   "nl": "Voordat u een Gold IRA-overeenkomst tekenen, lees deze 5 clausules",
-   "r": "neutraal",
-   "breaking": false
-  },
   "India's banks are strong, but rising stress in gold lending and household indebtedness are big concerns: RBI": {
    "nl": "Indiase banken zijn sterk, maar toenemende spanning in goudkredietverlening en huishoudelijke schuldenlast zijn grote zorgen: RBI",
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold price drops to Tk 1.98 lakh a bhari": {
-   "nl": "Goudprijs daalt tot Tk 1,98 lakh per bhari",
+  "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations": {
+   "nl": "Goudprijs vandaag, woensdag 30 december 2026: Goudprijzen dalen onder $3.600 door sterke dollar en Fed-verwachtingen",
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations": {
-   "nl": "Goudprijs vandaag, woensdag 30 december 2026: Goudprijzen dalen onder $3.600 door sterke dollar en Fed-verwachtingen",
+  "Gold price today Dec. 30, 2026: Live spot rate and historical chart": {
+   "nl": "Goudprijs vandaag 30 dec. 2026: Live spotprijs en historische grafiek",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Drops EGP 30, Down EGP 280 Since the Start of the Year": {
+   "nl": "Goud daalt 30 EGP, 280 EGP omlaag sinds begin van het jaar",
    "r": "neerwaarts",
    "breaking": false
   },
@@ -1954,14 +2035,14 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Newmont vs. AppLovin: Gold-Miner Hedge vs. Whale 13F Darling—Pick Your 2027 Shock Absorber": {
+   "nl": "Newmont vs. AppLovin: Goudmijnershedge vs. Walvis 13F-lieveling – Kies je schokdemper voor 2027",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Gold Price Resumes Selloff as Strong Dollar Caps Demand": {
    "nl": "Goudprijs hervat koersdaling doordat sterke dollar de vraag afremt",
    "r": "neerwaarts",
-   "breaking": false
-  },
-  "Technical Analysis of Bandhan Gold ETF NFO Units (BSE:GOLDBND)": {
-   "nl": "Technische analyse van Bandhan Gold ETF NFO-eenheden (BSE:GOLDBND)",
-   "r": "neutraal",
    "breaking": false
   },
   "Gold slides to lowest since November amid strong dollar, Fed rate hike expectations": {
@@ -2024,6 +2105,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key": {
+   "nl": "Wall Street verwacht dat goud en zilver herstellen na crash naar meerjarige dieptepunten — Waarom adempauze Fed-renteverhoging de sleutel kan zijn",
+   "r": "opwaarts",
+   "breaking": false
+  },
   "Rand faces fresh pressure as dollar hits 21-month high and gold slides": {
    "nl": "Rand staat onder nieuwe druk nu dollar 21-maands hoogtepunt bereikt en goud daalt",
    "r": "neerwaarts",
@@ -2054,6 +2140,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold vs Bitcoin: Ratio Breakout Signals a Shift for 2027": {
+   "nl": "Goud vs Bitcoin: Ratio-uitbraak signaleert verschuiving voor 2027",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Gold Silver Rate Today (Dec 30): Metals In Red, Check Latest Rates In Delhi, Mumbai, Chennai": {
    "nl": "Goud- en zilverprijs vandaag (30 dec): metalen in het rood, bekijk de actuele tarieven in Delhi, Mumbai, Chennai",
    "r": "neerwaarts",
@@ -2079,6 +2170,16 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold Slides as Dollar Heads for Strong Year-End": {
+   "nl": "Goud glijdt weg nu dollar afstevent op sterk jaareinde",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold, silver spot prices dip in India while futures register gains": {
+   "nl": "Spotprijzen voor goud en zilver dalen in India terwijl futures winst noteren",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Silver gets ₹2,168 cheaper, at ₹1.46 lakh per kg: Gold down ₹739 at ₹1.24 lakh, falls for 2nd-straight day": {
    "nl": "Zilver wordt ₹2.168 goedkoper, op ₹1,46 lakh per kg: goud daalt ₹739 tot ₹1,24 lakh, zakt voor de 2e opeenvolgende dag",
    "r": "neerwaarts",
@@ -2094,13 +2195,18 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold holds steady as markets await Fed minutes": {
+   "nl": "Goud houdt stand terwijl markten wachten op notulen Fed",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Gold Futures Rise to Rs 1.23 Lakh/10 gm on Firm Demand": {
    "nl": "Goudfutures stijgen naar Rs 1,23 lakh/10 gm door stevige vraag",
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council": {
-   "nl": "Goud staat voor tweerichtingsrisico in 2027, kan 15% dalen of 20% stijgen: World Gold Council",
+  "Daily Gold Trading Report - Wednesday, December 30, 2026": {
+   "nl": "Dagelijks goudhandelsoverzicht - woensdag 30 december 2026",
    "r": "neutraal",
    "breaking": false
   },
@@ -2112,6 +2218,16 @@
   "Gold Outlook 2027: Central-Bank Demand, Real Yields and Geopolitical Hedging": {
    "nl": "Goudvooruitzicht 2027: Vraag door centrale banken, reële rentes en geopolitieke hedging",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Global gold prices fall 17% in 2026 amid Fed concerns": {
+   "nl": "Wereldwijde goudprijzen dalen 17% in 2026 te midden van zorgen over de Fed",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold steadies near five-week low, heads for worst year since 2013": {
+   "nl": "Goud stabiliseert nabij laagste punt in vijf weken, koerst af op slechtste jaar sinds 2013",
+   "r": "neerwaarts",
    "breaking": false
   },
   "Gold Investment Strategy 2027: How Much Yellow Metal Should Your Portfolio Hold? Experts Explain": {
@@ -2149,8 +2265,23 @@
    "r": "neerwaarts",
    "breaking": true
   },
-  "Gold Rate Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi": {
-   "nl": "Goudprijs vandaag: munt vs goudbaar vs sieradenprijzen in Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad en Kochi",
+  "Gold prices hold steady": {
+   "nl": "Goudprijzen blijven stabiel",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Dubai 22K gold finally breaks the Dh400 barrier": {
+   "nl": "Dubai 22K goud breekt eindelijk door de Dh400-grens",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Shafaq News..Gold steadies near one-month low": {
+   "nl": "Shafaq News..Goud stabiliseert nabij laagste punt in een maand",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold rate today (December 30, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar": {
+   "nl": "Goudprijs vandaag (30 december 2026): Bekijk prijzen voor 24k, 22k, 20k en 18k gouden sieraden van IBJA, Malabar",
    "r": "neutraal",
    "breaking": false
   },
@@ -2194,11 +2325,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold and Silver Rate Today, December 30: Bullion Under Pressure as Investors Await US Fed Minutes": {
-   "nl": "Goud- en zilverprijs vandaag, 30 december: Edelmetaal onder druk terwijl beleggers wachten op notulen Amerikaanse Fed",
-   "r": "neerwaarts",
-   "breaking": false
-  },
   "Gold Price on 29 December 2026": {
    "nl": "Goudprijs op 29 december 2026",
    "r": "neutraal",
@@ -2229,6 +2355,16 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold faces worst year in 13 years as inflation fears drive up US Treasury yields": {
+   "nl": "Goud staat voor slechtste jaar in 13 jaar nu inflatieangst de Amerikaanse staatsrente opstuwt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold steadies as firm dollar limits upside": {
+   "nl": "Goud stabiliseert nu stevige dollar opwaarts potentieel beperkt",
+   "r": "neutraal",
+   "breaking": false
+  },
   "TAG: gold ETF liquidation": {
    "nl": "TAG: liquidatie van goud-ETF",
    "r": "neerwaarts",
@@ -2237,6 +2373,11 @@
   "Gold prices on December 29th: Gold bars and gold rings adjusted simultaneously, SJC remained unchanged.": {
    "nl": "Goudprijzen op 29 december: goudbaren en goudringen tegelijkertijd aangepast, SJC bleef ongewijzigd",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Precious Metals Retreat as Dollar Hits Yearly High, Yields Stay Elevated": {
+   "nl": "Edelmetalen trekken zich terug nu dollar jaarlijks hoogtepunt bereikt, rente blijft verhoogd",
+   "r": "neerwaarts",
    "breaking": false
   },
   "ASX 200 Slips 0.4% as Property Trusts Go Ex Dividend and Gold Miners Follow Bullion Lower": {
@@ -2248,6 +2389,11 @@
    "nl": "Hoe de wilde rit van goud in 2026 winnaars en verliezers creëerde",
    "r": "neutraal",
    "breaking": false
+  },
+  "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength": {
+   "nl": "Goud blijft steken op dieptepunt van vijf weken door verkappende wending van de Fed en sterke dollar",
+   "r": "neerwaarts",
+   "breaking": true
   },
   "BlackRock iShares World Gold ETF Overview (009834)": {
    "nl": "BlackRock iShares World Gold ETF Overzicht (009834)",
@@ -2289,6 +2435,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Technical Analysis of DSP Gold ETF Exchange Traded Fund Units (BSE:GOLDADD)": {
+   "nl": "Technische analyse van DSP Gold ETF Exchange Traded Fund Units (BSE:GOLDADD)",
+   "r": "neutraal",
+   "breaking": false
+  },
   "Five-year-old watched gold coins rain from a digger in 1966; his four coins fetched £1,075 and nearly 60": {
    "nl": "Vijfjarige zag in 1966 goudstukken uit een graafmachine regenen; zijn vier munten leverden £1.075 op en bijna 60",
    "r": "neutraal",
@@ -2302,6 +2453,11 @@
   "Gold Rate Today in West Imphal (30 Dec 2026)": {
    "nl": "Goudprijs vandaag in West Imphal (30 dec 2026)",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba": {
+   "nl": "Goud stijgt licht nu handelaren voorbij Amerikaanse luchtaanvallen op Cuba kijken",
+   "r": "opwaarts",
    "breaking": false
   },
   "Gold Price Today: Gold Falls 1.58% on December 29, 2026": {
@@ -2349,11 +2505,6 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold Price Forecast — XAU/USD ($3,602) $3,827 Upside Target on 25-Month China Buying and 5.1% Yield Tes": {
-   "nl": "Goudprijsverwachting — XAU/USD ($3.602) $3.827 opwaarts koersdoel bij 25 maanden Chinese aankopen en 5,1% rendementstest",
-   "r": "neutraal",
-   "breaking": false
-  },
   "November imports from India signal that physical demand for gold and silver is alive and well globally, Peter Spina says": {
    "nl": "November-import vanuit India geeft aan dat de fysieke vraag naar goud en zilver wereldwijd springlevend is, zegt Peter Spina",
    "r": "opwaarts",
@@ -2362,6 +2513,11 @@
   "Surat diamond baron Savji Dholakia's nephews gift staff BMWs, gold coins": {
    "nl": "Neefjes van Surat-diamantbaron Savji Dholakia schenken personeel BMW's en gouden munten",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Faces Worst Drop Since 2013 While Bitcoin Confronts Consecutive Annual Losses, Derivatives Pressure, and Historic Mining Contraction": {
+   "nl": "Goud kent slechtste daling sinds 2013 terwijl Bitcoin opeenvolgende jaarlijkse verliezen, derivatendruk en historische mijncontractie tegemoet treedt",
+   "r": "neerwaarts",
    "breaking": false
   },
   "Gold price drops below $3,560 as stronger dollar and Fed rate expectations pressure bullion": {
@@ -2379,13 +2535,13 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Crush The Price. Buy The Gold!": {
-   "nl": "Verpletter de prijs. Koop het goud!",
-   "r": "opwaarts",
+  "Gold Price Today: Spot Gold Steadies Near $3,542 Ahead of Fed Minutes": {
+   "nl": "Goudprijs vandaag: Spotgoud stabiliseert rond $3.542 voorafgaand aan notulen Federal Reserve",
+   "r": "neutraal",
    "breaking": false
   },
-  "Gold prices climb as a weaker US dollar boosts demand": {
-   "nl": "Goudprijzen stijgen doordat een zwakkere Amerikaanse dollar de vraag stimuleert",
+  "Crush The Price. Buy The Gold!": {
+   "nl": "Verpletter de prijs. Koop het goud!",
    "r": "opwaarts",
    "breaking": false
   },
@@ -2434,19 +2590,14 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold price outlook: Technical indicators signal recovery towards $3,825 in 2027; key levels investors should watch": {
-   "nl": "Goudprijsvooruitzichten: Technische indicatoren signaleren herstel richting $3.825 in 2027; belangrijkste niveaus om in de gaten te houden",
-   "r": "neutraal",
-   "breaking": false
-  },
   "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in": {
    "nl": "India goudprijsverwachting 2027: Is een herstel in de kaarten na een correctie van 33% vanaf de piek? Experts wegen mee",
    "r": "neutraal",
    "breaking": false
   },
-  "Bullion market hits reset button in 2026 Gold's safe-haven shine fades silver boom turns to bust": {
-   "nl": "Bullionmarkt reset in 2026: veiligehavenstatus van goud verbleekt, zilverboom verandert in bust",
-   "r": "neerwaarts",
+  "Gold Price Today on December 29, 2026": {
+   "nl": "Goudprijs vandaag op 29 december 2026",
+   "r": "neutraal",
    "breaking": false
   },
   "Precious metals sector rises in the afternoon, Chifeng Gold leads the gains, spot silver supply-demand both weak [SMM Flash]": {
@@ -2474,11 +2625,6 @@
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold Price Jumps Rs. 1,900 Per Tola in Pakistan": {
-   "nl": "Goudprijs springt met Rs. 1.900 per Tola in Pakistan",
-   "r": "opwaarts",
-   "breaking": true
-  },
   "The Lesser-Known Side of Gold in Asia: When Family Wealth Becomes Collateral": {
    "nl": "De minder bekende kant van goud in Azië: Wanneer familiewelvaart onderpand wordt",
    "r": "neutraal",
@@ -2487,6 +2633,11 @@
   "Why ASX:ALK slid on the S&P/ASX 200: gold miners sold off as bullion weakened": {
    "nl": "Waarom ASX:ALK daalde op de S&P/ASX 200: goudmijnbouwers gedumpt toen edelmetaal verzwakte",
    "r": "neerwaarts",
+   "breaking": false
+  },
+  "Pravinaben D Gohil, Gold Coin Health Foods Ltd: Profile and Biography": {
+   "nl": "Pravinaben D Gohil, Gold Coin Health Foods Ltd: Profiel en Biografie",
+   "r": "neutraal",
    "breaking": false
   },
   "Gold and Silver Rate Today, 29 December 2026: Gold Rises by ₹730, Silver Jumps 1.60% in Delhi": {
@@ -2524,14 +2675,29 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold rebounds 0.7% but heads for biggest annual loss since 2013": {
+   "nl": "Goud herstelt 0,7% maar stevent af op grootste jaarlijkse verlies sinds 2013",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Retail gold plan links household savings, mineral value": {
    "nl": "Retailgoudplan koppelt huishoudelijke besparingen aan minerale waarde",
    "r": "neutraal",
    "breaking": false
   },
+  "Bullion market hits reset button in 2026: Gold's safe-haven shine fades; silver boom turns to bust": {
+   "nl": "Bulionmarkt slaat resetknop om in 2026: Gouds veilige-haven-glans vervaagt; zilverboom verandert in buste",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Gold posts first annual decline in four years, but analysts see rebound to as much as US$5,000 next year": {
    "nl": "Goud noteert eerste daling op jaarbasis in vier jaar, maar analisten zien herstel tot maar liefst US$ 5.000 volgend jaar",
    "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold Spot/US Dollar tests potential false breakout below 100% arc, potential advance toward 3,680": {
+   "nl": "Gold Spot/US Dollar test potentiële valse uitbraak onder 100%-boog, mogelijke opmars richting 3.680",
+   "r": "neutraal",
    "breaking": false
   },
   "Global gold prices edge higher as US dollar stays steady": {
@@ -2554,9 +2720,19 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Gold falls more than 1% as dollar and rate expectations strengthen": {
+   "nl": "Goud daalt meer dan 1% doordat dollar en renteverwachtingen aantrekken",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Gold, silver likely to remain range-bound amid US rate concerns, firm dollar: Report": {
    "nl": "Goud en zilver blijven waarschijnlijk binnen marges handelen te midden van Amerikaanse rentevrees en sterke dollar: rapport",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Gold rises as US dollar rally pauses": {
+   "nl": "Goud stijgt nu rally van Amerikaanse dollar pauzeert",
+   "r": "opwaarts",
    "breaking": false
   },
   "Gold price in India: Rates on December 29": {
@@ -2584,11 +2760,6 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold falls as dollar firms, traders eye Fed minutes": {
-   "nl": "Goud daalt doordat dollar aantrekt en handelaren letten op notulen Fed",
-   "r": "neerwaarts",
-   "breaking": false
-  },
   "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control": {
    "nl": "Goudprijsverwachting: XAU/USD trekt biedingen aan onder $3.600, beren nog steeds in controle",
    "r": "neerwaarts",
@@ -2609,6 +2780,11 @@
    "r": "neutraal",
    "breaking": false
   },
+  "Spot gold edges higher as markets expect limited short-term impact from US air strikes on Cuba": {
+   "nl": "Spotgoud stijgt licht nu markten een beperkte korte-termijn impact verwachten van Amerikaanse luchtaanvallen op Cuba",
+   "r": "opwaarts",
+   "breaking": false
+  },
   "Gold Price Forecast: Why Gold Falls While Demand Rises": {
    "nl": "Goudprijsverwachting: Waarom goud daalt terwijl de vraag stijgt",
    "r": "neerwaarts",
@@ -2624,10 +2800,15 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold prices in 2027 may fall deeply before heading towards 5,000 USD/ounce": {
-   "nl": "Goudprijzen in 2027 kunnen diep dalen alvorens te stijgen richting 5.000 USD/ounce",
-   "r": "neutraal",
+  "Gold And Silver Rebound After Monday’s Sharp Declines: 12 outlets compared": {
+   "nl": "Goud en zilver veren op na scherpe dalingen op maandag: 12 verkooppunten vergeleken",
+   "r": "opwaarts",
    "breaking": false
+  },
+  "A mystery buyer put $4.2 million into gold tokens in three days": {
+   "nl": "Een mysterieuze koper stak in drie dagen 4,2 miljoen dollar in goudtokens",
+   "r": "opwaarts",
+   "breaking": true
   },
   "Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621.": {
    "nl": "Goudprijsverwachting hangt af van Fed-rentes terwijl spotprijs zakt naar $3.621",
@@ -2654,9 +2835,19 @@
    "r": "opwaarts",
    "breaking": false
   },
+  "Gold slides below US$3,600 as traders bet on higher US rates": {
+   "nl": "Goud zakken onder 3.600 Amerikaanse dollar nu handelaren wedden op hogere Amerikaanse rentes",
+   "r": "neerwaarts",
+   "breaking": false
+  },
   "Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP": {
    "nl": "Goud kan dalen tot $3.300 alvorens in 2027 te herstellen naar $5.000, zilver kan $80 bereiken – MKS PAMP",
    "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold price steadies near $3,790 as traders await Fed rate decision": {
+   "nl": "Goudprijs stabiliseert rond $3.790 nu handelaren wachten op rentebesluit Fed",
+   "r": "neutraal",
    "breaking": false
   }
  },
@@ -2727,9 +2918,9 @@
    "eur": 3335.04
   },
   "2026-12-31": {
-   "score": 40,
-   "usd": 3580.3,
-   "eur": 3368.35
+   "score": 47,
+   "usd": 3587.8,
+   "eur": 3375.4
   }
  }
 }

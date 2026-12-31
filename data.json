@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:01+01:00",
+ "updated": "2026-12-31T05:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -564,6 +564,12 @@
    "score": 69,
    "brent": 86.97,
    "wti": 78.88
+  },
+  {
+   "t": "2026-12-31T05:30+01:00",
+   "score": 69,
+   "brent": 87.32,
+   "wti": 77.01
   }
  ],
  "candles": [
@@ -1158,21 +1164,21 @@
   {
    "d": "2026-12-30",
    "o": 87.18,
-   "h": 87.18,
-   "l": 86.97,
-   "c": 86.97
+   "h": 87.32,
+   "l": 87.18,
+   "c": 87.32
   }
  ],
  "correctie": {
   "brent": 0.0,
-  "wti": 0.0
+  "wti": 0
  },
  "last": {
   "score": 69,
-  "brent": 86.97,
-  "wti": 78.88,
+  "brent": 87.32,
+  "wti": 77.01,
   "brentSlot": 87.18,
-  "wtiSlot": 78.93
+  "wtiSlot": 74.55
  },
  "items": [
   {
@@ -2549,21 +2555,21 @@
    "keus6": true
   },
   {
-   "t": "2026-12-31T02:29+01:00",
-   "ronde": "2026-12-31T03:00+01:00",
-   "tekst": "Wat is er gebeurd in Brazos County? Ruwe olie tanks branden dichtbij Kurten, evacuatie over halve mijl bevolen",
-   "bron": "Nacionale",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ21ha1lVR05Td29RdkFPbWZKeUFVMFlQak1ocGpidFpDZEpuNUxpdUJOWk9oYzJRZ0Z2SV9VLWVuZGN5cE5wYnNnVm5yOUpuZGJBbktlN3BBVVhnSWFRUk42bWpNelNoTF9kNUlCTi1mazJwZlk2Y3RUTnNvRnBXYS1tenFKN00xQ0ZCVTZqQnBNaXNCaVBrb01MRWRSazJoX3VMRmV6eDJXX2FBYkNrRTN2NTQ4Smc?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
-  {
    "t": "2026-12-31T04:22+01:00",
    "ronde": "2026-12-31T04:30+01:00",
    "tekst": "Vier olietankers vlam vatten nabij Straat van Hormuz, beweert Iran",
    "bron": "Mid-Day",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaGpVV1NiRGJ1bjZ4R1FJYWVTek1IMk1TSW5CV1VPcWMwcGhJbW1yT1V2MTlPbWpNdVpiRGkyemgxSmVXQ0NNZ1UxZmNYbXFPZkNWU3VKRXJiazJHQmRnVDFObU96dUdteTNVbzZwN1AwYV9zX3lib2FzdHJ5Qk9vZXZmeTJNNzVscFdpR3N2U25Hbm9ZZkl0ZmNpOWRyeDF6VDUzaUlRQmNtLXF0UUlxcHJoZHBOdkNJdVFIQ2E5YjRJZmxxdGwtR1dsUEZCRTF1RnFtT0VVOHV2TnNnWFNsWHJ3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T05:16+01:00",
+   "ronde": "2026-12-31T05:30+01:00",
+   "tekst": "Explosie veroorzaakt enorme olietankbrand en evacuaties in Brazos County",
+   "bron": "cbs19.tv",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0V4Qjk2eWxLWkZQSlpqMVFjXzRYZ3NPcDItbEg5YXRPY3VRREk3OHl4S210ZkI0X3BJUVd3ekNTanlmeE81TVd1SjRGUDNpOGNoRUwxeWVKUTBYRnNwUTJ3dmMxM1lGT29ZTzFVQm9NaG1zRXZJLW5jM1d6emFJNGFXcXZMbG5NSm1YWUc0NTZlMHNnR0g1aE8wYTFHSzMxYUhpS1dR?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -5966,7 +5972,7 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ21ha1lVR05Td29RdkFPbWZKeUFVMFlQak1ocGpidFpDZEpuNUxpdUJOWk9oYzJRZ0Z2SV9VLWVuZGN5cE5wYnNnVm5yOUpuZGJBbktlN3BBVVhnSWFRUk42bWpNelNoTF9kNUlCTi1mazJwZlk2Y3RUTnNvRnBXYS1tenFKN00xQ0ZCVTZqQnBNaXNCaVBrb01MRWRSazJoX3VMRmV6eDJXX2FBYkNrRTN2NTQ4Smc?oc=5",
    "bull": true,
    "breaking": true,
-   "keus6": true
+   "keus6": false
   },
   {
    "t": "2026-12-31T02:56+01:00",
@@ -6041,6 +6047,16 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSeHRPSUZqclFJQUYtalNSWHlPaGlOVEttVUhYUWh4a3NYSjlRcndZaU91WlAzby1XcjVlLWNvRV9iMmdhQXBwY0V2UG93LV9hTXJEWE8za2VLRGxGMm5Ydy14cUYyZUZ3MHZCY3RzQTVxUkJyT0E?oc=5",
    "bull": false,
    "breaking": true
+  },
+  {
+   "t": "2026-12-31T05:16+01:00",
+   "ronde": "2026-12-31T05:30+01:00",
+   "tekst": "Explosie veroorzaakt enorme olietankbrand en evacuaties in Brazos County",
+   "bron": "cbs19.tv",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0V4Qjk2eWxLWkZQSlpqMVFjXzRYZ3NPcDItbEg5YXRPY3VRREk3OHl4S210ZkI0X3BJUVd3ekNTanlmeE81TVd1SjRGUDNpOGNoRUwxeWVKUTBYRnNwUTJ3dmMxM1lGT29ZTzFVQm9NaG1zRXZJLW5jM1d6emFJNGFXcXZMbG5NSm1YWUc0NTZlMHNnR0g1aE8wYTFHSzMxYUhpS1dR?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -13231,6 +13247,51 @@
    "nl": "Nog eens 3 overtredende olietankers vatten vlam in oostelijk Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil prices may ease, summer power shortages to persist": {
+   "nl": "Olieprijzen kunnen dalen, energietekorten in de zomer houden aan",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Explosion sparks massive oil tank fire, evacuations in Brazos County": {
+   "nl": "Explosie veroorzaakt enorme olietankbrand en evacuaties in Brazos County",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes": {
+   "nl": "Aziatische aandelen dalen, olie stijgt terwijl Trump Iraanse aanvallen overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Indian Stocks Open Little Changed As Oil Prices Rise": {
+   "nl": "Indiase aandelen openen weinig veranderd nu olieprijzen stijgen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "2026 in review: the 10 stories that shaped Middle East oil and gas": {
+   "nl": "2026 in vogelvlucht: de 10 verhalen die olie en gas in het Midden-Oosten vormgaven",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent Crude Oil Retests a Key Resistance Level – Analysis –31-12-2026": {
+   "nl": "Brent ruwe olie test opnieuw een belangrijk aterniveau – Analyse – 31-12-2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent slips to $86 even as oil heads for biggest annual gain in five years": {
+   "nl": "Brent zakt naar $86 ondanks dat olie op weg is naar grootste jaarwinst in vijf jaar",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Crude oil tanker explosions force emergency evacuations in rural Texas, officials say": {
+   "nl": "Explosies op olietankers dwingen tot noodevacuaties in landelijk Texas, zeggen functionarissen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Today: Brent Slips Below $90 Despite Hormuz Tensions, US Crude Stockpiles Surge": {
+   "nl": "Olieprijzen vandaag: Brent zakt onder $90 ondanks spanningen rond Straat van Hormuz, Amerikaanse olievoorraden stijgen",
+   "r": "neerwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -13281,8 +13342,8 @@
   },
   "2026-12-31": {
    "score": 69,
-   "brent": 86.97,
-   "wti": 78.88
+   "brent": 87.32,
+   "wti": 77.01
   }
  }
 }
