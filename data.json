@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:00+01:00",
+ "updated": "2026-12-31T18:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -726,6 +726,12 @@
    "score": 69,
    "brent": 89.95,
    "wti": 81.16
+  },
+  {
+   "t": "2026-12-31T18:30+01:00",
+   "score": 69,
+   "brent": 89.99,
+   "wti": 80.94
   }
  ],
  "candles": [
@@ -1327,9 +1333,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 89.95,
+   "h": 89.99,
    "l": 84.32,
-   "c": 89.95
+   "c": 89.99
   }
  ],
  "correctie": {
@@ -1338,8 +1344,8 @@
  },
  "last": {
   "score": 69,
-  "brent": 89.95,
-  "wti": 81.16,
+  "brent": 89.99,
+  "wti": 80.94,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -6898,6 +6904,16 @@
    "tekst": "Dollar stijgt samen met olieprijzen en rentes op Amerikaanse staatsleningen",
    "bron": "Barchart.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORncwazFFZWwzNGlsamduc0tjWHZsejRtSHk3WTNjM2VjbDQxR1A1R09ycG9tc2JIY1ljc25iQk1CNExPa2xDakJoRFVVLV9XRTFkNlk4T0FCeFZ4dlF5NDBhWDZya2ZKWjVNeWV3aUtIQmd6R2YtbDI0aGJ4Rm01S3RFYnZaMDBCcmMxanJsNnBrbkIxLXJJ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-31T16:45+01:00",
+   "ronde": "2026-12-31T18:30+01:00",
+   "tekst": "Amerikaanse oliereserve keldert naar laagste niveau sinds de jaren 80",
+   "bron": "SlashGear",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbFFBSGVrbkdtTDNqdzdSUHFXVE1LdlBXVUxXVm5FZGIxd0pXeEZvNE1ON3hYbEVMbU5tQlBDYlcwS1k5MjZFWEVqR2VmTFJoaWdFb1pvNnhKeHhVVzNkdHNXRkxZRHByaGNwS0M4SWtPenV0amxhcWMzVkZBMHBIWg?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": false
@@ -15505,6 +15521,51 @@
    "nl": "Iran waarschuwt VS voor nieuwe aanvallen terwijl olieprijzen springen",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Oil Prices Jump 7% as Trump Considers Additional Strikes on Iran": {
+   "nl": "Olieprijzen stijgen 7% doordat Trump extra aanvallen op Iran overwegend",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices Expected To Ease In 2027 As Global Supply Outpaces Demand": {
+   "nl": "Olieprijzen naar verwachting dalen in 2027 doordat wereldwijd aanbod de vraag overstijgt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Sugar Prices Rebound as Crude Oil Surges": {
+   "nl": "Suikerprijzen veren op nu ruwe olie stijgt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Dominated Commodity ETFs in 2026 as Traders Bet Against It": {
+   "nl": "Olie domineerde grondstoffen-ETF's in 2026 toen handelaren ertegen wedden",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US Stocks Fall For A Fourth Day As Oil Climbs": {
+   "nl": "Amerikaanse aandelen dalen voor de vierde dag terwijl olie stijgt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Rapidan Energy Group's Scott Modell discusses oil outlook for 2027": {
+   "nl": "Scott Modell van Rapidan Energy Group bespreekt olieverschiet voor 2027",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US Oil Reserve Crashes To Its Lowest Level Since The '80s": {
+   "nl": "Amerikaanse oliereserve keldert naar laagste niveau sinds de jaren 80",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Shafaq News..INSS arrests 10 suspects in oil smuggling across five provinces": {
+   "nl": "Shafaq News.. INSS arresteert 10 verdachten van oliesmokkel in vijf provincies",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil prices jump over 6% as Houthi threats and Iran strike risk revive supply fears": {
+   "nl": "Olieprijzen stijgen met meer dan 6% doordat Houthi-dreigingen en risico op Iraanse aanvallen de leveringsangst nieuw leven inblazen",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -15555,8 +15616,8 @@
   },
   "2026-12-31": {
    "score": 69,
-   "brent": 89.95,
-   "wti": 81.16
+   "brent": 89.99,
+   "wti": 80.94
   }
  }
 }
