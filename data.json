@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:30+01:00",
+ "updated": "2026-12-31T11:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -627,6 +627,12 @@
   },
   {
    "t": "2026-12-31T10:30+01:00",
+   "score": 69,
+   "brent": 88.89,
+   "wti": 80.64
+  },
+  {
+   "t": "2026-12-31T11:00+01:00",
    "score": 69,
    "brent": 88.89,
    "wti": 80.64
@@ -6403,6 +6409,34 @@
    "bull": false,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T10:35+01:00",
+   "ronde": "2026-12-31T11:00+01:00",
+   "tekst": "$80,00; WTI-olie veert op door hogere geopolitieke risico's en escalerende incidenten in de Straat van Hormuz",
+   "bron": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMi1Zd202M2pnYkMzb04xT0R3UGlpSjJtWEY0b1h4NG9VdG5rb3NKTDNUQmE2Qm0tWjc1ZHozdWZDSGYwQmJqdlFnalQ2ZzFpX2VFcmxpdHMycy1qZkhEQ1hyaG43Q05INVprbFYyejhBTThfdlU4ZEtVNmRDZmdiZWNCVUM0Q182c0hzZ2c3OE9DS3Z5OG1hU2duQkRmVmdjaGVUVUtSbGNvMU5La0c4M1lQN2VicVFOdUdVbg?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2026-12-31T10:51+01:00",
+   "ronde": "2026-12-31T11:00+01:00",
+   "tekst": "Iran zwaait met regionale dreiging, olieprijzen stijgen na bericht over Amerikaanse aanvalsplannen",
+   "bron": "The Arab Weekly",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnVyRmppNTAwZHNoWU9JY19mWGd0VmxVZk54S3JvNXQtWElHekFKQmZENGFod2dtaU14U3d3ZndUa041My1OelRadHVzbnI2d1ZJcjhEOGNaeWNXOW52dG5HVGVXZUxObEtRRWhLREtac01TdW5kd1hqazZFMkZ6Nl9KN0c2R01JUXJnd2ZSZXFpWUN0dUVlWVNjcTdlbk1mdXhsalF3?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T10:53+01:00",
+   "ronde": "2026-12-31T11:00+01:00",
+   "tekst": "Olieprijzen stijgen 5% te midden van berichten over mogelijke Amerikaanse aanvallen op Iran",
+   "bron": "Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGVWVjVKNi1mV3E1MGo2RTROaXpxOUZIYUtJbDNsSXc3ZHZ6N3RqNndpaFlGZ0VJNGVqdVJaNVRXYjUtVDNZQ3BpU3FuZjFQd2prNTB4ekxkWUFKX2VjbGJyd0xvYlR3NlU5R24yUUg5NXVTTUpVNjhKaHBpbWI3X1BFWmR6M1Fpd3g0a2w3M3E2cHFn?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -14098,6 +14132,71 @@
    "nl": "Iraanse marine zegt dat 'overtredende' olietanker is geraakt door zeemijn tijdens doorvaart Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil Prices Surge More Than 4% on Fears of Renewed US-Iran War...": {
+   "nl": "Olieprijzen stijgen met meer dan 4% uit angst voor een nieuwe VS-Iran-oorlog...",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices rise 5% amid reports of potential US strikes on Iran": {
+   "nl": "Olieprijzen stijgen 5% te midden van berichten over mogelijke Amerikaanse aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026": {
+   "nl": "Aandelenfutures en Amerikaanse staatsobligaties verzwakken nu olieprijzen stijgen op de laatste dag van 2026",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Price Jumps More Than 5% and WTI Tops $80 as Trump Weighs New Iran Strikes": {
+   "nl": "Olieprijs springt meer dan 5% en WTI overstijgt $80 terwijl Trump nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Iran waves regional threat, oil prices rise after report about US attack plans": {
+   "nl": "Iran zwaait met regionale dreiging, olieprijzen stijgen na bericht over Amerikaanse aanvalsplannen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "$80.00; WTI Oil rallies on higher geopolitical risks, escalating Hormuz incidents": {
+   "nl": "$80,00; WTI-olie veert op door hogere geopolitieke risico's en escalerende incidenten in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US oil prices rise 5% to nearly $80 as Brent crude hits $88": {
+   "nl": "Amerikaanse olieprijzen stijgen 5% tot bijna $80 doordat Brent-olie $88 aanraakt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Iran says seven more oil tankers catch fire after hitting mines in Strait of Hormuz": {
+   "nl": "Iran zegt dat zeven olietankers extra in brand vliegen na het raken van mijnen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "WTI crude oil rallies as strong momentum persists despite overbought signals": {
+   "nl": "WTI-ruwe olie veert op doordat sterk momentum aanhoudt ondanks overbought-signalen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Bond traders turn into \"crude oil traders\"! Trump mulls renewed strikes on Iran, sending oil prices soaring and U.S. Treasury yields toward 5.2%.": {
+   "nl": "Obligatiehandelaren veranderen in \"ruwe olie-handelaren\"! Trump overweegt nieuwe aanvallen op Iran, waardoor olieprijzen de pan uit rijzen en de rendementen op Amerikaanse staatsobligaties richting 5,2% stijgen.",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Palm Oil Prices Steady in Indonesia, 31 Dec 2026": {
+   "nl": "Palmolieprijzen stabiel in Indonesië, 31 dec 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "USD To INR Forecast: Dollar Nears 94 Rupees As Oil Prices Rebound": {
+   "nl": "USD naar INR verwachting: dollar nadert 94 roepie nu olieprijzen opveren",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "NA debates OPEC Fund agreement to open new financing for private sector": {
+   "nl": "NA debatteert over OPEC Fund-overeenkomst om nieuwe financiering te openen voor de private sector",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
