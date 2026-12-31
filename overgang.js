@@ -3,14 +3,14 @@
 // In de app op het beginscherm van een iPhone vervaagt iOS de bovenrand: de kop moet daar lager.
 // Alleen voor test-desktop.html: in dat tabblad de computerversie tonen, ook op een telefoon.
 try{if(sessionStorage.getItem('desktoptest'))document.querySelector('meta[name=viewport]').content='width=1280'}catch(e){}
-// Menu op de computer (startpagina en dashboards): er is een lijntje van 1,5px. Op de dashboards staat het onder
+// Menu op de computer (startpagina en dashboards): er is een lijntje (dashboards 1,5px, startpagina 1px). Op de dashboards staat het onder
 // het actieve dashboard, veegt het bij hover naar dat woord en daarna weer terug. De startpagina heeft geen
 // actief item: daar verschijnt het alleen bij hover.
 addEventListener('DOMContentLoaded',function(){
  var m=document.querySelector('.bovenmenu');if(!m)return;
  var balk=!!m.closest('#s1'),actief=m.querySelector('a[aria-current="page"]'),g=document.createElement('i'),v=document.createElement('style'),stil=matchMedia('(prefers-reduced-motion:reduce)').matches;
  v.textContent='.bovenmenu{position:relative}.bovenmenu.glijdt a[aria-current="page"]{border-bottom-color:transparent}'
-  +'#glij{position:absolute;left:0;top:0;height:1.5px;width:0;background:'+(balk?'#FFEADB':'var(--text)')+';opacity:0;pointer-events:none;transition:'
+  +'#glij{position:absolute;left:0;top:0;height:'+(balk?'1px':'1.5px')+';width:0;background:'+(balk?'#FFEADB':'var(--text)')+';opacity:0;pointer-events:none;transition:'
   +(stil?'none':'transform .4s cubic-bezier(.22,1,.36,1),width .4s cubic-bezier(.22,1,.36,1),opacity .25s')+'}';
  // vooraan in de head: de regels van de pagina zelf (zoals de plek van het menu) gaan voor
  document.head.insertBefore(v,document.head.firstChild);
