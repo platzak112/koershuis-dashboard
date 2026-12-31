@@ -332,8 +332,7 @@ body>header>*{pointer-events:auto}
  .alleen-breed{display:none}
  .kopnaam{display:block;position:absolute;left:50%;top:calc(16px + env(safe-area-inset-top,0px) + var(--app));transform:translateX(-50%);white-space:nowrap;font-family:"Source Serif Pro",Georgia,serif;font-size:19px;line-height:24px;color:#2A6B52}
  #s1{padding-top:calc(56px + env(safe-area-inset-top,0px) + var(--app))}
- /* "Kom binnen, de markt staat klaar." past zo op een regel; de titel op scherm 1 is even groot */
- #s2 .dak h2.serif,.mob-titel{font-size:min(6vw,calc((100vw - 56px) / 15.8),42px);white-space:nowrap}
+ @media (max-width:340px){#s2 .dak h2.serif,.mob-titel{font-size:19px}}
  /* de tekening is hier zonder naam eronder: het pand blijft even groot */
  .beeldmerk{height:min(51vh,109vw);height:min(51dvh,109vw)}
 }
@@ -357,7 +356,7 @@ body>header>*{pointer-events:auto}
 <div class="scherm" id="s2">
 <button type="button" class="pijl boven" data-doel="s1" aria-label="Vorige: start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
 <div class="laag dak">
-<h2 class="serif"><span class="alleen-breed">Alle koersen onder één dak.</span><span class="alleen-mobiel">Kom binnen, de markt staat klaar.</span></h2>
+<h2 class="serif"><span class="alleen-breed">Alle koersen onder één dak.</span><span class="alleen-mobiel">Kom binnen en kies je markt.</span></h2>
 <p>Bekijk de stand van vandaag in een van onze dashboards.</p>
 <nav class="knoppen" aria-label="Dashboards"><a href="olie.html">Olie (Brent/WTI)</a><a href="goud.html">Goud</a><a href="bitcoin.html">Bitcoin</a></nav>
 <div class="scheiding"></div>
