@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="darkreader-lock">
+<meta name="color-scheme" content="only light">
+<link rel="icon" type="image/png" sizes="32x32" href="icoon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="512x512" href="icoon-512.png?v=2">
+<link rel="apple-touch-icon" href="icoon-180.png?v=2">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Het Koershuis&nbsp;-&nbsp;alle koersen onder één dak</title>
+<meta name="description" content="Het Koershuis: koersen, nieuws, sentiment en technische analyse voor olie en bitcoin.">
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Text:wght@400..700&family=Barlow:wght@400;500&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet"><style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--panel2:#182239;--line:#293650;--muted:#93a2bb;--mut:#93a2bb;--text:#edf2fb;--ink:#edf2fb;--red:#ff6678;--dn:#ff6678;--green:#43d6a0;--up:#43d6a0;--blue:#79a9ff;--oil:#ffa640}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 "Wix Madefor Text",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:450;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+main{max-width:1450px;margin:auto;padding:26px 16px 44px;display:grid;gap:14px}
+.merk{text-align:center;font-family:"Source Serif Pro",Georgia,serif;font-size:19px;color:#A3B5CB;margin:0 0 30px;line-height:1.2}
+.merk-de{font-weight:200}.merk-koers{font-weight:600}
+.eyebrow{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:16px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#edf2fb;margin:7px 0 4px}
+.titelrij{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.titelrij h1{min-width:0}
+.actions{flex-shrink:0}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.actions{display:flex;align-items:center;gap:12px;margin-left:auto;flex-shrink:0}#st{text-align:right;max-width:340px}@media(max-width:700px){.titelrij{flex-wrap:wrap;row-gap:0}.actions{display:contents}#rf{order:1}#st{order:2;max-width:none;flex-basis:100%;text-align:left;line-height:28px}.laatste-meting{display:none}}
+button#rf{font-size:14px}
+h2{font-size:16px;font-weight:700;margin:0 0 8px;color:#edf2fb;letter-spacing:.07em;text-transform:uppercase}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two section{padding:12px 14px}
+.big{font-size:28px;font-weight:750;letter-spacing:-.03em;line-height:1.15}
+.mut{color:var(--muted);font-size:14px}
+.dn{color:var(--red);font-weight:700}.up{color:var(--green);font-weight:700}
+.bar{position:relative;height:6px;flex-shrink:0;border-radius:3px;background:linear-gradient(90deg,var(--red) 0 33.3%,#ffa640 33.3% 66.6%,var(--green) 66.6% 100%);margin:8px 0 4px}
+.bar i{position:absolute;top:-4px;width:4px;height:14px;background:var(--text);margin-left:-2px;border-radius:2px;left:36%}
+.sc{display:flex;justify-content:space-between;margin-bottom:14px}
+ul.tl{margin-top:16px}
+.vt{display:none}
+ul{list-style:none;margin:0;padding:0}
+li{padding:9px 0;border-top:1px solid var(--line)}
+a{color:var(--text);font-weight:450;text-decoration:none}a:hover{color:var(--blue)}
+/* iets meer ruimte tussen de datumregel en de titel van een nieuwsbericht */
+ul.tl li>br+a,ul.tl li>br+span{display:block;width:fit-content;margin-top:2px}
+ul.tl li{color:#c3cde0;font-size:14px;border-top:1px solid var(--line);padding:9px 10px}
+ul.tl li.nieuw{color:#edf2fb;background:rgba(121,169,255,.13);border-radius:0;padding:9px 10px;}
+ul.tl li a{color:inherit}
+ul.tl li a:hover{text-decoration:underline}
+.tabs{display:flex;gap:8px;margin:6px 0 10px}
+.tabs button,button#rf{font:inherit;font-size:14px;font-weight:700;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:#315fbb;border-color:#4778d5}
+button#rf{background:#315fbb;border-color:#4778d5}
+button:disabled{opacity:.6;cursor:default}
+.view svg{width:100%;height:auto;display:block;margin:0 auto}
+.views{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:900px){.views{grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.mut:has(+ .tabs){margin-bottom:6px}.tabs{display:none}#v1,#v2{display:block!important;background:rgba(121,169,255,.13);border-radius:14px;padding:16px 18px}.vt{display:block;font-size:16px;font-weight:700;margin:0 0 10px;color:#edf2fb;letter-spacing:.07em;text-transform:uppercase}}svg text{fill:var(--muted);font-size:12px}
+table{width:100%;border-collapse:collapse;margin:6px 0}
+table td{color:#edf2fb}
+th,td{text-align:left;padding:10px 6px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+th{color:#aebbd0;font-size:14px;letter-spacing:.07em;text-transform:uppercase}
+:root[data-theme] table td.up{color:var(--green)}:root[data-theme] table td.dn{color:var(--red)}
+@media(max-width:899px){th,td{padding:10px 3px;white-space:nowrap}th{font-size:11px;letter-spacing:0}td{font-size:13px}}
+.sent{font-size:14px}.sent p{margin:6px 0}
+.sent .mut{color:#edf2fb}
+</style><link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@200;600&display=swap" rel="stylesheet"><style>
+@keyframes blokIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes flits{0%{box-shadow:0 0 0 0 rgba(121,169,255,.0)}40%{box-shadow:0 0 0 6px rgba(121,169,255,.35)}100%{box-shadow:0 0 0 0 rgba(121,169,255,0)}}
+section.go{animation:blokIn .6s ease both,flits 1.4s ease .2s 1}
+section.go:nth-child(2){animation-delay:.12s,.3s}
+section.go:nth-child(3){animation-delay:.24s,.4s}
+section.go:nth-child(4){animation-delay:.36s,.5s}
+.tl li.go,ul.tl li.go{animation:blokIn .5s ease both}
+.big.tel{transition:color .3s}
+</style><style>
+.tag{display:inline-block;padding:1px 7px;border-radius:3px;text-transform:uppercase;letter-spacing:.02em;font-size:.78em;font-weight:700;line-height:1.5;vertical-align:1px;margin-right:4px}
+.tag.up{background:rgba(67,214,160,.16);color:#43d6a0}
+.tag.dn{background:rgba(255,102,120,.16);color:#ff6678}
+.kl{font-weight:700}
+.kl.up{color:#43d6a0}.kl.dn{color:#ff6678}.kl.zij{color:#c3cde0}
+ul.tl li{color:#edf2fb}
+</style><script>/* de startpagina is er alleen licht; de keuze voor de dashboards blijft bewaard */document.documentElement.setAttribute('data-theme','light')</script><script src="overgang.js?v=16"></script><style>
+.tabs button:not([aria-pressed="true"]){background:transparent !important}
+header{position:relative}header .merk{display:block;width:100%;text-align:center}
+.thema-wrap{position:absolute;top:-3px;right:0}
+.thema{display:flex;align-items:center;padding:3px;border-radius:999px;cursor:pointer;border:1px solid var(--line);background:var(--panel)}
+.thema span{width:30px;height:24px;display:flex;align-items:center;justify-content:center;border-radius:999px;color:var(--muted)}
+.thema{position:relative}
+.thema::before{content:"";position:absolute;top:3px;left:3px;width:30px;height:24px;border-radius:999px;background:#315fbb;transform:translateX(30px);transition:transform .35s cubic-bezier(.4,0,.2,1),background-color .35s}
+.thema span{position:relative;z-index:1;transition:color .35s}
+:root:not([data-theme="light"]) #maan{color:#edf2fb}
+:root[data-theme="light"] .thema::before{transform:translateX(0);background:#1C4F3C}
+:root[data-theme="light"] #zon{color:#FFEADB}
+:root[data-theme="light"]{color-scheme:only light;--bg:#FBE4D4;--panel:#FFEADB;--panel2:#FBE3D0;--line:#D9C2B2;--muted:#5C6B63;--mut:#5C6B63;--text:#1C4F3C;--ink:#1C4F3C;--red:#A8243A;--dn:#A8243A;--green:#1F8A5B;--up:#1F8A5B;--blue:#1C4F3C;--oil:#E07B1F}
+:root[data-theme="light"] .merk{color:#2A6B52}
+:root[data-theme="light"] h1,:root[data-theme="light"] h2,:root[data-theme="light"] .vt,:root[data-theme="light"] table td,:root[data-theme="light"] .sent .mut,:root[data-theme="light"] ul.tl li{color:#1C4F3C}
+:root[data-theme="light"] th{color:#4A5A52}
+:root[data-theme="light"] .bar{background:linear-gradient(90deg,var(--red) 0 33.3%,#E07B1F 33.3% 66.6%,var(--green) 66.6% 100%)}
+:root[data-theme="light"] ul.tl li.nieuw{color:#1C4F3C;background:#FBE4D4}
+@keyframes flitsLicht{0%{box-shadow:0 0 0 0 rgba(227,215,199,0)}40%{box-shadow:0 0 0 6px #E3D7C7}100%{box-shadow:0 0 0 0 rgba(227,215,199,0)}}
+:root[data-theme="light"] section.go{animation-name:blokIn,flitsLicht}
+@media(min-width:900px){:root[data-theme="light"] #v1,:root[data-theme="light"] #v2{background:#FFEDE0}
+}:root[data-theme="light"] .tabs button{color:#1C4F3C}
+:root[data-theme="light"] .tabs button[aria-pressed="true"]{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
+:root[data-theme="light"] button#rf{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
+:root[data-theme="light"] .tag.up{background:rgba(31,138,91,.16);color:#1F8A5B}
+:root[data-theme="light"] .tag.dn{background:rgba(168,36,58,.16);color:#A8243A}
+:root[data-theme="light"] .kl.up{color:#1F8A5B}
+:root[data-theme="light"] .kl.dn{color:#A8243A}
+:root[data-theme="light"] .kl.zij{color:#3A4A42}
+:root[data-theme="light"] svg [fill="#43d6a0"]{fill:#1C4F3C}
+:root[data-theme="light"] svg [stroke="#43d6a0"]{stroke:#1C4F3C}
+:root[data-theme="light"] svg [fill="#ff6678"]{fill:#8E1B2E}
+:root[data-theme="light"] svg [stroke="#ff6678"]{stroke:#8E1B2E}
+:root[data-theme="light"] svg circle[fill="none"][stroke="#ff6678"]{stroke:#A8243A}
+:root[data-theme="light"] svg [fill="#ffa640"]{fill:#E07B1F}
+:root[data-theme="light"] svg [stroke="#ffa640"]{stroke:#E07B1F}
+:root[data-theme="light"] svg [fill="#79a9ff"]{fill:#1C4F3C}
+:root[data-theme="light"] svg [stroke="#79a9ff"]{stroke:#1C4F3C}
+:root[data-theme="light"] svg [fill="#edf2fb"]{fill:#1C4F3C}
+:root[data-theme="light"] svg [stroke="#edf2fb"]{stroke:#1C4F3C}
+:root[data-theme="light"] svg [fill="#93a2bb"]{fill:#5C6B63}
+:root[data-theme="light"] svg [stroke="#93a2bb"]{stroke:#5C6B63}
+</style><style>
+/* menu linksboven */
+header{z-index:30}
+.menu-wrap{position:absolute;top:-3px;left:0;z-index:40}
+.menu-knop{display:flex;align-items:center;width:40px;height:32px;padding:0;cursor:pointer;border:0;background:transparent;color:var(--text);-webkit-tap-highlight-color:transparent}
+.menu{position:absolute;top:40px;left:0;display:grid;gap:6px;width:230px;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--panel);box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.menu[hidden]{display:none}
+.menu a{display:block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-weight:700}
+.menu a:hover{color:var(--text);border-color:var(--muted)}
+.menu a[aria-current="page"]{background:#315fbb;border-color:#4778d5;color:#fff}
+:root[data-theme="light"] .menu a[aria-current="page"]{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
+</style><style>
+.kol{display:contents}
+@media(max-width:899px){
+ main>header{order:0}
+ .two{order:1}.kol-r .sent{order:2}
+ .kol-l>section:nth-of-type(1){order:3}
+ .kol-l>section:nth-of-type(2){order:4}
+ .kol-l>section:nth-of-type(3){order:5}
+}
+@media(min-width:900px){
+ main{grid-template-columns:1fr 1fr;align-items:stretch}
+ main>header{grid-column:1/-1}
+ .kol{display:flex;flex-direction:column;gap:14px;min-width:0}
+ .kol-r{contain:size}
+ .kol-r>section{flex:0 1 auto;min-height:0;display:flex;flex-direction:column}
+ .kol-r>section>ul.tl{flex:1 1 auto;min-height:0;overflow-y:auto}
+ .views{grid-template-columns:1fr!important;margin-top:6px!important}
+ .tabs{display:flex!important}
+ #v1[hidden],#v2[hidden]{display:none!important}
+ .vt{display:none!important}
+ #v1,#v2{background:none!important;padding:0!important;border-radius:0!important}
+}
+#tech-cap{display:none}
+button#rf,.tabs button,.tabs button[aria-pressed]{font-size:12px!important;padding:6px 11px!important;border-radius:9px}
+.two section>div{font-variant-numeric:tabular-nums}.vak{display:inline-block;white-space:pre}.vak.cijfer{width:1ch;text-align:center}.woord{display:inline-block;white-space:nowrap}
+</style><style>
+/* titelregel: titel op één lijn met Vernieuwen, LIVE eronder */
+header .titelrij{align-items:center;margin-bottom:8px}
+.titel{min-width:0}
+.titel .eyebrow{display:flex;align-items:center;white-space:nowrap;line-height:1}
+.titelrij .actions{min-height:34px}
+.livestip{--op:.7;--g:#43d6a0;display:flex;align-items:center;gap:8px;margin-top:4.5px;padding-left:3px;font-size:10.5px;font-weight:700;letter-spacing:.14em;line-height:1;color:var(--g)}
+:root[data-theme="light"] .livestip{--op:.55;--g:#1F8A5B}
+.livestip i{position:relative;width:7px;height:7px;border-radius:50%;background:var(--g);flex:none}
+.livestip i::before,.livestip i::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--g);opacity:0;animation:radar 2.4s cubic-bezier(.2,.6,.4,1) infinite}
+.livestip i::after{display:none}
+@keyframes radar{0%{transform:scale(1);opacity:var(--op)}80%,100%{transform:scale(2.8);opacity:0}}
+@media (max-width:700px){.titelrij #rf{margin-left:auto}}
+@media (max-width:700px){.titel{flex:1 1 0}.titelrij{column-gap:8px}}
+@media (max-width:420px){.titel .eyebrow{letter-spacing:.09em}}
+@media (max-width:374px){.titel .eyebrow{font-size:10px;letter-spacing:.03em;white-space:normal}}
+@media (min-width:701px){.titelrij .actions{height:34px;flex-wrap:nowrap}}
+.livestip.dicht,:root[data-theme="light"] .livestip.dicht{--g:var(--mut)}
+.livestip.dicht i::before,.livestip.dicht i::after{animation:none}
+@media (prefers-reduced-motion:reduce){.livestip i::before,.livestip i::after{animation:none}}
+</style><style>
+/* mobiel: 10 berichten, daarna meer laden (desktop scrolt in het blok) */
+button.meer{font:inherit;font-size:12.5px;font-weight:500;color:var(--mut);background:none;border:0;border-top:1px solid var(--line);cursor:pointer;width:100%;padding:12px 0 2px 10px;text-align:left;-webkit-tap-highlight-color:transparent}
+button.meer:hover{color:var(--text)}
+button.meer[hidden]{display:none}
+@media (max-width:899px){ul.tl li.extra{display:none}}
+@media (min-width:900px){button.meer{display:none}}
+</style>
+<style>
+/* startpagina: drie volle schermen, alleen door witruimte gescheiden */
+:root{--vlak:var(--bg);--lijn:var(--text)}
+/* app op het beginscherm van een iPhone: iOS vervaagt de bovenrand, dus alles daar lager (klasse uit overgang.js) */
+:root{--app:0px}
+:root.ios-app{--app:17px}
+:root[data-theme="light"]{--lijn:#1C4F3C}
+body{margin:0;padding:0;overflow:hidden}
+/* het scrollen gebeurt binnen dit blok: de browserbalken klappen niet in en elk scherm past precies */
+body main.start{display:block;max-width:none;margin:0;padding:0;height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain}
+body main.start:has(form:focus-within){scroll-snap-type:none}
+html.veeg body main.start{scroll-snap-type:none}
+html.veeg,html.veeg *{touch-action:pinch-zoom;overscroll-behavior:none}
+.scherm{min-height:100%;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
+body>header{position:fixed;left:0;right:0;top:calc(14px + env(safe-area-inset-top,0px) + var(--app));width:calc(100% - 32px);max-width:1418px;margin:0 auto;height:34px;z-index:30;pointer-events:none}
+body>header>*{pointer-events:auto}
+#s1{padding-top:calc(48px + env(safe-area-inset-top,0px) + var(--app))}
+.laag{width:100%;max-width:1100px;margin:0 auto;padding:0 30px}
+.welkom{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding-bottom:4vh}
+.beeldmerk{height:min(56vh,120vw);height:min(56dvh,120vw);width:auto;max-width:100%;display:block}
+.beeldmerk.donker,:root[data-theme="dark"] .beeldmerk.licht{display:none}
+:root[data-theme="dark"] .beeldmerk.donker{display:block}
+.serif{font-family:"Source Serif Pro",Georgia,serif;font-weight:600;color:var(--lijn);line-height:1.2;margin:0}
+.welkom p{font-size:14px;line-height:1.65;margin:0 0 10px;max-width:44ch}
+.dak{text-align:center}
+#s2{justify-content:center}
+.dak h2.serif{font-size:clamp(21px,6vw,42px);text-transform:none;letter-spacing:0;color:var(--lijn)}
+.dak p{font-size:14px;margin:12px 0 26px}
+#s2 .dak{width:-webkit-fit-content;width:fit-content;max-width:100%}
+#s2 .dak h2.serif{white-space:nowrap}
+.knoppen{display:flex;flex-direction:column;gap:12px}
+.knoppen a,.klant,#contact button{text-decoration:none;font-family:inherit;line-height:inherit;font-weight:700;font-size:14px;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer}
+.knoppen a{text-align:center}
+:root[data-theme="light"] .klant,:root[data-theme="light"] #contact button{background:#1C4F3C;border-color:#2A6B52;color:#FFEADB}
+/* dashboardknoppen: secundair (alleen een rand); daaronder een dun lijntje en de groene knop */
+.knoppen a{background:transparent}
+.scheiding{border-top:1px solid var(--line);margin:30px 0}
+@media (max-height:600px){.scheiding{margin:22px 0}}
+.klant{display:block;width:100%}
+.dak.contact{padding-top:calc(44px + env(safe-area-inset-top,0px) + var(--app));padding-bottom:12px;flex:1;display:flex;flex-direction:column;justify-content:center}
+.dak.contact>*{width:100%}
+#contact{display:flex;flex-direction:column;align-items:stretch;gap:4px;max-width:480px;margin:32px auto 0;text-align:left}
+#contact label{font-size:14px;margin-top:13px}
+#contact label:first-of-type{margin-top:0}
+#contact input,#contact textarea{width:100%;font:450 16px/1.35 "Wix Madefor Text",system-ui,sans-serif;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+#contact textarea{resize:none;height:64px}
+#contact input:focus,#contact textarea:focus{outline:2px solid var(--lijn);outline-offset:-1px}
+#contact button{align-self:flex-start;margin-top:12px;padding:13px 22px}
+#melding{margin:0;font-size:13px;min-height:18px}
+.rit{position:relative;flex:none;height:min(calc(35.5vh - var(--app) / 2),314px);height:min(calc(35.5dvh - var(--app) / 2),314px);margin-top:auto;overflow:hidden;color:var(--lijn)}
+#baan{display:block;width:100%;height:100%}
+.rit svg{stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;display:block;overflow:visible}
+.auto{position:absolute;bottom:0;left:50%}
+.scherm{position:relative}
+.pijl{position:absolute;left:50%;transform:translateX(-50%);z-index:25;display:flex;background:none;border:0;padding:5px 14px;color:var(--lijn);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pijl.onder{bottom:calc(6px + env(safe-area-inset-bottom,0px));animation:wipOnder 2s ease-in-out infinite}
+.pijl.boven{top:calc(4px + env(safe-area-inset-top,0px) + var(--app));animation:wipBoven 2s ease-in-out infinite}
+@keyframes wipOnder{50%{margin-bottom:5px}}
+@keyframes wipBoven{50%{margin-top:5px}}
+@media (prefers-reduced-motion:reduce){.pijl.onder,.pijl.boven{animation:none}}
+#s1 .welkom{padding-bottom:max(4vh,48px)}
+@media (max-height:600px){.beeldmerk{height:46vh;height:46dvh}.welkom{gap:14px}}
+@media (min-width:900px){
+ .welkom{flex-direction:row;justify-content:center;gap:90px;text-align:left}
+ .beeldmerk{height:min(78vh,680px)}
+ .welkom p{line-height:1.7;margin-bottom:12px}
+ .dak.contact{padding-top:48px}
+ #contact textarea{height:90px}
+ }
+@media (max-height:700px){
+ .dak.contact{padding-top:calc(38px + env(safe-area-inset-top,0px) + var(--app));padding-bottom:4px}
+ .dak.contact h2.serif{font-size:clamp(20px,5.6vw,32px)}
+ #contact{margin-top:20px;gap:2px}
+ #contact label{margin-top:9px}
+ #contact label:first-of-type{margin-top:0}
+ #contact input,#contact textarea{padding:5px 10px}
+ #contact textarea{height:46px}
+ #contact button{margin-top:8px;padding:13px 18px}
+ #melding{min-height:16px}
+}
+@media (max-height:600px){
+ .dak.contact{padding-top:calc(44px + env(safe-area-inset-top,0px) + var(--app))}
+ #contact{margin-top:16px}
+ #contact label{margin-top:7px}
+ #contact textarea{height:34px}
+}
+/* lucht op desktop: meer witruimte, die meegroeit met de hoogte van het scherm zodat elk scherm blijft passen */
+@media (min-width:900px){
+ .welkom{gap:130px}
+ .welkom p{line-height:1.9;margin-bottom:24px}
+ .dak p{margin:clamp(14px,2.8vh,30px) 0 clamp(24px,5.4vh,60px)}
+ .knoppen{gap:clamp(14px,2.2vh,22px)}
+ .scheiding{margin:clamp(24px,4.6vh,48px) 0}
+ .dak.contact{padding-top:clamp(48px,calc(48px + (100vh - 820px)*0.08),84px);padding-bottom:clamp(12px,calc(12px + (100vh - 820px)*0.02),36px)}
+ #contact{margin-top:clamp(32px,calc(32px + (100vh - 820px)*0.08),68px);gap:clamp(4px,calc(4px + (100vh - 820px)*0.008),10px)}
+ #contact label{margin-top:clamp(13px,calc(13px + (100vh - 820px)*0.035),27px)}
+ #contact label:first-of-type{margin-top:0}
+ #contact button{margin-top:clamp(12px,calc(12px + (100vh - 820px)*0.045),30px)}
+}
+/* desktop: scherm 2 bestaat niet; titel, dashboards en knop staan rechts in het eerste scherm (zie het script onder main) */
+@media (min-width:900px){
+ #s2{display:none}
+ .laag.welkom{max-width:1240px;gap:clamp(48px,7vw,120px)}
+ .welkom .merkbeeld{flex:none}
+ .beeldmerk{height:min(78vh,680px,56vw)}
+ #welkomtekst{width:-webkit-fit-content;width:fit-content;min-width:0}
+ #welkomtekst h2.serif{font-size:clamp(28px,3.1vw,42px);white-space:nowrap;text-transform:none;letter-spacing:0;margin-bottom:clamp(12px,2.6vh,28px)}
+ /* de broodtekst vult de breedte van de titel, zonder die breder te maken */
+ #welkomtekst p{width:0;min-width:100%;max-width:none;line-height:1.8;margin:0 0 clamp(8px,1.4vh,14px)}
+ #welkomtekst p.opening{margin:clamp(12px,3vh,32px) 0 clamp(12px,2.4vh,24px)}
+ #welkomtekst .knoppen{gap:clamp(8px,1.6vh,16px)}
+ #welkomtekst .scheiding{margin:clamp(16px,3vh,32px) 0}
+}
+@media (min-width:900px) and (max-height:700px){
+ .beeldmerk{height:min(72vh,56vw)}
+ #welkomtekst h2.serif{font-size:clamp(26px,5vh,34px)}
+ #welkomtekst p{line-height:1.55}
+ #welkomtekst .knoppen a,#welkomtekst .klant{padding:9px 14px}
+}
+.bovenmenu{display:none}
+@media (min-width:900px){
+ .menu-wrap{display:none}
+ .bovenmenu{display:flex;justify-content:center;align-items:center;gap:clamp(32px,calc(32px + (100vw - 1280px)*.1),48px);white-space:nowrap}
+ .bovenmenu a{font-size:14px;line-height:18px;color:var(--text);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+ .bovenmenu a[aria-current="page"]{font-weight:700;border-bottom-color:currentColor}
+}
+@media (min-width:900px){
+ /* groene menubalk over de hele breedte; hoort bij het eerste scherm en schuift met de pagina mee weg (niet vast bovenaan) */
+ #s1 .bovenmenu{position:absolute;left:0;right:0;top:0;height:56px;gap:56px;background:#1C4F3C;z-index:5}
+ /* crème op donkergroen lijkt dikker: daarom iets lichter, zodat het oogt als de gewone items op de dashboards */
+ #s1 .bovenmenu a{color:#FFEADB;font-weight:430;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+ /* de inhoud staat midden in de ruimte onder de balk */
+ #s1{padding-top:calc(104px + env(safe-area-inset-top,0px) + var(--app))}
+}
+/* telefoon: naam bovenaan het eerste scherm (schuift mee; alleen de menuknop staat vast), titel boven de
+   welkomsttekst en een eigen titel op het tweede scherm */
+.kopnaam,.alleen-mobiel{display:none}
+.mob-titel{font-size:clamp(21px,6vw,42px);text-transform:none;letter-spacing:0;color:var(--lijn);margin:0 0 12px}
+@media (min-width:900px){.mob-titel{display:none}}
+@media (max-width:899px){
+ .alleen-mobiel{display:inline}
+ .alleen-breed{display:none}
+ .kopnaam{display:block;position:absolute;left:50%;top:calc(16px + env(safe-area-inset-top,0px) + var(--app));transform:translateX(-50%);white-space:nowrap;font-family:"Source Serif Pro",Georgia,serif;font-size:19px;line-height:24px;color:#2A6B52}
+ #s1{padding-top:calc(56px + env(safe-area-inset-top,0px) + var(--app))}
+ @media (max-width:340px){#s2 .dak h2.serif,.mob-titel{font-size:19px}}
+ /* de tekening is hier zonder naam eronder: het pand blijft even groot */
+ .beeldmerk{height:min(51vh,109vw);height:min(51dvh,109vw)}
+}
+</style>
+<meta name="robots" content="noindex">
+</head>
+<body><header><div class="menu-wrap"><button type="button" class="menu-knop" id="menuknop" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><nav class="menu" id="menu" hidden><a href="olie.html">Olie dashboard</a><a href="goud.html">Goud dashboard</a><a href="bitcoin.html">Bitcoin dashboard</a></nav></div></header>
+<main class="start" id="pager">
+<div class="scherm" id="s1">
+<div class="kopnaam"><span class="merk-de">het</span><span class="merk-koers">koershuis.</span></div>
+<nav class="bovenmenu" aria-label="Hoofdmenu"><a href="olie.html">Olie dashboard</a><a href="goud.html">Goud dashboard</a><a href="bitcoin.html">Bitcoin dashboard</a></nav>
+<div class="laag welkom">
+<div class="merkbeeld"><picture><source media="(max-width:899px)" srcset="beeldmerk-kaal.svg" width="1020" height="1260"><img class="beeldmerk licht" src="beeldmerk-licht.svg?v=3" width="1020" height="1384" alt="Het Koershuis"></picture></div>
+<div id="welkomtekst">
+<h2 class="serif mob-titel">Alle koersen onder één dak.</h2>
+<p>Hier volg je de olie-, goud- en bitcoinmarkt op één plek: de koers, het nieuws dat ertoe doet, het sentiment en de technische analyse.</p>
+<p>Rustig en overzichtelijk, zodat je in één oogopslag ziet hoe de markt ervoor staat.</p>
+</div>
+</div>
+<button type="button" class="pijl onder" data-doel="s2" aria-label="Volgende: dashboards"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+</div>
+<div class="scherm" id="s2">
+<button type="button" class="pijl boven" data-doel="s1" aria-label="Vorige: start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+<div class="laag dak">
+<h2 class="serif"><span class="alleen-breed">Alle koersen onder één dak.</span><span class="alleen-mobiel">Kom binnen en kies je markt.</span></h2>
+<p>Bekijk de stand van vandaag in een van onze dashboards.</p>
+<nav class="knoppen" aria-label="Dashboards"><a href="olie.html">Olie (Brent/WTI)</a><a href="goud.html">Goud</a><a href="bitcoin.html">Bitcoin</a></nav>
+<div class="scheiding"></div>
+<button type="button" class="klant" data-doel="s3">Ik wil klant worden</button>
+</div>
+<button type="button" class="pijl onder" data-doel="s3" aria-label="Volgende: contact"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+</div>
+<div class="scherm" id="s3">
+<button type="button" class="pijl boven" data-doel="s2" aria-label="Vorige: dashboards"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+<div class="laag dak contact">
+<h2 class="serif">Neem contact met ons op.</h2>
+<form id="contact" novalidate>
+<label for="naam">Volledige naam:</label><input id="naam" name="naam" type="text" autocomplete="name" required>
+<label for="email">E-mailadres:</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="bericht">Bericht:</label><textarea id="bericht" name="bericht" rows="3" required></textarea>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<button type="submit">Verstuur bericht</button>
+<p id="melding" role="status"></p>
+</form>
+</div>
+<div class="rit" id="rit" role="img" aria-label="Een auto rijdt langs een boekhandel, kruidenier, café, bloemenwinkel en bakkerij en stopt voor het Koershuis">
+<canvas id="baan"></canvas>
+<svg class="auto" id="auto" viewBox="-360 160 720 1315" aria-hidden="true"><g transform="translate(0 1456) scale(.5)"><path d="M-240 -90V-196Q-226 -330 -96 -348H48Q96 -346 122 -262L150 -212Q236 -204 262 -160L268 -90Z" style="fill:var(--vlak)" stroke-width="5.750"/><path d="M-92 -348L-92 -336" stroke-width="2.292" fill="none"/><path d="M-68 -348L-68 -336" stroke-width="2.292" fill="none"/><path d="M-44 -348L-44 -336" stroke-width="2.292" fill="none"/><path d="M-20 -348L-20 -336" stroke-width="2.292" fill="none"/><path d="M4 -348L4 -336" stroke-width="2.292" fill="none"/><path d="M28 -348L28 -336" stroke-width="2.292" fill="none"/><path d="M-104 -336L46 -336" stroke-width="3.083" fill="none"/><path d="M-208 -222Q-196 -304 -122 -314V-222Z" style="fill:var(--vlak)" stroke-width="3.833"/><path d="M-104 -316H-4V-222H-104Z" style="fill:var(--vlak)" stroke-width="3.833"/><path d="M14 -316H52Q78 -310 102 -222H14Z" style="fill:var(--vlak)" stroke-width="3.833"/><path d="M-86 -236L-52 -276" stroke-width="1.542" fill="none"/><path d="M-70 -234L-46 -262" stroke-width="1.542" fill="none"/><path d="M28 -236L62 -276" stroke-width="1.542" fill="none"/><path d="M44 -234L68 -262" stroke-width="1.542" fill="none"/><path d="M5 -330L5 -96" stroke-width="4.583" fill="none"/><path d="M-114 -330L-114 -96" stroke-width="2.667" fill="none"/><rect x="-60" y="-190" width="30" height="8" rx="4" style="fill:var(--vlak)" stroke-width="3.083"/><path d="M178 -186L178 -122" stroke-width="2.667" fill="none"/><path d="M190 -186L190 -122" stroke-width="2.667" fill="none"/><path d="M202 -186L202 -122" stroke-width="2.667" fill="none"/><path d="M214 -186L214 -122" stroke-width="2.667" fill="none"/><path d="M226 -186L226 -122" stroke-width="2.667" fill="none"/><path d="M238 -186L238 -122" stroke-width="2.667" fill="none"/><circle cx="236" cy="-214" r="20" style="fill:var(--vlak)" stroke-width="4.583"/><circle cx="236" cy="-214" r="12" style="fill:var(--vlak)" stroke-width="1.917"/><path d="M226 -196L222 -182" stroke-width="4.583" fill="none"/><path d="M-256 -54Q-244 -138 -166 -138Q-88 -138 -76 -54H-100Q-106 -126 -166 -126Q-226 -126 -232 -54Z" style="fill:var(--vlak)" stroke-width="4.583"/><path d="M88 -54Q100 -138 178 -138Q256 -138 268 -54H244Q238 -126 178 -126Q118 -126 112 -54Z" style="fill:var(--vlak)" stroke-width="4.583"/><rect x="-88" y="-94" width="188" height="18" rx="0" style="fill:var(--vlak)" stroke-width="3.833"/><path d="M-86 -75.5L-87 -68.5" stroke-width="1.542" fill="none"/><path d="M-80 -75.5L-85.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-74 -75.5L-79.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-68 -75.5L-73.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-62 -75.5L-67.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-56 -75.5L-61.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-50 -75.5L-55.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-44 -75.5L-49.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-38 -75.5L-43.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-32 -75.5L-37.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-26 -75.5L-31.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-20 -75.5L-25.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-14 -75.5L-19.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-8 -75.5L-13.6 -68.5" stroke-width="1.542" fill="none"/><path d="M-2 -75.5L-7.6 -68.5" stroke-width="1.542" fill="none"/><path d="M4 -75.5L-1.5999999999999996 -68.5" stroke-width="1.542" fill="none"/><path d="M10 -75.5L4.4 -68.5" stroke-width="1.542" fill="none"/><path d="M16 -75.5L10.4 -68.5" stroke-width="1.542" fill="none"/><path d="M22 -75.5L16.4 -68.5" stroke-width="1.542" fill="none"/><path d="M28 -75.5L22.4 -68.5" stroke-width="1.542" fill="none"/><path d="M34 -75.5L28.4 -68.5" stroke-width="1.542" fill="none"/><path d="M40 -75.5L34.4 -68.5" stroke-width="1.542" fill="none"/><path d="M46 -75.5L40.4 -68.5" stroke-width="1.542" fill="none"/><path d="M52 -75.5L46.4 -68.5" stroke-width="1.542" fill="none"/><path d="M58 -75.5L52.4 -68.5" stroke-width="1.542" fill="none"/><path d="M64 -75.5L58.4 -68.5" stroke-width="1.542" fill="none"/><path d="M70 -75.5L64.4 -68.5" stroke-width="1.542" fill="none"/><path d="M76 -75.5L70.4 -68.5" stroke-width="1.542" fill="none"/><path d="M82 -75.5L76.4 -68.5" stroke-width="1.542" fill="none"/><path d="M88 -75.5L82.4 -68.5" stroke-width="1.542" fill="none"/><path d="M94 -75.5L88.4 -68.5" stroke-width="1.542" fill="none"/><rect x="-262" y="-82" width="26" height="16" rx="7" style="fill:var(--vlak)" stroke-width="3.833"/><rect x="262" y="-82" width="26" height="16" rx="7" style="fill:var(--vlak)" stroke-width="3.833"/><circle cx="-166" cy="-60" r="60" style="fill:var(--vlak)" stroke-width="5.750"/><circle cx="-166" cy="-60" r="51.6" style="fill:var(--vlak)" stroke-width="1.917"/><circle cx="-166" cy="-60" r="40.800000000000004" style="fill:var(--vlak)" stroke-width="4.208"/><circle cx="-166" cy="-60" r="34.8" style="fill:var(--vlak)" stroke-width="1.708"/><g class="spaken" data-x="-166"><path d="M-156.4 -60L-131.8 -60" stroke-width="2.500" fill="none"/><path d="M-159.21177490060916 -53.21177490060914L-141.81694808342007 -35.81694808342008" stroke-width="2.500" fill="none"/><path d="M-166 -50.4L-166 -25.800000000000004" stroke-width="2.500" fill="none"/><path d="M-172.78822509939084 -53.21177490060914L-190.18305191657993 -35.81694808342007" stroke-width="2.500" fill="none"/><path d="M-175.6 -60L-200.2 -59.99999999999999" stroke-width="2.500" fill="none"/><path d="M-172.78822509939087 -66.78822509939086L-190.18305191657993 -84.18305191657993" stroke-width="2.500" fill="none"/><path d="M-166 -69.6L-166 -94.19999999999999" stroke-width="2.500" fill="none"/><path d="M-159.21177490060916 -66.78822509939086L-141.81694808342007 -84.18305191657993" stroke-width="2.500" fill="none"/></g><circle cx="-166" cy="-60" r="11.4" style="fill:var(--vlak)" stroke-width="3.833"/><circle cx="-166" cy="-60" r="4.2" fill="currentColor" stroke-width="0.000"/><circle cx="178" cy="-60" r="60" style="fill:var(--vlak)" stroke-width="5.750"/><circle cx="178" cy="-60" r="51.6" style="fill:var(--vlak)" stroke-width="1.917"/><circle cx="178" cy="-60" r="40.800000000000004" style="fill:var(--vlak)" stroke-width="4.208"/><circle cx="178" cy="-60" r="34.8" style="fill:var(--vlak)" stroke-width="1.708"/><g class="spaken" data-x="178"><path d="M187.6 -60L212.2 -60" stroke-width="2.500" fill="none"/><path d="M184.78822509939084 -53.21177490060914L202.18305191657993 -35.81694808342008" stroke-width="2.500" fill="none"/><path d="M178 -50.4L178 -25.800000000000004" stroke-width="2.500" fill="none"/><path d="M171.21177490060916 -53.21177490060914L153.81694808342007 -35.81694808342007" stroke-width="2.500" fill="none"/><path d="M168.4 -60L143.8 -59.99999999999999" stroke-width="2.500" fill="none"/><path d="M171.21177490060913 -66.78822509939086L153.81694808342007 -84.18305191657993" stroke-width="2.500" fill="none"/><path d="M178 -69.6L178 -94.19999999999999" stroke-width="2.500" fill="none"/><path d="M184.78822509939084 -66.78822509939086L202.18305191657993 -84.18305191657993" stroke-width="2.500" fill="none"/></g><circle cx="178" cy="-60" r="11.4" style="fill:var(--vlak)" stroke-width="3.833"/><circle cx="178" cy="-60" r="4.2" fill="currentColor" stroke-width="0.000"/></g></svg>
+</div>
+</div>
+</main>
+<script>
+// Desktop (vanaf 900px): scherm 1 en 2 zijn samen een scherm. De onderdelen van scherm 2 verhuizen
+// naar de rechterkolom van scherm 1, en bij smaller beeld weer terug.
+(function(){
+ var breed=matchMedia('(min-width:900px)'),kolom=document.getElementById('welkomtekst'),dak=document.querySelector('#s2 .dak');
+ var titel=dak.querySelector('h2'),rest=[dak.querySelector('p'),dak.querySelector('.knoppen'),dak.querySelector('.scheiding'),dak.querySelector('.klant')];
+ rest[0].className='opening';
+ function zet(){
+  if(breed.matches){kolom.insertBefore(titel,kolom.firstChild);rest.forEach(function(x){kolom.appendChild(x)})}
+  else{dak.appendChild(titel);rest.forEach(function(x){dak.appendChild(x)})}
+  document.querySelector('#s1 .pijl').setAttribute('aria-label',breed.matches?'Volgende: contact':'Volgende: dashboards');
+  document.querySelector('#s3 .pijl').setAttribute('aria-label',breed.matches?'Vorige: start':'Vorige: dashboards');
+ }
+ zet();
+ if(breed.addEventListener)breed.addEventListener('change',zet);else breed.addListener(zet);
+})();
+(function(){
+ var d=document.documentElement;
+ var knop=document.getElementById('menuknop'),menu=document.getElementById('menu');
+ function zet(open){menu.hidden=!open;knop.setAttribute('aria-expanded',open)}
+ knop.addEventListener('click',function(){zet(menu.hidden)});
+ document.addEventListener('pointerdown',function(e){if(!menu.contains(e.target)&&!knop.contains(e.target))zet(false)});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')zet(false)});
+})();
+// Pijltjes: naar het scherm erboven of eronder. "Ik wil klant worden": naar het contactformulier.
+document.querySelectorAll('.pijl,.klant').forEach(function(k){k.addEventListener('click',function(){var doel=document.getElementById(k.dataset.doel);
+ if(!doel.offsetHeight)doel=document.getElementById(k.closest('.scherm').id==='s1'?'s3':'s1');
+ if(window.naarScherm)naarScherm(doel);else doel.scrollIntoView({behavior:'smooth'})})});
+// Vegen op telefoon en tablet: er schuift niets met de vinger mee. Een veeg gaat precies een stap
+// verder, zodat de pagina nooit halverwege blijft hangen. Ook klapt de browserbalk zo niet in.
+(function(){
+ if(!matchMedia('(pointer:coarse)').matches&&!navigator.maxTouchPoints)return;
+ document.documentElement.classList.add('veeg');
+ var pager=document.getElementById('pager');
+ function schermen(){return [].filter.call(pager.querySelectorAll('.scherm'),function(s){return s.offsetHeight})}
+ var begin=null,beweging=0,huidig=0,bezig=false,wacht=0;
+ // de plekken waar de pagina mag staan: elk scherm, en de onderkant van een scherm dat niet past
+ function stops(){
+  var l=[],z=schermen();
+  z.forEach(function(s){
+   var boven=s.offsetTop-z[0].offsetTop,rest=s.offsetHeight-pager.clientHeight;
+   l.push(boven);if(rest>8)l.push(boven+rest);
+  });
+  return l;
+ }
+ function dichtst(l,y){var n=0;l.forEach(function(x,i){if(Math.abs(x-y)<Math.abs(l[n]-y))n=i});return n}
+ // Dezelfde soepele scroll als de pijltjes: de telefoon schuift zelf, niet een eigen teller per beeld.
+ function schuif(doel){
+  var mijn=++beweging,vorige=pager.scrollTop,stil=Date.now();
+  bezig=true;clearTimeout(wacht);
+  pager.scrollTo({top:doel,behavior:'smooth'});
+  (function wachten(){
+   if(mijn!==beweging)return;
+   var y=pager.scrollTop;
+   if(Math.abs(y-doel)<2){bezig=false;return}
+   if(y!==vorige){vorige=y;stil=Date.now()}
+   // blijft hij staan (bijvoorbeeld door een tik): alsnog netjes op een scherm zetten; zolang hij beweegt niet ingrijpen
+   if(Date.now()-stil>600){bezig=false;setTimeout(rechtzetten,50);return}
+   requestAnimationFrame(wachten);
+  })();
+ }
+ window.naarScherm=function(s){schuif(s.offsetTop-schermen()[0].offsetTop)};
+ function typt(){return /INPUT|TEXTAREA/.test(document.activeElement&&document.activeElement.tagName)}
+ // Is een scherm toch hoger dan het beeld, dan krimpt het pand of de straat, zodat er niets te scrollen valt.
+ function passend(){
+  if(typt())return;
+  [['s1',document.querySelectorAll('.beeldmerk')],['s3',[document.getElementById('rit')]]].forEach(function(p){
+   var s=document.getElementById(p[0]),els=[].slice.call(p[1]);
+   els.forEach(function(x){x.style.height=''});
+   var teveel=s.offsetHeight-pager.clientHeight,zichtbaar=els.filter(function(x){return x.offsetHeight})[0];
+   if(teveel>0&&zichtbaar){var h=Math.max(90,zichtbaar.offsetHeight-teveel)+'px';els.forEach(function(x){x.style.height=h})}
+  });
+ }
+ passend();addEventListener('load',passend);
+ function rechtzetten(){
+  if(begin||bezig||typt())return;
+  var l=stops(),doel=l[dichtst(l,pager.scrollTop)];
+  if(Math.abs(pager.scrollTop-doel)>2)schuif(doel);
+ }
+ document.addEventListener('touchstart',function(e){
+  begin=e.touches.length>1?null:{y:e.touches[0].clientY,x:e.touches[0].clientX};
+ },{passive:true});
+ document.addEventListener('touchmove',function(e){
+  if(e.touches.length===1&&e.cancelable)e.preventDefault(); // de browser scrolt zelf nooit
+ },{passive:false});
+ document.addEventListener('touchend',function(e){
+  if(!begin)return;
+  var dy=begin.y-e.changedTouches[0].clientY,dx=begin.x-e.changedTouches[0].clientX;
+  begin=null;
+  if(Math.abs(dy)<40||Math.abs(dy)<Math.abs(dx)||bezig)return;
+  if(typt())document.activeElement.blur();
+  var l=stops(),i=dichtst(l,pager.scrollTop);
+  schuif(l[Math.max(0,Math.min(l.length-1,i+(dy>0?1:-1)))]);
+ });
+ document.addEventListener('touchcancel',function(){begin=null;rechtzetten()});
+ pager.addEventListener('scroll',function(){
+  var z=schermen(),l=z.map(function(s){return s.offsetTop-z[0].offsetTop});huidig=dichtst(l,pager.scrollTop);
+  clearTimeout(wacht);wacht=setTimeout(rechtzetten,200);
+ },{passive:true});
+ // alleen na typen (toetsenbord weg), niet als een pijltje of knop de aandacht verliest
+ pager.addEventListener('focusout',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))setTimeout(rechtzetten,350)});
+ addEventListener('resize',function(){
+  passend();
+  var z=schermen();
+  if(!typt())pager.scrollTop=z[Math.min(huidig,z.length-1)].offsetTop-z[0].offsetTop;
+ });
+})();
+// Contactformulier. FormSubmit mailt het bericht naar ADRES. Lukt dat niet, dan opent het
+// mailprogramma van de bezoeker, zodat het bericht niet verloren gaat.
+// (Het adres staat in twee delen, zodat spamrobots het minder makkelijk oppikken.)
+(function(){
+ var ADRES=['kevinammerlaan','hotmail.com'].join('@');
+ var f=document.getElementById('contact'),m=document.getElementById('melding'),knop=f.querySelector('button');
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(knop.disabled)return;
+  var fout=[].find.call(f.elements,function(x){return x.required&&!x.checkValidity()||x.required&&!x.value.trim()});
+  if(fout){m.textContent=fout.type==='email'&&fout.value?'Vul een geldig e-mailadres in.':'Vul alle velden in.';fout.focus();return}
+  var naam=f.naam.value.trim(),mail=f.email.value.trim(),tekst=f.bericht.value.trim();
+  function zelfMailen(){
+   location.href='mailto:'+ADRES+'?subject='+encodeURIComponent('Bericht van '+naam)+'&body='+encodeURIComponent(tekst+'\n\n'+naam+'\n'+mail);
+   m.textContent='Verstuur het bericht via je mailprogramma.';
+  }
+  // de knop zegt zelf dat hij bezig is, en blijft even breed
+  var label=knop.textContent;knop.style.minWidth=knop.offsetWidth+'px';knop.textContent='Versturen\u2026';knop.disabled=true;m.textContent='';
+  var stop=window.AbortController?new AbortController():null,klok=setTimeout(function(){if(stop)stop.abort()},12000);
+  fetch('https://formsubmit.co/ajax/'+ADRES,{method:'POST',signal:stop&&stop.signal,
+    headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({Naam:naam,email:mail,Bericht:tekst,_subject:'Bericht van '+naam+' via hetkoershuis.',_template:'table',_honey:f._honey.value})})
+   .then(function(r){return r.json()})
+   .then(function(u){
+    if(String(u.success)==='true'){f.reset();m.textContent='Bedankt, je bericht is verzonden.'}
+    else zelfMailen();
+   })
+   .catch(zelfMailen)
+   .then(function(){clearTimeout(klok);knop.textContent=label;knop.style.minWidth='';knop.disabled=false});
+ });
+})();
+// Laptop met een laag scherm: past scherm 3 niet, dan wordt de straat iets kleiner.
+// (Op telefoons en tablets doet "passend" hierboven dat al.)
+(function(){
+ if(document.documentElement.classList.contains('veeg'))return;
+ var rit=document.getElementById('rit'),s=document.getElementById('s3'),pager=document.getElementById('pager');
+ function zet(){
+  rit.style.height='';
+  var teveel=s.offsetHeight-pager.clientHeight;
+  if(teveel>0)rit.style.height=Math.max(90,rit.offsetHeight-teveel)+'px';
+ }
+ zet();addEventListener('load',zet);addEventListener('resize',zet);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(zet);
+})();
+// De rit: de auto staat stil in het midden, de straat schuift van rechts naar links.
+(function(){
+ var PERIODE=5760,VOOR=500,HOOG=1315,PX=65,AANZET=1.6,STOP=3;
+ var rit=document.getElementById('rit'),doek=document.getElementById('baan'),auto=document.getElementById('auto'),spaken=auto.querySelectorAll('.spaken');
+ var ctx=doek.getContext('2d'),bron=null,strook=null,k=1,dpr=1,afstand=0,beurt=0,zichtbaar=false,klaarzetten=null;
+ function teken(){
+  var hoek=afstand/30*180/Math.PI%360;
+  spaken.forEach(function(g){g.setAttribute('transform','rotate('+hoek.toFixed(1)+' '+g.dataset.x+' -60)')});
+  ctx.clearRect(0,0,doek.width,doek.height);
+  if(!strook)return;
+  var b=rit.clientWidth,per=PERIODE*k,x=b/2-(VOOR+afstand)*k;
+  while(x>0)x-=per;
+  for(;x<b;x+=per)ctx.drawImage(strook,Math.round(x*dpr),0,Math.ceil(per*dpr)+1,doek.height);
+ }
+ // de tekening één keer op ware grootte klaarzetten, in de kleuren van het thema
+ function maakStrook(){
+  if(!bron||!k)return;
+  var nr=++beurt,licht=document.documentElement.getAttribute('data-theme')!=='dark';
+  var br=Math.round(PERIODE*k*dpr),ho=Math.round(HOOG*k*dpr);
+  var svg=bron.replace(/LIJN/g,licht?'#1C4F3C':'#edf2fb').replace(/VLAK/g,licht?'#FBE4D4':'#0b1020').replace(/width="\d+" height="\d+" viewBox/,'width="'+br+'" height="'+ho+'" viewBox');
+  var url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'})),img=new Image();
+  img.onload=function(){
+   if(nr===beurt){var c=document.createElement('canvas');c.width=br;c.height=ho;c.getContext('2d').drawImage(img,0,0,br,ho);strook=c;teken()}
+   URL.revokeObjectURL(url);
+  };
+  img.src=url;
+ }
+ function maat(){
+  var h=rit.clientHeight,b=rit.clientWidth;if(!h)return;
+  k=h/HOOG;dpr=Math.min(window.devicePixelRatio||1,3);
+  doek.width=Math.round(b*dpr);doek.height=Math.round(h*dpr);
+  auto.setAttribute('width',720*k);auto.setAttribute('height',h);auto.style.marginLeft=(-360*k)+'px';
+  teken();maakStrook();
+ }
+ maat();new ResizeObserver(maat).observe(rit);
+ new MutationObserver(maakStrook).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+ new IntersectionObserver(function(l){zichtbaar=l[l.length-1].isIntersecting;if(!zichtbaar&&klaarzetten)klaarzetten()},{root:document.getElementById('pager')}).observe(rit);
+ fetch('straat.svg?v=12').then(function(r){return r.text()}).then(function(t){bron=t;maakStrook()});
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ // Eén ronde: 3 seconden stil voor het Koershuis, rustig optrekken, rijden en weer afremmen.
+ var klok=0,vorige=null,NADEREN=5; // bij binnenkomst rijdt de auto al en stopt hij na zoveel seconden voor het Koershuis
+ function weg(t,v,rijtijd){
+  function aanzet(u){return v*(u/2-AANZET/(2*Math.PI)*Math.sin(Math.PI*u/AANZET))}
+  if(t<AANZET)return aanzet(t);
+  if(t>rijtijd-AANZET)return PERIODE-aanzet(rijtijd-t);
+  return v*(t-AANZET/2);
+ }
+ // zolang scherm 3 buiten beeld is staat de rit al op het beginpunt, zodat er bij binnenkomst niets verspringt
+ klaarzetten=function(){
+  var v=PX/k,rijtijd=PERIODE/v+AANZET;
+  klok=STOP+rijtijd-NADEREN;afstand=weg(klok-STOP,v,rijtijd)%PERIODE;rit.dataset.stil='';teken();
+ };
+ klaarzetten();
+ new ResizeObserver(function(){if(!zichtbaar)klaarzetten()}).observe(rit);
+ requestAnimationFrame(function stap(nu){
+  requestAnimationFrame(stap);
+  var v=PX/k,rijtijd=PERIODE/v+AANZET;
+  if(vorige!==null&&zichtbaar)klok=(klok+Math.min(.1,(nu-vorige)/1000))%(STOP+rijtijd);
+  vorige=nu;
+  if(!zichtbaar)return;
+  var a=klok<STOP?0:weg(klok-STOP,v,rijtijd)%PERIODE;
+  if(a!==afstand){afstand=a;teken()}
+  rit.dataset.stil=klok<STOP?'1':'';
+ });
+})();
+</script>
+<script>
+// desktop: de invoervelden van het formulier zijn even breed als de dashboardknoppen
+(function(){
+ var f=document.getElementById('contact'),k=document.querySelector('.knoppen'),breed=matchMedia('(min-width:900px)');
+ function zet(){f.style.maxWidth=breed.matches&&k.offsetWidth?k.offsetWidth+'px':''}
+ zet();addEventListener('load',zet);addEventListener('resize',zet);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(zet);
+})();
+</script>
+</body>
+</html>
