@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:00+01:00",
+ "updated": "2026-12-31T04:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -552,6 +552,12 @@
    "score": 68,
    "brent": 86.5,
    "wti": 78.49
+  },
+  {
+   "t": "2026-12-31T04:30+01:00",
+   "score": 69,
+   "brent": 86.97,
+   "wti": 78.88
   }
  ],
  "candles": [
@@ -1147,8 +1153,8 @@
    "d": "2026-12-30",
    "o": 87.18,
    "h": 87.18,
-   "l": 86.5,
-   "c": 86.5
+   "l": 86.97,
+   "c": 86.97
   }
  ],
  "correctie": {
@@ -1156,9 +1162,9 @@
   "wti": 0.0
  },
  "last": {
-  "score": 68,
-  "brent": 86.5,
-  "wti": 78.49,
+  "score": 69,
+  "brent": 86.97,
+  "wti": 78.88,
   "brentSlot": 87.18,
   "wtiSlot": 78.93
  },
@@ -2532,6 +2538,16 @@
    "tekst": "Wat is er gebeurd in Brazos County? Ruwe olie tanks branden dichtbij Kurten, evacuatie over halve mijl bevolen",
    "bron": "Nacionale",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ21ha1lVR05Td29RdkFPbWZKeUFVMFlQak1ocGpidFpDZEpuNUxpdUJOWk9oYzJRZ0Z2SV9VLWVuZGN5cE5wYnNnVm5yOUpuZGJBbktlN3BBVVhnSWFRUk42bWpNelNoTF9kNUlCTi1mazJwZlk2Y3RUTnNvRnBXYS1tenFKN00xQ0ZCVTZqQnBNaXNCaVBrb01MRWRSazJoX3VMRmV6eDJXX2FBYkNrRTN2NTQ4Smc?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T04:22+01:00",
+   "ronde": "2026-12-31T04:30+01:00",
+   "tekst": "Vier olietankers vlam vatten nabij Straat van Hormuz, beweert Iran",
+   "bron": "Mid-Day",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaGpVV1NiRGJ1bjZ4R1FJYWVTek1IMk1TSW5CV1VPcWMwcGhJbW1yT1V2MTlPbWpNdVpiRGkyemgxSmVXQ0NNZ1UxZmNYbXFPZkNWU3VKRXJiazJHQmRnVDFObU96dUdteTNVbzZwN1AwYV9zX3lib2FzdHJ5Qk9vZXZmeTJNNzVscFdpR3N2U25Hbm9ZZkl0ZmNpOWRyeDF6VDUzaUlRQmNtLXF0UUlxcHJoZHBOdkNJdVFIQ2E5YjRJZmxxdGwtR1dsUEZCRTF1RnFtT0VVOHV2TnNnWFNsWHJ3?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -5953,6 +5969,16 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOXMzNFhTcFVmUXpVWk4yZ3RJWUs5Y0Z3LXdoOWRpZDZkOXV0SzRmbUpZM0VtTVFfQ0VCMDRaZngxZ2hUXy1ia0MtTzRINE5VVXBISkRsUFRpbXI5ZGkxaEUwWkpleHJKVHp5TnVZMHBQT1NieXNJYXY5S0JmU29LeE02OHdMSXFBS1NYTmdzY0hSZzZBc05DUGtndVBVc2tzSlV2Wjh0OTdTeWU1TjY4?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2026-12-31T04:22+01:00",
+   "ronde": "2026-12-31T04:30+01:00",
+   "tekst": "Vier olietankers vlam vatten nabij Straat van Hormuz, beweert Iran",
+   "bron": "Mid-Day",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaGpVV1NiRGJ1bjZ4R1FJYWVTek1IMk1TSW5CV1VPcWMwcGhJbW1yT1V2MTlPbWpNdVpiRGkyemgxSmVXQ0NNZ1UxZmNYbXFPZkNWU3VKRXJiazJHQmRnVDFObU96dUdteTNVbzZwN1AwYV9zX3lib2FzdHJ5Qk9vZXZmeTJNNzVscFdpR3N2U25Hbm9ZZkl0ZmNpOWRyeDF6VDUzaUlRQmNtLXF0UUlxcHJoZHBOdkNJdVFIQ2E5YjRJZmxxdGwtR1dsUEZCRTF1RnFtT0VVOHV2TnNnWFNsWHJ3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -13078,6 +13104,31 @@
    "nl": "Olie daalt meer dan 2% doordat stijgende Amerikaanse voorraden zwaarder wegen dan Houthi-aanvallen",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Four oil tankers catch fire near Strait of Hormuz, claims Iran": {
+   "nl": "Vier olietankers vlam vatten nabij Straat van Hormuz, beweert Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee": {
+   "nl": "Havikachtige notulen Fed en hogere olieprijzen drukken op Indiase roepie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "WTI recovers from two-week low, climbs back to mid-$78.00s amid Middle East jitters": {
+   "nl": "WTI herstelt van laagste punt in twee weken en klimt terug naar midden $78 door spanningen in Midden-Oosten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Network of Gulf oil transfers shifts to evade Iran attacks": {
+   "nl": "Netwerk van olietransfers in de Golf verschuift om Iraanse aanvallen te ontwijken",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Fall More Than 1% as US Crude Stockpiles Rise": {
+   "nl": "Olieprijzen dalen met meer dan 1% door stijgende Amerikaanse olievoorraden",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -13127,9 +13178,9 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 68,
-   "brent": 86.5,
-   "wti": 78.49
+   "score": 69,
+   "brent": 86.97,
+   "wti": 78.88
   }
  }
 }
