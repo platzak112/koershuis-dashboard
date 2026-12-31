@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:19+01:00",
+ "updated": "2026-12-31T15:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -690,6 +690,12 @@
    "score": 67,
    "brent": 88.99,
    "wti": 80.39
+  },
+  {
+   "t": "2026-12-31T15:30+01:00",
+   "score": 68,
+   "brent": 88.99,
+   "wti": 80.39
   }
  ],
  "candles": [
@@ -1301,7 +1307,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 67,
+  "score": 68,
   "brent": 88.99,
   "wti": 80.39,
   "brentSlot": 84.32,
@@ -2808,6 +2814,16 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXBESjAtS1IwZWFWRkdqdFg4cXA0VnZrbEwxUlNMODlaNHRYZDhwZUFFd3V5UXRQWEw5WXJCVEhNRjJLVjI1aEhONDdrV2gyREZjaVd6Z0dkWU9FQ3pvVkE0QlBsemxodzZ3T2NvQnljaXFtMTdaRE0xNmlaLWxvYlF5MDU1bW5DVEV3N3lyZ0VIQjI2Z2dKdXI2ZG9WYmI3Q3U0WDhMalhud1VFaEZTTlN0OA?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T15:27+01:00",
+   "ronde": "2026-12-31T15:30+01:00",
+   "tekst": "Twee olietankers vlammen in brand na het raken van zeemijnen in de Straat van Hormuz",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3YwSHpMWWJVT0liX0RxeXRBZXhJMkcxckN3cVZPcGtwV3Y1TVBBU09YaEFxNFRocGhzWDhqZHNLZWlKRjNLZVltTkc2MTRscElvR2tNb2xQSmItUGpIM1pMTWdvNjVhVHNPOWZxTUNhTUpnUDQ2cnh4TFhKZUVzWUtoaUpzMHZZWmlFdE1HblBLQkVSdVRJMHZNcTJiYWM?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   }
@@ -6705,6 +6721,16 @@
    "breaking": true
   },
   {
+   "t": "2026-12-31T13:33+01:00",
+   "ronde": "2026-12-31T15:30+01:00",
+   "tekst": "investingLive Europese sessieoverzicht: Olie stijgt hard door opleving spanningen in het Midden-Oosten",
+   "bron": "investingLive",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPckNWZE01c0tYSnh3UlhWcERxRkN0enZQYUVtckVuZGhSdkhHaWh6bFc0UEVxekxnNGNGZktsd1N4clpIT2hVNHpBTHpUcUJEWncwWlFzRFZIbFhrdjVvamdqWUlfNUtudElRT0NnMFRHbmcyNndMaUFaeF8zTVNNVWpPSXZTVmR3YV9wZ3FDa1BXTHpZMTJQaVdVbVQtZFVNOThQM2taa0xmUlpmWUNpenk2Ql9jemNU?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-31T14:55+01:00",
    "ronde": "2026-12-31T15:00+01:00",
    "tekst": "Olie stijgt nu het risico op een nieuwe Iraanse aanval terugkeert naar de markten",
@@ -6721,6 +6747,16 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0tVWHpoRTI1WjJxZ0ctQzRyNS1OTTI5TWMzOUYxR1poY0VWMy10WG4wWmp3RTJtRHNOZTZTcFpnclZjMEYwNmNpWnN6ekxsMGJURk16TUtZaUpUcHl0SGNka2o0blJ1Tk1qTWJpTUFHQ0hJbU53bVVYUTYyOWFtMjAtbWFtWXMxcUJsZjZSZlJQS0M1aHdhOEgxNjVSVjIwbnFFWkp4SmM3X0U4?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2026-12-31T15:27+01:00",
+   "ronde": "2026-12-31T15:30+01:00",
+   "tekst": "Twee olietankers vlammen in brand na het raken van zeemijnen in de Straat van Hormuz",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3YwSHpMWWJVT0liX0RxeXRBZXhJMkcxckN3cVZPcGtwV3Y1TVBBU09YaEFxNFRocGhzWDhqZHNLZWlKRjNLZVltTkc2MTRscElvR2tNb2xQSmItUGpIM1pMTWdvNjVhVHNPOWZxTUNhTUpnUDQ2cnh4TFhKZUVzWUtoaUpzMHZZWmlFdE1HblBLQkVSdVRJMHZNcTJiYWM?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -14991,6 +15027,26 @@
    "nl": "Iran zegt dat zeven \"overtredende\" olietankers in brand staan in de Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Two More Oil Tankers Catch Fire After Striking Naval Mines in Strait of Hormuz": {
+   "nl": "Twee olietankers vlammen in brand na het raken van zeemijnen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Current price of oil as of December 31, 2026": {
+   "nl": "Huidige olieprijs per 31 december 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "investingLive European session wrap: Oil surges as Middle East tensions flare up again": {
+   "nl": "investingLive Europese sessieoverzicht: Olie stijgt hard door opleving spanningen in het Midden-Oosten",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran: Seven Oil Tankers on Fire in the Strait of Hormuz. Media: \"Trump Is Considering a New Wave of Airstrikes\"": {
+   "nl": "Iran: Zeven olietankers in brand in de Straat van Hormuz. Media: \"Trump overwogen een nieuwe golf luchtaanvallen\"",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -15040,7 +15096,7 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 67,
+   "score": 68,
    "brent": 88.99,
    "wti": 80.39
   }
