@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:30+01:00",
+ "updated": "2026-12-31T21:58+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -765,6 +765,12 @@
   },
   {
    "t": "2026-12-31T21:30+01:00",
+   "score": 67,
+   "brent": 90.16,
+   "wti": 80.7
+  },
+  {
+   "t": "2026-12-31T21:58+01:00",
    "score": 67,
    "brent": 90.16,
    "wti": 80.7
@@ -2951,19 +2957,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-24T21:46+01:00",
-   "ronde": "2026-12-27T19:04+01:00",
-   "tekst": "Dieselprices dalen tot onder $5 voor het eerst sinds juli",
-   "bron": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5U1k3bGpGcUpfQW1qN2lVOXl2OE05U0k5RXUyZW9ZMVplRjI3OE8wWDlJTlJQa1VzMWNPdHRZNDFqNXA4RHZHQW5vSHFSRUJ6eXF5cjM1U3h0YWRRNXFqRTVmSHNBSmp5VFFJWm96SFJxS2dnNTVZ?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": false,
-   "keus2": false,
-   "keus6": false
-  },
   {
    "t": "2026-12-24T22:30+01:00",
    "ronde": "2026-12-27T19:04+01:00",
@@ -16039,6 +16032,36 @@
   "Bloomberg Strategist: Bitcoin, Silver and WTI Crude Face Downside Risks in 2027": {
    "nl": "Bloomberg-strateeg: Bitcoin, zilver en WTI-ruwe olie staan in 2027 voor neerwaartse risico's",
    "r": "neerwaarts",
+   "breaking": false
+  },
+  "DAILY OIL PRICE: December 31, 2026": {
+   "nl": "DAGELIJKSE OLIEPRIJS: 31 december 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran’s IRGC reports fires on four oil tankers in Strait of Hormuz": {
+   "nl": "Iraanse IRGC meldt branden op vier olieklappers in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes": {
+   "nl": "Olieprijzen veren op nu Trump nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "U.S. refiners outperform in 2026 as strong fuel margins support earnings": {
+   "nl": "Amerikaanse raffinaderijen presteren sterk in 2026 dankzij sterke brandstofmarges die de winst ondersteunen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz": {
+   "nl": "Hoe olie onder de $100 bleef ondanks twee oorlogen - Het plan van $240 miljard om de afhankelijkheid van Hormuz te verminderen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Goldman Sachs Maintains Brent Forecast of $80/barrel for Fourth Quarter of 2026": {
+   "nl": "Goldman Sachs handhaaft Brent-prognoze van $80/vat voor het vierde kwartaal van 2026",
+   "r": "neutraal",
    "breaking": false
   }
  },

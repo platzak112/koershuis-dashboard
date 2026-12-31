@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:31+01:00",
+ "updated": "2026-12-31T21:59+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -522,6 +522,12 @@
    "score": 44,
    "usd": 49210.98,
    "eur": 46721.05
+  },
+  {
+   "t": "2026-12-31T21:59+01:00",
+   "score": 44,
+   "usd": 49193.19,
+   "eur": 46722.33
   }
  ],
  "candles": [
@@ -1384,13 +1390,13 @@
    "o": 49941.16,
    "h": 51566.57,
    "l": 49022.46,
-   "c": 49210.98
+   "c": 49193.19
   }
  ],
  "last": {
   "score": 44,
-  "usd": 49210.98,
-  "eur": 46721.05,
+  "usd": 49193.19,
+  "eur": 46722.33,
   "usdSlot": 49938.2,
   "eurSlot": 47124.38
  },
@@ -6764,6 +6770,16 @@
    "keus": true
   },
   {
+   "t": "2026-12-31T16:20+01:00",
+   "ronde": "2026-12-31T21:59+01:00",
+   "tekst": "Smarter Web voegt 9,28 BTC toe en breidt schatkist uit tot 2.130 Bitcoin",
+   "bron": "Cryptonews.net",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qSlMya3dnNWtUNG9GVEVpZ1NJZDMycEdrb05PbkcwRzF2Y25nY2VXa2RwS01SbnAzcGxPV09QVWdsSHB1V2hJdmQxcE94YU9kQnlZRkFPb3A?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus": false
+  },
+  {
    "t": "2026-12-31T17:05+01:00",
    "ronde": "2026-12-31T17:31+01:00",
    "tekst": "'Oudejaarsavond-bloedbad': Obligatiemarkt stort in en treft bitcoin, terwijl Trump koperheffingen goedkeurt en broedt op Iraanse aanvallen",
@@ -6843,11 +6859,17 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T07:46+01:00",
-  "wijziging": 7.3,
-  "halving": "2028-04-13T14:11+02:00"
+  "aanpassing": "2027-01-09T06:52+01:00",
+  "wijziging": 7.6,
+  "halving": "2028-04-13T13:49+02:00"
  },
  "tr2": {
+  "Bitcoin’s Biggest Critic Dismisses Viral Bitcoin Recovery Expectations": {
+   "nl": "Grootste criticus van Bitcoin wijst viraal verwachte Bitcoin-herstel van de hand",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas.": {
    "nl": "Wil je beleggen in de verliezers van 2026? Overweeg goud, Bitcoin, obligaties, aardgas.",
    "r": "neutraal",
@@ -6878,8 +6900,8 @@
    "breaking": false,
    "v": 2
   },
-  "Fed Minutes Point to More Hikes as Bitcoin Demand Weakens": {
-   "nl": "Notulen Fed wijzen op meer renteverhogingen nu vraag naar Bitcoin afneemt",
+  "Fed Minutes Point to More Hikes while Bitcoin Demand Weakens": {
+   "nl": "Notulen Fed wijzen op meer renteverhogingen terwijl vraag naar Bitcoin verzwakt",
    "r": "neerwaarts",
    "breaking": false,
    "v": 2
@@ -6911,6 +6933,12 @@
   "Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution": {
    "nl": "Bitcoin nadert oplossing voor Waystone/Hashstone-cryptografie-upgrade",
    "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path": {
+   "nl": "CryptoQuant ziet Bitcoin van $99.000 in 2027, maar belangrijke factoren kunnen het pad bepalen",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -7064,12 +7092,6 @@
    "breaking": true,
    "v": 2
   },
-  "Bitcoin’s Biggest Critic Dismisses Viral Bitcoin Recovery Expectations": {
-   "nl": "Grootste criticus van Bitcoin wijst viraal verwachte Bitcoin-herstel van de hand",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Michael Saylor’s Strategy Paused Its Bitcoin Buying to Repurchase Preferred Stock. Today MSTR Is Climbing 6% as Bitcoin Rebounds": {
    "nl": "Michael Saylors Strategy pauzeerde Bitcoin-aankopen om preferente aandelen terug te kopen. Vandaag stijgt MSTR 6% nu Bitcoin opleeft",
    "r": "opwaarts",
@@ -7140,6 +7162,12 @@
    "nl": "Kans op kwantumbestendige Bitcoin-upgrade stijgt naar 35% voor juni 2027",
    "r": "opwaarts",
    "breaking": false,
+   "v": 2
+  },
+  "Smarter Web Adds 9.28 BTC, Expands Treasury to 2,130 Bitcoin": {
+   "nl": "Smarter Web voegt 9,28 BTC toe en breidt schatkist uit tot 2.130 Bitcoin",
+   "r": "opwaarts",
+   "breaking": true,
    "v": 2
   },
   "Bitcoin believers plot a bounceback": {
@@ -7240,6 +7268,12 @@
   },
   "Kazakhstan’s first strategic Bitcoin mining project goes live, feeding state crypto reserve": {
    "nl": "Kazachstans eerste strategische Bitcoin-miningproject gaat live en voedt staatscryptoreserve",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 1,060 BTC worth $53.2 million yesterday 👀": {
+   "nl": "NET BINNEN: 🇺🇸 Amerikaanse spot Bitcoin ETF's kochten gisteren ongeveer 1.060 BTC ter waarde van $53,2 miljoen 👀",
    "r": "opwaarts",
    "breaking": true,
    "v": 2
@@ -7358,12 +7392,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin Wallet Bither to End Support on Jan. 1": {
-   "nl": "Bitcoin Wallet Bither beëindigt ondersteuning op 1 jan",
-   "r": "neutraal",
-   "breaking": true,
-   "v": 2
-  },
   "SOLAI to sell 95% stake in 55MW Ethiopian crypto mine for $800,000 amid power cuts": {
    "nl": "SOLAI verkoopt 95% belang in 55MW Ethiopische cryptomijn voor $800.000 te midden van stroomuitval",
    "r": "neerwaarts",
@@ -7384,12 +7412,6 @@
   },
   "Iran Gives Central Bank Authority to Regulate Crypto Exchanges": {
    "nl": "Iran geeft centrale bank bevoegdheid om crypto-exchanges te reguleren",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
-  "The9 (NCTY): Bitcoin-backed loans terminated; forfeited 346 BTC collateral": {
-   "nl": "The9 (NCTY): Bitcoin-gedekte leningen beëindigd; 346 BTC onderpand verbeurd verklaard",
    "r": "neerwaarts",
    "breaking": true,
    "v": 2
@@ -7502,6 +7524,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin’s Slide Meets a $2.28 Million Exit from ProShares’ Inverse ETF": {
+   "nl": "Daling van Bitcoin stuit op uitstroom van $2,28 miljoen uit inverse ETF van ProShares",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Bitcoin Quantum Computing: Waystone Proposal Adds Existing Signature Option": {
    "nl": "Bitcoin Quantum Computing: Waystone-voorstel voegt bestaande handtekeningoptie toe",
    "r": "neutraal",
@@ -7541,12 +7569,6 @@
   "Zinc Precursor Anions Shape Zn-BTC Catalysts for Ammonium Perchlorate": {
    "nl": "Zink Precursor Anionen Vormen Zn-BTC Katalysatoren voor Ammoniumperchloraat",
    "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "‘People Said Bitcoin Couldn’t Adapt’: Anthony Scaramucci Celebrates Major Breakthrough in Quantum Security, Calls It a Big Day for BTC": {
-   "nl": "'Mensen zeiden dat Bitcoin zich niet kon aanpassen': Anthony Scaramucci viert grote doorbraak in kwantumbeveiliging en noemt het een grote dag voor BTC",
-   "r": "opwaarts",
    "breaking": false,
    "v": 2
   },
@@ -7614,12 +7636,6 @@
    "nl": "Bitcoin (BTC) prijs vandaag: Kwantumbestendige upgrade ontketent nieuwe bullish beweging boven $51K",
    "r": "opwaarts",
    "breaking": false,
-   "v": 2
-  },
-  "Bitcoin Reclaims $50K Amid Major Waystone Security Update": {
-   "nl": "Bitcoin herovert $50K te midden van grote Waystone-beveiligingsupdate",
-   "r": "opwaarts",
-   "breaking": true,
    "v": 2
   },
   "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion": {
@@ -7979,12 +7995,6 @@
   "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges": {
    "nl": "Bitcoin ETF-opties van BlackRock evenaren vier cryptoburzen",
    "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "From coal and Bitcoins to sandwiches and AI": {
-   "nl": "Van kolen en bitcoins tot sandwiches en AI",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -8495,8 +8505,8 @@
   },
   "2026-12-31": {
    "score": 44,
-   "usd": 49210.98,
-   "eur": 46721.05
+   "usd": 49193.19,
+   "eur": 46722.33
   }
  }
 }
