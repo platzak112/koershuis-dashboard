@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:00+01:00",
+ "updated": "2026-12-31T09:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -612,6 +612,12 @@
    "score": 69,
    "brent": 87.86,
    "wti": 79.72
+  },
+  {
+   "t": "2026-12-31T09:30+01:00",
+   "score": 69,
+   "brent": 87.86,
+   "wti": 79.85
   }
  ],
  "candles": [
@@ -1225,7 +1231,7 @@
  "last": {
   "score": 69,
   "brent": 87.86,
-  "wti": 79.72,
+  "wti": 79.85,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -13799,6 +13805,61 @@
    "nl": "IRGC-marine meldt dat twee olietankers zijn ontploft na het raken van zeemijnen nabij Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Saudi oil imports rise to 30% of Japan’s November total imports": {
+   "nl": "Saoedische olie-import stijgt tot 30% van de totale Japanse import in november",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Euro hits dives below 1.0600, hit by risk aversion, Oil prices and monetary policy divergence": {
+   "nl": "Euro duikt onder 1,0600, geraakt door risicoaversie, olieprijzen en divergentie in monetair beleid",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil prices jump 4% as Iran attack concerns grow": {
+   "nl": "Olieprijzen springen 4% omhoog door toenemende zorgen over aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices Rise Over 4% as Trump Weighs Iran Strikes": {
+   "nl": "Olieprijzen stijgen meer dan 4% nu Trump mogelijke aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Seven tankers catch fire after striking mines east of Hormuz": {
+   "nl": "Zeven tankers vlam vatten na het raken van mijnen ten oosten van de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent rises 3.7% to $87.43 (about AED 321) on report US is weighing new Iran strikes": {
+   "nl": "Brent stijgt 3,7% tot $87,43 (ongeveer AED 321) na berichten dat VS nieuwe aanvallen op Iran overwegend",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices Rebound Nearly 4% Amid Middle East Tensions": {
+   "nl": "Olieprijzen veren bijna 4% op te midden van spanningen in het Midden-Oosten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears": {
+   "nl": "Olieprijzen springen 4% omhoog doordat Houthi-dreigingen en risico op aanvallen op Iran leveringsangst nieuw leven inblazen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns": {
+   "nl": "Olieprijzen stijgen doordat risico's in Hormuz en Amerikaanse aanvallen op Cuba zorgen over de levering aanwakkeren",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Another Qatari LNG Carrier Hit in the Strait of Hormuz": {
+   "nl": "Opnieuw Qatari LNG-tanker getroffen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Three Oil Tankers Explode in Strait of Hormuz After Hitting Naval Mines": {
+   "nl": "Drie olietankers exploderen in de Straat van Hormuz na het raken van zeemijnen",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -13850,7 +13911,7 @@
   "2026-12-31": {
    "score": 69,
    "brent": 87.86,
-   "wti": 79.72
+   "wti": 79.85
   }
  }
 }
