@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:00+01:00",
+ "updated": "2026-12-31T06:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -576,6 +576,12 @@
    "score": 69,
    "brent": 84.32,
    "wti": 76.36
+  },
+  {
+   "t": "2026-12-31T06:30+01:00",
+   "score": 69,
+   "brent": 87.27,
+   "wti": 79.19
   }
  ],
  "candles": [
@@ -1173,18 +1179,25 @@
    "h": 87.14,
    "l": 84.11,
    "c": 84.32
+  },
+  {
+   "d": "2026-12-31",
+   "o": 84.32,
+   "h": 87.27,
+   "l": 84.32,
+   "c": 87.27
   }
  ],
  "correctie": {
-  "brent": -2.71,
+  "brent": 0.0,
   "wti": 0.0
  },
  "last": {
   "score": 69,
-  "brent": 84.32,
-  "wti": 76.36,
-  "brentSlot": 87.18,
-  "wtiSlot": 78.93
+  "brent": 87.27,
+  "wti": 79.19,
+  "brentSlot": 84.32,
+  "wtiSlot": 76.36
  },
  "items": [
   {
@@ -6093,6 +6106,15 @@
    "breaking": true
   },
   {
+   "t": "2026-12-31T05:49+01:00",
+   "ronde": "2026-12-31T06:30+01:00",
+   "tekst": "Olie stijgt door angst voor nieuwe aanval vanuit Iran",
+   "bron": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSTREUFNvSnJoTDF4dkpKRVFCalBwQXdsT2JtTnVwOEZyVmVHZkd5b1d1WGxKWDJZSlQzMFdYNGYtZTJtWFl0eG1GdjhaRDVJZ3p2M3p1OHg0WTFVUmhUTTRZQTUyZER0Z1QyTEV2VU4?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
    "t": "2026-12-31T05:51+01:00",
    "ronde": "2026-12-31T06:00+01:00",
    "tekst": "GulfMex Energy Service-faciliteit met ruwe olieopslagtanks vat woensdag vlam in Brazos Co., aldus BCSO",
@@ -6101,14 +6123,41 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T06:05+01:00",
+   "ronde": "2026-12-31T06:30+01:00",
+   "tekst": "Olieprijzen dalen doordat verrassende stijging van Amerikaanse ruwe olievoorraden de markt raakt",
+   "bron": "Kurdistan24",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3kyV3pYVTdVWTE3dmNqdXpJOFFLRUVKZVk4eUIzMFZrdndrTE44eDJfMXFla0JIR0dUdGZCTXZLR0M5aEp4Rm1POWVxcDFoM19kZkMxTmc5YmIxZ0dLMGtISjNzRXFhSVFzMm9Zb21wVllpRWlSUGs5eFNkeUFKN3hIVGI4SkRkRERlNjlxWEdhenZTaW13OWRKNV9UemFFVmlvaWM2UTdrRkU?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T06:08+01:00",
+   "ronde": "2026-12-31T06:30+01:00",
+   "tekst": "Bedrijfsnieuws VAE: Prijzen van ruwe olie stijgen 3% door Saoedisch-Houthi-conflict",
+   "bron": "Gulf Daily News (Bahrain)",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVU54amZDNF9ZTDJtSmZ1M21BV0tCUFN4RVRQTXFKS0VFZHYtd0QzZGNpWjh6NlZzQmw5ejFCVExvanJzSUF5cFNlOWI4NGp6MW5vd0p6eTdQY3lha2IzQW5Wb0kxaEtoNEhpWU9YdTUtZ3gyb1N5cVhXc2F3WUhuWHMybTk3TS1HR0FGLVBvZGZaRzhsZk5N?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T06:20+01:00",
+   "ronde": "2026-12-31T06:30+01:00",
+   "tekst": "Olieprijzen stijgen 4% door Houthi-dreigingen en risico op Iraanse aanval die leveringsangst nieuw leven inblazen",
+   "bron": "Investing.com South Africa",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVcxaWtSektCOWJwaV9IWVdQekdGV3NrcUpobkMwYmRBTkpvXzhpUDBjc0pLaGZDQzZoc1Bjcm85eExaaTJuX0c2MkJsX0J0M0JFaU5VdWNVVUdxTGtacWdwendmRlN4d2R5dFNyNVZtWGR1UnVrTUd3SzR3YjBqRlE1REZ2dG1DTEI1OW9NUEU4dFp3SG9MakVNX2ZYS2RmeEZOWE02eF9UcE5wUDA3cVBfbzNtVG5OWHJsZzNMNnFtVlN1REo1V2JjSQ?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
-  "kort_trend": "De koers beweegt zich recent overwegend zijwaarts met lichte schommelingen na een eerdere daling. De slotstanden bevinden zich doorgaans tussen de 83 en 88.",
-  "kort_scenario": "Bij een doorbraak onder de 81.35 kan verdere verzwakking optreden richting de 82.02. Indien de koers opveert boven de 92.02, impliceert dit een mogelijke hertest van eerdere hogere niveaus.",
-  "lang_trend": "De langere periode laat een duidelijke neergaande trend zien, waarbij de koers is gedaald van pieken boven de 101 naar niveaus rond de 86. Lagere toppen en bodems domineren het beeld.",
-  "lang_scenario": "Wanneer de koers onder de 81.35 zakt, is verdere neerwaartse druk naar de 82.02 of lager aannemelijk. Herstel richting de 92.02 is nodig om de neergaande langetermijntrend te doorbreken.",
-  "for": "2026-12-30",
+  "kort_trend": "De korte trend toont herstel vanaf een dieptepunt van 81.35 naar een slot van 87.27, na eerdere verkoopdruk waarbij een dieptepunt van 82.02 werd aangeraakt.",
+  "kort_scenario": "Indien de koers boven het niveau van 87.27 weet te blijven, kan een verdere stijging richting de weerstand van 89.13 worden ingezet. Bij een daling onder de 84.32 kan de steun rond 81.35 opnieuw worden getest.",
+  "lang_trend": "De langere trend laat een daling zien vanaf de piek op 99.06 naar lagere nivegers, met tussentijdse oplevingen en een uiteindelijke slotkoers van 87.27.",
+  "lang_scenario": "Als de koers door de weerstand van 92.02 breekt, kan dit een sterkere opwaartse beweging richting de 99.06 signaleren. Indien het niveau van 81.35 doorbroken wordt, duidt dit op aanhoudende neerwaartse druk richting eerdere dieptepunten.",
+  "for": "2026-12-31",
   "sym": "BZ=F",
   "v": 2
  },
@@ -13391,6 +13440,66 @@
    "nl": "Amerikaanse ruwe olie veert op na recente dalingen terwijl Brent stijgt",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears By Investing.com": {
+   "nl": "Olieprijzen stijgen 4% door Houthi-dreigingen en risico op Iraanse aanval die leveringsangst nieuw leven inblazen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Middle East diesel exports likely hit multi-year low in 2026, data shows": {
+   "nl": "Diesel-export Midden-Oosten bereikt in 2026 waarschijnlijk meerjarig dieptepunt, tonen gegevens",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "NGL Energy Partners to Sell Crude Oil Assets in $500 Million Deals": {
+   "nl": "NGL Energy Partners verkoopt ruwe olie-activa ter waarde van 500 miljoen dollar",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "UAE Business: Crude oil prices jump 3% over Saudi-Houthi conflict": {
+   "nl": "Bedrijfsnieuws VAE: Prijzen van ruwe olie stijgen 3% door Saoedisch-Houthi-conflict",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Fall As Surprise Rise In US Crude Stocks Hits Market": {
+   "nl": "Olieprijzen dalen doordat verrassende stijging van Amerikaanse ruwe olievoorraden de markt raakt",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Hormuz, Ukraine and India's demand put $100 oil back on the table": {
+   "nl": "Straat van Hormuz, Oekraïne en Indiase vraag zetten olie van 100 dollar weer op de agenda",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil rises on fears of fresh Iran attack": {
+   "nl": "Olie stijgt door angst voor nieuwe aanval vanuit Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil falls after US crude stocks rise by five million barrels": {
+   "nl": "Olie daalt nadat Amerikaanse olievoorraden met vijf miljoen vat stijgen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Evacuations lifted for some Brazos County areas following crude oil explosion, fire": {
+   "nl": "Evacuaties opgeheven voor sommige gebieden in Brazos County na explosie en brand bij ruwe olie",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil Prices Surge More Than 40% This Year; 2027 Outlook Pits Oversupply Against Geopolitical Risk": {
+   "nl": "Olieprijzen stijgen dit jaar met meer dan 40%; vooruitzicht voor 2027 plaatst overaanbod tegenover geopolitiek risico",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "South Korea turns back to Gulf crude as Japan sustains US WTI imports": {
+   "nl": "Zuid-Korea keert terug naar olieverkoop uit de Golf nu Japan de import van Amerikaanse WTI handhaaft",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Chevron starts well in surge of oil drilling offshore Namibia": {
+   "nl": "Chevron start goed in opleving van oliewinning voor de kust van Namibië",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -13441,8 +13550,8 @@
   },
   "2026-12-31": {
    "score": 69,
-   "brent": 84.32,
-   "wti": 76.36
+   "brent": 87.27,
+   "wti": 79.19
   }
  }
 }
