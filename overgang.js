@@ -3,21 +3,32 @@
 // In de app op het beginscherm van een iPhone vervaagt iOS de bovenrand: de kop moet daar lager.
 // Alleen voor test-desktop.html: in dat tabblad de computerversie tonen, ook op een telefoon.
 try{if(sessionStorage.getItem('desktoptest'))document.querySelector('meta[name=viewport]').content='width=1280'}catch(e){}
-// Menu op de computer (startpagina en dashboards): bij hover glijdt een lijntje van 1px mee van woord naar woord.
+// Menu op de computer (startpagina en dashboards): er is een lijntje van 1,5px. Op de dashboards staat het onder
+// het actieve dashboard, veegt het bij hover naar dat woord en daarna weer terug. De startpagina heeft geen
+// actief item: daar verschijnt het alleen bij hover.
 addEventListener('DOMContentLoaded',function(){
  var m=document.querySelector('.bovenmenu');if(!m)return;
- var balk=!!m.closest('#s1'),g=document.createElement('i'),v=document.createElement('style'),stil=matchMedia('(prefers-reduced-motion:reduce)').matches;
- v.textContent='.bovenmenu{position:relative}#glij{position:absolute;left:0;top:0;height:1px;width:0;background:'+(balk?'#FFEADB':'var(--text)')+';opacity:0;pointer-events:none;transition:'
+ var balk=!!m.closest('#s1'),actief=m.querySelector('a[aria-current="page"]'),g=document.createElement('i'),v=document.createElement('style'),stil=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ v.textContent='.bovenmenu{position:relative}.bovenmenu.glijdt a[aria-current="page"]{border-bottom-color:transparent}'
+  +'#glij{position:absolute;left:0;top:0;height:1.5px;width:0;background:'+(balk?'#FFEADB':'var(--text)')+';opacity:0;pointer-events:none;transition:'
   +(stil?'none':'transform .4s cubic-bezier(.22,1,.36,1),width .4s cubic-bezier(.22,1,.36,1),opacity .25s')+'}';
  // vooraan in de head: de regels van de pagina zelf (zoals de plek van het menu) gaan voor
  document.head.insertBefore(v,document.head.firstChild);
- g.id='glij';g.setAttribute('aria-hidden','true');m.appendChild(g);
- function weg(){g.style.opacity='0'}
- function naar(a){var eerst=g.style.opacity!=='1';if(eerst&&!stil)g.style.transition='opacity .25s';
+ g.id='glij';g.setAttribute('aria-hidden','true');m.appendChild(g);m.classList.add('glijdt');
+ function zet(a,meteen){
+  if(meteen&&!stil)g.style.transition='none';
   g.style.top=(balk?42:a.offsetTop+a.offsetHeight-1)+'px';g.style.width=a.offsetWidth+'px';g.style.transform='translateX('+a.offsetLeft+'px)';
-  if(eerst&&!stil){void g.offsetWidth;g.style.transition=''}g.style.opacity='1'}
+  if(meteen&&!stil){void g.offsetWidth;g.style.transition=''}
+  g.style.opacity=a.offsetWidth?'1':'0'}
+ // zonder lijntje eerst op zijn plek zetten en dan pas tonen, zodat het niet van links komt aanschuiven
+ function naar(a){if(g.style.opacity!=='1'){if(!stil)g.style.transition='opacity .25s';zet(a,false);if(!stil){void g.offsetWidth;g.style.transition=''}}else zet(a,false)}
+ function rust(){if(actief)zet(actief,false);else g.style.opacity='0'}
+ function opnieuw(){if(actief)zet(actief,true);else g.style.opacity='0'}
  [].forEach.call(m.querySelectorAll('a'),function(a){a.addEventListener('mouseenter',function(){naar(a)});a.addEventListener('focus',function(){if(a.matches(':focus-visible'))naar(a)})});
- m.addEventListener('mouseleave',weg);m.addEventListener('focusout',weg);addEventListener('pageshow',weg);
+ m.addEventListener('mouseleave',rust);m.addEventListener('focusout',rust);
+ addEventListener('pageshow',opnieuw);addEventListener('resize',opnieuw);
+ if(document.fonts)document.fonts.ready.then(opnieuw);
+ opnieuw();
 });
 if(navigator.standalone)document.documentElement.classList.add('ios-app');
 (function(){
