@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:30+01:00",
+ "updated": "2026-12-31T19:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -732,6 +732,12 @@
    "score": 69,
    "brent": 89.99,
    "wti": 80.94
+  },
+  {
+   "t": "2026-12-31T19:00+01:00",
+   "score": 68,
+   "brent": 89.99,
+   "wti": 80.94
   }
  ],
  "candles": [
@@ -1343,7 +1349,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 69,
+  "score": 68,
   "brent": 89.99,
   "wti": 80.94,
   "brentSlot": 84.32,
@@ -2774,16 +2780,6 @@
    "keus6": true
   },
   {
-   "t": "2026-12-31T08:22+01:00",
-   "ronde": "2026-12-31T13:30+01:00",
-   "tekst": "Iran zegt dat zeven tankers vlam hebben gevat na het raken van zeemijnen in Hormuz",
-   "bron": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
-  {
    "t": "2026-12-31T08:50+01:00",
    "ronde": "2026-12-31T09:00+01:00",
    "tekst": "Amerikaanse ruwe olievoorraden stijgen met 1,2% in de week eindigend op 25 dec.",
@@ -2854,12 +2850,32 @@
    "keus6": true
   },
   {
+   "t": "2026-12-31T15:39+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "Iraans leger zegt dat zeven \"overtredende\" tankers vlam vatten na het raken van mijnen in Hormuz",
+   "bron": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMjNybHh4ZjZkZUswZG0tNllPaDNid0x4bnlid195bzE3YlJIZXhhdG9kemFWSHBfWnNsbmw0RnFIdzF4TjJ1bDRyMWs2Y1FoOGxqQlBRQ1l2U1RaUlZCTHBid21ycVRfa0E1aDNCa3cwdG1fT3luX2pORmF0OERDTUhjLWJMeHJZeWJ3M01sN1ZqZ1QxT19Td2tSMDVhSEtLUlJ2TVNpYVduSWJRSDRPZVN2Z2ZHUGY2dDFoY2RmMzR3dlRESjRYWVJ2ZTZuTWRLVU1ibVZEWGt4SGdFaFE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-31T15:55+01:00",
    "ronde": "2026-12-31T17:31+01:00",
    "tekst": "Tanks met ruwe olie ontploffen in Kurten en verwoesten 4 structuren",
    "bron": "KXXV",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T17:12+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "Brand bij faciliteit van GulfMex Energy Service met opslaganks voor ruwe olie geblust",
+   "bron": "ABC13 Houston",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtdE1STktNYzdSbm9DSjg3aFh2aFBDaU1iTUZzYWY0NkZCMWsxYmxyVGVGb1NoOTRrNHlCVmNXd3Q2NlJCRUlCbEltUzZ5QQ?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   },
@@ -2879,6 +2895,16 @@
    "tekst": "Houthi's leggen mijnen op olieknooppunt in zuidelijke Rode Zee, zegt Saoedische leger",
    "bron": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T18:47+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "IRGC meldt explosies en branden aan boord van vier tankers in de Straat van Hormuz",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnc3MklkSmhoc2hsM0h6VTduSEZWLUhCNTlXbThkc015Vmh2bFM1WmVRYlJsZEVJdUY2bV92MzRaOFhvclVkOW1BSjVxSlJtVkJBVk0yR3FqamZQbVNtdlFLMFVNZzN6ZGY0Q1ZOVjU1akNSWFBsc2lOa28zaHNidUdqWWtTbmpLSVcySUJqR2gxbTg?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -5801,6 +5827,16 @@
    "breaking": true
   },
   {
+   "t": "2026-12-30T14:19+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "Olie bereikt hoogste punt in 3 weken door zorgen over aanvoer Midden-Oosten te midden van oorlogsimpasse",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYTFXbkM2MEJYQ09JbnhqREVzSlR1WEZ1M2pEYmxQWUprU2xSdm1ONXFOY1pYV3gzOU9pRk9URm1UOW9URTdHOHhGTEU4UVY4WGdKeGNzc1N6Z21LRkx2WU1DT0pDUkhIZ2xGUS13X3ZDb2xhZXlNT292TDBwbFY5OWlkek9lUHo2NG1mN1AwSnl1T1dHOE9tbUpKc2Fvakhj?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-30T16:18+01:00",
    "ronde": "2026-12-30T19:32+01:00",
    "tekst": "Amerikaans ministerie van Financiën zegt dat Iran sinds augustus geen ruwe olie meer op schepen heeft kunnen laden",
@@ -6547,7 +6583,7 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
    "bull": true,
    "breaking": true,
-   "keus6": true
+   "keus6": false
   },
   {
    "t": "2026-12-31T08:38+01:00",
@@ -6861,6 +6897,16 @@
    "breaking": true
   },
   {
+   "t": "2026-12-31T15:39+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "Iraans leger zegt dat zeven \"overtredende\" tankers vlam vatten na het raken van mijnen in Hormuz",
+   "bron": "ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMjNybHh4ZjZkZUswZG0tNllPaDNid0x4bnlid195bzE3YlJIZXhhdG9kemFWSHBfWnNsbmw0RnFIdzF4TjJ1bDRyMWs2Y1FoOGxqQlBRQ1l2U1RaUlZCTHBid21ycVRfa0E1aDNCa3cwdG1fT3luX2pORmF0OERDTUhjLWJMeHJZeWJ3M01sN1ZqZ1QxT19Td2tSMDVhSEtLUlJ2TVNpYVduSWJRSDRPZVN2Z2ZHUGY2dDFoY2RmMzR3dlRESjRYWVJ2ZTZuTWRLVU1ibVZEWGt4SGdFaFE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-31T15:55+01:00",
    "ronde": "2026-12-31T17:31+01:00",
    "tekst": "Tanks met ruwe olie ontploffen in Kurten en verwoesten 4 structuren",
@@ -6938,6 +6984,16 @@
    "breaking": true
   },
   {
+   "t": "2026-12-31T17:12+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "Brand bij faciliteit van GulfMex Energy Service met opslaganks voor ruwe olie geblust",
+   "bron": "ABC13 Houston",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtdE1STktNYzdSbm9DSjg3aFh2aFBDaU1iTUZzYWY0NkZCMWsxYmxyVGVGb1NoOTRrNHlCVmNXd3Q2NlJCRUlCbEltUzZ5QQ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-31T17:17+01:00",
    "ronde": "2026-12-31T17:31+01:00",
    "tekst": "Mijnennachtmerrie in de Straat van Hormuz! Zeven tankers vlogen in brand binnen zweven een half uur",
@@ -6953,6 +7009,25 @@
    "tekst": "Houthi's leggen mijnen op olieknooppunt in zuidelijke Rode Zee, zegt Saoedische leger",
    "bron": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T18:30+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "Ruwe olie stijgt meer dan 6%; Amerikaanse aardgasvoorraden dalen",
+   "bron": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXVsVnA5NUhMTndnakhUWW55eXFSc2FEVXNUSTJQWXBLT2FXXzk5LWd6aWRJZ0ZOd3FBT3cyWW9Pbk5zY3Zhc3lWSzZZWklwSEhXa1RndENsMXc2bm1WSWRJeHoyeGpERmN1RGhwaUNucEFLY0pNdkJOTFhrdVV5TDZHcW5ZMEtxQnk5V1FtSDhQN3plVkc4a2toUk9MUmxBY3lNODJhUE1Sdlc0QkFTeWFCUTVSdk4wcjJkVXdB?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T18:47+01:00",
+   "ronde": "2026-12-31T19:00+01:00",
+   "tekst": "IRGC meldt explosies en branden aan boord van vier tankers in de Straat van Hormuz",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnc3MklkSmhoc2hsM0h6VTduSEZWLUhCNTlXbThkc015Vmh2bFM1WmVRYlJsZEVJdUY2bV92MzRaOFhvclVkOW1BSjVxSlJtVkJBVk0yR3FqamZQbVNtdlFLMFVNZzN6ZGY0Q1ZOVjU1akNSWFBsc2lOa28zaHNidUdqWWtTbmpLSVcySUJqR2gxbTg?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -15566,6 +15641,96 @@
    "nl": "Olieprijzen stijgen met meer dan 6% doordat Houthi-dreigingen en risico op Iraanse aanvallen de leveringsangst nieuw leven inblazen",
    "r": "opwaarts",
    "breaking": true
+  },
+  "US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns": {
+   "nl": "Amerikaanse aandelenindices dalen doordat olieprijzen stijgen door geopolitieke zorgen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk": {
+   "nl": "Olieprijsverwachting — WTI ($81,12) $85 en Brent ($89,46) $92 opwaartse koersdoelen bij risico op Iraanse aanval",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "IRGC Reports Explosions, Fires Aboard Four Tankers in Strait of Hormuz": {
+   "nl": "IRGC meldt explosies en branden aan boord van vier tankers in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading": {
+   "nl": "Exxon kiest olieveteraan Tucker om gas- en stroomhandel te leiden",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil Majors' Share Performance Surges in 2026": {
+   "nl": "Aandelenprestaties olieconcerns schieten omhoog in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Alaska Air Stock Drops as Crude Oil Prices Spike, Margin Pressured": {
+   "nl": "Aandeel Alaska Air daalt door piek in ruwe olieprijzen en margedruk",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil surges 7% as Trump weighs resuming Iran strikes": {
+   "nl": "Olie stijgt 7% nu Trump hervatting van Iraanse aanvallen overweegt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Crude Oil Surges Over 6%; US Natural Gas Inventories Decline": {
+   "nl": "Ruwe olie stijgt meer dan 6%; Amerikaanse aardgasvoorraden dalen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Spanish Farmers Say Olive Oil Withdrawal Is Failing to Support Prices": {
+   "nl": "Spaanse boeren zeggen dat intrekking olijfolie prijzen niet ondersteunt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Crude Oil Prices Today and Oil Market News": {
+   "nl": "Prijzen van ruwe olie vandaag en oliemarktnieuws",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices surge more than 6% amid prospects of renewed US military action against Iran": {
+   "nl": "Olieprijzen stijgen met meer dan 6% te midden van vooruitzichten op vernieuwd Amerikaans militair optreden tegen Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review": {
+   "nl": "Aandelenmarkt trekt zich terug om 2026 af te sluiten; cybersecurity stijgt door Google Gemini-hack, olieprijzen springen: Wekelijks overzicht",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Fire at GulfMex Energy Service facility housing crude oil tanks extinguished": {
+   "nl": "Brand bij faciliteit van GulfMex Energy Service met opslaganks voor ruwe olie geblust",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "BofA Maintains $80 Brent View for 2027, Cites Ongoing Geopolitical Risks": {
+   "nl": "BofA handhaaft visie van $80 voor Brent in 2027 en wijst op aanhoudende geopolitieke risico's",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran's Army says seven \"violating\" tankers caught fire after hitting mines in Hormuz": {
+   "nl": "Iraans leger zegt dat zeven \"overtredende\" tankers vlam vatten na het raken van mijnen in Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "WTI Houston (Argus) vs. Brent Trade Month Futures (May 2030) Trade Ideas — NYMEX:WHBK2030": {
+   "nl": "WTI Houston (Argus) vs. Brent Trade Month Futures (mei 2030) Handelsideeën — NYMEX:WHBK2030",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Indian bonds suffer worst year since 2022 on oil shock, rate hikes": {
+   "nl": "Indiase obligaties beleven slechtste jaar sinds 2022 door olieschok en renteverhogingen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll": {
+   "nl": "Sprong in olieprijzen dient als herinnering aan economische tol van de Iraanse oorlog",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -15615,7 +15780,7 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 69,
+   "score": 68,
    "brent": 89.99,
    "wti": 80.94
   }
