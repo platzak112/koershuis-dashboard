@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:30+01:00",
+ "updated": "2026-12-31T20:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -741,6 +741,12 @@
   },
   {
    "t": "2026-12-31T19:30+01:00",
+   "score": 68,
+   "brent": 89.49,
+   "wti": 80.56
+  },
+  {
+   "t": "2026-12-31T20:00+01:00",
    "score": 68,
    "brent": 89.49,
    "wti": 80.56
@@ -7025,6 +7031,25 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T19:50+01:00",
+   "ronde": "2026-12-31T20:00+01:00",
+   "tekst": "Brent breekt door $90, WTI stijgt intraday tot boven $81 na escalatie spanningen met Iran",
+   "bron": "Ag Bull Trading",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0hHSEQ3SmMyRVFoMTZZQWdUVTJINWpMWnZQTzRwbjhTX2FPYWdxM202eWlFWEhBMXA2eDcxakxSdUItODlNLTJWZE1XZTdXN0FuLWRPb3JfV3NRVnJWdXFpejdldEloOU4zeThuSXdvdzNpdGhFUVZoN09YcVhuanVob3VGc2xWZlh1WUgwUnpobmI1QS00?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T19:55+01:00",
+   "ronde": "2026-12-31T20:00+01:00",
+   "tekst": "Olieprijzen veren op terwijl Trump nieuwe aanvallen op Iran overweegt -- 3e update",
+   "bron": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVhzY1FfNldxU09UVzhKZkZuVmY3X3VkekZkYnVmYXo1VmxETkNzZEpWemNYeGFldnZEeHY1NUk5bmFETUFaWHpOaFB6WnJ3ZmVpZGhpRkd3SDQ2STlvc1R0MGVCcFJJOENTd3A5UTg1NFVLcFVSWXhQTEZpRFAtOEpZMGM1LXk5WVVwTU9vTklNdVBmNjZsTXh4T3RMa3FycTF3MzNCOGw1VGIzTFJvNFlLMVliYXFPbTNz?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   }
  ],
  "interp": {
@@ -15779,6 +15804,41 @@
   "WTI Crude Oil futures drop below $77 on inventory build.": {
    "nl": "WTI Ruwe Olie futures dalen onder $77 door voorraadopbouw.",
    "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes -- 3rd Update": {
+   "nl": "Olieprijzen veren op terwijl Trump nieuwe aanvallen op Iran overweegt -- 3e update",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "JetBlue (JBLU) Stock Is Down 11.6% Today: Rising Oil Prices Hit Airlines": {
+   "nl": "JetBlue (JBLU) aandeel staat vandaag 11,6% lager: stijgende olieprijzen treffen luchtvaartmaatschappijen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent Tops $90, WTI Surges Above $81 Intraday as Iran Tensions Escalate": {
+   "nl": "Brent breekt door $90, WTI stijgt intraday tot boven $81 na escalatie spanningen met Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil, Treasury Yields Jump on Prospect of Attack on Iran": {
+   "nl": "Olie en obligatierentes stijgen door vooruitzicht op aanval op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Energy Substantiation WTI Crude Oil Price in Chinese Yuan (WTIC/CNY): Live Chart & Market Cap": {
+   "nl": "Onderbouwing energiewaarde WTI Ruwe Olieprijs in Chinese Yuan (WTIC/CNY): Live Grafiek & Marktkapitalisatie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices jump more than 5% on a report that Trump is weighing new major strikes on Iran": {
+   "nl": "Olieprijzen springen met meer dan 5% omhoog na een bericht dat Trump nieuwe grote aanvallen op Iran overwogen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years": {
+   "nl": "Olieprijzen springen 6% omhoog door bericht dat Trump nieuwe grote aanvallen op Iran overwogen, koerst af op grootste jaarwinst in 5 jaar",
+   "r": "opwaarts",
    "breaking": true
   }
  },
