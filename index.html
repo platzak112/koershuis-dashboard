@@ -324,10 +324,12 @@ body>header>*{pointer-events:auto}
 }
 /* telefoon: naam bovenaan het eerste scherm (schuift mee; alleen de menuknop staat vast), titel boven de
    welkomsttekst */
-.kopnaam{display:none}
+.kopnaam,.alleen-mobiel{display:none}
 .mob-titel{font-size:clamp(21px,6vw,42px);text-transform:none;letter-spacing:0;color:var(--lijn);margin:0 0 12px}
 @media (min-width:900px){.mob-titel{display:none}}
 @media (max-width:899px){
+ .alleen-mobiel{display:inline}
+ .alleen-breed{display:none}
  .kopnaam{display:block;position:absolute;left:50%;top:calc(16px + env(safe-area-inset-top,0px) + var(--app));transform:translateX(-50%);white-space:nowrap;font-family:"Source Serif Pro",Georgia,serif;font-size:19px;line-height:24px;color:#2A6B52}
  #s1{padding-top:calc(56px + env(safe-area-inset-top,0px) + var(--app))}
  @media (max-width:340px){#s2 .dak h2.serif,.mob-titel{font-size:19px}}
@@ -357,7 +359,7 @@ body>header>*{pointer-events:auto}
 <div class="scherm" id="s2">
 <button type="button" class="pijl boven" data-doel="s1" aria-label="Vorige: start"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
 <div class="laag dak">
-<h2 class="serif">Alle koersen onder één dak.</h2>
+<h2 class="serif"><span class="alleen-breed">Alle koersen onder één dak.</span><span class="alleen-mobiel">Verder kijken dan de koers.</span></h2>
 <p>Bekijk de stand van vandaag in een van onze dashboards.</p>
 <nav class="knoppen" aria-label="Dashboards"><a href="olie.html">Olie (Brent/WTI)</a><a href="goud.html">Goud</a><a href="bitcoin.html">Bitcoin</a></nav>
 <div class="scheiding"></div>
