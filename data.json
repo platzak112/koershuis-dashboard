@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:00+01:00",
+ "updated": "2026-12-31T16:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -702,6 +702,12 @@
    "score": 68,
    "brent": 88.99,
    "wti": 80.39
+  },
+  {
+   "t": "2026-12-31T16:30+01:00",
+   "score": 68,
+   "brent": 89.88,
+   "wti": 81.27
   }
  ],
  "candles": [
@@ -1303,9 +1309,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 88.99,
+   "h": 89.88,
    "l": 84.32,
-   "c": 88.99
+   "c": 89.88
   }
  ],
  "correctie": {
@@ -1314,8 +1320,8 @@
  },
  "last": {
   "score": 68,
-  "brent": 88.99,
-  "wti": 80.39,
+  "brent": 89.88,
+  "wti": 81.27,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -2820,6 +2826,16 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXBESjAtS1IwZWFWRkdqdFg4cXA0VnZrbEwxUlNMODlaNHRYZDhwZUFFd3V5UXRQWEw5WXJCVEhNRjJLVjI1aEhONDdrV2gyREZjaVd6Z0dkWU9FQ3pvVkE0QlBsemxodzZ3T2NvQnljaXFtMTdaRE0xNmlaLWxvYlF5MDU1bW5DVEV3N3lyZ0VIQjI2Z2dKdXI2ZG9WYmI3Q3U0WDhMalhud1VFaEZTTlN0OA?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T13:20+01:00",
+   "ronde": "2026-12-31T16:30+01:00",
+   "tekst": "Pezeshkian zegt dat olieverkoop is stilgelegd, rial daalt voorbij 3 miljoen per dollar",
+   "bron": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QaF9tTi10aDF5QUFqWFJFTWE4SjB1YUpjemFfNFlxRC0wQ2gzMWF5bmVOSG81Z29peExCRFoxNENrczFRaWtPRDg3YzFuX3FjeWc?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   },
@@ -6714,6 +6730,16 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXBESjAtS1IwZWFWRkdqdFg4cXA0VnZrbEwxUlNMODlaNHRYZDhwZUFFd3V5UXRQWEw5WXJCVEhNRjJLVjI1aEhONDdrV2gyREZjaVd6Z0dkWU9FQ3pvVkE0QlBsemxodzZ3T2NvQnljaXFtMTdaRE0xNmlaLWxvYlF5MDU1bW5DVEV3N3lyZ0VIQjI2Z2dKdXI2ZG9WYmI3Q3U0WDhMalhud1VFaEZTTlN0OA?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T13:20+01:00",
+   "ronde": "2026-12-31T16:30+01:00",
+   "tekst": "Pezeshkian zegt dat olieverkoop is stilgelegd, rial daalt voorbij 3 miljoen per dollar",
+   "bron": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QaF9tTi10aDF5QUFqWFJFTWE4SjB1YUpjemFfNFlxRC0wQ2gzMWF5bmVOSG81Z29peExCRFoxNENrczFRaWtPRDg3YzFuX3FjeWc?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   },
@@ -15125,6 +15151,86 @@
    "nl": "Aantal olietankers dat vlam vat ten oosten van de Straat van Hormuz stijgt tot 13 in twee nachten",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil Rally Lifts ConocoPhillips Stock as Iran Tensions Simmer": {
+   "nl": "Olierally stuwt aandeel ConocoPhillips omhoog terwijl spanningen rond Iran aanhouden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US stocks fall on final trading day of 2026 as oil prices surge amid Iran tensions": {
+   "nl": "Amerikaanse aandelen dalen op laatste handelsdag van 2026 door stijgende olieprijzen te midden van Iran-spanningen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026": {
+   "nl": "Markten dalen, olieprijzen schieten omhoog en obligatierentes stijgen om turbulent 2026 af te sluiten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices Rise As Trump Considers More Strikes On Iran": {
+   "nl": "Olieprijzen stijgen nu Trump meer aanvallen op Iran overwogen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "ExxonMobil Advances As Oil Benchmarks Eye Biggest Annual Gains Since 2021": {
+   "nl": "ExxonMobil stijgt nu oliebenchmarks afstevenen op grootste jaarwinst sinds 2021",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Stocks Retreat as Crude Prices and Bond Yields Jump": {
+   "nl": "Aandelen trekken zich terug door sprong in olieprijzen en obligatierentes",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil and copper jump as Trump imposes tariffs and Iran speculation grows": {
+   "nl": "Olie en koper springen omhoog doordat Trump tarieven oplegt en speculatie over Iran groeit",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Residents allowed back in area of oil fire in Brazos County - KWKT": {
+   "nl": "Omwonenden mogen terugkeren naar gebied van oliebrand in Brazos County - KWKT",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears": {
+   "nl": "Amerikaanse futures dalen doordat oplevend koper en olie inflatieangst aanwakkeren",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Stock Market Oil Prices Treasury Yields | December 31 Barron’s Daily": {
+   "nl": "Aandelenmarkt olieprijzen obligatierentes | Barron's Daily van 31 december",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Pezeshkian says oil sales halted, rial falls past 3 million to dollar": {
+   "nl": "Pezeshkian zegt dat olieverkoop is stilgelegd, rial daalt voorbij 3 miljoen per dollar",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "BANNER YEAR: Crude’s Wild Ride Fuels Banner 2026 For US Oil and Gas Stocks": {
+   "nl": "TOPJAAR: Wilde rit van ruwe olie voedt topjaar 2026 voor Amerikaanse olie- en gasaandelen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Copper surges on Trump’s tariffs, Oil prices rise by >2% amid US/Iran concerns": {
+   "nl": "Koper stijgt fors door tarieven van Trump, olieprijzen stijgen met >2% te midden van zorgen over VS en Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Price (WTI) on Jan 4, 2027": {
+   "nl": "Olieprijs (WTI) op 4 januari 2027",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "ANALYSIS: Nigeria’s Crude Oil Ambition Falls Short Again In 2026": {
+   "nl": "ANALYSE: Nigeriaanse ambities voor ruwe olie schieten opnieuw tekort in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Intraday Levels for the WTI Crude Futures Contract": {
+   "nl": "Intradayniveaus voor het WTI-ruwe-oliefuturescontract",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -15175,8 +15281,8 @@
   },
   "2026-12-31": {
    "score": 68,
-   "brent": 88.99,
-   "wti": 80.39
+   "brent": 89.88,
+   "wti": 81.27
   }
  }
 }
