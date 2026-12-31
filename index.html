@@ -315,8 +315,11 @@ body>header>*{pointer-events:auto}
  .bovenmenu a[aria-current="page"]{font-weight:700;border-bottom-color:currentColor}
 }
 @media (min-width:900px){
- /* het menu hoort bij het eerste scherm en schuift met de pagina mee weg (niet vast bovenaan) */
- #s1 .bovenmenu{position:absolute;left:0;right:0;top:14px;height:34px;z-index:5}
+ /* groene menubalk over de hele breedte; hoort bij het eerste scherm en schuift met de pagina mee weg (niet vast bovenaan) */
+ #s1 .bovenmenu{position:absolute;left:0;right:0;top:0;height:56px;gap:56px;background:#1C4F3C;z-index:5}
+ #s1 .bovenmenu a{color:#FFEADB}
+ /* de inhoud staat midden in de ruimte onder de balk */
+ #s1{padding-top:calc(104px + env(safe-area-inset-top,0px) + var(--app))}
 }
 </style>
 </head>
