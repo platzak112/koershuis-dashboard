@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:00+01:00",
+ "updated": "2026-12-31T11:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -636,6 +636,12 @@
    "score": 69,
    "brent": 88.89,
    "wti": 80.64
+  },
+  {
+   "t": "2026-12-31T11:30+01:00",
+   "score": 68,
+   "brent": 88.9,
+   "wti": 80.55
   }
  ],
  "candles": [
@@ -1237,9 +1243,9 @@
   {
    "d": "2026-12-31",
    "o": 84.32,
-   "h": 88.89,
+   "h": 88.9,
    "l": 84.32,
-   "c": 88.89
+   "c": 88.9
   }
  ],
  "correctie": {
@@ -1247,9 +1253,9 @@
   "wti": 0.0
  },
  "last": {
-  "score": 69,
-  "brent": 88.89,
-  "wti": 80.64,
+  "score": 68,
+  "brent": 88.9,
+  "wti": 80.55,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
@@ -2713,6 +2719,16 @@
    "tekst": "Korea heft benzineplafond op dat werd ingevoerd in de wake van de VS-Iran oorlog",
    "bron": "KED Global",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzRiQkRrMlFPY2xpRXBMcEtoOGk2UFQtQUg5YW16VXY0b09FQk12cGdaWGtuZ2swVDRnMjRqeFp0WWx0eG5pYnNGdnRqVllqTV9xWFB3cnBTWWNKck4tUldBdmlYeHRnV29BRW1CVjBSSGJrZ21GZUFFc3hPYWg3UEhjNA?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T11:08+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "Iran zet nieuwe stap om olieblokkade tegen te gaan",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rekxQUW96MlNvRXV1SHNQdmZCd1dkb1gyd3dLbUhOQkJhYVR4bXFveEVrYzZMc0NydnV0SXZ5dWFtdEZtVEVIZDFrQ3VFUFFBdVRiTjQxVTNsRjU2YXdHbDRCc3VFZy1LQ290TFlmZ1g?oc=5",
    "bull": false,
    "breaking": true,
    "keus6": true
@@ -5665,6 +5681,16 @@
    "keus6": true
   },
   {
+   "t": "2026-12-30T16:32+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "Voorraden ruwe olie schieten omhoog en overtreffen verwachtingen",
+   "bron": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUU2TFkzNkRtSW1nbmtiaHZrcF94emViTEN5MWpESXF4N3lZdGQ4X29yOGVPaURLUklVdFM0RHVYUTk4czRzSFM0WHowbklveFdHb3kycE9ObFNMeUVBTjFfcG1tV1VDejgyMmxkVlE2SWlOUzludmxWQlNBbTUxWEMxTmk1M3I1MFNQQ2xyNTV1QzRXZkk4MjM1T3JQVjBTQ05TZ2l0bmVzSFQtNHROS3A4clE?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-30T16:35+01:00",
    "ronde": "2026-12-30T19:32+01:00",
    "tekst": "Amerikaanse ruwe olievoorraden springen onverwacht met 5,0 miljoen vat",
@@ -6421,6 +6447,16 @@
    "keus6": false
   },
   {
+   "t": "2026-12-31T10:38+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "Olieprijzen veren op na Houthi-dreiging tegen Riyadh-toren op de laatste handelsdag van 2026",
+   "bron": "The National",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFNyNlRnRWpYeXNoR2lxeVEwNU85VmdXSnNRMzhZSUE1ZjRjeWJfV1FJTW9fS25XTmJkbU10S3V1UFY0aFhvSnhEc08zSjZ5ZlR4akVpMFoxUFpXNVNnOXFZbnFkNlNEN1JfQWxJcU4xT0dtSTNmOWd1Q1pvUktXZy04MUVzUDNOMHlnZXYwNXJFbzg4T0tuUEJYNDR4eDJDeFJFN1JqenVNSkpwV05fUmhZRmhZTGtOQUNyUHVldU5iUzZqMk1sLTFFVFIyMkZ3OGc?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-31T10:51+01:00",
    "ronde": "2026-12-31T11:00+01:00",
    "tekst": "Iran zwaait met regionale dreiging, olieprijzen stijgen na bericht over Amerikaanse aanvalsplannen",
@@ -6435,6 +6471,52 @@
    "tekst": "Olieprijzen stijgen 5% te midden van berichten over mogelijke Amerikaanse aanvallen op Iran",
    "bron": "Crypto Briefing",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGVWVjVKNi1mV3E1MGo2RTROaXpxOUZIYUtJbDNsSXc3ZHZ6N3RqNndpaFlGZ0VJNGVqdVJaNVRXYjUtVDNZQ3BpU3FuZjFQd2prNTB4ekxkWUFKX2VjbGJyd0xvYlR3NlU5R24yUUg5NXVTTUpVNjhKaHBpbWI3X1BFWmR6M1Fpd3g0a2w3M3E2cHFn?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T10:55+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "Olie stijgt 5% doordat rapport zegt dat Trump nieuwe Iraanse aanvallen overweegt",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWU8xQ0pNM0FpdTZxN1V2b1lRRC1kck55TXptbUQ2ajU4TnNVZjhCNGVjUTB5M3V1T3lZbWcyc2FIcTdIUTNJQnBlOFJ6MjJ4aDFWeUx2VkxwemZ0SllCTmtqVGlMcVFrNFRlMlVZaWJrU25KNmc?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T11:06+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "Brent stijgt 5,3% tot $88,80 nu maart februari overneemt",
+   "bron": "https://houseofsaud.com/",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVo5ZnZ6Ul9JTG5md3Fabzh4Q2tqRk9FTnp4SXJFTWNqa0E3Zl9xNlZ2OTdERXllNk56LXNFNnUyd05WSTJLbF9JTXI3VkdPOExPRVBtTHAyOHNZZjVHbVhoM1lPTFZ2RGd5bUxaLVBpenRtdC1pMFR5NnZCdGN5N3AzM29CLWswbnNRN1JNYw?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T11:08+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "Iran zet nieuwe stap om olieblokkade tegen te gaan",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rekxQUW96MlNvRXV1SHNQdmZCd1dkb1gyd3dLbUhOQkJhYVR4bXFveEVrYzZMc0NydnV0SXZ5dWFtdEZtVEVIZDFrQ3VFUFFBdVRiTjQxVTNsRjU2YXdHbDRCc3VFZy1LQ290TFlmZ1g?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T11:20+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "WTI ruwe olie futures stijgen 6% tot $80,95 per vat",
+   "bron": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1VaYm5zaHMyTnNRM2JZVURrM3hid0VNcVBhYVUyVzZkbFBvTEJON280ZlY5ZWs1cDdtQWU5X1JVMlczR05sWnV3ZVQ5YlpMZXozcjhSY1ozNUtpQkV0cFlwTUNQQzRYQ1NBZ1Q4SUh4UEluUld3MjhTNFNHSjQxZVlISWpKam95MTFrd1dYUjd4TkVvZGJfMkV5SXhZUQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T11:27+01:00",
+   "ronde": "2026-12-31T11:30+01:00",
+   "tekst": "Olieprijzen breiden winst uit tot meer dan 5% doordat Iran 7 tankerbranden meldt in de Straat van Hormuz",
+   "bron": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3pPNjZqVVM3QXZteGtzdEdfY0xyMEZkaXc4aUJrRVpuN29SNUhjYTdfVEhuOXp6cnFjWUkwQWkwTVplLWdrSlJhQVpmSm9lU0tDSnFtaFBVcDVIeDdrU1BLdzhsb3FBREZKYkV0al9vR0NaYzlhUlRGOG02MnVUYkFmMXZOYXVwTmhSVmh3NXFyZGswcXhkMkVqeG9MYXc5NnVqTlNfbTdoMjhieWNkXzJxeG1UakdWOVh6Z3NzZWxLY2c?oc=5",
    "bull": true,
    "breaking": true
   }
@@ -14197,6 +14279,81 @@
    "nl": "NA debatteert over OPEC Fund-overeenkomst om nieuwe financiering te openen voor de private sector",
    "r": "neutraal",
    "breaking": false
+  },
+  "Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz": {
+   "nl": "Olieprijzen breiden winst uit tot meer dan 5% doordat Iran 7 tankerbranden meldt in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "WTI crude futures rise 6% to $80.95 per barrel": {
+   "nl": "WTI ruwe olie futures stijgen 6% tot $80,95 per vat",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026": {
+   "nl": "Verkeer in de Straat van Hormuz blijft 81% onder het pre-orlogsniveau te midden van oorlog en blokkades in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Ruto basks in Kenya oil glory as Sifuna bides his time": {
+   "nl": "Ruto koestert zich in Keniaanse olierugbaarheid terwijl Sifuna zijn tijd afwacht",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran Takes New Step to Counter Oil Blockade": {
+   "nl": "Iran zet nieuwe stap om olieblokkade tegen te gaan",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Permian Resources (PR) Following Strait Of Hormuz Attacks And The Undervalued Oil Narrative": {
+   "nl": "Permian Resources (PR) na aanvallen in de Straat van Hormuz en het ondergewaardeerde olieverhaal",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel": {
+   "nl": "De 'fragiele Jenga-toren' die de olieprijzen onder de $100 per vat houdt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent rises 5.3% to $88.80 as March takes over from February": {
+   "nl": "Brent stijgt 5,3% tot $88,80 nu maart februari overneemt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Surges 5% as Report Says Trump Weighs Fresh Iran Strikes": {
+   "nl": "Olie stijgt 5% doordat rapport zegt dat Trump nieuwe Iraanse aanvallen overweegt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices rally after Houthi threat to Riyadh tower on final trading day of 2026": {
+   "nl": "Olieprijzen veren op na Houthi-dreiging tegen Riyadh-toren op de laatste handelsdag van 2026",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Indian Rupee weakens further as oil prices bounce back": {
+   "nl": "Indiase roepie verzwakt verder doordat olieprijzen terugveren",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gasoline Prices Could Fall to 1,780-Won Range, Consumers Wait 2-3 Weeks": {
+   "nl": "Benzineprijzen zouden kunnen dalen tot 1.780-Won bereik, consumenten wachten 2-3 weken",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil prices jump more than 5% as crude heads for biggest annual gain in five years": {
+   "nl": "Olieprijzen springen meer dan 5% doordat ruwe olie afstevent op grootste jaarlijkse winst in vijf jaar",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Crude Oil Inventories Surge, Exceeding Expectations": {
+   "nl": "Voorraden ruwe olie schieten omhoog en overtreffen verwachtingen",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Oil falls over 1% as US inventories rise": {
+   "nl": "Olie daalt ruim 1% doordat Amerikaanse voorraden stijgen",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -14246,9 +14403,9 @@
    "wti": 77.43
   },
   "2026-12-31": {
-   "score": 69,
-   "brent": 88.89,
-   "wti": 80.64
+   "score": 68,
+   "brent": 88.9,
+   "wti": 80.55
   }
  }
 }
