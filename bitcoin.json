@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:32+01:00",
+ "updated": "2026-12-31T00:59+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -264,6 +264,12 @@
    "score": 30,
    "usd": 49788.64,
    "eur": 46984.1
+  },
+  {
+   "t": "2026-12-31T00:59+01:00",
+   "score": 30,
+   "usd": 49951.73,
+   "eur": 47152.91
   }
  ],
  "candles": [
@@ -1124,15 +1130,15 @@
   {
    "d": "2026-12-30",
    "o": 48033.72,
-   "h": 49787.27,
+   "h": 49945.05,
    "l": 47681.39,
-   "c": 49788.64
+   "c": 49951.73
   }
  ],
  "last": {
   "score": 30,
-  "usd": 49788.64,
-  "eur": 46984.1,
+  "usd": 49951.73,
+  "eur": 47152.91,
   "usdSlot": 48033.08,
   "eurSlot": 45196.96
  },
@@ -4838,6 +4844,16 @@
    "keus": true
   },
   {
+   "t": "2026-12-30T12:39+01:00",
+   "ronde": "2026-12-31T00:59+01:00",
+   "tekst": "'Bescherm investeerders, behoud de roepie': Parlementaire commissie waarschuwt voor cryptoregulering",
+   "bron": "Outlook India",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVIzSzNiZkhMLUw1cmJfUDlpNWlOOTQ0WmFTTlp2dnA1NUVubmJVXzkweVR1cUNkZlVWSndtZWctYWV2cVJweUxDNTNtREFIb0gyeHIyWjZuRHVqc09ld0hqYVVJS1BlQ2hkbzRnbXNtX0FHOUtPSW9kcXJYNnc1T09HVzZFakEyUy1SanZROEt5cUxIU19ISURidU1KbEFOZTNKaHJCSTlVbEFlZzY4ZENzNFltalgzXzVqeFNQb2ZzOUHSAdABQVVfeXFMT3RQVEF3cDFwVGEyU1UyRGxlZ1Q4NzFfRFN1aV9KMGVhRXlEWXJBMkxJeWUyS2FfZWp2QmVpamRteTBWT2Vvc1NZYl9QLXpEOTlMNFluVkJuQnZZQ21xUW5GV0czVVN2cjM3WFNGSXAxQU9TeEJCWVh1cUdpSVZib1BONHRGLWs1OTNJaGFtQVZtdnJteFpyTUlRQnBVRUNjSDZIbUNlWWpSRnRQRnplSWc5d2cyU3lISjRfbHZzVVNncTZCQnFBdk9TOGg4OThRMQ?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": false
+  },
+  {
    "t": "2026-12-30T12:55+01:00",
    "ronde": "2026-12-30T19:35+01:00",
    "tekst": "Cryptobeurzen waarschuwen Europese gebruikers voor handels- en opnamebeperkingen nu belastingdeadline nadert",
@@ -5107,14 +5123,32 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T06:43+01:00",
-  "wijziging": 7.7,
-  "halving": "2028-04-13T15:22+02:00"
+  "aanpassing": "2027-01-09T06:10+01:00",
+  "wijziging": 7.9,
+  "halving": "2028-04-13T15:09+02:00"
  },
  "tr2": {
-  "Bitcoin price on 30 Dec at 6:15 pm ET Prediction & Odds - Bitcoin": {
-   "nl": "Bitcoin prijs op 30 december om 18:15 uur ET Voorspelling & Kansen - Bitcoin",
+  "Bitcoin price Today at 6:55 pm ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoin prijs Vandaag om 18:55 uur ET Voorspelling & Kansen - Bitcoin",
    "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin Tops $50,000 Despite Fed Rate-Hike Fears as Short Positions Are Squeezed": {
+   "nl": "Bitcoin overstijgt $50.000 ondanks angst voor renteverhogingen door de Fed doordat shortposities worden weggedrukt",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Satoshi Nakamoto May Have Mined Early Bitcoin With a PS3": {
+   "nl": "Satoshi Nakamoto heeft vroege Bitcoin mogelijk gemined met een PS3",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "BTC, ETH, XRP Gains Lift Global Crypto Market Cap To $1.79trn": {
+   "nl": "Winsten van BTC, ETH en XRP stuwen totale marktkapitalisatie crypto omhoog naar $1,79 biljoen",
+   "r": "opwaarts",
    "breaking": false,
    "v": 2
   },
@@ -5127,6 +5161,12 @@
   "AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT": {
    "nl": "AsiaStrategy opent de deur voor fusie met Bitcoin-lener SALT",
    "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "BTC price range on Dec 30, 2026 at 7pm EST Prediction Market": {
+   "nl": "Koersbereik BTC op 30 december 2026 om 19:00 uur EST Voorspellingsmarkt",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -5202,12 +5242,6 @@
    "breaking": false,
    "v": 2
   },
-  "Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult": {
-   "nl": "Satoshi Nakamoto bezit mogelijk nog eens $1 miljard aan Bitcoin en 50 BTC onthullen waarom tellen zo moeilijk is",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "NIP Group Inc. Announces Shareholder Letter Outlining 2027 Priorities, Esports Cost Reductions and Bitcoin Mining Efficiency Gains": {
    "nl": "NIP Group Inc. kondigt aandeelhoudersbrief aan met prioritering voor 2027, kostenbesparingen e-sport en efficiëntiewinsten Bitcoin-mining",
    "r": "neutraal",
@@ -5220,10 +5254,22 @@
    "breaking": false,
    "v": 2
   },
+  "Over $2.26 Million in Physical Bitcoin and Cryptocurrency sold by Stack's Bowers Galleries in 2026": {
+   "nl": "Ruim $2,26 miljoen aan fysieke Bitcoin en cryptocurrency verkocht door Stack's Bowers Galleries in 2026",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "‘Capital-Protected’ Bitcoin ETF Faces Higher Rebound Hurdle; Early Investors Need 72.5% Rally to Profit": {
    "nl": "'Kapitaalbeschermde' Bitcoin ETF staat voor hogere hersteldrempel; vroege beleggers hebben 72,5% rally nodig om winst te maken",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Bitcoin Little Changed After Fed Minutes Signal More Rate Hikes -- Update": {
+   "nl": "Bitcoin nauwelijks veranderd nadat notulen van de Fed wijzen op meer renteverhogingen -- Update",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "Coinbase director reveals Satoshi's real net worth": {
@@ -5246,12 +5292,6 @@
   },
   "Waystone Draft Keeps Bitcoin’s Current Schnorr Option": {
    "nl": "Waystone-ontwerp behoudt Bitcoin's huidige Schnorr-optie",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Top Cryptocurrencies Mixed; Bitcoin Holds Above $48,000 Level": {
-   "nl": "Topcryptovaluta's gemengd; Bitcoin blijft boven niveau van $48.000",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -5418,12 +5458,6 @@
    "breaking": false,
    "v": 2
   },
-  "XRP surges in value as cryptocurrency market recovers after crash": {
-   "nl": "XRP stijgt in waarde nu cryptomarkt herstelt na crash",
-   "r": "opwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Wall Street's Crypto ETF Push in 2026": {
    "nl": "De crypto ETF-duw van Wall Street in 2026",
    "r": "neutraal",
@@ -5432,12 +5466,6 @@
   },
   "Stablecoin Regulation Advances as Bitcoin Mining Difficulty Records Historic Decline": {
    "nl": "Regulering van stablecoins vordert terwijl Bitcoin-miningmoeilijkheid historische daling noteert",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Arthur Hayes says Bitcoin is \"all about liquidity\", and what happens in crypto is \"irrelevant\"": {
-   "nl": "Arthur Hayes zegt dat Bitcoin \"draait om liquiditeit\", en wat er in crypto gebeurt is \"irrelevant\"",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -5466,6 +5494,12 @@
    "breaking": false,
    "v": 2
   },
+  "Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.": {
+   "nl": "CEO van Strategy zegt dat het te veel Bitcoin heeft gekocht; nu dreigt een schuldklif van $6 miljard",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Bitcoin Survives 'Going to Zero' Fears as Strategist Calls the Bottom": {
    "nl": "Bitcoin overleeft angst voor 'naar nul gaan' nu strateeg de bodem noemt",
    "r": "opwaarts",
@@ -5482,6 +5516,12 @@
    "nl": "Bitcoin prijsvoorspelling 2027: Doelstellingen door Maple Finance, StanChart, Nexo, CoinShares",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Azerbaijan Parliament Passes Ban on Bitcoin Payments to Businesses": {
+   "nl": "Parlement van Azerbeidzjan neemt verbod aan op Bitcoin-betalingen aan bedrijven",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "How Bitcoin Wallets Work Differently From Traditional Banking Apps": {
@@ -5514,14 +5554,14 @@
    "breaking": false,
    "v": 2
   },
-  "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal": {
-   "nl": "Hoe aandelen en Bitcoin reageerden op het vredessignaal van Trump voor Oekraïne",
+  "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced": {
+   "nl": "Sommige analisten zien Bitcoin op $100.000. Bettors zijn niet overtuigd",
    "r": "neutraal",
    "breaking": false,
    "v": 2
   },
-  "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced": {
-   "nl": "Sommige analisten zien Bitcoin op $100.000. Bettors zijn niet overtuigd",
+  "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal": {
+   "nl": "Hoe aandelen en Bitcoin reageerden op het vredessignaal van Trump voor Oekraïne",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -5568,6 +5608,18 @@
    "breaking": true,
    "v": 2
   },
+  "Coinbase Bitcoin Perpetual Futures Face Possible Swap Reclassification in CME Suit, Raising Clearing and Margin Risks": {
+   "nl": "Coinbase Bitcoin Perpetual Futures staan voor mogelijke herclassificatie als swap in CME-rechtszaak, wat clearing- en marginrisico's vergroot",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "CME Asks Court to Classify Bitcoin Perpetual Contracts as Swaps": {
+   "nl": "CME vraagt rechtbank om Bitcoin Perpetual Contracts te classificeren als swaps",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Open-Source Forensics Attributes 1.12 Million Bitcoin (BTC) to Satoshi Nakamoto via Updated Patoshi Mining Patterns": {
    "nl": "Open-source forensisch onderzoek schrijft 1,12 miljoen Bitcoin (BTC) toe aan Satoshi Nakamoto via bijgewerkte Patoshi-mijnbouwpatronen",
    "r": "neutraal",
@@ -5610,6 +5662,12 @@
    "breaking": true,
    "v": 2
   },
+  "Crypto": {
+   "nl": "Crypto",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows": {
    "nl": "Bitcoin nadert $49.000, Ether benadert $1.600; analisten wijzen op volatiliteit te midden van ETF-uitstromen",
    "r": "neutraal",
@@ -5628,9 +5686,21 @@
    "breaking": false,
    "v": 2
   },
+  "Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went": {
+   "nl": "Staat Mt. Gox op het punt om zijn Bitcoin te dumpen? Waar de 34.358 BTC naartoe zijn gegaan",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin Price Eyes $51K Breakout as US Buyers Absorb Pullback, Glassnode Says": {
    "nl": "Bitcoinprijs mikt op uitbraak naar $51K nu Amerikaanse kopers terugval opvangen, zegt Glassnode",
    "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto investor protection and innovation can go hand in hand: Mudrex CEO Edul Patel": {
+   "nl": "Bescherming van crypto-investeerders en innovatie kunnen hand in hand gaan: Mudrex CEO Edul Patel",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -5658,6 +5728,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin 101: Everything You Need to Know About the Future of Money": {
+   "nl": "Bitcoin 101: Alles wat u moet weten over de toekomst van geld",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Nomura’s Ex-Trading Boss Ashley Set to Exit in Crypto Unit Sale": {
    "nl": "Voormalig handelschef Ashley van Nomura vertrekt bij verkoop van crypto-onderdeel",
    "r": "neutraal",
@@ -5676,9 +5752,15 @@
    "breaking": true,
    "v": 2
   },
-  "Bitcoin to $2.86M? Tech Boss Outlines $60T Scenario as Kazakhstan Builds National Reserve": {
-   "nl": "Bitcoin naar $2,86M? Tech-baas schetst scenario van $60T terwijl Kazachstan nationale reserve opbouwt",
-   "r": "opwaarts",
+  "Is Pakistan Beating India in the World of Crypto? Here’s What The Facts State": {
+   "nl": "Verslaat Pakistan India in de wereld van crypto? Dit is wat de feiten zeggen",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Kenya's crypto market is moving closer to mainstream finance, with regulation setting the terms": {
+   "nl": "De Keniaanse cryptomarkt beweegt zich richting de reguliere financiële wereld, waarbij regelgeving de voorwaarden bepaalt",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -5724,9 +5806,9 @@
    "breaking": false,
    "v": 2
   },
-  "BTC/USD Signal: Bitcoin Price Eyes 45,000 as Double Top Forms": {
-   "nl": "BTC/USD-signaal: Bitcoinprijs mikt op 45.000 nu dubbele top zich vormt",
-   "r": "neerwaarts",
+  "Cryptocurrencies Price Prediction: Dogecoin, PI & Crypto – European Wrap 30 December": {
+   "nl": "Prijsvoorspelling cryptocurrencies: Dogecoin, PI & Crypto – Europese Overzicht 30 december",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -5738,6 +5820,12 @@
   },
   "Benjamin Cowen Is Buying Bitcoin Again, Eyes Ethereum Next": {
    "nl": "Benjamin Cowen koopt weer Bitcoin en richt zijn blik nu op Ethereum",
+   "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Dragonfly projects Bitcoin at US$ 80,000 in 2027, while Zcash surges 16%": {
+   "nl": "Dragonfly projecteert Bitcoin op US$ 80.000 in 2027, terwijl Zcash 16% stijgt",
    "r": "opwaarts",
    "breaking": false,
    "v": 2
@@ -5760,9 +5848,15 @@
    "breaking": false,
    "v": 2
   },
-  "Key facts: Bitcoin 85% returned; Kazakhstan's 10% reserve share starts; Mt. Gox shifts 34,358 BTC": {
-   "nl": "Belangrijkste feiten: Bitcoin behaalt 85% rendement; Kazachstans 10% reserveaandeel begint; Mt. Gox verplaatst 34.358 BTC",
-   "r": "neerwaarts",
+  "Kazakhstan Starts Stacking Bitcoin Through State-Backed Mining Programme": {
+   "nl": "Kazachstan begint met opbouwen van Bitcoin-reserves via door de staat gesteund mijnbouwprogramma",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve": {
+   "nl": "Kazachstan gebruikt Bitcoin-mining om zijn nationale cryptoreserve op te bouwen",
+   "r": "opwaarts",
    "breaking": true,
    "v": 2
   },
@@ -5772,14 +5866,26 @@
    "breaking": false,
    "v": 2
   },
+  "Crypto industry looks beyond market cycles to institutional adoption, regulatory clarity in 2027: ZebPay, WazirX": {
+   "nl": "Crypto-industrie kijkt voorbij marktcycli naar institutionele adoptie en duidelijkheid over regelgeving in 2027: ZebPay, WazirX",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Crypto exchanges warn European users of trading and withdrawal restrictions as tax deadline looms": {
    "nl": "Cryptobeurzen waarschuwen Europese gebruikers voor handels- en opnamerestricties nu belastingdeadline nadert",
    "r": "neerwaarts",
    "breaking": false,
    "v": 2
   },
-  "21Shares, Teucrium to Shutter Four Crypto ETFs as US Fund Closures Accelerate": {
-   "nl": "21Shares en Teucrium sluiten vier crypto-ETF's nu de sluiting van Amerikaanse fondsen versnelt",
+  "'Protect Investors, Preserve Rupee': Parliamentary Panel Cautions Against Crypto Regulation": {
+   "nl": "'Bescherm investeerders, behoud de roepie': Parlementaire commissie waarschuwt voor cryptoregulering",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "21Shares to Shut Nine U.S. Crypto ETFs in Under a Week as Teucrium Also Winds Down Fund": {
+   "nl": "21Shares sluit binnen een week negen Amerikaanse crypto-ETF's terwijl ook Teucrium fondsen afbouwt",
    "r": "neerwaarts",
    "breaking": true,
    "v": 2
@@ -5788,6 +5894,12 @@
    "nl": "Gerealiseerde prijs van Bitcoin nadert $49,4K nu signalen voor bodem sterker worden",
    "r": "opwaarts",
    "breaking": false,
+   "v": 2
+  },
+  "Vladimir Putin: up to five years in prison for illegal crypto mining in Russia": {
+   "nl": "Vladimir Poetin: tot vijf jaar cel voor illegale cryptomining in Rusland",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits": {
@@ -5820,15 +5932,21 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin ETF Draws Fresh Cash as BTC Slides Into a Technical Sell Signal": {
-   "nl": "Bitcoin-ETF trekt vers kapitaal aan terwijl BTC wegzakt in een technisch verkoopsignaal",
-   "r": "opwaarts",
+  "DAC8 Deadline: EU Crypto Tax Checks Due Jan. 1, 2027": {
+   "nl": "DAC8-deadline: EU-cryptobelastingcontroles vereist per 1 januari 2027",
+   "r": "neutraal",
    "breaking": true,
    "v": 2
   },
   "Bitcoin price on December 30: BTC rises to $48,658 ahead of Fed minutes": {
    "nl": "Bitcoin-prijs op 30 december: BTC stijgt naar $48.658 in afwachting van notulen Fed",
    "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Kazakhstan's Reserve Takes 10% of Miners' Bitcoin After Power Costs": {
+   "nl": "Reserves van Kazachstan pakken 10% van Bitcoin van miners na energiekosten",
+   "r": "neerwaarts",
    "breaking": true,
    "v": 2
   },
@@ -5868,6 +5986,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes": {
+   "nl": "Bitcoin-prijs mikt op doorbraak van $50.000 nu $371 miljoen aan ETF-instromen optimistische hoop aanwakkeren",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Bitcoin Falls 45% in 2026 as Quantum Fears Hit Price": {
    "nl": "Bitcoin daalt 45% in 2026 nu quantumangst de prijs treft",
    "r": "neerwaarts",
@@ -5898,22 +6022,34 @@
    "breaking": true,
    "v": 2
   },
-  "NMTD INCREASES BTC LONG TO $65.73M": {
-   "nl": "NMTD VERHOOGT BTC LONG NAAR $65,73M",
-   "r": "opwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Key facts: Strategy buys BTC; STRC may cut costs; Morgan Stanley raises stake 16%": {
    "nl": "Belangrijkste feiten: Strategy koopt BTC; STRC kan kosten verlagen; Morgan Stanley verhoogt belang met 16%",
    "r": "opwaarts",
    "breaking": true,
    "v": 2
   },
+  "CASE STUDY | A $5 Billion Investigation Reveals How Money Moves Through Indian Crypto Exchanges": {
+   "nl": "CASE STUDY | Een onderzoek van $5 miljard onthult hoe geld door Indiase crypto-exchanges stroomt",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "CoinShares Forecasts 2027 BTC Price Range and RWA Tokenization Outlook": {
    "nl": "CoinShares voorspelt BTC-prijsbereik voor 2027 en vooruitzichten voor RWA-tokenisatie",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Bitcoin and Ethereum Edged Lower as Poloniex Reports on ETF Closures": {
+   "nl": "Bitcoin en Ethereum noteerden lager doordat Poloniex rapporteert over ETF-sluitingen",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Govt Has No Plans For Comprehensive Crypto Regulation, Minister Tells Rajya Sabha": {
+   "nl": "Overheid heeft geen plannen voor alomvattende cryptoregulering, vertelt minister aan Rajya Sabha",
+   "r": "neutraal",
+   "breaking": true,
    "v": 2
   },
   "India names CoinSwitch in $5 billion crypto foreign exchange investigation": {
@@ -5940,9 +6076,9 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin holds near $49k as ETF inflows reach $437 million": {
-   "nl": "Bitcoin handhaaft zich rond $49k nu ETF-instroom 437 miljoen dollar bereikt",
-   "r": "opwaarts",
+  "Crypto Regulation: Parliamentary Panel Seeks Investor Protection, Review Of 1% TDS On VDA Transactions": {
+   "nl": "Cryptoregulering: Parlementaire commissie vraagt om bescherming van investeerders en herziening van 1% TDS op VDA-transacties",
+   "r": "neutraal",
    "breaking": true,
    "v": 2
   },
@@ -5976,12 +6112,6 @@
    "breaking": false,
    "v": 2
   },
-  "Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade": {
-   "nl": "Record dollars, geen biedingen: Waarom Bitcoin de liquiditeitshandel verliest",
-   "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "Ethos Project BTC (ETHOS-BTC) Seasonal Returns Chart": {
    "nl": "Seizoensgebonden rendementengrafiek van Ethos Project BTC (ETHOS-BTC)",
    "r": "neutraal",
@@ -5994,10 +6124,22 @@
    "breaking": true,
    "v": 2
   },
-  "How Bitcoin Is Becoming Part of Merchant Payment Infrastructure": {
-   "nl": "Hoe Bitcoin deel uitmaakt van de betalingsinfrastructuur voor handelaren",
+  "Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027": {
+   "nl": "Bitcoin ATM-wetten per staat: Verbod, beperkingen en nieuwe regels voor 2027",
    "r": "neutraal",
-   "breaking": false,
+   "breaking": true,
+   "v": 2
+  },
+  "India Panel: Not Ready for Full Crypto Regulation": {
+   "nl": "Indiase commissie: Nog niet klaar voor volledige cryptoregulering",
+   "r": "neutraal",
+   "breaking": true,
+   "v": 2
+  },
+  "Venezuela Requires Crypto Holdings in Annual Asset Disclosures": {
+   "nl": "Venezuela verplicht crypto-bezit in jaarlijkse vermogensverklaringen",
+   "r": "neutraal",
+   "breaking": true,
    "v": 2
   },
   "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners": {
@@ -6018,14 +6160,20 @@
    "breaking": false,
    "v": 2
   },
-  "Kazakhstan directs mined Bitcoin into state crypto reserve": {
-   "nl": "Kazachstan leidt gedolven Bitcoin naar staatscryptoreserve",
-   "r": "opwaarts",
-   "breaking": false,
+  "Brasil Bitcoin hack hits $6.7M as deposits kept flowing after first alert": {
+   "nl": "Hack bij Brasil Bitcoin treft $6,7 miljoen doordat stortingen doorliepen na eerste waarschuwing",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "How the Price of Bitcoin Exists Separately From the Value of a Dollar": {
    "nl": "Hoe de prijs van Bitcoin losstaat van de waarde van een dollar",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History": {
+   "nl": "Bitcoin BTC (BTC-USD) Live Prijs, Nieuws, Grafiek & Prijsgeschiedenis",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -6060,6 +6208,30 @@
    "breaking": false,
    "v": 2
   },
+  "BlackRock's IBIT Wipes Out All Post-Launch Gains as Bitcoin ETFs Log First Year of Outflows": {
+   "nl": "IBIT van BlackRock vaagt alle winst na lancering weg nu Bitcoin-ETF's eerste jaar met uitstromen noteren",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Parliamentary panel flags gaps in India's approach to crypto regulation": {
+   "nl": "Parlementaire commissie signaleert hiaten in Indiase benadering van cryptoregulering",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "India Keeps Crypto Unregulated, Retains Existing 30% Tax Regime": {
+   "nl": "India houdt crypto ongereguleerd, behoudt bestaand belastingregime van 30%",
+   "r": "neutraal",
+   "breaking": true,
+   "v": 2
+  },
+  "December 29, 2026: BTC 15 min · 3:15–3:30 PM EST Crypto Prediction Market": {
+   "nl": "29 december 2026: BTC 15 min · 15:15–15:30 EST Crypto Voorspellingsmarkt",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Analyst sees Bitcoin hitting $80K in 2027 but there's a catch": {
    "nl": "Analyst ziet Bitcoin $ 80K bereiken in 2027, maar er zit een addertje onder het gras",
    "r": "opwaarts",
@@ -6072,10 +6244,22 @@
    "breaking": false,
    "v": 2
   },
+  "Finance panel seeks crypto taxonomy, warns against sweeping regulation": {
+   "nl": "Financieel panel vraagt om cryptotaxonomie en waarschuwt voor ingrijpende regelgeving",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State": {
    "nl": "Eén van 's werelds grootste Bitcoin-mininglanden mined nu voor de staat",
    "r": "opwaarts",
    "breaking": false,
+   "v": 2
+  },
+  "Kazakhstan Adds Locally Mined Bitcoin to Reserve": {
+   "nl": "Kazachstan voegt lokaal geminede Bitcoin toe aan reserve",
+   "r": "opwaarts",
+   "breaking": true,
    "v": 2
   },
   "Bitcoin ETFs Rally $449M After Holidays": {
@@ -6102,15 +6286,15 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin Can Put Forgettable 2026 Behind It": {
-   "nl": "Bitcoin kan vergeetbaar 2026 achter zich laten",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin's 45% crash may be masking an even bigger threat to crypto": {
    "nl": "Bitcoins crash van 45% verbergt mogelijk een nog grotere bedreiging voor crypto",
    "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin Can Put Forgettable 2026 Behind It": {
+   "nl": "Bitcoin kan vergeetbaar 2026 achter zich laten",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -6126,6 +6310,12 @@
    "breaking": false,
    "v": 2
   },
+  "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials": {
+   "nl": "Voorgestelde cryptoregelgeving van de SEC citeert een \"studie\" door twee niet-bestaande auteurs met frauduleuze academische referenties",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin (BTC)": {
    "nl": "Bitcoin (BTC)",
    "r": "neutraal",
@@ -6138,10 +6328,10 @@
    "breaking": false,
    "v": 2
   },
-  "India not ready to regulate cryptocurrencies, lawmakers' panel says": {
-   "nl": "India nog niet klaar om cryptocurrencies te reguleren, zegt commissie van wetgevers",
-   "r": "neerwaarts",
-   "breaking": true,
+  "India's Lawmakers Say the Country Isn't Ready to Fully Regulate Crypto": {
+   "nl": "Indiase wetgevers zeggen dat het land nog niet klaar is om crypto volledig te reguleren",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "BlackRock’s IBIT Dominated the Bitcoin ETF Boom. Now It’s Leading the $7.4B 2026 Exodus": {
@@ -6159,6 +6349,18 @@
   "Starknet Poll Favors Bitcoin Mining for New Chain": {
    "nl": "Starknet-peiling valt gunstig uit voor Bitcoin-mining voor nieuwe chain",
    "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore": {
+   "nl": "Cryptovoorspellingen voor 2027: Zeven regels die beleggers niet mogen negeren",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto’s compliance companies are some of its most valuable private businesses": {
+   "nl": "Cryptocompliancebedrijven behoren tot de meest waardevolle privébedrijven",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -6192,12 +6394,6 @@
    "breaking": false,
    "v": 2
   },
-  "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years": {
-   "nl": "Poetin tekent wet die illegaal cryptominen in Rusland strafbaar stelt, met gevangenisstraffen tot vijf jaar",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Bitcoin ETFs Pull $449M in 3 Days, Still $7.4B Out in 2026": {
    "nl": "Bitcoin-ETF's trekken 449 miljoen dollar aan in 3 dagen, nog steeds 7,4 miljard dollar uitstroom in 2026",
    "r": "neutraal",
@@ -6228,10 +6424,28 @@
    "breaking": false,
    "v": 2
   },
+  "South Korea will require quantum shielding for crypto listings": {
+   "nl": "Zuid-Korea verplicht kwantumbescherming voor cryptolijsten",
+   "r": "neutraal",
+   "breaking": true,
+   "v": 2
+  },
   "Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers": {
    "nl": "Belangrijkste feiten: Uitstroom Bitcoin-ETF's; Sberbank start handel in BTC; GOPAX hervat overdrachten gedeeltelijk",
    "r": "opwaarts",
    "breaking": true,
+   "v": 2
+  },
+  "TAXATION | Moving Bitcoin to Your Own Wallet Can Count Twice in EU Tax Reports": {
+   "nl": "BELASTING | Bitcoin naar je eigen wallet verplaatsen kan twee keer meetellen in EU-belastingrapporten",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto Regulation: South Korea Plans to Let Banks Test Blockchain": {
+   "nl": "Cryptoregelgeving: Zuid-Korea is van plan banken blockchain te laten testen",
+   "r": "opwaarts",
+   "breaking": false,
    "v": 2
   },
   "USDT dominance extends record run above 9% even as supply shrinks. That's a bad sign for bitcoin (BTC)": {
@@ -6240,10 +6454,10 @@
    "breaking": false,
    "v": 2
   },
-  "How a sketchy cryptocurrency-mining app got into the Mac App Store": {
-   "nl": "Hoe een twijfelachtige crypto-miningapp in de Mac App Store terechtkwam",
-   "r": "neutraal",
-   "breaking": false,
+  "Vietnam Clears SCEX to Open the Country’s First Regulated Crypto Trading Market": {
+   "nl": "Vietnam geeft SCEX groen licht om de eerste gereguleerde cryptohandelsmarkt van het land te openen",
+   "r": "opwaarts",
+   "breaking": true,
    "v": 2
   },
   "Apple bans crypto-mining apps from App Store to protect your battery life": {
@@ -6264,6 +6478,12 @@
    "breaking": true,
    "v": 2
   },
+  "Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls": {
+   "nl": "Bitcoin ETF-instroom bereikt 449 miljoen dollar in drie dagen, maar BTC-prijs stagneert",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Bitcoin Mining Difficulty on Course for First Annual Decline in History": {
    "nl": "Bitcoin-miningmoeilijkheidsgraad op koers voor eerste jaarlijkse daling in de geschiedenis",
    "r": "neerwaarts",
@@ -6276,9 +6496,15 @@
    "breaking": true,
    "v": 2
   },
-  "Bitcoin ETFs head for their first year of net outflows": {
-   "nl": "Bitcoin-ETF's op weg naar eerste jaar met netto-uitstroom",
+  "Putin signs law making unregistered crypto mining a crime in Russia": {
+   "nl": "Poetin tekent wet die niet-geregistreerde cryptomining strafbaar stelt in Rusland",
    "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Russia's Crypto Mining Law Has a 5-Year Prison Term. Few Miners Will Ever See It": {
+   "nl": "Russische cryptominingwet kent een gevangenisstraf van 5 jaar. Weinig miners zullen die ooit zien",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -6294,9 +6520,21 @@
    "breaking": true,
    "v": 2
   },
+  "Vietnam Licenses Its First Crypto Exchange With $380M Capital": {
+   "nl": "Vietnam verleent vergunning aan zijn eerste cryptobeurzen met 380 miljoen dollar aan kapitaal",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks": {
    "nl": "Zcash stijgt met 5% terwijl bitcoin, ether en SOL klimmen met Aziatische chipaandelen",
    "r": "opwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Crypto India: Government Has No Plans for New Regulatory Framework": {
+   "nl": "Crypto India: Overheid heeft geen plannen voor nieuw regelgevend kader",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -6309,12 +6547,6 @@
   "Musk’s Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026": {
    "nl": "Tesla en SpaceX van Musk zien papierverlies van 1,2 miljard dollar op Bitcoin in 2026",
    "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "How the Bitcoin Blockchain Records and Verifies Transactions": {
-   "nl": "Hoe de Bitcoin-blockchain transacties vastlegt en verifieert",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -6332,6 +6564,12 @@
   },
   "The Iran war tested crypto. Here's how Dubai and bitcoin fared": {
    "nl": "De oorlog in Iran stelde crypto op de proef. Zo verging het Dubai en bitcoin",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Country of the Year 2026: The Regions That Had the Biggest Impact on Crypto": {
+   "nl": "Land van het Jaar 2026: De regio's die de meeste impact hadden op crypto",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -6411,8 +6649,8 @@
   },
   "2026-12-31": {
    "score": 30,
-   "usd": 49788.64,
-   "eur": 46984.1
+   "usd": 49951.73,
+   "eur": 47152.91
   }
  }
 }
