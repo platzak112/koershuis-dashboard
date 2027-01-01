@@ -135,7 +135,7 @@ if(navigator.standalone)document.documentElement.classList.add('ios-app');
  }
 
  // Vertrek: van de startpagina naar een dashboard, en van een dashboard naar de startpagina.
- var doelen=startpagina?'a[href="olie.html"],a[href="goud.html"],a[href="bitcoin.html"]':'a[href="index.html"]';
+ var doelen=startpagina?'a[href="olie.html"],a[href="goud.html"],a[href="bitcoin.html"]':'a[href="./"]';
  var bezig=false;
  document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest(doelen);
