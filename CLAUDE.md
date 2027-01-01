@@ -83,6 +83,8 @@ Op mobiel (onder 900px): "hetkoershuis." bovenaan in het midden van scherm 1 (sc
 
 ## Trendlijnen (afgesproken theorie)
 
+- Candles sluiten op elkaar aan (`sluitAan` in de dashboards, op verzoek van de gebruiker): open = slot van de vorige dag, high en low zo nodig mee opgerekt. Grafiek, trendlijnen, steun, weerstand en toelichting rekenen met deze candles; de data zelf blijft ongewijzigd.
+- Het beginpunt van een trendlijn is altijd een bevestigde top of bodem, ook niet de hoogste candle zonder bevestiging.
 - Een top bestaat alleen na een stijging: de topcandle zelf of de candle ervoor sluit omhoog. Een bodem alleen na een daling: de bodemcandle of die ervoor sluit omlaag.
 - Een top is pas bevestigd als de volgende candle omlaag sluit (slot onder open). Een bodem is pas bevestigd als de volgende candle omhoog sluit.
 - Voor trendlijnen ligt een top of dal altijd op de body (open of slot), nooit op een lont; een trendlijn mag door lonten. Ook steun en weerstand liggen op de bodies. De lijn loopt naar de laatste bevestigde top (of bodem) in de grafiek waarvoor dat kan. Het beginpunt is de eerdere top (bodem) die de meeste raakpunten geeft: bevestigde toppen binnen een halve gemiddelde candlegrootte van de lijn; bij gelijke stand de hoogste top (laagste bodem). Tussen begin en eind mag hij nooit door de body van een candle; erna telt alleen het slot: een slot voorbij de lijn is een doorbraak.

@@ -281,6 +281,9 @@ button.meer[hidden]{display:none}
 <script>document.write('<script src="bitcoin.js?t='+Date.now()+'"><\/script>')</script>
 <script>if(!window.DATA)document.getElementById('st').textContent='Nog geen Bitcoin-gegevens; de eerste meting volgt binnen enkele minuten.';</script>
 <script>
+// Candles sluiten op elkaar aan: elke dag begint op het slot van de dag ervoor (geen gaps).
+function sluitAan(r){return (r||[]).map((c,i)=>{if(!i)return c;const p=r[i-1].c;return Object.assign({},c,{o:p,h:Math.max(c.h,p),l:Math.min(c.l,p)})})}
+if(window.DATA)DATA.candles=sluitAan(DATA.candles);
 // Een top bestaat alleen na een stijging (de topcandle of die ervoor sluit omhoog) en is bevestigd als de volgende
 // omlaag sluit; een bodem is het spiegelbeeld.
 // Een top of dal ligt altijd op de body (open of slot), nooit op een lont. Geldt voor trendlijnen, steun en weerstand.
@@ -566,7 +569,7 @@ function applyCandles(){(data.candles||[]).slice().sort((a,b)=>a.d<b.d?-1:1).for
 function spot(paar){return fetch('https://api.coinbase.com/v2/prices/'+paar+'/spot',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){return +j.data.amount})}
 // Nieuwe candles en de live koers meteen in beide grafieken en de toelichting.
 function nieuweCandles(vers,live){
- if(vers&&vers.candles&&vers.candles.length){DATA.candles=vers.candles.slice();DATA.interp=vers.interp;DATA.net=vers.net}
+ if(vers&&vers.candles&&vers.candles.length){DATA.candles=sluitAan(vers.candles);DATA.interp=vers.interp;DATA.net=vers.net}
  const c=DATA.candles.at(-1),p=live&&live.usd;
  if(c&&p>0&&c.d===new Date().toISOString().slice(0,10))DATA.candles=DATA.candles.slice(0,-1).concat({d:c.d,o:c.o,h:Math.max(c.h,p),l:Math.min(c.l,p),c:p});
  data=Object.assign({},data,{candles:DATA.candles});
