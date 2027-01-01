@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:30+01:00",
+ "updated": "2027-01-01T18:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1020,6 +1020,12 @@
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T18:01+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1624,7 +1630,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 75,
+  "score": 74,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
@@ -3086,6 +3092,16 @@
    "bron": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xalJ1aDRoYkZDdXhTZS1wWnFBWkNoNHhGQjhrZnR1QXpkeVAwS2ZxcWRMMzhNZm5jWm1lbVJ4ZlNubW9yVEUxUnduZVFqajRHVk9iM3RvU2ZXLVRDdVJoWkFrcU9JTWY4VG94N0tOMVV3NHNDMUE?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-01T15:10+01:00",
+   "ronde": "2027-01-01T18:01+01:00",
+   "tekst": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   }
@@ -7173,6 +7189,16 @@
    "bron": "BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xalJ1aDRoYkZDdXhTZS1wWnFBWkNoNHhGQjhrZnR1QXpkeVAwS2ZxcWRMMzhNZm5jWm1lbVJ4ZlNubW9yVEUxUnduZVFqajRHVk9iM3RvU2ZXLVRDdVJoWkFrcU9JTWY4VG94N0tOMVV3NHNDMUE?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-01T15:10+01:00",
+   "ronde": "2027-01-01T18:01+01:00",
+   "tekst": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   },
@@ -17145,6 +17171,16 @@
    "nl": "Brent ruwe olie prijsverwachting fy27 | Tag | energie",
    "r": "neutraal",
    "breaking": false
+  },
+  "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns": {
+   "nl": "3 olieaandelen waar particuliere beleggers naar zoeken nu risico in de Straat van Hormuz terugkeert",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices rise 7% on first day of 2027": {
+   "nl": "Olieprijzen stijgen 7% op eerste dag van 2027",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -17199,7 +17235,7 @@
    "wti": 80.64
   },
   "2027-01-01": {
-   "score": 75,
+   "score": 74,
    "brent": 90.33,
    "wti": 80.87
   }
