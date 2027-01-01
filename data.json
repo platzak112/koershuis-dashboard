@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:01+01:00",
+ "updated": "2027-01-01T01:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -816,6 +816,12 @@
    "score": 68,
    "brent": 90.26,
    "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T01:30+01:00",
+   "score": 69,
+   "brent": 90.26,
+   "wti": 80.64
   }
  ],
  "candles": [
@@ -1427,7 +1433,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 68,
+  "score": 69,
   "brent": 90.26,
   "wti": 80.64,
   "brentSlot": 84.32,
@@ -2825,16 +2831,6 @@
    "keus6": true
   },
   {
-   "t": "2026-12-31T05:33+01:00",
-   "ronde": "2026-12-31T21:00+01:00",
-   "tekst": "Functionarissen heffen verplichte evacuaties op na massale brand in ruwe-oliefaciliteit in Brazos County",
-   "bron": "KHOU",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5",
-   "bull": false,
-   "breaking": true,
-   "keus6": true
-  },
-  {
    "t": "2026-12-31T05:51+01:00",
    "ronde": "2026-12-31T06:00+01:00",
    "tekst": "GulfMex Energy Service-faciliteit met ruwe olieopslagtanks vat woensdag vlam in Brazos Co., aldus BCSO",
@@ -2980,6 +2976,16 @@
    "tekst": "IRGC meldt explosies en branden aan boord van vier tankers in de Straat van Hormuz",
    "bron": "WANA News Agency",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnc3MklkSmhoc2hsM0h6VTduSEZWLUhCNTlXbThkc015Vmh2bFM1WmVRYlJsZEVJdUY2bV92MzRaOFhvclVkOW1BSjVxSlJtVkJBVk0yR3FqamZQbVNtdlFLMFVNZzN6ZGY0Q1ZOVjU1akNSWFBsc2lOa28zaHNidUdqWWtTbmpLSVcySUJqR2gxbTg?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T19:48+01:00",
+   "ronde": "2027-01-01T01:30+01:00",
+   "tekst": "Update brand Brazos County: Verplichte evacuaties ingetrokken na enorme brand bij ruwe oliefaciliteit",
+   "bron": "KHOU",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPV0xiM2xoOFlGNHVKdUF0MDYySG1sYk1iaWJMelVnZzB0SXVBRGFNV1VqY1lDaWRwVjZsTndwTnhKbXUyWjJWdW1LRWdaT3N2ckg3cmY2al9xLWJFNzlSX29CUFBrcGdleVIwRTdmT3VGLTlqQVpfN2ppeFY5c1BJWnFweWs2bk81UGJmRXRjNkdqSG03UmNBczRKQmhjdzlwSG1pT3BlTnEtYXM3NlhEZjFKd1FDZ3hLOTFad0VVWjdGREhtMUdGQ18zQ0pBSkR3WnpWU3pSdXF4WUVPdnNZWXNqZ1l4R09hVEw5ZVhoQnZfdFJZVE53c19JRDZjejN6?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -6454,7 +6460,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5",
    "bull": false,
    "breaking": true,
-   "keus6": true
+   "keus6": false
   },
   {
    "t": "2026-12-31T05:34+01:00",
@@ -7087,6 +7093,16 @@
    "keus6": true
   },
   {
+   "t": "2026-12-31T19:48+01:00",
+   "ronde": "2027-01-01T01:30+01:00",
+   "tekst": "Update brand Brazos County: Verplichte evacuaties ingetrokken na enorme brand bij ruwe oliefaciliteit",
+   "bron": "KHOU",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPV0xiM2xoOFlGNHVKdUF0MDYySG1sYk1iaWJMelVnZzB0SXVBRGFNV1VqY1lDaWRwVjZsTndwTnhKbXUyWjJWdW1LRWdaT3N2ckg3cmY2al9xLWJFNzlSX29CUFBrcGdleVIwRTdmT3VGLTlqQVpfN2ppeFY5c1BJWnFweWs2bk81UGJmRXRjNkdqSG03UmNBczRKQmhjdzlwSG1pT3BlTnEtYXM3NlhEZjFKd1FDZ3hLOTFad0VVWjdGREhtMUdGQ18zQ0pBSkR3WnpWU3pSdXF4WUVPdnNZWXNqZ1l4R09hVEw5ZVhoQnZfdFJZVE53c19JRDZjejN6?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-31T19:50+01:00",
    "ronde": "2026-12-31T20:00+01:00",
    "tekst": "Brent breekt door $90, WTI stijgt intraday tot boven $81 na escalatie spanningen met Iran",
@@ -7151,6 +7167,16 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-01T01:20+01:00",
+   "ronde": "2027-01-01T01:30+01:00",
+   "tekst": "Zuid-Korea heft prijsplafond benzine op, behoudt limieten op diesel",
+   "bron": "upi",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzZfVFJKRkRyNGxfRW5YRWVfUXpOQUZOSktvbmMwTmFsY18yNGNNVkV6WVVGOXZNOE5PMHBtNjlvRGZIbnB5b3JVMW4tcjcyUndVTXEteXlFbUF0dkg5Q2NuTHdfd2lmX0tPMl83b0hmcF9oN3dHZEVzWDdZNWxmZkJyRXV2STdMSDMwdnZzbXc0QTgydWh4bVR3d9IBoAFBVV95cUxNZUtveEtfVEdtRWNXZ2hCMHRYUGFtNDZ2WThqWkN3bFFCR1RQWXhmTnlXYTdpUUViUVpTa3dZNUtvdDhOd0w5N2c2QkVLV3JfUnhtZnJ3MkpidUVWWC00b0JfcjhPUTZiaHl3Smt4enkyVEdVZ1JUTlBqV3BKUHcyOEZqQ0tBWUZIa0JreUZ5VDBuRjlpT1hxNjFmcGFXcHdX?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
   }
  ],
  "interp": {
@@ -16336,6 +16362,21 @@
    "nl": "Olieprijzen noteren grootste jaarlijkse stijging in 5 jaar terwijl Trump nieuwe Iraanse aanvallen overweegt",
    "r": "opwaarts",
    "breaking": false
+  },
+  "South Korea lifts gasoline price cap, retains diesel limits": {
+   "nl": "Zuid-Korea heft prijsplafond benzine op, behoudt limieten op diesel",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Libya's Oil Revival Faces a Crisis of Confidence": {
+   "nl": "Olierelance van Libië staat voor een vertrouwenscrisis",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brazos County fire update: Mandatory evacuations lifted after massive crude oil facility fire": {
+   "nl": "Update brand Brazos County: Verplichte evacuaties ingetrokken na enorme brand bij ruwe oliefaciliteit",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -16390,7 +16431,7 @@
    "wti": 80.64
   },
   "2027-01-01": {
-   "score": 68,
+   "score": 69,
    "brent": 90.26,
    "wti": 80.64
   }
