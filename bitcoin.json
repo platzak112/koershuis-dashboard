@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:31+01:00",
+ "updated": "2027-01-01T11:02+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -690,6 +690,12 @@
    "score": 44,
    "usd": 49484.76,
    "eur": 47041.18
+  },
+  {
+   "t": "2027-01-01T11:02+01:00",
+   "score": 44,
+   "usd": 49459.06,
+   "eur": 47016.68
   }
  ],
  "candles": [
@@ -1550,30 +1556,19 @@
   {
    "d": "2027-01-01",
    "o": 49322.44,
-   "h": 49487.07,
+   "h": 49531.63,
    "l": 49060.93,
-   "c": 49484.76
+   "c": 49459.06
   }
  ],
  "last": {
   "score": 44,
-  "usd": 49484.76,
-  "eur": 47041.18,
+  "usd": 49459.06,
+  "eur": 47016.68,
   "usdSlot": 49323.19,
   "eurSlot": 46773.62
  },
  "items": [
-  {
-   "t": "2026-12-25T10:42+01:00",
-   "ronde": "2026-12-27T19:18+01:00",
-   "tekst": "Bitcoin raakt 50k voor het eerst in 2 weken nu kerstrally aanhoudt",
-   "bron": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2dGcmNYaWxWTHlobjh2T2RfWUVOa2tXaFY1OVdZYVZsYVNBUW5ib1ZpTGc5WG1sbDRaZVR3TWh0YnVDdl9yM24wQ1hkNGVnMFFlQ0htR3lvZEhGTjFseGlvTjFOUk1hemxEVFlsWlBRc01xbzB2OUhRby1ZLThKRVV0a0VJcFF6a3B2cGdTQ2JHSGV2U0F5RUE3SDlLczk0bWJCRUdTWTIzaVFzRmMzc2czUzFnUFRBTk5GZlZrNmxXQS0xSWc?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true
-  },
   {
    "t": "2026-12-25T12:48+01:00",
    "ronde": "2026-12-27T19:06+01:00",
@@ -3296,17 +3291,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T10:42+01:00",
-   "ronde": "2026-12-27T19:18+01:00",
-   "tekst": "Bitcoin raakt 50k voor het eerst in 2 weken nu kerstrally aanhoudt",
-   "bron": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2dGcmNYaWxWTHlobjh2T2RfWUVOa2tXaFY1OVdZYVZsYVNBUW5ib1ZpTGc5WG1sbDRaZVR3TWh0YnVDdl9yM24wQ1hkNGVnMFFlQ0htR3lvZEhGTjFseGlvTjFOUk1hemxEVFlsWlBRc01xbzB2OUhRby1ZLThKRVV0a0VJcFF6a3B2cGdTQ2JHSGV2U0F5RUE3SDlLczk0bWJCRUdTWTIzaVFzRmMzc2czUzFnUFRBTk5GZlZrNmxXQS0xSWc?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true
-  },
   {
    "t": "2026-12-25T12:21+01:00",
    "ronde": "2026-12-27T19:18+01:00",
@@ -7263,13 +7247,19 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T03:42+01:00",
-  "wijziging": 8.7,
-  "halving": "2028-04-13T11:31+02:00"
+  "aanpassing": "2027-01-09T03:09+01:00",
+  "wijziging": 8.9,
+  "halving": "2028-04-13T11:12+02:00"
  },
  "tr2": {
-  "Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027 - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)": {
-   "nl": "Anthony Scaramucci ziet Bitcoin in 2027 boven de $80.000 - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",
+  "Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today": {
+   "nl": "Bitcoin vs. Ethereum vs. XRP: Wat 100 dollar geïnvesteerd op elk nieuwjaar sinds 2018 vandaag waard is",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’": {
+   "nl": "Anthony Scaramucci ziet Bitcoin boven 80.000 dollar in 2027, verwacht BTC-quantumupgrade tegen juni: 'Ik koop meer'",
    "r": "opwaarts",
    "breaking": false,
    "v": 2
@@ -7308,6 +7298,12 @@
    "nl": "Brasil Bitcoin belooft geen gebruikersverliezen na uitstroom van $6,7 miljoen",
    "r": "opwaarts",
    "breaking": true,
+   "v": 2
+  },
+  "QR CME CF Bitcoin Reference Rate FDI Inv no Ext (QBTC11.SA) | Stock Price & Latest News": {
+   "nl": "QR CME CF Bitcoin Reference Rate FDI Inv no Ext (QBTC11.SA) | Aandelenkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027": {
@@ -7526,12 +7522,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bit Digital, TeraWulf Land New ‘Buy’ Ratings As Firms Look Past Bitcoin Mining": {
-   "nl": "Bit Digital, TeraWulf krijgen nieuwe 'Buy'-ratings nu bedrijven verder kijken dan Bitcoin-mining",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6%": {
    "nl": "Bitcoin daalt 44% in 2026 terwijl S&P 500 6% stijgt",
    "r": "neerwaarts",
@@ -7606,12 +7596,6 @@
   },
   "Coinbase gives users until Dec. 31 to add Bitcoin costs, but keeps them off IRS forms": {
    "nl": "Coinbase geeft gebruikers tot 31 december de tijd om Bitcoin-kosten toe te voegen, maar houdt ze buiten IRS-formulieren",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared.": {
-   "nl": "De S&P 500 steeg 6% in 2026. Dit is hoe aandelen, de dollar, olie, bitcoin en schatkistpapier presteerden.",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -7778,12 +7762,6 @@
    "breaking": false,
    "v": 2
   },
-  "Current price of Bitcoin for December 31, 2026": {
-   "nl": "Huidige prijs van Bitcoin voor 31 december 2026",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin News 2027: 5 Key Changes Across the Market": {
    "nl": "Bitcoinnieuws 2027: 5 belangrijke veranderingen over de markt heen",
    "r": "neutraal",
@@ -7792,6 +7770,12 @@
   },
   "Bitcoin Researcher: Satoshi Nakamoto May Have Used a Sony PS3 to Mine Bitcoin in the Early Days": {
    "nl": "Bitcoin-onderzoeker: Satoshi Nakamoto heeft in de begintijd mogelijk een Sony PS3 gebruikt om Bitcoin te minen",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Current price of Bitcoin for December 31, 2026": {
+   "nl": "Huidige prijs van Bitcoin voor 31 december 2026",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -7916,12 +7900,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally": {
-   "nl": "Bitcoin bereikt kort 51.000 dollar nu short-verkopers worden geknepen, Zcash en Dash veren op",
-   "r": "opwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Ethereum Gained 4.8% and Still Lost Ground to Bitcoin for COINBASE:BTCUSD by TradingClue": {
    "nl": "Ethereum steeg 4,8% en verloor toch terrein op Bitcoin voor COINBASE:BTCUSD door TradingClue",
    "r": "neutraal",
@@ -7974,18 +7952,6 @@
    "nl": "Calamos Bitcoin Structured Alt Protection ETF JA (CBOJ-A) Statistieken",
    "r": "neutraal",
    "breaking": false,
-   "v": 2
-  },
-  "$Bitcoin (BTC.CC)$": {
-   "nl": "$Bitcoin (BTC.CC)",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Key facts: The Smarter Web Company bought 9.28 Bitcoin, bringing its total holdings to 2,130 BTC.": {
-   "nl": "Belangrijke feiten: The Smarter Web Company kocht 9,28 Bitcoin, waarmee het totale bezit op 2.130 BTC komt.",
-   "r": "opwaarts",
-   "breaking": true,
    "v": 2
   },
   "US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit": {
@@ -8072,12 +8038,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin likely to remain subdued next year after a painful 2026": {
-   "nl": "Bitcoin blijft volgend jaar waarschijnlijk gedempt na een pijnlijk 2026",
-   "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "Yearender 2026: Crypto market cap falls 38% to $1.83 trillion; Bitcoin, Ethereum lose over 40%": {
    "nl": "Jaaroverzicht 2026: Cryptomarktkapitalisatie daalt 38% tot $1,83 biljoen; Bitcoin en Ethereum verliezen meer dan 40%",
    "r": "neerwaarts",
@@ -8138,6 +8098,12 @@
    "breaking": false,
    "v": 2
   },
+  "Hamilton Enhanced Bitcoin DayMAX ETF (BDAY.NE) holdings": {
+   "nl": "Bezittingen van Hamilton Enhanced Bitcoin DayMAX ETF (BDAY.NE)",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin just hit a 26-day high": {
    "nl": "Bitcoin bereikt zojuist een hoogtepunt in 26 dagen",
    "r": "opwaarts",
@@ -8178,12 +8144,6 @@
    "nl": "Rusland stelt niet-geregistreerde mining strafbaar terwijl Kazachstan 10% van de Bitcoin-output veiligstelt",
    "r": "neerwaarts",
    "breaking": true,
-   "v": 2
-  },
-  "Rhino Bitcoin Inc (RHNO.PK) | Stock Price & Latest News": {
-   "nl": "Rhino Bitcoin Inc (RHNO.PK) | Aandeelprijs & Laatste Nieuws",
-   "r": "neutraal",
-   "breaking": false,
    "v": 2
   },
   "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally": {
@@ -8360,12 +8320,6 @@
    "breaking": true,
    "v": 2
   },
-  "Coinbase Bitcoin Perpetual Futures Face Possible Swap Reclassification in CME Suit, Raising Clearing and Margin Risks": {
-   "nl": "Coinbase Bitcoin Perpetual Futures staan voor mogelijke herclassificatie als swap in CME-rechtszaak, wat clearing- en marginrisico's vergroot",
-   "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "CME Asks Court to Classify Bitcoin Perpetual Contracts as Swaps": {
    "nl": "CME vraagt rechtbank om Bitcoin Perpetual Contracts te classificeren als swaps",
    "r": "neutraal",
@@ -8474,6 +8428,12 @@
    "breaking": false,
    "v": 2
   },
+  "GraniteShares Yieldboost Bitcoin ETF (XBTY.O) | Stock Price & Latest News": {
+   "nl": "GraniteShares Yieldboost Bitcoin ETF (XBTY.O) | Aandelenkoers & Laatste Nieuws",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "From coal and Bitcoins to sandwiches and AI": {
    "nl": "Van kolen en Bitcoins tot broodjes en AI",
    "r": "neutraal",
@@ -8567,6 +8527,12 @@
   "Vietnam Opens Crypto Market After Tough Year for Digital Assets": {
    "nl": "Vietnam opent cryptomarkt na moeilijk jaar voor digitale activa",
    "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Bitcoin ETFs post $12.7 million outflow, ending a three-day inflow streak": {
+   "nl": "Bitcoin ETF's noteren 12,7 miljoen dollar aan uitstroom, waarmee een reeks van drie dagen met instroom wordt beëindigd",
+   "r": "neerwaarts",
    "breaking": true,
    "v": 2
   },
@@ -8665,6 +8631,12 @@
    "r": "neerwaarts",
    "breaking": false,
    "v": 2
+  },
+  "How the Price of Bitcoin Exists Separately From the Value of a Dollar": {
+   "nl": "Hoe de prijs van Bitcoin losstaat van de waarde van een dollar",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
   }
  },
  "dagen": {
@@ -8735,8 +8707,8 @@
   },
   "2027-01-01": {
    "score": 44,
-   "usd": 49484.76,
-   "eur": 47041.18
+   "usd": 49459.06,
+   "eur": 47016.68
   }
  }
 }
