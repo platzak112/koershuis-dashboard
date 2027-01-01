@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:01+01:00",
+ "updated": "2027-01-01T06:31+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -879,6 +879,12 @@
   },
   {
    "t": "2027-01-01T06:01+01:00",
+   "score": 71,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T06:31+01:00",
    "score": 71,
    "brent": 90.33,
    "wti": 80.87
@@ -7142,6 +7148,15 @@
    "keus6": true
   },
   {
+   "t": "2026-12-31T18:59+01:00",
+   "ronde": "2027-01-01T06:31+01:00",
+   "tekst": "Olie levert winst in doordat handelaren Oman-Iran gesprekken afwegen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkRDMFpXeE42Qm9QVHJRRG9GYkVKMm44QnBJZmVLUHZXZXRkWUI0VUQ2ZUEwX1BXVm9FYjZtMk5hTVhHdWlBZ2twN2tFN21xaUg0NGpxTG90dEQ1ZlhfNnJhZkc2NURoVVJXVTVjOXVkV0FZZWQ4WTQ1TTVpZE5RMVV0bG55Zw?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2026-12-31T19:48+01:00",
    "ronde": "2027-01-01T01:30+01:00",
    "tekst": "Update brand Brazos County: Verplichte evacuaties ingetrokken na enorme brand bij ruwe oliefaciliteit",
@@ -7255,6 +7270,16 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-01T05:40+01:00",
+   "ronde": "2027-01-01T06:31+01:00",
+   "tekst": "Roepie begint 2027 in de min, daalt 44 paisa tot 93,90 doordat olie stijgt door Iran-spanningen",
+   "bron": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeTh0R0lzdXJVV1NoLTFVLW91bVljQ2lOV1pXY1pjTmQxLWRyUWRsYnY0eW9MdnV2QkhDWDQtakFpRkNwYUNQUXRJWTZrNXBVaXhBYTZSdlllVVlaMmVMTlRyWmlWMF90NVZGNU1FQk0xYnptd0t4d0dFS3loajdSaUVmc0c0TnJ2N09IaDVvT2NQSGlqZ2ozUWszc0NXdHRmV3lKQmJnbDJ1LW5TcWxxX0FMRVNPZWtEQ0VIWWlsOVBxSVphVUk3Y05zWV9IdDJJclZlYmJkaDhQM1FVeEFCcnNPbmIyU1czZm42RDk4Q2NlZU5s0gH6AUFVX3lxTE91VjljQThkOXBTM08xYU9hMlBVSjY0enBRbzZaaW5jVE80V1c5Z2RUZzF4YVQtZV9XLXRBd3dTUVlCT2oxTE5VbzRDS0FlNjhORl9oUDJLeVgzVjBwSmFNTjhpanBlUWE4VEFucVRBcWhTNGR4TUoxbWh0aWd4dURpQ05YdXg0bG1fTnlOQ1g3ZWY5Q1RpZFhYQ1JfTW1uWmhZLTNMUjZMaG5jS3VJd0RXTV9RbTF1MlNIbndYU2ZJRGZnajY3QUhlWE5kaGFFS3Rad3haZlNJX2ktX0xWQXZ1SW1qbzJWUl9XWEVxbno2V2RiOUJ4QVJOSUE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   }
  ],
  "interp": {
@@ -16675,6 +16700,21 @@
    "nl": "Stijging ruwe olie werpt schaduw over debuut Dalal Street in 2027; Nifty snoeit vroege verliezen",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "As New Mexico’s governor, Deb Haaland promises to put the state’s oil wealth to work": {
+   "nl": "Als gouverneur van New Mexico belooft Deb Haaland de olie-rijkdom van de staat aan het werk te zetten",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions": {
+   "nl": "Roepie begint 2027 in de min, daalt 44 paisa tot 93,90 doordat olie stijgt door Iran-spanningen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report": {
+   "nl": "10-jaars staatsleningrente stijgt naar 5,2% om 2026 af te sluiten terwijl olie opleeft door Iran-rapport",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
