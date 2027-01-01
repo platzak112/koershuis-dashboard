@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:30+01:00",
+ "updated": "2027-01-01T04:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -849,6 +849,12 @@
   },
   {
    "t": "2027-01-01T03:30+01:00",
+   "score": 70,
+   "brent": 90.26,
+   "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T04:00+01:00",
    "score": 70,
    "brent": 90.26,
    "wti": 80.64
@@ -16561,6 +16567,21 @@
   "Renewed Middle East Tensions Rattle Oil Markets Heading Into 2027": {
    "nl": "Vernieuwde spanningen in het Midden-Oosten schudden oliemarkten op richting 2027",
    "r": "opwaarts",
+   "breaking": false
+  },
+  "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz": {
+   "nl": "Twee Indiase zeelieden vermist nadat projectiel olie‐tanker raakt bij Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Indian shares to open lower as Mideast worries push oil above $90": {
+   "nl": "Indiase aandelen openen lager doordat zorgen in het Midden-Oosten de olieprijs boven de 90 dollar duwen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "CRUDE OIL: 81.31, the secret zone that decides everything for TVC:USOIL by DONTRADERX": {
+   "nl": "RUWE OLIE: 81,31, de geheime zone die alles beslist voor TVC:USOIL door DONTRADERX",
+   "r": "neutraal",
    "breaking": false
   }
  },
