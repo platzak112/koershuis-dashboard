@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:36+01:00",
+ "updated": "2027-01-01T23:50+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -852,6 +852,12 @@
    "score": 44,
    "usd": 47793.65,
    "eur": 45410.1
+  },
+  {
+   "t": "2027-01-01T23:50+01:00",
+   "score": 44,
+   "usd": 47514.81,
+   "eur": 45141.4
   }
  ],
  "candles": [
@@ -1713,14 +1719,14 @@
    "d": "2027-01-01",
    "o": 49322.44,
    "h": 49581.6,
-   "l": 47546.84,
-   "c": 47793.65
+   "l": 47388.96,
+   "c": 47514.81
   }
  ],
  "last": {
   "score": 44,
-  "usd": 47793.65,
-  "eur": 45410.1,
+  "usd": 47514.81,
+  "eur": 45141.4,
   "usdSlot": 49323.19,
   "eurSlot": 46773.62
  },
@@ -7779,9 +7785,9 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T07:42+01:00",
-  "wijziging": 7.3,
-  "halving": "2028-04-13T12:16+02:00"
+  "aanpassing": "2027-01-09T07:50+01:00",
+  "wijziging": 7.2,
+  "halving": "2028-04-13T12:20+02:00"
  },
  "tr2": {
   "Bitcoin Stumbles Into New Year, Breaks Below $48,000": {
@@ -8036,6 +8042,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry": {
+   "nl": "Bitcoin mining-moeilijkheidsgraad noteert eerste daling op jaarbasis nu AI de industrie hervormt",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Strategy spends $242.6 million on preferred stock buyback instead of adding Bitcoin": {
    "nl": "Strategy besteedt $242,6 miljoen aan inkoop van preferente aandelen in plaats van toevoegen van Bitcoin",
    "r": "neerwaarts",
@@ -8051,12 +8063,6 @@
   "Bitcoin price prediction: BTC is unlikely to reach $1 million within 10 years, NorthstarCharts says": {
    "nl": "Bitcoin koersvoorspelling: BTC zal naar verwachting geen $1 miljoen bereiken binnen 10 jaar, zegt NorthstarCharts",
    "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin Mining Difficulty Posts First Annual Decline on Record as AI Pivot Clouds Hashrate Recovery": {
-   "nl": "Moeilijkheidsgraad Bitcoin-mining noteert eerste jaarlijkse daling ooit doordat AI-pivot hashrate-herstel vertroebelt",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -8153,12 +8159,6 @@
   "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake": {
    "nl": "Opinie: Bitcoin bereikt nooit meer een all-time high, aldus Jason Calacanis. Strategiehouders hebben het meeste op het spel",
    "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "2026 Bitcoin Network Adds 164,300 BTC, Mining Difficulty and Hash Rate Drop": {
-   "nl": "Bitcoin-netwerk voegt in 2026 164.300 BTC toe, mijnbouwmoeilijkheid en hashrate dalen",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -8714,6 +8714,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin miners secure AI leases and financing as mining difficulty falls": {
+   "nl": "Bitcoin miners sluiten AI-huurcontracten en financiering af terwijl de mining-moeilijkheidsgraad daalt",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Kazakhstan’s first strategic Bitcoin mining project goes live, feeding state crypto reserve": {
    "nl": "Kazachstans eerste strategische Bitcoin-miningproject gaat live en voedt staatsreserves voor crypto",
    "r": "opwaarts",
@@ -8978,6 +8984,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History": {
+   "nl": "Bitcoin BTC (BTC-USD) Live Prijs, Nieuws, Grafiek & Prijsgeschiedenis",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "China proposal could bring Bitcoin-mining hardware production and sales into scope": {
    "nl": "Chinees voorstel kan productie en verkoop van Bitcoin-mininghardware onder de loep nemen",
    "r": "neerwaarts",
@@ -8998,6 +9010,12 @@
   },
   "Wall Street's Crypto ETF Push in 2026": {
    "nl": "De duw van Wall Street voor crypto ETF's in 2026",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Stablecoin Regulation Advances as Bitcoin Mining Difficulty Records Historic Decline": {
+   "nl": "Regelgeving voor stablecoins vordert terwijl Bitcoin mining-moeilijkheidsgraad historisch dieptepunt bereikt",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -9242,6 +9260,12 @@
    "breaking": false,
    "v": 2
   },
+  "3 factors keeping Bitcoin price below $49K": {
+   "nl": "3 factoren die de Bitcoin-prijs onder de $49K houden",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "Here's how bitcoin and XRP bear markets keep getting deeper": {
    "nl": "Hier is hoe de bearmarkten van bitcoin en XRP dieper blijven worden",
    "r": "neerwaarts",
@@ -9371,8 +9395,8 @@
   },
   "2027-01-01": {
    "score": 44,
-   "usd": 47793.65,
-   "eur": 45410.1
+   "usd": 47514.81,
+   "eur": 45141.4
   }
  }
 }

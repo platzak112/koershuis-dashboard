@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:35+01:00",
+ "updated": "2027-01-01T23:50+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1095,6 +1095,12 @@
   },
   {
    "t": "2027-01-01T23:35+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T23:50+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -17522,6 +17528,11 @@
   "Iran criticises South Korea for expanding naval deployment near Strait of Hormuz": {
    "nl": "Iran bekritiseert Zuid-Korea voor uitbreiding marine-inzet nabij Straat van Hormuz",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes intensify rapidly! The market is now pricing in three rate hikes in the first half of the year.": {
+   "nl": "Ruwe olie en koperprijzen stijgen tegelijkertijd doordat de verwachtingen voor renteverhogingen door de Federal Reserve snel toenemen! De markt prijst nu drie renteverhogingen in in de eerste helft van het jaar.",
+   "r": "neerwaarts",
    "breaking": false
   }
  },
