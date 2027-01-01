@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:51+01:00",
+ "updated": "2027-01-01T03:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -837,6 +837,12 @@
   },
   {
    "t": "2027-01-01T02:51+01:00",
+   "score": 70,
+   "brent": 90.26,
+   "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T03:00+01:00",
    "score": 70,
    "brent": 90.26,
    "wti": 80.64
@@ -6675,6 +6681,16 @@
    "bull": false,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T10:19+01:00",
+   "ronde": "2027-01-01T03:00+01:00",
+   "tekst": "Olieprijzen schieten omhoog uit vrees voor een nieuwe Amerikaanse aanval op Iran",
+   "bron": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGExNGt6LWRsanZlRDZzVXI3N0pZbjFHOWpXV3BQY290MUNTUEhCQ2stajJWSlhoWGtiZEdFTHJhZWxWTUNrcWpudVUxN2oxZlBEV1dnSTQ2Rkdkb3Nob0NPS3N2WDRKTXM2V3dPbHc4M0VVUUhhVmNJdUYxdFotZg?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2026-12-31T10:35+01:00",
@@ -16505,6 +16521,26 @@
    "nl": "OPEC+ stemt ermee in om olieproductie op te schroeven wanneer Straat van Hormuz weer opengaat",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "WTI-Brent Financial Oct 2027 Overview (BKCV27)": {
+   "nl": "WTI-Brent Financieel Overzicht Okt 2027 (BKCV27)",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years": {
+   "nl": "Olieprijzen stijgen nadat Trump naar verluidt een nieuwe golf aanvallen op Iran overwogen heeft – Brent en WTI op weg naar grootste jaarwinst in 5 jaar",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Bloomberg Strategist Mike McGlone Sees Downside Pressure on Silver, WTI Crude and Bitcoin in 2027": {
+   "nl": "Bloomberg-strateeg Mike McGlone ziet neerwaartse druk op zilver, WTI-ruwe olie en Bitcoin in 2027",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil Prices Surge On Fears Of Fresh US Attack On Iran": {
+   "nl": "Olieprijzen schieten omhoog uit vrees voor een nieuwe Amerikaanse aanval op Iran",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
