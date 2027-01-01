@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:30+01:00",
+ "updated": "2027-01-01T01:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -807,6 +807,12 @@
   },
   {
    "t": "2027-01-01T00:30+01:00",
+   "score": 68,
+   "brent": 90.26,
+   "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T01:01+01:00",
    "score": 68,
    "brent": 90.26,
    "wti": 80.64
@@ -16303,6 +16309,31 @@
   },
   "Chevron (CVX) call put ratio 1.9 calls to 1 put as WTI Crude oil trades up 5.5% to $80.55": {
    "nl": "Chevron (CVX) call-putratio 1,9 calls op 1 put terwijl WTI ruwe olie 5,5% hoger noteert op $ 80,55",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Libya’s Oil Revival Faces a Crisis of Confidence": {
+   "nl": "Libische olieheropleving staat voor vertrouwenscrisis",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins": {
+   "nl": "Aandelenmarkt vandaag, 31 dec: JetBlue daalt 13% nu olieprijssprong de marges van luchtvaartmaatschappijen onder druk zet",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "WTI Crude Oil futures jump nearly 6% on Iran tensions.": {
+   "nl": "WTI ruwe olie futures stijgen bijna 6% door spanningen rond Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Canadian Financial Close: Loonie caught between greenback and crude oil": {
+   "nl": "Canadese financiële sluiting: Loonie gevangen tussen dollar en ruwe olie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes": {
+   "nl": "Olieprijzen noteren grootste jaarlijkse stijging in 5 jaar terwijl Trump nieuwe Iraanse aanvallen overweegt",
    "r": "opwaarts",
    "breaking": false
   }
