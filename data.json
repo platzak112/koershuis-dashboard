@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:30+01:00",
+ "updated": "2027-01-01T02:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -822,6 +822,12 @@
    "score": 69,
    "brent": 90.26,
    "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T02:00+01:00",
+   "score": 70,
+   "brent": 90.26,
+   "wti": 80.64
   }
  ],
  "candles": [
@@ -1433,7 +1439,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 69,
+  "score": 70,
   "brent": 90.26,
   "wti": 80.64,
   "brentSlot": 84.32,
@@ -2891,6 +2897,16 @@
    "keus6": true
   },
   {
+   "t": "2026-12-31T12:01+01:00",
+   "ronde": "2027-01-01T02:00+01:00",
+   "tekst": "India's Petronet vernieuwt overmacht op LNG-leveringen doordat verstoring in Qatar aanhoudt",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcS1weFlmWTA2eEFDVC1XRUl3WE9vLVZQd0MtVnR1a2ZneWZ2elQ5ZlRmTEZZcmgyZFRSa0k2SFdmY2NnREFSREt2M0tGZUlybVhXTFdUVFpLMXktLTI5Z09XdlFpbFRPWmUzRW9pMFNyUkQ1V3owN2dvcUViVWFzODFBRlBnd2o5RTZGQmpHbHhyZFFGNG9uT1MyWUF3OXFoUGNLbVQ5WEV6NmdQYW1zZ3RsNDBGTUNJQWpJbFdKRTJsbmxIT3c?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2026-12-31T13:18+01:00",
    "ronde": "2026-12-31T14:30+01:00",
    "tekst": "Amerikaanse voorraden ruwe olie en distillaten stijgen, benzinevoorraden dalen, meldt EIA",
@@ -3012,19 +3028,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T01:43+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Handelaren zetten 760 miljoen dollar in op dalende olie in afwachting van Hormuz-aankondiging",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDdVU2NxNHdNSC11d3lLaEhabERiamczVGhtNy1TaXNPb0ZHa1A4Mk5aeThSZTRRSTExOW9lRER6RDRfTG9XOG43NVF1dnNQcHZCQmhDXzA1R05xQlJrSGF6X3lBWm1iZ3cyNUtxdEVlVmlwRWUycEpjREFnTmFxNXpWUWR1R3hKdW43Q21nc0JGUXE3TGhIbkdWUlVqeDNsV0RSTkZuSQ?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": false,
-   "keus6": false
-  },
   {
    "t": "2026-12-25T05:16+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -6761,6 +6764,16 @@
    "bron": "Quantum Commodity Intelligence",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1B6bEoxOGdrQklsdmhXVEQzTHA4RzZ5NE41OHJhRnVLYjJEVkRQWFhOSjl3ZFB2YzBLT3hMbTBSWUpGdEctVmtVWFRkc3FiSzJqZXJlTS1CVGtQSHRyZDVZd3cxNTFBUlFneEQ4REJwREFHUzdSTGVzTmY3NU13cmRrVkphbzhlbTA2cXREMExBc1llSnFrVHZseXlyUQ?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2026-12-31T12:01+01:00",
+   "ronde": "2027-01-01T02:00+01:00",
+   "tekst": "India's Petronet vernieuwt overmacht op LNG-leveringen doordat verstoring in Qatar aanhoudt",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcS1weFlmWTA2eEFDVC1XRUl3WE9vLVZQd0MtVnR1a2ZneWZ2elQ5ZlRmTEZZcmgyZFRSa0k2SFdmY2NnREFSREt2M0tGZUlybVhXTFdUVFpLMXktLTI5Z09XdlFpbFRPWmUzRW9pMFNyUkQ1V3owN2dvcUViVWFzODFBRlBnd2o5RTZGQmpHbHhyZFFGNG9uT1MyWUF3OXFoUGNLbVQ5WEV6NmdQYW1zZ3RsNDBGTUNJQWpJbFdKRTJsbmxIT3c?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   },
@@ -16377,6 +16390,36 @@
    "nl": "Update brand Brazos County: Verplichte evacuaties ingetrokken na enorme brand bij ruwe oliefaciliteit",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%": {
+   "nl": "Olie en gas navigeerden door 'benarde straat' in 2026 doordat de importkosten met 48% stijgen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Price (WTI) on Jan 5, 2027": {
+   "nl": "Olieprijs (WTI) op 5 januari 2027",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices jump 7% as Trump considers fresh strikes on Iran": {
+   "nl": "Olieprijzen springen 7% doordat Trump nieuwe aanvallen op Iran overwogen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Yen Falls to Upper 163 Range, Weakest in Five Months on Oil Rally and Rising U.S. Rates": {
+   "nl": "Yen valt naar bovenste 163-bereik, zwakste in vijf maanden door olierally en stijgende Amerikaanse rentes",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Soybeans Post New Years Eve Gains, Following Bean Oil Strength and Export Business": {
+   "nl": "Sojabonen boeken winst op Oude Jaarsdag, volgend op kracht van boonolie en exportzaken",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "India's Petronet renews force majeure on LNG supplies as Qatar disruption persists": {
+   "nl": "India's Petronet vernieuwt overmacht op LNG-leveringen doordat verstoring in Qatar aanhoudt",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -16431,7 +16474,7 @@
    "wti": 80.64
   },
   "2027-01-01": {
-   "score": 69,
+   "score": 70,
    "brent": 90.26,
    "wti": 80.64
   }
