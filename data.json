@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:00+01:00",
+ "updated": "2027-01-01T09:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -918,6 +918,12 @@
    "score": 71,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T09:30+01:00",
+   "score": 71,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1529,19 +1535,6 @@
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-25T09:29+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Schepen die Straat van Hormuz passeren dalen tot 5 per dag in het weekend",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDVVc3NmUUgyRnhCMkE5UXQyaC1mTTI0cWdxemRZc25ha0o0NldQRmVNWThBeFF6X29KQ3ZmaUN3RDlUZHVGUlMybF9PZjBtSFFEUmdmVFltTXlRY0NJYjdla3FYSkkzSFp3MU1YTDJYRUNWWHNWOW00T0x5X0ZZQkZfOS04bjBKbDg0RDJGS2psT24tRnJybTJR?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T09:39+01:00",
    "ronde": "2026-12-27T20:17+01:00",
@@ -3095,31 +3088,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T09:06+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Ruwe olie trekt zich terug nu tankeraanvallen botsen met Amerikaanse uitlatingen over Iran",
-   "bron": "Dosya Haber",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlAzZ3lVSTVaLW1ZMjVtRnBSLTVSRUJfR0hySlZGbXJaMUVwTkhqSF9PYXhZeFg4b1VGV1QzLTR1cjc0YUpfNkw2clVuWkRYcVk4c0Ryb2ZvREZ1UVBUeklEYnRkQzJpUVp5VG5sa0xuUG9WVldJVzZRYjB6TDdlNlRSUlY2emNTNldrQWpiNmtWUFNjQmwzNTIwdUpwdWo4cHp1aE90RGNMbTlYLTZr?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": false
-  },
-  {
-   "t": "2026-12-25T09:29+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Schepen die Straat van Hormuz passeren dalen tot 5 per dag in het weekend",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDVVc3NmUUgyRnhCMkE5UXQyaC1mTTI0cWdxemRZc25ha0o0NldQRmVNWThBeFF6X29KQ3ZmaUN3RDlUZHVGUlMybF9PZjBtSFFEUmdmVFltTXlRY0NJYjdla3FYSkkzSFp3MU1YTDJYRUNWWHNWOW00T0x5X0ZZQkZfOS04bjBKbDg0RDJGS2psT24tRnJybTJR?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T09:39+01:00",
    "ronde": "2026-12-27T20:17+01:00",
@@ -16900,6 +16868,36 @@
    "nl": "Olietanker aangevallen in Straat van Hormuz, 3 bemanningseleden waaronder 2 Indiase zeevarenden vermist; zoektocht gaande",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Crude oil leads commodity gains in 2026 as precious metals plunge": {
+   "nl": "Ruwe olie leidt grondstoffenwinsten in 2026 terwijl edelmetalen kelderen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of": {
+   "nl": "Wall Street kreeg te maken met nare verrassingen in 2026: van een recessie tot olie op 60 dollar per vat, dit zijn de schokken van 2027 waarop analisten willen vooruitlopen",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent Jumped 7% to $90 as Trump Weighed New Iran Strikes": {
+   "nl": "Brent steeg met 7% naar $ 90 toen Trump nieuwe aanvallen op Iran overwoog",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Crude Oil Prices Rally on Report that Persian Gulf Is on Notice for US Military Attack on Iran": {
+   "nl": "Prijzen van ruwe olie stijgen na bericht dat Perzische Golf op scherp staat voor Amerikaanse militaire aanval op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "WisdomTree Bloomberg Brent Crude Oil ETC (BRND.L)": {
+   "nl": "WisdomTree Bloomberg Brent Crude Oil ETC (BRND.L)",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil surges as Trump weighs fresh strikes on Iran": {
+   "nl": "Olieprijs stijgt fors nu Trump nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
