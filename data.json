@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:00+01:00",
+ "updated": "2027-01-01T20:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1056,6 +1056,12 @@
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T20:30+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1667,19 +1673,6 @@
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-25T20:20+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Aanvallen op olietankers in Iraakse wateren veroorzaken $700 miljoen aan verlies: Iraakse regering",
-   "bron": "Africanews",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0pWR3dFby11OVJDXzVsRVQ4TFljSXcxZDdURjBLZjF5S3pZZUhRLXRyR0NBejdEMXktNkZuOW1qUXk4bnRxZ19xYnlrWFd2aDhxOG1oaTN3X2phak1JNzdja0lhLUJGN3BtUjhpRUtwQmZQTHp3ZHExY3I3Z01ZVk9MQkhLLTN5TkN1MDRzRkJqckpYQnhNTU5OeXFscERFY19uRy1jcDNDNWlld3FzdzhPWnBMZ9IBuwFBVV95cUxQbDlCOTFLQkxfajc0OGo4QW1rNDBRTGp4Vk9Yc25YM2E2R0NVZ0p4cFNDRUxzaTFKQ0NSaDB4OEhlNURVOTBjdzV1RXpiOHZETmhRdkI3QjdiZDhqWlhkM2ZfR1lvSnRCYWcwaDU1ellnUFRUSHlobThXdnVSbmFmYUJwYllwdkhqYUdKaE1oOTZZQi1iZlBxMktmTU9JRWotTDBjVktpZUtjWHppN1hNTFp3d3pkTGJEZ0dr?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-26T06:28+01:00",
    "ronde": "2026-12-28T07:14+01:00",
@@ -3135,19 +3128,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T20:20+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Aanvallen op olietankers in Iraakse wateren veroorzaken $700 miljoen aan verlies: Iraakse regering",
-   "bron": "Africanews",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0pWR3dFby11OVJDXzVsRVQ4TFljSXcxZDdURjBLZjF5S3pZZUhRLXRyR0NBejdEMXktNkZuOW1qUXk4bnRxZ19xYnlrWFd2aDhxOG1oaTN3X2phak1JNzdja0lhLUJGN3BtUjhpRUtwQmZQTHp3ZHExY3I3Z01ZVk9MQkhLLTN5TkN1MDRzRkJqckpYQnhNTU5OeXFscERFY19uRy1jcDNDNWlld3FzdzhPWnBMZ9IBuwFBVV95cUxQbDlCOTFLQkxfajc0OGo4QW1rNDBRTGp4Vk9Yc25YM2E2R0NVZ0p4cFNDRUxzaTFKQ0NSaDB4OEhlNURVOTBjdzV1RXpiOHZETmhRdkI3QjdiZDhqWlhkM2ZfR1lvSnRCYWcwaDU1ellnUFRUSHlobThXdnVSbmFmYUJwYllwdkhqYUdKaE1oOTZZQi1iZlBxMktmTU9JRWotTDBjVktpZUtjWHppN1hNTFp3d3pkTGJEZ0dr?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T21:12+01:00",
    "ronde": "2026-12-27T11:40+01:00",
@@ -17311,6 +17291,21 @@
    "nl": "Evacuatiebevelen ingetrokken, wegen heropend na brand bij oliefaciliteit in Kurten",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "How Long It Takes A Loaded Oil Tanker To Stop": {
+   "nl": "Hoe lang het duurt voordat een geladen olietanker stopt",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "$90+per+barrel+brent+crude+scenario | Tag | energy": {
+   "nl": "Scenario van $90+ per vat brent-ruwe olie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent Crude Surges Over 48 Pct in Volatile 2026": {
+   "nl": "Brent-ruwe olie stijgt met meer dan 48 procent in volatiele 2026",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
