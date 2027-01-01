@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:30+01:00",
+ "updated": "2027-01-01T06:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -876,16 +876,15 @@
    "score": 70,
    "brent": 90.26,
    "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T06:01+01:00",
+   "score": 71,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
-  {
-   "d": "2026-08-31",
-   "o": 82.81,
-   "h": 82.81,
-   "l": 82.69,
-   "c": 82.69
-  },
   {
    "d": "2026-09-01",
    "o": 83.11,
@@ -1476,10 +1475,10 @@
   },
   {
    "d": "2026-12-31",
-   "o": 84.32,
-   "h": 90.26,
-   "l": 84.32,
-   "c": 90.26
+   "o": 85.47,
+   "h": 90.41,
+   "l": 85.24,
+   "c": 90.33
   }
  ],
  "correctie": {
@@ -1487,26 +1486,13 @@
   "wti": 0.0
  },
  "last": {
-  "score": 70,
-  "brent": 90.26,
-  "wti": 80.64,
+  "score": 71,
+  "brent": 90.33,
+  "wti": 80.87,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-25T05:57+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Trump vernieuwt aanval op OPEC voorafgaand aan productieoverleg van de groep",
-   "bron": "Yeni Safak English",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Nkem4zVjlKMDZfc2RxbWtpcEVYRF9vUkl2cG1mZXZXY1dNRnRNRjVJamY0TF93cUFDQWNQQ3BXMkFYOUQzVHVaaHZlNlFvTG1GMkFiX0lMWjNmb3pTS3JFMWNrV0w3QUtOOTQxTmtRUGlZX2RIS1owUndBV0tzLVpIS3FmV19RTDlJcEppUnZpMWh6WE9LVXoyQWc4Yl9LSWFz?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T08:12+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -3073,34 +3059,19 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-01T04:54+01:00",
+   "ronde": "2027-01-01T06:01+01:00",
+   "tekst": "Iran bestookt door VS geëscorteerde olietanker bij Oman met raketten; IRGC verklaart 'Wij zijn de baas van Hormuz'",
+   "bron": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRXVudFBBbHVhZTZSR2laeHo5SkVlMERLbm9FN0FmY0VPQUZaejNsYVczblRiUV9DRUNqTjM1STNkd3JFZ29aRmF6QTNqM0ppNEV3R2QzLU1rY05wcW1RWXlLWHhfTlJhYW9mWFluemI2ZXRaNjBIMXZ4bllEVXF1Z1R0MVZyZmN6cE1lZUVuS0l4TVZVZU9QWXFZTDgwMkg2U0x6c0gzbDZFN0JKak81OGc2MHZpUThaNHJkemZrYWFnM1JMQ2dIN2NqV3J2Sm1PSHBqWFFLV2o3aVZJdzZScFgyZ3VaTEZ4SDZ0ZExtd25MSUNOanRDb2s1U1M3dERDS1VB0gGIAkFVX3lxTE5tRTc0ejY2ejd1NE5xcFFVbmxWT3BYQXBUcDljaUtldjFTeEFSNjJva3kxQjVIVnYwcHR1YWduek1DbnRvQ0tVc3JLUWhqV003cUJHZ1llS2N0Wjh5NV9fbHdPcWRnUUh6RlFCc2U5N0xQeXhEeW1xYjlnX0tXSzRVSnNuWVo5ZWFmZTVHSzctQlhFOGhkOTNqTEJ6SEtlTXh1SlJvczlWSlcxQXFUOG9Ta0FoVF9HUzBaWWFXVXFUZTVrbDQtTDltaThxcmxnN3VLdWJ3MXhzWEpiOTFRMjE2b0NENkNyQWNxYUx4d1NsQnlTN3kxODdRczdQMzltWU9Id0pYRmdBOA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T05:31+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Olie levert winst in doordat handelaren Oman-Iran gesprekken afwegen",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkRDMFpXeE42Qm9QVHJRRG9GYkVKMm44QnBJZmVLUHZXZXRkWUI0VUQ2ZUEwX1BXVm9FYjZtMk5hTVhHdWlBZ2twN2tFN21xaUg0NGpxTG90dEQ1ZlhfNnJhZkc2NURoVVJXVTVjOXVkV0FZZWQ4WTQ1TTVpZE5RMVV0bG55Zw?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true
-  },
-  {
-   "t": "2026-12-25T05:57+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Trump vernieuwt aanval op OPEC voorafgaand aan productieoverleg van de groep",
-   "bron": "Yeni Safak English",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Nkem4zVjlKMDZfc2RxbWtpcEVYRF9vUkl2cG1mZXZXY1dNRnRNRjVJamY0TF93cUFDQWNQQ3BXMkFYOUQzVHVaaHZlNlFvTG1GMkFiX0lMWjNmb3pTS3JFMWNrV0w3QUtOOTQxTmtRUGlZX2RIS1owUndBV0tzLVpIS3FmV19RTDlJcEppUnZpMWh6WE9LVXoyQWc4Yl9LSWFz?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T08:12+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -7274,6 +7245,16 @@
    "bull": true,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2027-01-01T04:54+01:00",
+   "ronde": "2027-01-01T06:01+01:00",
+   "tekst": "Iran bestookt door VS geëscorteerde olietanker bij Oman met raketten; IRGC verklaart 'Wij zijn de baas van Hormuz'",
+   "bron": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRXVudFBBbHVhZTZSR2laeHo5SkVlMERLbm9FN0FmY0VPQUZaejNsYVczblRiUV9DRUNqTjM1STNkd3JFZ29aRmF6QTNqM0ppNEV3R2QzLU1rY05wcW1RWXlLWHhfTlJhYW9mWFluemI2ZXRaNjBIMXZ4bllEVXF1Z1R0MVZyZmN6cE1lZUVuS0l4TVZVZU9QWXFZTDgwMkg2U0x6c0gzbDZFN0JKak81OGc2MHZpUThaNHJkemZrYWFnM1JMQ2dIN2NqV3J2Sm1PSHBqWFFLV2o3aVZJdzZScFgyZ3VaTEZ4SDZ0ZExtd25MSUNOanRDb2s1U1M3dERDS1VB0gGIAkFVX3lxTE5tRTc0ejY2ejd1NE5xcFFVbmxWT3BYQXBUcDljaUtldjFTeEFSNjJva3kxQjVIVnYwcHR1YWduek1DbnRvQ0tVc3JLUWhqV003cUJHZ1llS2N0Wjh5NV9fbHdPcWRnUUh6RlFCc2U5N0xQeXhEeW1xYjlnX0tXSzRVSnNuWVo5ZWFmZTVHSzctQlhFOGhkOTNqTEJ6SEtlTXh1SlJvczlWSlcxQXFUOG9Ta0FoVF9HUzBaWWFXVXFUZTVrbDQtTDltaThxcmxnN3VLdWJ3MXhzWEpiOTFRMjE2b0NENkNyQWNxYUx4d1NsQnlTN3kxODdRczdQMzltWU9Id0pYRmdBOA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -16679,6 +16660,21 @@
    "nl": "Sensex valt 350 ptn, Nifty onder 25.200: Stijgende olieprijzen behoren tot de belangrijkste factoren achter marktdaling",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Attack on oil tanker in Strait of Hormuz: 2 Indians missing": {
+   "nl": "Aanval op olietanker in Straat van Hormuz: 2 Indiërs vermist",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran Rains Missile On US-Escorted Oil Tanker Near Oman; IRGC Declares 'We're The Boss Of Hormuz'": {
+   "nl": "Iran bestookt door VS geëscorteerde olietanker bij Oman met raketten; IRGC verklaart 'Wij zijn de baas van Hormuz'",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Crude surge casts shadow over Dalal Street's 2027 debut; Nifty pares early losses": {
+   "nl": "Stijging ruwe olie werpt schaduw over debuut Dalal Street in 2027; Nifty snoeit vroege verliezen",
+   "r": "neerwaarts",
+   "breaking": false
   }
  },
  "dagen": {
@@ -16733,9 +16729,9 @@
    "wti": 80.64
   },
   "2027-01-01": {
-   "score": 70,
-   "brent": 90.26,
-   "wti": 80.64
+   "score": 71,
+   "brent": 90.33,
+   "wti": 80.87
   }
  }
 }
