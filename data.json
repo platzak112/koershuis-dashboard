@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:30+01:00",
+ "updated": "2027-01-01T22:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1071,6 +1071,12 @@
   },
   {
    "t": "2027-01-01T21:30+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T22:01+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -17375,6 +17381,16 @@
   "WisdomTree WTI Crude Oil | GB00B15KXV33 | A0KRKU": {
    "nl": "WisdomTree WTI Crude Oil | GB00B15KXV33 | A0KRKU",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Gov.-elect Deb Haaland promises to put New Mexico’s oil and gas wealth to work": {
+   "nl": "Gekozen gouverneur Deb Haaland belooft de olie- en gasrijkdom van New Mexico aan het werk te zetten",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oman’s oil output rises 13% in 11 months as crude price tops $114": {
+   "nl": "Oliesectie Oman stijgt met 13% in 11 maanden nu de ruwe olieprijs de $114 overschrijdt",
+   "r": "opwaarts",
    "breaking": false
   }
  },
