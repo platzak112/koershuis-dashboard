@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:00+01:00",
+ "updated": "2027-01-01T21:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1068,6 +1068,12 @@
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T21:30+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1672,7 +1678,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 74,
+  "score": 75,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
@@ -3131,21 +3137,19 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-01T21:07+01:00",
+   "ronde": "2027-01-01T21:30+01:00",
+   "tekst": "Brent crude olieprijs: $90.33 laatste slotkoers; VK trekt Iran-personeel terug",
+   "bron": "globaloilshock.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEdDajY2RmZMOGFhRDFQRFQ3NHRDU0tscFZZZl9RUW5LeHV2R0FfWUV0ZzFER0x2YUZFZnJQYTRXcFp6Sld4Q1AwMEtqcEdKbG9SSnp1WlhEMFpQRjR0RkdwN0prMDFFR1VLdFgtRVlVR0NrYjNyQUtUbjIxWTAxc0p2YVl2bV9yZm85RDdIaGdyV3JnRUhN?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T21:12+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Brent ruwe olieprijs: $90,80 vorig slot; Tanker geraakt bij Jubail",
-   "bron": "globaloilshock.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOclhUNXUxRThobnJ0MUEzY0dpbnNyNTktYm4zazk1U1BBYWZ2bEQtNUh0MjlVVEhjLWM1NTBmMXhYRlBlUXRpRGk1RUNtbUloNGpZc1EwZEtaQ040UWZYSlNKSmhhNXpsaUk2RnJQcWZwNGJtcmthN2VkTTlTLXBTd3N1SFFfT09zbVNFVzEyZXFjUGZ2WTc5ZGRFM00?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true
-  },
   {
    "t": "2026-12-26T01:08+01:00",
    "ronde": "2026-12-28T06:33+01:00",
@@ -7251,6 +7255,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWWGVmM3hfVHNDeUR3Uk5ZLU01VGc3ZWt5TFhOZldkOUF4NFpDMHBjc1NEMzhzT29QeXlJakw4Rkg5V0l0Z09sekNRZERxTlpNNE9HckZ5cl8zdzIyWnJqUUtqRUFRN1dreDVub0N0MHE?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2027-01-01T21:07+01:00",
+   "ronde": "2027-01-01T21:30+01:00",
+   "tekst": "Brent crude olieprijs: $90.33 laatste slotkoers; VK trekt Iran-personeel terug",
+   "bron": "globaloilshock.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEdDajY2RmZMOGFhRDFQRFQ3NHRDU0tscFZZZl9RUW5LeHV2R0FfWUV0ZzFER0x2YUZFZnJQYTRXcFp6Sld4Q1AwMEtqcEdKbG9SSnp1WlhEMFpQRjR0RkdwN0prMDFFR1VLdFgtRVlVR0NrYjNyQUtUbjIxWTAxc0p2YVl2bV9yZm85RDdIaGdyV3JnRUhN?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -17332,6 +17346,36 @@
    "nl": "OPEC+ stelt omstreden olieproductiebesluit uit nu oorlogen in Iran en Oekraïne vooruitzicht vertroebelen",
    "r": "neutraal",
    "breaking": true
+  },
+  "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff": {
+   "nl": "Brent crude olieprijs: $90.33 laatste slotkoers; VK trekt Iran-personeel terug",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies": {
+   "nl": "Olie-overzicht midweek: Brent keldert onder $85 door leveringszorgen, Amerikaanse strategische oliereserves bereiken laagste punt in 44 jaar, koersdoelen van analisten voor topbedrijven",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "WTI price at year end? | Prediction Markets": {
+   "nl": "WTI-prijs aan het einde van het jaar? | Voorspellingsmarkten",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "SG ETC Daily Short -2X WTI Oil Future (WTI2S.MI) Seasonal returns chart": {
+   "nl": "SG ETC Daily Short -2X WTI Oil Future (WTI2S.MI) Seizoensgebonden rendementstabel",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Damilare Asimiyu: 2027 Budget’s 1.9m Barrel Oil Production Target Is Overly Ambitious": {
+   "nl": "Damilare Asimiyu: Olieproductiedoelstelling van 1,9 miljoen vat in begroting 2027 is te optimistisch",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "WisdomTree WTI Crude Oil | GB00B15KXV33 | A0KRKU": {
+   "nl": "WisdomTree WTI Crude Oil | GB00B15KXV33 | A0KRKU",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -17386,7 +17430,7 @@
    "wti": 80.64
   },
   "2027-01-01": {
-   "score": 74,
+   "score": 75,
    "brent": 90.33,
    "wti": 80.87
   }
