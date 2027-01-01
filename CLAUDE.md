@@ -127,7 +127,7 @@ Op mobiel (onder 900px): "hetkoershuis." bovenaan in het midden van scherm 1 (sc
 De stijlgids staat in `stijlgids.pdf` (openbaar op de site, zonder link in het menu). De losse bestanden (PNG, SVG, PDF) staan in `huisstijl/`, met een downloadpagina. Niet aanpassen tenzij de gebruiker daar om vraagt.
 
 - Op het balkon van het pand staat "k." (met punt), overal waar het pand voorkomt.
-- Het pand is het logo en blijft altijd heel: geen uitsnedes. Enige uitzondering is de omslagfoto met alleen de daklijn.
+- Het pand is het logo en blijft altijd heel: geen uitsnedes. Enige uitzondering is de omslagfoto (X): alleen het dak met de bovenste ramen eronder, zonder naam en ondertekst.
 - De naam hetkoershuis. is 40% van de pandbreedte, ook in posters en reclame.
 - Crème is de standaard, groen de variant. Geen kaders, zegels of versieringen.
 - App- en tabblad-icoon: groene "k." op crème (`icoon-32.png`, `icoon-180.png`, `icoon-512.png`).
