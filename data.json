@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:00+01:00",
+ "updated": "2027-01-01T19:31+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1041,6 +1041,12 @@
   },
   {
    "t": "2027-01-01T19:00+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T19:31+01:00",
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
@@ -7207,6 +7213,15 @@
    "keus6": true
   },
   {
+   "t": "2027-01-01T15:24+01:00",
+   "ronde": "2027-01-01T19:31+01:00",
+   "tekst": "Olie raakt niveaus van voor de oorlog door stijgend aanbod in het Midden-Oosten",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0x2dW5mVTB6dmR1TU9yVGVfaGxUdHlBTU83NG1fVmVlaThzczFFSXJRb2l6MDJrOFc4bXJXWFNzRklySEg5eUp4bXBtbXRnUjk4NzV6THJWdUhiWkJfX3N1b0tLRU5DeHpfSUxzc09rY2dQeFU0ek16SDJObmpYYzZXY2VCMTdNdmg1N3A1VQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
    "t": "2027-01-01T15:59+01:00",
    "ronde": "2027-01-01T16:31+01:00",
    "tekst": "Iraanse president zegt dat olieverkoop is gestopt nu de rial voorbij de 3 miljoen per dollar daalt",
@@ -7235,6 +7250,15 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-01T19:15+01:00",
+   "ronde": "2027-01-01T19:31+01:00",
+   "tekst": "Brent-olie stijgt 7,1% en sluit op $90,33 te midden van spanningen tussen de VS en Iran",
+   "bron": "International Business Times",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWWGVmM3hfVHNDeUR3Uk5ZLU01VGc3ZWt5TFhOZldkOUF4NFpDMHBjc1NEMzhzT29QeXlJakw4Rkg5V0l0Z09sekNRZERxTlpNNE9HckZ5cl8zdzIyWnJqUUtqRUFRN1dreDVub0N0MHE?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -17244,6 +17268,31 @@
   "MCX to launch Crude Oil Lite futures for smaller businesses on Jan 18": {
    "nl": "MCX lanceert Crude Oil Lite-futures voor kleinere bedrijven op 18 januari",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Brent crude rises 7.1% to close at $90.33 amid US-Iran tensions": {
+   "nl": "Brent-olie stijgt 7,1% en sluit op $90,33 te midden van spanningen tussen de VS en Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Supply disruption concerns support Brent crude sentiment with geopolitical uncertainty shaping oil markets": {
+   "nl": "Zorgen over verstoring van het aanbod ondersteunen het sentiment rond Brent-olie doordat geopolitieke onzekerheid de oliemarkten vormgeeft",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "He Sells His Ranch at 65 but Keeps the Oil Rights. Crude Jumps 40%, the Royalties Pour In, and Social Security Treats Him Like He's Broke": {
+   "nl": "Hij verkoopt zijn ranch op zijn 65e maar behoudt de olierechten. Ruwe olie springt 40%, de royalty's stromen binnen en de Sociale Zekerheid behandelt hem alsof hij blut is",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Touches Pre-War Levels on Rising Middle East Supply": {
+   "nl": "Olie raakt niveaus van voor de oorlog door stijgend aanbod in het Midden-Oosten",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "If Brent crude avg $90/barrel in FY27, India's current account deficit may widen to 1.3% of GDP: Report": {
+   "nl": "Als Brent-olie gemiddeld $90/vat is in FY27, kan het huidige rekeningtekort van India oplopen tot 1,3% van het bbp: Rapport",
+   "r": "neerwaarts",
    "breaking": false
   }
  },
