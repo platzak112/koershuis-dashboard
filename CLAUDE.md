@@ -117,7 +117,8 @@ Op mobiel (onder 900px): "hetkoershuis." bovenaan in het midden van scherm 1 (sc
 
 ## Overig
 
-- Tabbladtitels: "Het Koershuis - alle koersen onder één dak" en "Het Koershuis - marktmonitor olie/goud/bitcoin", met vaste spaties (`&nbsp;-&nbsp;`) rond het streepje: met gewone spaties laat Safari "Het Koershuis" weg in het tabblad.
+- Tabbladtitels beginnen met "Het Koershuis - " en daarna de zoekwoorden (start: "alle koersen..." zie `index.html`; dashboards: "olieprijs vandaag...", "goudprijs vandaag...", "bitcoin koers vandaag..."), met vaste spaties (`&nbsp;-&nbsp;`) rond het streepje: met gewone spaties laat Safari "Het Koershuis" weg in het tabblad.
+- **SEO**: elke pagina heeft een eigen beschrijving, canonical, Open Graph/Twitter-gegevens (afbeelding `deel.png`, 1200×630), JSON-LD en een onzichtbare `h1` (`.alleen-lezer`). Daarnaast `robots.txt` en `sitemap.xml`. Nieuwe openbare pagina: in de sitemap; test- en kladpagina's: `noindex`.
 - Lettertype: Wix Madefor Text, broodtekst gewicht 450, vet maximaal 700.
 - Tijden altijd in Nederlandse tijd (Europe/Amsterdam, met zomer- en wintertijd).
 - Bij `data.js` een cache-buster in de URL (`?t=`), en de pagina's hebben meta-tags tegen cachen.
