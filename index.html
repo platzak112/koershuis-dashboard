@@ -130,10 +130,10 @@ header{position:relative}header .merk{display:block;width:100%;text-align:center
 header{z-index:30}
 .menu-wrap{position:absolute;top:-3px;left:0;z-index:40}
 .menu-knop{display:flex;align-items:center;width:40px;height:32px;padding:0;cursor:pointer;border:0;background:transparent;color:var(--text);-webkit-tap-highlight-color:transparent}
-.menu{position:absolute;top:40px;left:0;display:grid;gap:6px;width:230px;padding:14px 22px 20px;border-radius:14px;border:1px solid var(--line);background:var(--panel);box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.menu{position:absolute;top:40px;left:0;display:grid;gap:6px;width:calc(100vw - 32px);padding:18px 16px;border-radius:14px;border:1px solid var(--line);background:var(--panel);box-shadow:0 12px 30px rgba(0,0,0,.28)}
 .menu[hidden]{display:none}
-.menu-titel{display:block;padding:0 0 2px;color:var(--text);font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
-.menu a{display:block;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-weight:700}
+.menu-titel{display:block;padding:0 0 8px 15px;color:var(--text);font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.menu a{display:block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-weight:700}
 .menu a:hover{color:var(--text);border-color:var(--muted)}
 .menu a[aria-current="page"]{background:#315fbb;border-color:#4778d5;color:#fff}
 :root[data-theme="light"] .menu a[aria-current="page"]{background:#1C4F3C;border-color:#1C4F3C;color:#FFEADB}
