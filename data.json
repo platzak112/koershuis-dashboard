@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:00+01:00",
+ "updated": "2027-01-02T00:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1107,6 +1107,12 @@
   },
   {
    "t": "2027-01-02T00:00+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T00:30+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -17555,6 +17561,11 @@
    "nl": "Olieprijzen springen 5% nu ruwe olie afstevent op grootste stijging in vijf jaar",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Diesel to go down, gas up": {
+   "nl": "Diesel wordt goedkoper, benzine duurder",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
