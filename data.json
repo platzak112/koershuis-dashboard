@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:06+01:00",
+ "updated": "2027-01-01T10:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -930,6 +930,12 @@
    "score": 71,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T10:30+01:00",
+   "score": 72,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1534,7 +1540,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 71,
+  "score": 72,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
@@ -3049,6 +3055,16 @@
    "tekst": "Iran bestookt door VS geëscorteerde olietanker bij Oman met raketten; IRGC verklaart 'Wij zijn de baas van Hormuz'",
    "bron": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRXVudFBBbHVhZTZSR2laeHo5SkVlMERLbm9FN0FmY0VPQUZaejNsYVczblRiUV9DRUNqTjM1STNkd3JFZ29aRmF6QTNqM0ppNEV3R2QzLU1rY05wcW1RWXlLWHhfTlJhYW9mWFluemI2ZXRaNjBIMXZ4bllEVXF1Z1R0MVZyZmN6cE1lZUVuS0l4TVZVZU9QWXFZTDgwMkg2U0x6c0gzbDZFN0JKak81OGc2MHZpUThaNHJkemZrYWFnM1JMQ2dIN2NqV3J2Sm1PSHBqWFFLV2o3aVZJdzZScFgyZ3VaTEZ4SDZ0ZExtd25MSUNOanRDb2s1U1M3dERDS1VB0gGIAkFVX3lxTE5tRTc0ejY2ejd1NE5xcFFVbmxWT3BYQXBUcDljaUtldjFTeEFSNjJva3kxQjVIVnYwcHR1YWduek1DbnRvQ0tVc3JLUWhqV003cUJHZ1llS2N0Wjh5NV9fbHdPcWRnUUh6RlFCc2U5N0xQeXhEeW1xYjlnX0tXSzRVSnNuWVo5ZWFmZTVHSzctQlhFOGhkOTNqTEJ6SEtlTXh1SlJvczlWSlcxQXFUOG9Ta0FoVF9HUzBaWWFXVXFUZTVrbDQtTDltaThxcmxnN3VLdWJ3MXhzWEpiOTFRMjE2b0NENkNyQWNxYUx4d1NsQnlTN3kxODdRczdQMzltWU9Id0pYRmdBOA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-01T10:25+01:00",
+   "ronde": "2027-01-01T10:30+01:00",
+   "tekst": "Iran zegt dat 2 olieanalytische tankers in brand zijn gevlogen na het raken van een zeemijn in de Straat van Hormuz",
+   "bron": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1VZeEI4RW9jSmZqWDBENnVGNnNNT2NEMjRYd2JjanV3VFo3aW5qNTA1V0lzMGRsVlU2NkRrczBOZ0h2Rmc0cHNrOXFqT1lnajFDcndWWl83Y0NDYVJoT1FSUldCZDNsbXJILWdzaXBMbEFUQXRRaU8wUGMteEE4Z0dhbTZ1OWp5bl9SQWo3X0FPQmVPYkxHOXhjcDRkU0pndF95UUtvUV80eVRhUWNtM1FGRVFDZ2pOTUhDUWpKY2d5SUot?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -7136,6 +7152,16 @@
    "breaking": true
   },
   {
+   "t": "2027-01-01T04:06+01:00",
+   "ronde": "2027-01-01T10:30+01:00",
+   "tekst": "Iran beweert dat 7 olietankers mijnen hebben geraakt in de Straat van Hormuz",
+   "bron": "Energy Update",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzk0VFJHTDlHNjQ0dVcySlFpSFhmcWVzMlMxTFVCNHEwRzQzdHFGRnVPUlJnOWR3SDdDVlRaUFkwODlPd093TFNhVXdPY29vLUk4VjUzclAtc0lBY1M5Qko4UUlsY19tWjRWekpPN1ZQSTA0MS1ITzl6NWxLZ01QVklpbGlrekdrbnJRaTV3T0RicURFRVE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2027-01-01T04:51+01:00",
    "ronde": "2027-01-01T05:00+01:00",
    "tekst": "Twee Indiase zeevarenden vermist na aanval op olietanker bij Straat van Hormuz",
@@ -7213,6 +7239,25 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTJjYUNYRFI4OUU0QW9PM2pIbW9DMU1VcWw1TEpTRU42cFV3Z0tCRjM2dGZOTEt5Sjg4RW54WjN1M1FJVWZqYWNveWVjemZxVWR5clFjMXpTb0NDdzBrSlhRZWNGQUM4LUc4ZGVpcWpLTHJ2UDJwalRjMTVNYTZ4Y1E1RHpENVVa?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2027-01-01T10:24+01:00",
+   "ronde": "2027-01-01T10:30+01:00",
+   "tekst": "Olieprijzen stijgen 7% op de eerste dag van 2027",
+   "bron": "Mehr News Agency",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3BNRE4xLWVISnlZc3ZITG0xdEl4TlpVMVlOY2UtVnNlQU9La1pjYnlwNVY1RUtwcDg2akRtYXRqVGhlaWZEVDZ5eFV5TmtPbWpTT1BfeW5uV2Z4NWVhNWptM0xWcEc2SHZpTjJxc2NpSU11M3ZNV2Q5SGVkWTFsWDg3Z2I?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-01T10:25+01:00",
+   "ronde": "2027-01-01T10:30+01:00",
+   "tekst": "Iran zegt dat 2 olieanalytische tankers in brand zijn gevlogen na het raken van een zeemijn in de Straat van Hormuz",
+   "bron": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1VZeEI4RW9jSmZqWDBENnVGNnNNT2NEMjRYd2JjanV3VFo3aW5qNTA1V0lzMGRsVlU2NkRrczBOZ0h2Rmc0cHNrOXFqT1lnajFDcndWWl83Y0NDYVJoT1FSUldCZDNsbXJILWdzaXBMbEFUQXRRaU8wUGMteEE4Z0dhbTZ1OWp5bl9SQWo3X0FPQmVPYkxHOXhjcDRkU0pndF95UUtvUV80eVRhUWNtM1FGRVFDZ2pOTUhDUWpKY2d5SUot?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -16838,6 +16883,41 @@
    "nl": "Parlementsleden zetten vraagtekens bij belastingvoordelen en buitenlandse arbitrage in overeenkomst met OPEC Fund",
    "r": "neutraal",
    "breaking": false
+  },
+  "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz": {
+   "nl": "Iran zegt dat 2 olieanalytische tankers in brand zijn gevlogen na het raken van een zeemijn in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices rise 7% on the first day of 2027": {
+   "nl": "Olieprijzen stijgen 7% op de eerste dag van 2027",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Brent crude price consolidates amid mixed momentum and overbought signals": {
+   "nl": "Brent-olieprijs consolideert te midden van gemengd momentum en overbought-signalen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Saudi Oil: 131,000 Extra Barrels a Day Would Offset the Brent Forecast Cut": {
+   "nl": "Saoedische olie: 131.000 extra vaten per dag zouden de neerwaartse bijstelling van de Brent-prognose compenseren",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread": {
+   "nl": "Olie, koper en obligatierentevoeten stijgen scherp bij de start van het nieuwe jaar naarmate door Trump gedreven inflatieangsten zich verspreiden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "U.S. Exports to Thailand of Crude Oil (Thousand Barrels)": {
+   "nl": "Amerikaanse export van ruwe olie naar Thailand (in duizenden vaten)",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran Claims 7 Oil Tankers Struck Mines in Strait of Hormuz": {
+   "nl": "Iran beweert dat 7 olietankers mijnen hebben geraakt in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -16892,7 +16972,7 @@
    "wti": 80.64
   },
   "2027-01-01": {
-   "score": 71,
+   "score": 72,
    "brent": 90.33,
    "wti": 80.87
   }
