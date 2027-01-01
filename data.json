@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:30+01:00",
+ "updated": "2027-01-01T09:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -909,6 +909,12 @@
   },
   {
    "t": "2027-01-01T08:30+01:00",
+   "score": 71,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T09:00+01:00",
    "score": 71,
    "brent": 90.33,
    "wti": 80.87
@@ -3089,18 +3095,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T08:39+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Scott Bessent betwist Iraanse bewering dat tankers mijnen hebben geraakt - United States Brent Oil Fund, LP ETV (ARCA:B",
-   "bron": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMzB3VThzTFJadmlSYzNFdU9BR01rMEpLT0dCVGF1WU93V0RUc2ZfaWRHWmtVX3VBLWFwQ3M1M21VcWJNRjJCNHZUS2Jlb1o5WDNEeWFDcjExZXJpNkt4Wk8zM3k0dzFaSnlMQ3g4SmhqT0wwbTdPUjFlZDd5ckhSR0g1azdhY3Z0OHJ6Rm5hWWlYN3lJVzNKSkhVRG5ZNFhqVlJVUkdxWFhvbTVBWklvUWhQdW5IclRtcnRuUEhfMVd3WENNejR2cTNpTk9yUQ?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true
-  },
   {
    "t": "2026-12-25T09:06+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -7327,6 +7321,15 @@
    "bull": false,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2027-01-01T08:16+01:00",
+   "ronde": "2027-01-01T09:00+01:00",
+   "tekst": "Olie springt 7% naar $90 nu Trump nieuwe aanvallen op Iran overweegt",
+   "bron": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTJjYUNYRFI4OUU0QW9PM2pIbW9DMU1VcWw1TEpTRU42cFV3Z0tCRjM2dGZOTEt5Sjg4RW54WjN1M1FJVWZqYWNveWVjemZxVWR5clFjMXpTb0NDdzBrSlhRZWNGQUM4LUc4ZGVpcWpLTHJ2UDJwalRjMTVNYTZ4Y1E1RHpENVVa?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -16877,6 +16880,26 @@
    "nl": "De goedkope onderdelen achter het 'zeer grove' dronenprogramma van Cuba",
    "r": "neutraal",
    "breaking": false
+  },
+  "Brent posts biggest annual gain in five years as Iran looms over 2027": {
+   "nl": "Brent noteert grootste jaarlijkse stijging in vijf jaar nu Iran op de loer ligt voor 2027",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Jumps 7% to $90 as Trump Weighs New Strikes on Iran": {
+   "nl": "Olie springt 7% naar $90 nu Trump nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "3 Energy Stocks Investors Are Finding Through Oil And LNG Supply Risk": {
+   "nl": "3 aandeelhouders in de energsector vinden die investeren via olie- en LNG-leveringsrisico's",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Tanker Attacked In Hormuz, 3 Crew Members Including 2 Indian Seafarers Missing; Search Underway": {
+   "nl": "Olietanker aangevallen in Straat van Hormuz, 3 bemanningseleden waaronder 2 Indiase zeevarenden vermist; zoektocht gaande",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
