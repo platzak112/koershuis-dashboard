@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:30+01:00",
+ "updated": "2027-01-01T13:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -960,6 +960,12 @@
    "score": 72,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T13:00+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1564,39 +1570,13 @@
   "wti": 0.0
  },
  "last": {
-  "score": 72,
+  "score": 73,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-25T12:35+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "VS dringt aan op meer verkeer in Hormuz tijdens industriebijeenkomst, aldus bronnen",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0tDM1dMeHI1QkRYNkRFYWxHdTdtRVc4cVo1VzRoZURkLU1tamZEOFcwSmh6THpaVHZGOHc2S0ZmX0x6LXF5MG1tOFVOR2F3YmJORHA1NnRfS1BDYU9yNzNmejN2WmxzY1dVcEN2TjhVLWY2elBqQnliZVpfcDE0ZDQ4WkJvSUtrMHBQUFVBblR6dzlBRkdKS0FzVWNHanAxaWc?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": false,
-   "keus6": true
-  },
-  {
-   "t": "2026-12-25T12:52+01:00",
-   "ronde": "2026-12-27T20:17+01:00",
-   "tekst": "Qatar brengt LNG-tankers naar Hormuz ondanks vertraging van scheepvaart",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVFmSDFRemJEREhkQVBYZzN6VUhYeEh3QUUtY1A0VVQzcS12RVhDb2pXYnp1dVMwdnFOVEhiVUw4QUVIalhLc1pQeXl4em5RTTJ1NHlfbnFtQlByTUtPc0xra0gxbUhjd0MxRGxSS25KejdoN1R4Y3JsRm9FRnhqSGQ2Tnhyc3Nsc21YNFdiRC1SOUpXa2c0Ug?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T14:01+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -3089,35 +3069,19 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-01T12:35+01:00",
+   "ronde": "2027-01-01T13:00+01:00",
+   "tekst": "Kwestie van grote zorg: India veroordeelt aanval op olietanker nabij de Straat van Hormuz",
+   "bron": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzNfcVlXTmdwRzQtcUhROVhsZUpmWnFvRG1zQmdHb2pOX2dmSHp3TTRVMzR2VlBzUEpCal9SSkdvdlc0Nnc2b3RPNFg2dF9EM1BqMV81djUzRHpKdVVJd3RhX1dTRTA3U2FtZjloREdxS2Z3MlFWWWU3NEV2N3I2SzgzMkpTTU9sd0oxNk1MaUwxWUdWcXI5R1YzaWZtODRVQ2VIREdSejh3S1BqLVNtZ0V1OGVyaTV5bXJyUGNiSklJcWtXTEhKTlIyZzjSAdIBQVVfeXFMTXR5ZXhzT0p5aFJiM3dPS3ktdTlSdG1aN1RHRHdJWm1zeUxxV01QN2hDa292X3JvODlkX1BhTmxtd2RodnVnSzlyVG9hbFVNM05hckJOZlFIZWRNR2s1S0duR3ZQVTE3eGsyN3Fib1g5bnQtMEgzWFY4TF9sdUxZeGdqRkZDWHNrTWZWMWVwblNpTG14Z1h1TUFYQnlRRE5HME1Dbjg3Wm1YRTkwckdCMk4zUndDUVE4N3g4SGhHb2RIbjVxYi1ZNUVHTGxYS2hBYkh3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T12:35+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "VS dringt aan op meer verkeer in Hormuz tijdens industriebijeenkomst, aldus bronnen",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0tDM1dMeHI1QkRYNkRFYWxHdTdtRVc4cVo1VzRoZURkLU1tamZEOFcwSmh6THpaVHZGOHc2S0ZmX0x6LXF5MG1tOFVOR2F3YmJORHA1NnRfS1BDYU9yNzNmejN2WmxzY1dVcEN2TjhVLWY2elBqQnliZVpfcDE0ZDQ4WkJvSUtrMHBQUFVBblR6dzlBRkdKS0FzVWNHanAxaWc?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": false,
-   "keus6": true
-  },
-  {
-   "t": "2026-12-25T12:52+01:00",
-   "ronde": "2026-12-27T20:17+01:00",
-   "tekst": "Qatar brengt LNG-tankers naar Hormuz ondanks vertraging van scheepvaart",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVFmSDFRemJEREhkQVBYZzN6VUhYeEh3QUUtY1A0VVQzcS12RVhDb2pXYnp1dVMwdnFOVEhiVUw4QUVIalhLc1pQeXl4em5RTTJ1NHlfbnFtQlByTUtPc0xra0gxbUhjd0MxRGxSS25KejdoN1R4Y3JsRm9FRnhqSGQ2Tnhyc3Nsc21YNFdiRC1SOUpXa2c0Ug?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T13:04+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -6774,6 +6738,16 @@
    "breaking": true
   },
   {
+   "t": "2026-12-31T13:56+01:00",
+   "ronde": "2027-01-01T13:00+01:00",
+   "tekst": "HET JAAR POSITIEF AFSLUITEN – Weekgemiddelde van ruwe olieproductie bereikt historisch hoogtepunt, aldus EIA",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0FPbjhFUlcyZExEVnZoVV9CbUpwb2luS2p5czc2Ymx0aWJ3UlNFcDJVV1Q4Q0pxendyWmh4dC1UQ2VUVlN1aWpieFFBODVxSmNjQ2RqcTFYMDBvTThDOURIeERfdlB0ZE1ScTh3QXNhSl9RXzYzOURRem9FS25fMnE1VGtYcXZRazNjenNZaFZsUTBCR1VJRjZ3c3pnUGV1dm84SlgwWk9KRHBpN1N5RHNyU2E1TkJtSlR6dWtSQlRzVEU?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2026-12-31T14:55+01:00",
    "ronde": "2026-12-31T15:00+01:00",
    "tekst": "Olie stijgt nu het risico op een nieuwe Iraanse aanval terugkeert naar de markten",
@@ -7292,6 +7266,16 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmNxNWlvQlM2eGhPVEJ1dk9rYUdvVjhCRXRKLUlWTVZjTllFSHZIcGNhdHlHN1B4YlB0Qm1HclZ3TVRpbmN6a0NBdTh5SU1Bb0UxRW9xaHNoVDZBMENoVUhkUm1vUGcyUDhPWmx1LUVjNWZNeEZhSGlGVTROWjdvWTRlSXI1ZnhDcWZXc19sWlpFQWpZdU1hVUJqcERmRHVOVEVoaXR1dXJfUQ?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2027-01-01T12:35+01:00",
+   "ronde": "2027-01-01T13:00+01:00",
+   "tekst": "Kwestie van grote zorg: India veroordeelt aanval op olietanker nabij de Straat van Hormuz",
+   "bron": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzNfcVlXTmdwRzQtcUhROVhsZUpmWnFvRG1zQmdHb2pOX2dmSHp3TTRVMzR2VlBzUEpCal9SSkdvdlc0Nnc2b3RPNFg2dF9EM1BqMV81djUzRHpKdVVJd3RhX1dTRTA3U2FtZjloREdxS2Z3MlFWWWU3NEV2N3I2SzgzMkpTTU9sd0oxNk1MaUwxWUdWcXI5R1YzaWZtODRVQ2VIREdSejh3S1BqLVNtZ0V1OGVyaTV5bXJyUGNiSklJcWtXTEhKTlIyZzjSAdIBQVVfeXFMTXR5ZXhzT0p5aFJiM3dPS3ktdTlSdG1aN1RHRHdJWm1zeUxxV01QN2hDa292X3JvODlkX1BhTmxtd2RodnVnSzlyVG9hbFVNM05hckJOZlFIZWRNR2s1S0duR3ZQVTE3eGsyN3Fib1g5bnQtMEgzWFY4TF9sdUxZeGdqRkZDWHNrTWZWMWVwblNpTG14Z1h1TUFYQnlRRE5HME1Dbjg3Wm1YRTkwckdCMk4zUndDUVE4N3g4SGhHb2RIbjVxYi1ZNUVHTGxYS2hBYkh3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -17027,6 +17011,31 @@
    "nl": "Brandstofkosten in India blijven hoog ondanks daling Brent-olie van 35% vanaf piek in oktober",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "Global oil price swings raise uncertainty ahead of January EPRA fuel review": {
+   "nl": "Wereldwijde olieprijsschommelingen zorgen voor onzekerheid voorafgaand aan de EPRA-brandstofherziening in januari",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Matter of deep concern: India condemns attack on oil tanker near Strait of Hormuz": {
+   "nl": "Kwestie van grote zorg: India veroordeelt aanval op olietanker nabij de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Indian shares end the week little changed; oil, Fed dent risk appetite": {
+   "nl": "Indiase aandelen sluiten de week weinig veranderd; olie en Fed drukken risicobereidheid",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Rupee starts 2027 on the defensive, slips on oil and dollar worries": {
+   "nl": "Roepie begint 2027 in de verdediging, zakt weg door zorgen over olie en dollar",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "ENDING THE YEAR ON A HIGH – Week Average of Crude Oil Field Production Hits Record High, EIA Says": {
+   "nl": "HET JAAR POSITIEF AFSLUITEN – Weekgemiddelde van ruwe olieproductie bereikt historisch hoogtepunt, aldus EIA",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -17081,7 +17090,7 @@
    "wti": 80.64
   },
   "2027-01-01": {
-   "score": 72,
+   "score": 73,
    "brent": 90.33,
    "wti": 80.87
   }
