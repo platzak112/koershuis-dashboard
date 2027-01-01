@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:30+01:00",
+ "updated": "2027-01-01T14:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -969,6 +969,12 @@
   },
   {
    "t": "2027-01-01T13:30+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T14:00+01:00",
    "score": 73,
    "brent": 90.33,
    "wti": 80.87
@@ -6993,6 +6999,15 @@
    "keus6": true
   },
   {
+   "t": "2026-12-31T18:57+01:00",
+   "ronde": "2027-01-01T14:00+01:00",
+   "tekst": "Banken verhogen olieprijsprognoses vanwege aanhoudende verstoringen in de Golf",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkJCUnJ0UGhBRDNCcWRtN1QzR2h5eEl4TEoxWGVaaVowMXA5NWxtM19jYnA5OUtYanNlZTloLUM2VFZTenhiazU5M1VjWU1vM2JXVTM4bUd6NG9FMnlQMWlDRVpWalJIQTY0V2c0QS1KeWdtQVFHa184aW56NEdGMWdPNi1kLUM5eW1YU0xJLU83ZkFWd1E?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
    "t": "2026-12-31T18:59+01:00",
    "ronde": "2027-01-01T06:31+01:00",
    "tekst": "Olie levert winst in doordat handelaren Oman-Iran gesprekken afwegen",
@@ -7008,6 +7023,15 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
    "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2026-12-31T19:35+01:00",
+   "ronde": "2027-01-01T14:00+01:00",
+   "tekst": "Internationale olieprijzen stijgen bijna 6% uit angst voor hernieuwd Amerikaans-Iraans conflict... Trump zegt \"nog geen besluit\"",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54bjNJVEtFZEVxRW5jckJHdTdBcUdtRDNrbWk0cTNTNWNpTnFsRGpSdWdtRFQ5c0xGX2NkY1hFOXJ5Q0lZbGtjc0RKeEhCQTU4cDg5QXpPLUp3UzJRVDJYaWMydE51UTF6a3VvOERnaEVTTDhxVXc?oc=5",
+   "bull": true,
    "breaking": true
   },
   {
@@ -7270,6 +7294,16 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-01T13:34+01:00",
+   "ronde": "2027-01-01T14:00+01:00",
+   "tekst": "IRGC zegt dat twee olietankers op zeemijnen zijn gelopen en vlam vatten bij Hormuz: 5 media vergeleken",
+   "bron": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ00wZDZWRTZra3hkNkNaeXhmUi1WUlYyOVhGUTRZOEU0UkdEd0VsbVgyejBqYTdHZkRYTlVIc1h6b3dtQW9reTN2NlQ4U29UZlNOOGowZ0ZIMzZjazJRSzRUMmc3cC12TGVPcW9zX1NZV2hfMlJhS0pDRE9KeXloRi1CdFdWNHBCNE9RY25wM05YbjdLb1dla09ibHVHMGo4RW9PUWFHSFVRc1Y2dnRQRlByWHM3X3Z3RUM5V05pSl8zSHhhQ0lvRVdhbENiMUh5Tjhz?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   }
  ],
  "interp": {
@@ -17059,6 +17093,41 @@
   "Four oil tankers explode near Strait of Hormuz: IRGC": {
    "nl": "Vier olietankers geëxplodeerd nabij Straat van Hormuz: IRGC",
    "r": "opwaarts",
+   "breaking": true
+  },
+  "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared": {
+   "nl": "IRGC zegt dat twee olietankers op zeemijnen zijn gelopen en vlam vatten bij Hormuz: 5 media vergeleken",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Forget Oil Stocks: This ETF Made Thousands of Percent From Tanker Shipping Costs": {
+   "nl": "Vergeet olie-aandelen: Deze ETF maakte duizenden procenten winst op tankertransportkosten",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Enters 2027 After Massive Year-End Rally – WTI Gains 41% and Brent 48% in 2026": {
+   "nl": "Olie gaat 2027 in na massale eindejaarsrally – WTI stijgt met 41% en Brent met 48% in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "UKMTO Reports Tanker Hit by Unknown Projectile Near Oman -": {
+   "nl": "UKMTO meldt dat tanker is geraakt door onbekend projectiel in de buurt van Oman -",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "International Oil Prices Surge Nearly 6% on Fears of Renewed US-Iran Conflict…Trump Says \"No Decision Yet\"": {
+   "nl": "Internationale olieprijzen stijgen bijna 6% uit angst voor hernieuwd Amerikaans-Iraans conflict... Trump zegt \"nog geen besluit\"",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again": {
+   "nl": "Amerikaanse obligaties dalen doordat olie stijgt op rapport dat Trump Iran opnieuw kan aanvallen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Brazos County officials discuss the latest on crude oil fire, explosion": {
+   "nl": "Functionarissen in Brazos County bespreken de laatste stand van zaken rond brand en explosie bij ruwe olie",
+   "r": "neutraal",
    "breaking": true
   }
  },
