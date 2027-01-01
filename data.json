@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:00+01:00",
+ "updated": "2027-01-01T15:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -987,6 +987,12 @@
   },
   {
    "t": "2027-01-01T15:00+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T15:30+01:00",
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
@@ -3103,31 +3109,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T15:05+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "UBS verlaagt olieprijsverwachtingen voor Brent vanwege verbeterde oliestromen door Hormuz",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkx6SWdrUmxaREZHSEwwVXh0RDJXZlNOS3pDajlNY1Bod0xuR3A2LURVNXV4Qk5ualZKVXBCamlQTGVWTkJhY25GVkNzeUdQQ05hZ25ldk44dFhuVVlzZnhhdVhoSkJjeWk2a1FVeUxBOEkxWmxyQzdkU1drZXZQZXJLMGdJdEl6TEZwR2gxRFJYcDFSX1phTTdRdnY?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": false
-  },
-  {
-   "t": "2026-12-25T15:19+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Brent-oliestructuur verandert om toenemend aanbodrisico te weerspiegelen naarmate Iraanse spanningen oplopen",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTndYTXBXZjN3M1AxSl81eVBaYkV6SUlMQXQ0UDJKbGZmUUtONHVJZERvZ3ZsU3Q1OWlpZUlKMUFBcWtwZnNndVV4c243NERKSXVOVFEzWTVlVnIzRTRCX1FJaUlyRmpKZmdEMjRCeE5QcjFCVGU0VDZLai1xandZWW81SUVCQWp5OFdrRUFsUjZsOE1LX1NOOGJ3UUQ4MWdsWVdSbk9SMF82R093NTZ0akQ3RQ?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true,
-   "keus6": false
-  },
   {
    "t": "2026-12-25T15:34+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -17192,6 +17173,16 @@
   },
   "Oil Prices Soar on Last Day of 2026! Brent Crude Surges 7%…": {
    "nl": "Olieprijzen schieten omhoog op laatste dag van 2026! Brent-olie stijgt 7%...",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Spikes Lift Exxon Shares for a Day, but Buybacks Now Follow a Plan, Not Crude": {
+   "nl": "Oliestijgingen stuwen Exxon-aandelen voor één dag, maar aandeleninkoop volgt nu een plan in plaats van ruwe olie",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Two Indian seafarers missing after projectile hits oil tanker near Strait of Hormuz - CNBC TV18": {
+   "nl": "Twee Indiase zeevarenden vermist nadat projectiel olietanker raakt nabij Straat van Hormuz - CNBC TV18",
    "r": "opwaarts",
    "breaking": true
   }
