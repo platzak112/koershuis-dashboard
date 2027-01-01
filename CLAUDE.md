@@ -43,8 +43,6 @@ Gehost op GitHub Pages (repo `koershuis-dashboard`, branch `main`, map root) op 
 
 Drie volle schermen op mobiel, twee op desktop (900px en breder: scherm 1 en 2 zijn samengevoegd; de rechterkolom van scherm 1 heeft de titel "Alle koersen onder één dak.", de welkomsttekst, de regel over de dashboards, de drie knoppen, het lijntje en "Ik wil klant worden"). Het is een pager: het scrollen gebeurt binnen `main` met `scroll-snap`, geen bolletjes (op telefoons beweegt er niets met de vinger mee: een veeg gaat precies één scherm verder; vrij scrollen of halverwege blijven hangen mag nooit (een iPhone stopt een lopende beweging bij elke aanraking; `schuif` hervat hem daarom), en de browserbalk klapt zo niet in), wel een rustig wippend pijltje: scherm 1 onderaan, scherm 2 boven en onder, scherm 3 alleen boven. Geen lijnen of vlakken. De startpagina is er **alleen in het lichte thema**, zonder themaschakelaar (de gebruiker wilde dat); de keuze op de dashboards (`thema` in `localStorage`) blijft daarbij bewaard. Hamburgermenu bovenaan het eerste scherm, **geen merknaam in de kop**.
 
-De titels op de startpagina hebben het groen van de naam hetkoershuis. (`#2A6B52`), op telefoon en desktop.
-
 Op mobiel (onder 900px): "hetkoershuis." bovenaan in het midden van scherm 1 (schuift mee; alleen de menuknop staat vast), het pand zonder naam eronder (`beeldmerk-kaal.svg`), "Alle koersen onder één dak." boven de welkomsttekst, en op scherm 2 de titel "Verder kijken dan de koers." met dezelfde tekst als op desktop (hieronder). Op desktop blijft het zoals hieronder.
 
 1. Het beeldmerk (pand) met het tekstlogo eronder op 40% van de pandbreedte (zoals de stijlgids), plus de welkomsttekst (desktop ernaast, mobiel eronder). Geen titel "Welkom bij".
