@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:00+01:00",
+ "updated": "2027-01-01T02:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -825,6 +825,12 @@
   },
   {
    "t": "2027-01-01T02:00+01:00",
+   "score": 70,
+   "brent": 90.26,
+   "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T02:30+01:00",
    "score": 70,
    "brent": 90.26,
    "wti": 80.64
@@ -7037,6 +7043,15 @@
    "breaking": true
   },
   {
+   "t": "2026-12-31T17:02+01:00",
+   "ronde": "2027-01-01T02:30+01:00",
+   "tekst": "Olieprijzen stijgen meer dan 2% na nieuwe Houthi-aanvallen op Riyadh",
+   "bron": "Reuters on MSN",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3701d36bcb463b969c35a96bc829a4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2foil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh%2far-AA2kE2rH&c=1617891716847954178&mkt=en-us",
+   "bull": true,
+   "breaking": true
+  },
+  {
    "t": "2026-12-31T17:12+01:00",
    "ronde": "2026-12-31T19:00+01:00",
    "tekst": "Brand bij faciliteit van GulfMex Energy Service met opslaganks voor ruwe olie geblust",
@@ -7065,6 +7080,16 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2026-12-31T17:36+01:00",
+   "ronde": "2027-01-01T02:30+01:00",
+   "tekst": "Wereldwijde olieprijzen bereiken hoogste niveau in 5 maanden te midden van aanvallen op schepen en faciliteiten",
+   "bron": "ABC30 Fresno",
+   "url": "https://news.google.com/rss/articles/CBMi4xVBVV95cUxOaGdvUXBqS21KcFJIejMtRDl2R1k1bnBaQkNvQ1dNc3NaLVExUldaOVU1ZF8wbzl4SkpmM0hNM0pSX2g2dFpJTGc5Wl83cVUwQzRxcThiTVFqSE9TS1o0ZzZUUHFvUXliUC1lUXJvNzNTZGd3TGZWdTNKSjhQdHNUZkRSZ196ODRLT1NIVVlzLTRnbGxtcGFpUTdnQUM5VzRRNm5jSHJUdWFQNDQ0bE9rSVJzV2tzSW0zSGtzb3RxTTVfRVdDYjNRT2hkVDhUbG41S2E3Y2xsLU5yX2hnWjYyR0lNSXVXb3h6RHFvNXhKWkUtbHBpdWpDYU5mM2dScDZsbFZ6d2VGT0pLOVVVZzcyNlp0QXJfRGFNamJ1bUN2cVktODljQTJJQVRiZ204X2lMWDdhelBkNDZZc0ZYOHYxUmdiWHdpcUVuY3BiU0ZwdXhrOXZZbjFaREVQd3JaOEhsUzZaaTBWeWJVZmJqalNRMmtRUFNXTUpic3NvbVNtRjgwUERxUEUyejEyNkd6QXNYdnc2S25jLWx2XzhjNUNrU29MQmRwbGhDS0JhZ1J2aHozMWVEY1FLcHIwb2NVZFMzWFlVYjJXc3BtTWhSNWdaWjZHcHF6NzJ3UmdvOUQxcVNMWF8zY2Rwb1NTSjNYYTNsUnR2MUdZaGRhd0RNczVZUklRUVdfSGNSaEs5b3A3X3YtZmhfbU14cWtQOExLV0FqX296OHFac3FoT0Y0Vm5EaEwtSmVFZUg5Z1RPMkZESC0zUlZIQ0M0TzBHUmppeXpBbUktR1hTdnl0OHkzaUowTUFsTGxvdF9hS2lpeUFNODFrTmJQY2FMbGlIZ0pFdVcxaUpMVERlS0ZuYkFmU1FGdEw0S1dsd3dJSkxmbk1remdha09FSXg2emVCMnplX2szbDdEZUFfdWtleVd5SUhUQUpkak5yejZfQXhHZjJuaktwNDNQQjdmOWRqRnhJLTRqLUFITjBsQ3Q1Z3FoMHBfUk1YVU9SZGoxM1lyQXFnNy1vamtLcms1MUExb1JEbGZoRG1lNEhhcmYySTlhSVYzSzN3RmxOUkVpTWRCUV9xN1dKTHRCd2syNk9rd1h0UFJxYjFYRkx3NjQzNWZFUURxQ1ZVeUdxNHVUNzRJRVc4RVpmTzExU3g3VTRoWERBMVdBUFVYajBBZWxXdFhFV2FKLVlrSGJwVzM2a3MwYnkzaVNpeFRmSDJzRkJtUUVSQzdHLXFkWnJpUVRENkRfa3hUODBmUFk5Vi1nU2MwVEJQdHBXTjBoYmdEUnJtajNIbW1JTkh4MWYwS3R3TzN5RF9ud1hGTHhsbUZ2UkxjbmZXMnBZQlZIR1lTQ0Y0TU92amNnZ29kZzdPeXVOZUsxYUx6eXByUDVRcnVka3Mxck8tLUNnUWhOY1p3aFNneEJ2YTBpRXJSN0EtOU5iLV85VTQ0UEdKTHRsVWNyVzRKQkJvZE9PQ1UtdjExdkVnVFFUY2N2cGl5NVBRM1prTzVkREdUamJSdnJkTVFjMUE3SnZtVzJRcXExbkl4M05xU1lrZEFrc2tMVVh3NVFkSmk0bGNVejFLMFlFaVZWd1IwdWtUWnFhY1JvVHRWYWtCejBBd2FtbmFKMWp5U1VMbFFDcUsxaWZtWVdCNjBmaEdVVWQ0Z2M4YndFTzl3eUFMbVlDOWg2NzZaLVEzNWtSV0l1QjNpT1VxOFFJdEs1UXVwQ2MybEVlcEYtZ1ZUY0ZnTFZZM1gzNnZTZFpTRXYxLWRvVWZSZjV6ZE1ZX2V0M3g2dXYzTUlKY3YzUGJKQUVYUi1VcUl1elFLa21uNjZLLWdMMng0LTdLbHM4SkRIcXdKWS1DUTZnNXZWZWdRUEhCYVRNWUJCbGpYcEFXQ0ZnRVBSaVZraURCVU9ac3hPZmdMdDJoeGN5Yl83YUdSVGpMLV8wSU8xcWVhWEp3OHRBWGI3MUdDMlRKME9JcEJ6Q1Zyc3ZnY1lCNGhtck1QRDYtZG5sRzd1SWV2ZnZyUWNGUGpsYUhsSnZhRGNYaE5jWUxWa3VscEh6ODI1Z2hZaGpYQU0xcFIyRTlNTTNTT1FRRVM4amVUelVmQzlLaEZTS2twWUNrOGNxTkNmYnZDM1U4RFllUURfanJCanVXS2xVZ0gtSy02RGNja0RwbUl2VzZ0blBJN2lVdkJTZFJsTEw1dDN0Vm9MX1g1NXF2MVlyRkhXZHVzaWNNaWVWd2NUaEhTd2ZqRThObzdSQXBGZDhpRS1NRFZuWEh6cThyYUR3ZV9mRXhGRkV4UnlaWjQwWVIxbXJDNC1GaU1zMG5FRUxBRjY2VzM3WEF1Qzk3eU5qM05IWElCVm1lMXU4Wm5MVXJsckVmU0ZwaXhTeVk2VE1mdzhaQ1ZKekc3MnpjZnN1MjhOVEZTdTY3aXRsLXdmSEdSZlpMMktGaXJYdFJzaFhUYXRpbXFEYlJCZlZIdzd0a0RsQlY0bGVvb1FNN0c4b2lucjFjemgzLTJSTVB0UlMwWW41Z3dnTFZmUk1hcmdPT1QySTFmbTBIYVhXcU9UVWpWWXlkZ3RUcllaTHc1ZFZETHRpVUU0NmRFX2VKS0FjbUIzS1c2NXhDU3FNbC1IbWJiZk9KajlrNDA2eDdISGpoRUloajNGMzZyMEptSThBOWNwWEtRSjhIYTNMaWVNWk9WYl9WYnhCVmRMZGxoU1lIY0ZIQVVBOWxNa09VWEUzdTZiR1FsNmg1OFo3NVQ1VXRFTkZNWFpxVGFDOEFhdzkzOXpZeXVJVVRWTzA0MFp0RFZXWllEb1VSREZoanptQzhwaERqeTA1TUpZWDN6TTBCUk1sMThxbE5qUWlTSjdNLVlJMmlQSkNoa2lvMlk5bVpWeUZfeFRNSlBfWENqMzMxUi1KMV9UVmltd1RwWUZBR2pnWElXVmUxMmRFTE5wS29tcGlfV1FTaXlDdUIzdE9TbklTLW53RkRlQmQ1eGJrQlZFTTEtM0tRaTNvWm5jLV9WMlN6d25OTzlGeUo5Wm5Uc0hOZXVXX09VcUV4c1dYbUtnREM3X0NGOHZ2T1hKaW94TldwNEJPWmhUb0xsRmRpNHJZd0NEWHB3Zk00VE5wV2xiMURGNHZVUlFHQk5PS2ZGSjB2dVRJZnFBLTdfSFZoaUxuaFhqbEhOb01nblpuU0oweUFUYzRIX08tdnFORDdqeUJDbHMzSVlvZl9rY00xbmNuWThlQVNneWotNzQ3RUdzajVNaWYwel9SV2hLVzBPS05xS0dLdDgzbHp3NEtsbjBvaDFCTmJzX3c3b24xSU0yanFKRzJDNVA4ZnRRcVJSMzFFTE9KZ0xUSlRidThUOUlhS2Q2YkwzZTRpWlhtUTdVaWZGRXRoa3JoNFI2eGREd0FRTXlwLXI3S1pFSmhZSk1zNUU4Zjl0amx5MmVKOEdiNzFxUjlVVWkwWFRxOWRtRjdMcU1xWDNmOXB5TUZIcHM0TVVmSVd3WXhEQ2h1VDV4cHl4eUJhR3ZSR2FJeVNnSUMtaGVpeDVGUXR3TjBKMU5KRHZhUGhYcHdmNldKVUU3LWZqdWpCdUpia1hGQ1Y1TGxQZV9yRmI3Nm1aRThmMlRuMWdabERtc1FZS1lGaFc3QnFoQTNsYjdOUGZLLTVlYlQ0T3ZTWjVlNFd0emNRZ1MyY3dYY01mZDBnVEtpZEhpa0dkZmQwT2tXZkxQTEFtWUlMSlo1cTA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2026-12-31T17:53+01:00",
@@ -7190,6 +7215,15 @@
    "bull": false,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2027-01-01T01:58+01:00",
+   "ronde": "2027-01-01T02:30+01:00",
+   "tekst": "Olie stijgt 7% nu Trump overweegt nieuwe aanvallen op Iran en Teheran zegt \"klaar te zijn voor oorlog\"",
+   "bron": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -16418,6 +16452,26 @@
   },
   "India's Petronet renews force majeure on LNG supplies as Qatar disruption persists": {
    "nl": "India's Petronet vernieuwt overmacht op LNG-leveringen doordat verstoring in Qatar aanhoudt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\"": {
+   "nl": "Olie stijgt 7% nu Trump overweegt nieuwe aanvallen op Iran en Teheran zegt \"klaar te zijn voor oorlog\"",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices": {
+   "nl": "Olieprijzen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Global oil prices hit highest level in 5 months amid attacks on ships, facilities": {
+   "nl": "Wereldwijde olieprijzen bereiken hoogste niveau in 5 maanden te midden van aanvallen op schepen en faciliteiten",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices spike after reports Trump considering new strikes on Iran": {
+   "nl": "Olieprijzen schieten omhoog na berichten dat Trump nieuwe aanvallen op Iran overwogen",
    "r": "opwaarts",
    "breaking": true
   }
