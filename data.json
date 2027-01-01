@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:00+01:00",
+ "updated": "2027-01-01T05:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -867,6 +867,12 @@
   },
   {
    "t": "2027-01-01T05:00+01:00",
+   "score": 70,
+   "brent": 90.26,
+   "wti": 80.64
+  },
+  {
+   "t": "2027-01-01T05:30+01:00",
    "score": 70,
    "brent": 90.26,
    "wti": 80.64
@@ -3070,18 +3076,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T05:16+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Benzine- en olieprijzen vandaag, 25 december: Dalen tegelijkertijd",
-   "bron": "Laodong.vn",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0F0QWlsMmE0V291V21yZk5lV2VPX3V2V3ROVXFHdXdzT1pKemV0T0lBRmx4cnRLYWg0akR2akRzR1dDUUJMX2UxbVpOOFV2SU91Zk9TdUlyR2hvLXRkU3JUNzdkZHRFeVR0dUk0Yk1aSjF3d2YycGQzbFNxcFdIc2ljRHQxWGd6amgwM25Db1o?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": false,
-   "keus2": false
-  },
   {
    "t": "2026-12-25T05:31+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -16633,6 +16627,56 @@
   },
   "U.S. Treasury Yields Rise As Oil Climbs -- Market Talk": {
    "nl": "Amerikaanse staatsobligatierentekesten stijgen doordat olie stijgt -- Marktnieuws",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Indian Shares Slip As Oil Prices Climb": {
+   "nl": "Indiase aandelen dalen doordat olieprijzen stijgen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Trump Signals No Immediate Iran Strikes, But Issues Fresh Warning as Tehran Threatens Retaliation; Oil Prices Surge": {
+   "nl": "Trump geeft teken van geen onmiddellijke aanvallen op Iran, maar komt met nieuwe waarschuwing nu Teheran vergeldingsmaatregelen dreigt; olieprijzen schieten omhoog",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Strait of Hormuz attack: Two Indians among three missing from oil tanker": {
+   "nl": "Aanval op Straat van Hormuz: Twee Indianen onder drie vermisten van olietanker",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Uganda to begin crude oil exports in January: President | The Pioneer Bhubaneswar - newspaper": {
+   "nl": "Oeganda begint in januari met ruwe olie-export: President",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Strait of Hormuz Latest: Iran Says 7 More Tankers Burned as Trump Weighs New Strikes and Oil Jumps Over 5%": {
+   "nl": "Laatste nieuws Straat van Hormuz: Iran zegt dat 7 tankers meer zijn verbrand terwijl Trump nieuwe aanvallen overweegt en olie met meer dan 5% springt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Rupee opens weaker at 93.50 as dollar strength, crude oil rally keep pressure on currency": {
+   "nl": "Roepie opent zwakker op 93,50 door sterke dollar en rally in ruwe olie die druk op valuta houden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Sensex, Nifty Open Lower On First Trading Day Of 2027; Oil Prices Jump 7%": {
+   "nl": "Sensex, Nifty openen lager op eerste handelsdag van 2027; olieprijzen springen 7%",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Brent Crude Oil Surges More Than 48% Amid Market Volatility in 2026": {
+   "nl": "Brent ruwe olie stijgt meer dan 48% te midden van marktvolatiliteit in 2026",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "ICE Canola Midday: Crude oil underpinning increases": {
+   "nl": "ICE Canola Tussentijds: Ondersteuning door ruwe olie neemt toe",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Sensex falls 350 pts, Nifty below 25,200: Rising crude oil prices among key factors behind market decline": {
+   "nl": "Sensex valt 350 ptn, Nifty onder 25.200: Stijgende olieprijzen behoren tot de belangrijkste factoren achter marktdaling",
    "r": "opwaarts",
    "breaking": false
   }
