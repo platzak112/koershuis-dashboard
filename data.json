@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:50+01:00",
+ "updated": "2027-01-02T00:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1101,6 +1101,12 @@
   },
   {
    "t": "2027-01-01T23:50+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T00:00+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -17534,6 +17540,21 @@
    "nl": "Ruwe olie en koperprijzen stijgen tegelijkertijd doordat de verwachtingen voor renteverhogingen door de Federal Reserve snel toenemen! De markt prijst nu drie renteverhogingen in in de eerste helft van het jaar.",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "Crude Futures Surge, Brent Up 7% as Fears of Renewed U.S. Strikes on Iran and Houthi Attacks Weigh": {
+   "nl": "Ruwe olie futures stijgen flink, Brent 7% hoger door angst voor vernieuwde Amerikaanse aanvallen op Iran en Houthi-aanvallen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil price jumps after Trump said to be weighing up fresh strikes on Iran": {
+   "nl": "Olieprijs maakt sprong nadat Trump naar verluidt nieuwe aanvallen op Iran overweegt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices jump 5% as crude heads for biggest gain in five years": {
+   "nl": "Olieprijzen springen 5% nu ruwe olie afstevent op grootste stijging in vijf jaar",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -17588,6 +17609,11 @@
    "wti": 80.64
   },
   "2027-01-01": {
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  "2027-01-02": {
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
