@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:00+01:00",
+ "updated": "2027-01-01T17:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1011,6 +1011,12 @@
   },
   {
    "t": "2027-01-01T17:00+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T17:30+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -17128,6 +17134,16 @@
   "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon": {
    "nl": "Olie sluit 2026 af met \"weinig voorraadbuffer\" doordat Brent met 7% stijgt. Dat is goed nieuws voor Exxon",
    "r": "opwaarts",
+   "breaking": false
+  },
+  "Trump says Iran strike not imminent as oil holds near 2027 highs, markets shut for holiday": {
+   "nl": "Trump zegt dat aanval op Iran niet aanstaande is terwijl olie rond hoogtepunten van 2027 blijft en markten gesloten zijn voor feestdag",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Brent+crude+oil+price+forecast+fy27 | Tag | energy": {
+   "nl": "Brent ruwe olie prijsverwachting fy27 | Tag | energie",
+   "r": "neutraal",
    "breaking": false
   }
  },
