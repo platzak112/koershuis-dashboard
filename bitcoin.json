@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:31+01:00",
+ "updated": "2027-01-01T02:52+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -588,6 +588,12 @@
    "score": 45,
    "usd": 49106.15,
    "eur": 46642.29
+  },
+  {
+   "t": "2027-01-01T02:52+01:00",
+   "score": 45,
+   "usd": 49161.78,
+   "eur": 46713.81
   }
  ],
  "candles": [
@@ -1442,14 +1448,14 @@
    "d": "2027-01-01",
    "o": 49322.44,
    "h": 49405.07,
-   "l": 49134.12,
-   "c": 49106.15
+   "l": 49080.52,
+   "c": 49161.78
   }
  ],
  "last": {
   "score": 45,
-  "usd": 49106.15,
-  "eur": 46642.29,
+  "usd": 49161.78,
+  "eur": 46713.81,
   "usdSlot": 49938.2,
   "eurSlot": 47124.38
  },
@@ -7028,11 +7034,17 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T04:55+01:00",
-  "wijziging": 8.3,
-  "halving": "2028-04-13T12:41+02:00"
+  "aanpassing": "2027-01-09T04:10+01:00",
+  "wijziging": 8.5,
+  "halving": "2028-04-13T12:22+02:00"
  },
  "tr2": {
+  "Zcash Posts Highest Daily Close Against Bitcoin Since 2018": {
+   "nl": "Zcash noteert hoogste dagsluiting ten opzichte van Bitcoin sinds 2018",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "BTC price range on Dec 31, 2026 at 9pm EST Crypto Prediction Market": {
    "nl": "Bitcoin koersbereik op 31 december 2026 om 21:00 EST Crypto Voorspellingsmarkt",
    "r": "neutraal",
@@ -7057,15 +7069,15 @@
    "breaking": false,
    "v": 2
   },
-  "Zcash Posts Highest Daily Close Against Bitcoin Since 2018": {
-   "nl": "Zcash noteert hoogste dagsluiting ten opzichte van Bitcoin sinds 2018",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin Closes 2026 With a Second Straight Annual Loss": {
    "nl": "Bitcoin sluit 2026 af met een tweede opeenvolgend jaarverlies",
    "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin price on Fri at 6:00 pm ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoin prijs op vr om 18:00 uur ET Voorspelling & Kansen - Bitcoin",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -7255,12 +7267,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin miners and crypto treasury firms sell billions in tokens to fund AI data centers": {
-   "nl": "Bitcoin-miners en cryptotesauriebedrijven verkopen voor miljarden aan tokens om AI-datacenters te financieren",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide": {
    "nl": "Beste en slechtste cryptoaandelen van 2026: Riot Platforms doorbreekt trend terwijl Coinbase, Strategy en meer dalen",
    "r": "neutraal",
@@ -7321,6 +7327,12 @@
    "breaking": false,
    "v": 2
   },
+  "Bitcoin miners and crypto treasury firms sell billions in tokens to fund AI data centers": {
+   "nl": "Bitcoin-miners en cryptotesauriebedrijven verkopen voor miljarden aan tokens om AI-datacenters te financieren",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin": {
    "nl": "Cryptohackers stolen recordbedrag van $10B in 2026 door AI-angst en stijgende rentes die op Bitcoin drukken",
    "r": "neerwaarts",
@@ -7329,6 +7341,12 @@
   },
   "Saylor's 2140 Bitcoin Prediction: Satoshi's Stash Intact, Last Coin Mined, Network Stronger": {
    "nl": "Saylors Bitcoin-voorspelling voor 2140: Satoshi's voorraad intact, laatste munt gemined, netwerk sterker",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin in 2027 Could Rise to Potential High of $99k, CryptoQuant Says -- Market Talk": {
+   "nl": "Bitcoin kan in 2027 stijgen tot een potentiële piek van $99k, zegt CryptoQuant -- Marktnieuws",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -7537,6 +7555,12 @@
    "breaking": true,
    "v": 2
   },
+  "JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 1,060 BTC worth $53.2 million yesterday 👀": {
+   "nl": "NET BINNEN: 🇺🇸 Amerikaanse spot Bitcoin ETF's kochten gisteren ongeveer 1.060 BTC ter waarde van $53,2 miljoen 👀",
+   "r": "opwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Aragon BTC (ANT-BTC) Seasonal returns chart": {
    "nl": "Seizoensgebonden rendementsgrafiek van Aragon BTC (ANT-BTC)",
    "r": "neutraal",
@@ -7563,6 +7587,12 @@
   },
   "Crypto in 2026: Bybit India Head on Market Shifts, Regulation, and 2027 Outlook": {
    "nl": "Crypto in 2026: Bybit India-hoofd over marktverschuivingen, regelgeving en vooruitzicht voor 2027",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Wall Street's Bitcoin Bulls Whiffed in 2026 -- WSJ": {
+   "nl": "De Bitcoin-stieren van Wall Street misten de plank in 2026 -- WSJ",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -7861,12 +7891,6 @@
    "breaking": false,
    "v": 2
   },
-  "Hamilton Enhanced Bitcoin DayMAX ETF (BDAY.NE) holdings": {
-   "nl": "Hamilton Enhanced Bitcoin DayMAX ETF (BDAY.NE) beleggingen",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin just hit a 26-day high": {
    "nl": "Bitcoin bereikt zojuist een hoogtepunt in 26 dagen",
    "r": "opwaarts",
@@ -7963,12 +7987,6 @@
    "breaking": false,
    "v": 2
   },
-  "Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult": {
-   "nl": "Satoshi Nakamoto bezit mogelijk nog eens 1 miljard dollar aan Bitcoin en 50 BTC onthullen waarom het tellen zo moeilijk is",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "‘Capital-Protected’ Bitcoin ETF Faces Higher Rebound Hurdle; Early Investors Need 72.5% Rally to Profit": {
    "nl": "'Kapitaal-beschermde' Bitcoin ETF staat voor hogere herstelbarrière; vroege beleggers hebben 72,5% rally nodig om winst te maken",
    "r": "neerwaarts",
@@ -8023,18 +8041,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next.": {
-   "nl": "Bitcoin is altijd zeer cyclisch geweest. De geschiedenis zegt dat dit hierna gebeurt.",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Wall Street's Crypto ETF Push in 2026": {
-   "nl": "De stormloop van Wall Street op crypto ETF's in 2026",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Stablecoin Regulation Advances as Bitcoin Mining Difficulty Records Historic Decline": {
    "nl": "Stablecoin-regelgeving vordert na historische daling van Bitcoin-miningmoeilijkheid",
    "r": "neutraal",
@@ -8073,6 +8079,12 @@
   },
   "Bitcoin price prediction 2027: Targets by Maple Finance, StanChart, Nexo, CoinShares": {
    "nl": "Bitcoin koersvoorspelling 2027: Doelstellingen door Maple Finance, StanChart, Nexo, CoinShares",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced": {
+   "nl": "Sommige analisten zien Bitcoin op $100.000. Wedders zijn niet overtuigd",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -8122,6 +8134,12 @@
   "Oil shocks, AI jitters and a crypto crash — 2026 in charts": {
    "nl": "Olieschokken, AI-zenuwen en een cryptocrash — 2026 in grafieken",
    "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin Price Eyes $51K Breakout as US Buyers Absorb Pullback, Glassnode Says": {
+   "nl": "Bitcoin prijs mikt op uitbraak naar $51K terwijl Amerikaanse kopers terugval opvangen, zegt Glassnode",
+   "r": "opwaarts",
    "breaking": false,
    "v": 2
   },
@@ -8209,6 +8227,12 @@
    "breaking": true,
    "v": 2
   },
+  "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto": {
+   "nl": "Coinbase-topman verbindt nog eens $1 miljard aan Bitcoin aan Satoshi Nakamoto",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits": {
    "nl": "Het jaar in crypto-ETF's 2026: Wall Street bouwde meer deuren terwijl beleggers de uitgang opzochten",
    "r": "neutraal",
@@ -8243,12 +8267,6 @@
    "nl": "Bitcoin-prijs mikt op uitbraak naar $50.000 nu 371 miljoen dollar aan ETF-instroom optimisme aanwakkert",
    "r": "opwaarts",
    "breaking": true,
-   "v": 2
-  },
-  "Unverified claim on X links Satoshi Nakamoto’s bitcoin mining to PlayStation 3 consoles": {
-   "nl": "Ongeverifieerde bewering op X koppelt bitcoinmining van Satoshi Nakamoto aan PlayStation 3-consoles",
-   "r": "neutraal",
-   "breaking": false,
    "v": 2
   },
   "Vietnam Opens Crypto Market After Tough Year for Digital Assets": {
@@ -8307,6 +8325,12 @@
   },
   "Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K": {
    "nl": "Bitcoin-koersvoorspelling: Rally bereikt uitputtingsfase nu BTC stijging boven $50K afwijst",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "On the Chain: Bitcoin struggles to hold US$48,000 as crypto market sentiment sinks into extreme fear": {
+   "nl": "Op de keten: Bitcoin moeite om US$48.000 te behouden nu marktsentiment wegzakt in extreme angst",
    "r": "neerwaarts",
    "breaking": false,
    "v": 2
@@ -8416,8 +8440,8 @@
   },
   "2027-01-01": {
    "score": 45,
-   "usd": 49106.15,
-   "eur": 46642.29
+   "usd": 49161.78,
+   "eur": 46713.81
   }
  }
 }
