@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:00+01:00",
+ "updated": "2027-01-01T14:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -978,6 +978,12 @@
    "score": 73,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T14:30+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1589,19 +1595,6 @@
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-25T14:01+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T14:43+01:00",
    "ronde": "2026-12-27T20:53+01:00",
@@ -3094,19 +3087,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T14:01+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-25T14:43+01:00",
    "ronde": "2026-12-27T20:53+01:00",
@@ -7282,6 +7262,15 @@
    "tekst": "Olieprijzen springen meer dan 2% doordat Houthi's nieuwe aanvallen op Saudische doelen opeisen",
    "bron": "The Indian Panorama",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmNxNWlvQlM2eGhPVEJ1dk9rYUdvVjhCRXRKLUlWTVZjTllFSHZIcGNhdHlHN1B4YlB0Qm1HclZ3TVRpbmN6a0NBdTh5SU1Bb0UxRW9xaHNoVDZBMENoVUhkUm1vUGcyUDhPWmx1LUVjNWZNeEZhSGlGVTROWjdvWTRlSXI1ZnhDcWZXc19sWlpFQWpZdU1hVUJqcERmRHVOVEVoaXR1dXJfUQ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-01T12:31+01:00",
+   "ronde": "2027-01-01T14:30+01:00",
+   "tekst": "Koeweitse olieprijzen stijgen naar USD 72,66 per vat",
+   "bron": "Fana News -",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUxncmJHVGdEOXlaeWhSaG1oVzY5YWZNNkpzUWVpMDdBMU5JU3BtTnNSZ0UyZTN4TzctbEJhWnowcGVsWjZNRExlUUJTM3JRZnNQbHVBVjl4Q2dydHNYZlhlWWNrZzlrQWxGZFhtVFJlZzlUR0tLdlRqdkNubkN2Ukx3NmQ0bWd5dXhR?oc=5",
    "bull": true,
    "breaking": true
   },
@@ -17128,6 +17117,51 @@
   "Brazos County officials discuss the latest on crude oil fire, explosion": {
    "nl": "Functionarissen in Brazos County bespreken de laatste stand van zaken rond brand en explosie bij ruwe olie",
    "r": "neutraal",
+   "breaking": true
+  },
+  "Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak": {
+   "nl": "Olie ontpopt zich tot grootste stijger in 2026 te midden van crisis in Straat van Hormuz; goud daalt bijna 37% vanaf piek",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "IRGC: Two oil tankers explode in Strait of Hormuz": {
+   "nl": "IRGC: Twee olietankers ontploffen in Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Jump 5% over possible New US strikes on Iran": {
+   "nl": "Olieprijzen springen 5% omhoog door mogelijke nieuwe Amerikaanse aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices and U.S. Yields Jump on Middle East War Fears": {
+   "nl": "Olieprijzen en Amerikaanse rentes stijgen flink door angst voor oorlog in het Midden-Oosten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Kuwaiti Oil Prices Rise to USD 72.66 a Barrel": {
+   "nl": "Koeweitse olieprijzen stijgen naar USD 72,66 per vat",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil price situation, week 53/2026: 22 ships hit, Brent ends the year at 90.33 dollars": {
+   "nl": "Olieprijssituatie, week 53/2026: 22 schepen getroffen, Brent eindigt het jaar op 90,33 dollar",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Brent Crude Oil Price Today: $90.26 (1 Jan 2027) | GOS": {
+   "nl": "Brent ruwe olieprijs vandaag: $90,26 (1 jan 2027) | GOS",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Crude oil (Brent) price on Jan 29, 2027 at 5:00 PM EST": {
+   "nl": "Prijs van ruwe olie (Brent) op 29 januari 2027 om 17:00 uur EST",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "U.S. Inventory Rise Causes 3% Drop In Oil, As Cuban Chokeholds Still A Potential Source Of Headwinds": {
+   "nl": "Stijging Amerikaanse voorraden veroorzaakt daling van 3% in olie, terwijl Cubaanse knelpunten een potentiële bron van tegenwind blijven",
+   "r": "neerwaarts",
    "breaking": true
   }
  },
