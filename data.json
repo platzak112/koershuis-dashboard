@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:01+01:00",
+ "updated": "2027-01-01T22:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1077,6 +1077,12 @@
   },
   {
    "t": "2027-01-01T22:01+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T22:30+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -3121,6 +3127,16 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-01T15:10+01:00",
+   "ronde": "2027-01-01T22:30+01:00",
+   "tekst": "Ruwe olie-export van Saoedi-Arabië in januari gestegen, productie hoogste sinds 2023, aldus JODI",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWGtyRjFpR1ozXzdYTFkwWXFIYmE5d2pWdDhYOXlLaVVXd19yeEVuRG5kOGpnc0NGYUhzWUdnckZmNW1Zdi1XaGdWczZndmV6X0VFb0ZlSjE3TVRJckdJaFhoOHFocFg3dDdfaHF4RXF1eGJZUzZiVGN0eDNUOHFVMTlaRVVhMjhUU2hWQjBzd1pLejAtdXlEVUkzSUhFTE90QkR1b3NORnhGM3M?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   },
@@ -7211,6 +7227,16 @@
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOE9PZ0UxaEFFNHFkd195R1JjeFMwSmVGOUZIQlNnUGR5cUNCbHhrSDNMQTZuOUwzV05KOTNvOXYtdDhCVzFLaWM4UjBWaWc2UFVOdlBoNWFlWVN6eFloNFdLSVRIV3k4ZmhRak1MeEw0S2RwaldUdFhYV0JuZFdmR1p5amhNbFFIZDVrQ0dsVmtoN2ZRdzhCTThMSFp0VG9xcWg4dEg4b0o?oc=5",
    "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-01T15:10+01:00",
+   "ronde": "2027-01-01T22:30+01:00",
+   "tekst": "Ruwe olie-export van Saoedi-Arabië in januari gestegen, productie hoogste sinds 2023, aldus JODI",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWGtyRjFpR1ozXzdYTFkwWXFIYmE5d2pWdDhYOXlLaVVXd19yeEVuRG5kOGpnc0NGYUhzWUdnckZmNW1Zdi1XaGdWczZndmV6X0VFb0ZlSjE3TVRJckdJaFhoOHFocFg3dDdfaHF4RXF1eGJZUzZiVGN0eDNUOHFVMTlaRVVhMjhUU2hWQjBzd1pLejAtdXlEVUkzSUhFTE90QkR1b3NORnhGM3M?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   },
@@ -17391,6 +17417,21 @@
   "Oman’s oil output rises 13% in 11 months as crude price tops $114": {
    "nl": "Oliesectie Oman stijgt met 13% in 11 maanden nu de ruwe olieprijs de $114 overschrijdt",
    "r": "opwaarts",
+   "breaking": false
+  },
+  "Reuters Poll Sees Brent Averaging $82.33 in 2027, but Oil Closed 2026 at $90.33": {
+   "nl": "Reuters-peiling ziet Brent gemiddeld op $82,33 in 2027, maar olie sloot 2026 af op $90,33",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Saudi Arabia’s January Crude Exports Rose, Output Highest Since 2023, JODI Says": {
+   "nl": "Ruwe olie-export van Saoedi-Arabië in januari gestegen, productie hoogste sinds 2023, aldus JODI",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Crude Oil Futures": {
+   "nl": "Termijncontracten voor ruwe olie",
+   "r": "neutraal",
    "breaking": false
   }
  },
