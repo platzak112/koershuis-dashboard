@@ -295,7 +295,7 @@ return{n,tops,bots,down:lineOf(BH,Cl,tops,s0,n,tol),up:lineOf(BL.map(v=>-v),Cl.m
 // De lijn eindigt op de laatste bevestigde top (bodem) waarvoor dat kan. Als begin telt de top met de meeste raakpunten;
 // bij gelijke stand de hoogste. Tussen begin en eind geen body door de lijn; erna telt alleen het slot.
 function lineOf(W,Wc,piv,s0,n,tol){let top=s0;for(let i=s0;i<n;i++)if(W[i]>W[top])top=i;
-const start=[top,...piv.filter(p=>p>top)].sort((x,y)=>W[y]-W[x]);
+const start=piv.filter(p=>p>=top).sort((x,y)=>W[y]-W[x]); // alleen bevestigde toppen (bodems): de hoogste candle telt niet zonder bevestiging
 for(let e=piv.length-1;e>=0;e--){const b=piv[e];let best=null;
 for(const a of start){if(a>=b||W[b]>=W[a])continue;const sl=(W[b]-W[a])/(b-a);let geldig=true,broken=null;
 for(let i=a+1;i<n;i++){const v=W[a]+sl*(i-a)+1e-9;if(i>b){if(Wc[i]>v){broken=i;break}}else if(W[i]>v){geldig=false;break}}
