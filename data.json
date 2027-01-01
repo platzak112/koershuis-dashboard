@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:31+01:00",
+ "updated": "2027-01-01T20:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1047,6 +1047,12 @@
   },
   {
    "t": "2027-01-01T19:31+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T20:00+01:00",
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
@@ -7575,8 +7581,9 @@
    "breaking": false
   },
   "Brent Crude Prices Slip Below $90 A Barrel: Patrick De Haan Says Oil, Refined Products Are ‘Oversold,’ While Hanke Sees Prices Staying Elevated": {
-   "nl": "Brent-olieprijzen zakken onder $ 90 per vat: Patrick De Haan zegt dat olie en geraffineerde producten 'oververkocht' zijn, terwijl Hanke verwacht dat de prijzen hoog blijven",
-   "r": "neerwaarts"
+   "nl": "Brent crude-prijzen zakken onder $90 per vat: Patrick De Haan zegt dat olie en geraffineerde producten 'oversold' zijn, terwijl Hanke verwacht dat de prijzen hoog blijven",
+   "r": "neerwaarts",
+   "breaking": false
   },
   "Kenya joins a burgeoning club of African oil producers": {
    "nl": "Kenia sluit zich aan bij groeiende club van Afrikaanse olieproducenten",
@@ -17294,6 +17301,16 @@
    "nl": "Als Brent-olie gemiddeld $90/vat is in FY27, kan het huidige rekeningtekort van India oplopen tot 1,3% van het bbp: Rapport",
    "r": "neerwaarts",
    "breaking": false
+  },
+  "Record oil output, weak demand set stage for third year of global oversupply": {
+   "nl": "Recordproductie van olie en zwakke vraag vormen het toneel voor het derde jaar van wereldwijd overaanbod",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Evacuation orders lifted, roads reopen after Kurten oil facility fire": {
+   "nl": "Evacuatiebevelen ingetrokken, wegen heropend na brand bij oliefaciliteit in Kurten",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
