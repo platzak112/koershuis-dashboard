@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:00+01:00",
+ "updated": "2027-01-01T13:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -963,6 +963,12 @@
   },
   {
    "t": "2027-01-01T13:00+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-01T13:30+01:00",
    "score": 73,
    "brent": 90.33,
    "wti": 80.87
@@ -3082,18 +3088,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-25T13:04+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Banken verhogen olieprijsprognoses vanwege aanhoudende verstoringen in de Golf",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkJCUnJ0UGhBRDNCcWRtN1QzR2h5eEl4TEoxWGVaaVowMXA5NWxtM19jYnA5OUtYanNlZTloLUM2VFZTenhiazU5M1VjWU1vM2JXVTM4bUd6NG9FMnlQMWlDRVpWalJIQTY0V2c0QS1KeWdtQVFHa184aW56NEdGMWdPNi1kLUM5eW1YU0xJLU83ZkFWd1E?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": false,
-   "keus": true,
-   "keus2": false
-  },
   {
    "t": "2026-12-25T14:01+01:00",
    "ronde": "2026-12-27T19:17+01:00",
@@ -17035,6 +17029,36 @@
   "ENDING THE YEAR ON A HIGH – Week Average of Crude Oil Field Production Hits Record High, EIA Says": {
    "nl": "HET JAAR POSITIEF AFSLUITEN – Weekgemiddelde van ruwe olieproductie bereikt historisch hoogtepunt, aldus EIA",
    "r": "neerwaarts",
+   "breaking": true
+  },
+  "Iran's Army, IRGC say 4 'violating' oil tankers caught fire in Hormuz Strait": {
+   "nl": "Iraanse leger en IRGC melden dat 4 'overtredende' olietankers in brand zijn gevlogen in Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "India cuts windfall tax on diesel exports to zero": {
+   "nl": "India verlaagt meevallersbelasting op de export van diesel naar nul",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "If Brent crude avg USD 90/barrel in FY27, India's current account deficit may widen to 1.3% of GDP: Report": {
+   "nl": "Als Brent-olie gemiddeld 90 dollar per vat bedraagt in FY27, kan India's tekort op de lopende rekening oplopen tot 1,3% van het bbp: rapport",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Rupee drifts lower in muted trading, oil prices and surging dollar in focus": {
+   "nl": "Roepie daalt licht in rustige handel, olieprijzen en sterke dollar in focus",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "West Asia War: Oil tanker catches fire after projectile attack in Strait of Hormuz off Oman coast": {
+   "nl": "Oorlog in West-Azië: Olietanker vat vlam na aanval met projectiel in Straat van Hormuz voor de kust van Oman",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Four oil tankers explode near Strait of Hormuz: IRGC": {
+   "nl": "Vier olietankers geëxplodeerd nabij Straat van Hormuz: IRGC",
+   "r": "opwaarts",
    "breaking": true
   }
  },
