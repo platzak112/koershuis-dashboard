@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T09:31+01:00",
+ "updated": "2027-01-02T10:00+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T21:10+01:00",
-   "score": 29,
-   "brent": 88.44,
-   "wti": 81.3
-  },
   {
    "t": "2026-12-23T21:17+01:00",
    "score": 29,
@@ -1197,6 +1191,12 @@
   },
   {
    "t": "2027-01-02T09:31+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T10:00+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -3295,21 +3295,31 @@
    "keus6": true
   },
   {
-   "t": "2027-01-02T08:44+01:00",
-   "ronde": "2027-01-02T09:31+01:00",
-   "tekst": "VS schort ondersteuning voor doorvoer door Straat van Hormuz op nu Iraans conflict opnieuw oplaait",
-   "bron": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
-  {
    "t": "2027-01-02T08:57+01:00",
    "ronde": "2027-01-02T09:00+01:00",
    "tekst": "Iran verbiedt olietankers om aan te meren bij terminals in de Perzische Golf",
    "bron": "CitiNewsroom.com",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVlkUlN4VlZzdGMtb2hGOUF1X2J3aFV4eUhDcDAxTFhHOFBRWGxNMnZpX1JnbmMydzJNYkhqNWZ5OUc4NHRGOTh4dDJDUFk1QTM0dnpqb196b0tsREhIQktmMUx3SzNfMHY5bThRMlRhLVowVWxsQ0ZTczBud3pNSFQ2WnR5T2RkZ0RpdHZZMU5lUEx3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T09:45+01:00",
+   "ronde": "2027-01-02T10:00+01:00",
+   "tekst": "De Straat van Hormuz staat op het punt te worden afgesloten: De Verenigde Staten trekken de bescherming voor schepen in en ontmoedigen het oversteken van de straat",
+   "bron": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVU1wQnRvUnZCczBIZjRIVFU5X21RZjgydVZ0UGNCLUNnS0VtX3lTTURHSG5nbzdIbmVUU1NDR0RPSG1GeEt3VXBsVkNtTUVPR2VxQ3RJc1g4bHJQYkltYTRmYk8wQmFXNURIUTFlbEtXV1F4bkFUbjVUV050ZmVPMVpXYmJsUEtCYkQ1blpvNGhOendyTnl3ZUtscldJU09nallUTFZHUGZ5WHU0T3VPa0Y1cjJfbFE5eXlSQVF4NGtaVWtGMUFJck9pdEJyakVXUGc1cnl5Skg2VjFrbDUzMDlxcWVyZ3plc0NPQVJjQmppNC1fci1CZ24xc2dpa3R0TEpoZ2xB0gGLAkFVX3lxTE45QkdqM25wOVF2V05IZGkyRkhYakdtTkhOX0RnUGxEQUxaSVdsU1RoUUROQVdIM3lzRFdrVG1tdWVXdmZ6X0ZXM29RTC0xaTBiVmRVS2lhU19EQkpMNFp2VzM5WW9OMXdnc1YzUnFzTGpKVWVWTmZqbmIxNUhpejR4ajNBTndrcGJhMVNMZDg3WHVOM1VrVkoxOHhDVjVlOU1qbDVSdUVoNnZ6blNhZ3pQc19VS2k3cFNjSmtYS3RsV0JrSmNudGxkM2hZYVU4bFdyVEwweGVMclVpRGlCajMzQzE3M2JfSVdMSmVCMXNuTXprNVNmUTd2RGhUOERjdXRkRVBfTG9IbVdfMA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T09:48+01:00",
+   "ronde": "2027-01-02T10:00+01:00",
+   "tekst": "Benzineprijzen in Nigeria op weg om te stijgen nu de VS de scheepvaartbescherming in de Straat van Hormuz stopzet",
+   "bron": "Nairametrics",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaExTYXVBYV8zaDV1NS1PVG02TUJmZFNoU0tjTkRPTUpHLTNHMTlpa2w4RUo0amVNaGJuZ0NlRUxncFoxRXR3SUJ6NnNJejRLQ2JNMlVIekx5b2dTUGZNaU5SYTg3RkRVMnNESFJwRnVNV29NNzFDWE13d3BtdktmNml6eXRfZ0lnbm1FZW9UbktwOFktYmVIdG5tbDN0MXdGUENVcXN1dzl2ODVTY2xOWXp2ZlR6SnRXWjlEajd1RQ?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -7637,7 +7647,7 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
    "bull": true,
    "breaking": true,
-   "keus6": true
+   "keus6": false
   },
   {
    "t": "2027-01-02T08:57+01:00",
@@ -7658,6 +7668,35 @@
    "bull": true,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2027-01-02T09:29+01:00",
+   "ronde": "2027-01-02T10:00+01:00",
+   "tekst": "Iraanse aanvallen stuwen olieprijzen hoger terwijl brandstofkosten uiteenlopen",
+   "bron": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWDBoTXhtQjRyS1ExanJCc2JWeWxSRTBGZV9Bd2hkR01LSDB1SnJBVVkweGIweHYtOXNmb0hnaE5CaXl6RWtfc0hzel9hS3VqQ0xTdjAybXRDbll0Q0N0WldLLTVVNWs?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-02T09:45+01:00",
+   "ronde": "2027-01-02T10:00+01:00",
+   "tekst": "De Straat van Hormuz staat op het punt te worden afgesloten: De Verenigde Staten trekken de bescherming voor schepen in en ontmoedigen het oversteken van de straat",
+   "bron": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVU1wQnRvUnZCczBIZjRIVFU5X21RZjgydVZ0UGNCLUNnS0VtX3lTTURHSG5nbzdIbmVUU1NDR0RPSG1GeEt3VXBsVkNtTUVPR2VxQ3RJc1g4bHJQYkltYTRmYk8wQmFXNURIUTFlbEtXV1F4bkFUbjVUV050ZmVPMVpXYmJsUEtCYkQ1blpvNGhOendyTnl3ZUtscldJU09nallUTFZHUGZ5WHU0T3VPa0Y1cjJfbFE5eXlSQVF4NGtaVWtGMUFJck9pdEJyakVXUGc1cnl5Skg2VjFrbDUzMDlxcWVyZ3plc0NPQVJjQmppNC1fci1CZ24xc2dpa3R0TEpoZ2xB0gGLAkFVX3lxTE45QkdqM25wOVF2V05IZGkyRkhYakdtTkhOX0RnUGxEQUxaSVdsU1RoUUROQVdIM3lzRFdrVG1tdWVXdmZ6X0ZXM29RTC0xaTBiVmRVS2lhU19EQkpMNFp2VzM5WW9OMXdnc1YzUnFzTGpKVWVWTmZqbmIxNUhpejR4ajNBTndrcGJhMVNMZDg3WHVOM1VrVkoxOHhDVjVlOU1qbDVSdUVoNnZ6blNhZ3pQc19VS2k3cFNjSmtYS3RsV0JrSmNudGxkM2hZYVU4bFdyVEwweGVMclVpRGlCajMzQzE3M2JfSVdMSmVCMXNuTXprNVNmUTd2RGhUOERjdXRkRVBfTG9IbVdfMA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T09:48+01:00",
+   "ronde": "2027-01-02T10:00+01:00",
+   "tekst": "Benzineprijzen in Nigeria op weg om te stijgen nu de VS de scheepvaartbescherming in de Straat van Hormuz stopzet",
+   "bron": "Nairametrics",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaExTYXVBYV8zaDV1NS1PVG02TUJmZFNoU0tjTkRPTUpHLTNHMTlpa2w4RUo0amVNaGJuZ0NlRUxncFoxRXR3SUJ6NnNJejRLQ2JNMlVIekx5b2dTUGZNaU5SYTg3RkRVMnNESFJwRnVNV29NNzFDWE13d3BtdktmNml6eXRfZ0lnbm1FZW9UbktwOFktYmVIdG5tbDN0MXdGUENVcXN1dzl2ODVTY2xOWXp2ZlR6SnRXWjlEajd1RQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -18359,6 +18398,66 @@
    "nl": "Iran beweert dat zeven olietankers zeemijnen hebben geraakt in de Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "US-Iran War: How Renewed Strikes Could Affect Brent Crude, Petrol Prices, the Rupee and Inflation in India": {
+   "nl": "Amerikaans-Iraanse oorlog: Hoe vernieuwde aanvallen Brent-olie, benzineprijzen, de roepie en inflatie in India kunnen beïnvloeden",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Energy Markets in 2026: Brent Crude Surges to $126 as West Asia Conflict Disrupts Supplies and Shapes 2027 Outlook": {
+   "nl": "Energiemarkten in 2026: Brent-olie stijgt naar $126 doordat het conflict in West-Azië de leveringen verstoort en de vooruitzichten voor 2027 vormgeeft",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Petrol prices in Nigeria set to rise as US halts Strait of Hormuz shipping protection": {
+   "nl": "Benzineprijzen in Nigeria op weg om te stijgen nu de VS de scheepvaartbescherming in de Straat van Hormuz stopzet",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "The Strait of Hormuz, on the brink of being sealed: The United States removes protection for ships and discourages crossing the strait": {
+   "nl": "De Straat van Hormuz staat op het punt te worden afgesloten: De Verenigde Staten trekken de bescherming voor schepen in en ontmoedigen het oversteken van de straat",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Indonesia's Prabowo plans visit to Reliance refinery in India, Bloomberg News reports": {
+   "nl": "De Indonesische Prabowo plant een bezoek aan de Reliance-raffinaderij in India, meldt Bloomberg News",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "The conflict could “send” oil prices soaring": {
+   "nl": "Het conflict zou de olieprijzen kunnen \"doen stijgen\"",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Crude Oil Price Today: Brent, WTI and Bonny Light (Live Tracker)": {
+   "nl": "Ruwe olieprijs vandaag: Brent, WTI en Bonny Light (Live Tracker)",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran Strikes Push Oil Prices Higher as Fuel Costs Diverge": {
+   "nl": "Iraanse aanvallen stuwen olieprijzen hoger terwijl brandstofkosten uiteenlopen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran Bans Oil Tankers From Persian Gulf Ports, Sending Crude Prices Surging 8%": {
+   "nl": "Iran verbiedt olietankers uit havens van de Perzische Golf, waardoor ruwe olieprijzen met 8% stijgen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran threatens Gulf oil terminals, raising concerns over global crude supplies": {
+   "nl": "Iran dreigt met aanvallen op olie-terminals in de Golf, wat zorgen over wereldwijde olieleveringen aanwakkert",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Shafaq News..US imports 693,000 barrels of Iraqi crude in four weeks": {
+   "nl": "Shafaq News.. VS importeert 693.000 faten Iraakse ruwe olie in vier weken",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Oil Rises Late, Settles Higher and With Weekly Gain on Iran-US Jitters": {
+   "nl": "Olie stijgt laat, sluit hoger af en boekt wekelijkse winst door spanningen tussen Iran en de VS",
+   "r": "opwaarts",
+   "breaking": false
   }
  },
  "dagen": {
