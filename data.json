@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:30+01:00",
+ "updated": "2027-01-02T02:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1125,6 +1125,12 @@
   },
   {
    "t": "2027-01-02T01:30+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T02:01+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -7366,6 +7372,34 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-02T01:40+01:00",
+   "ronde": "2027-01-02T02:01+01:00",
+   "tekst": "Landelijk dalen de benzineprijzen voor de 33ste opeenvolgende week",
+   "bron": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUg4UkU1WDhKOHl1NDBBblYyZXBEUlEyNGlOWFUwbU1WQVI4TkVJYU1wWlV6bXUxNVlrLVJGaW9RcDlmVVdnOUJSajhKM1lSdnNRdkZoSkNEb1pkSEdJNngtamRjcXNtb0hfUWZTaEMtNk9INGJkeGFTY0Q0WmlSc2FuVks5TTlG?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2027-01-02T01:42+01:00",
+   "ronde": "2027-01-02T02:01+01:00",
+   "tekst": "VS hervat grootschalige luchtaanvallen op Iran; olieprijzen gaan maandag naar verwachting stijgen, aandelen gaan dalen",
+   "bron": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpMGp2STJjNmJlLTNlTFFJa2RRVlhmQ05PMlVJbWN5VDF2RWt5SWFwM2pLSXJoNDhIZEhSQXIybVNZZUd1NGFnaEppUV9Kb2tZb0E?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-02T01:57+01:00",
+   "ronde": "2027-01-02T02:01+01:00",
+   "tekst": "Trump esaleert aanvallen op Iran, waardoor de olieprijzen stijgen",
+   "bron": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -17607,6 +17641,26 @@
    "nl": "Prijsgeschiedenis van Mini Brent Crude Oil Singapore MI mrt '27 futures",
    "r": "neutraal",
    "breaking": false
+  },
+  "Trump escalates Iran attacks, sending oil prices higher": {
+   "nl": "Trump esaleert aanvallen op Iran, waardoor de olieprijzen stijgen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran": {
+   "nl": "Olieprijzen klimmen, bitcoin daalt nu VS en Israël nieuwe aanvallen op Iran lanceren",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "U.S. Resumes Large-Scale Airstrikes on Iran; Oil Prices Set to Surge Monday, Stocks Set to Plunge": {
+   "nl": "VS hervat grootschalige luchtaanvallen op Iran; olieprijzen gaan maandag naar verwachting stijgen, aandelen gaan dalen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Nationwide Gasoline Prices Fall for 33rd Consecutive Week": {
+   "nl": "Landelijk dalen de benzineprijzen voor de 33ste opeenvolgende week",
+   "r": "neerwaarts",
+   "breaking": true
   }
  },
  "dagen": {
