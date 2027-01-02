@@ -282,6 +282,14 @@ button.meer[hidden]{display:none}
 </main>
 <script>document.write('<script src="data.js?t='+Date.now()+'"><\/script>')</script>
 <script>
+// Markt dicht (Nederlandse datum): weekend, nieuwjaarsdag, Goede Vrijdag en eerste kerstdag. De feestdagen worden per jaar berekend.
+function beursDicht(nu){const ymd=(nu||new Date()).toLocaleDateString('en-CA',{timeZone:'Europe/Amsterdam'}),[j,m,d]=ymd.split('-').map(Number),t=Date.UTC(j,m-1,d),wd=new Date(t).getUTCDay();
+ if(wd===0||wd===6)return true;
+ const a=j%19,b=Math.floor(j/100),c=j%100,h=(19*a+b-Math.floor(b/4)-Math.floor((b-Math.floor((b+8)/25)+1)/3)+15)%30,l=(32+2*(b%4)+2*Math.floor(c/4)-h-c%4)%7,n=h+l-7*Math.floor((a+11*h+22*l)/451)+114;
+ if(t===Date.UTC(j,Math.floor(n/31)-1,n%31+1)-2*864e5)return true;
+ // valt nieuwjaar of kerst in het weekend, dan is de beurs de maandag erna (zondag) of de vrijdag ervoor (alleen kerst op zaterdag) dicht
+ const vrij=(mm,dd,zaterdag)=>{const f=Date.UTC(j,mm-1,dd),w=new Date(f).getUTCDay();return t===(w===0?f+864e5:w===6&&zaterdag?f-864e5:f)};
+ return vrij(1,1,false)||vrij(12,25,true)}
 // Candles sluiten op elkaar aan: elke dag begint op het slot van de dag ervoor (geen gaps).
 function sluitAan(r){return (r||[]).map((c,i)=>{if(!i)return c;const p=r[i-1].c;return Object.assign({},c,{o:p,h:Math.max(c.h,p),l:Math.min(c.l,p)})})}
 if(window.DATA)DATA.candles=sluitAan(DATA.candles);
@@ -575,10 +583,10 @@ btn.onclick=async function(){
  }catch(e){}
  var liveOk=live&&isFinite(live.brent)&&isFinite(live.wti)&&live.brent>0&&live.wti>0;
  // De Worker geeft de doorlopende reeks; reken die om naar het contract van de grafiek.
- // In het weekend (markt dicht) blijft alles staan, zodat er niets verspringt.
+ // Is de markt dicht (weekend of feestdag), dan blijft alles staan, zodat er niets verspringt.
  var reeks=(vers&&vers.candles&&vers.candles.length)?vers.candles:DATA.candles;
  var vandaagCandle=reeks.at(-1).d===vandaag();
- var weekend=/Sat|Sun/.test(new Date().toLocaleDateString('en-US',{timeZone:'Europe/Amsterdam',weekday:'short'}));
+ var weekend=beursDicht();
  var gebruik=liveOk&&(vandaagCandle||!weekend),corr=(vers&&vers.correctie)||DATA.correctie||{};
  live=gebruik?{brent:+(live.brent+(corr.brent||0)).toFixed(2),wti:+(live.wti+(corr.wti||0)).toFixed(2)}:null;
  nieuweCandles(vers,live);
@@ -603,7 +611,7 @@ async function liveKoers(){
   var live=await fetch(WORKER_URL,{cache:'no-store'}).then(function(r){return r.json()});
   var bron=basis||DATA,reeks=(bron.candles&&bron.candles.length)?bron.candles:DATA.candles;
   var vandaagCandle=reeks.at(-1).d===vandaag();
-  var weekend=/Sat|Sun/.test(new Date().toLocaleDateString('en-US',{timeZone:'Europe/Amsterdam',weekday:'short'}));
+  var weekend=beursDicht();
   if(!btn.disabled&&live.brent>0&&live.wti>0&&(vandaagCandle||!weekend)){
    var corr=bron.correctie||{},slot=bron.last||data.last;
    data.last=Object.assign({},data.last,{brent:+(live.brent+(corr.brent||0)).toFixed(2),wti:+(live.wti+(corr.wti||0)).toFixed(2),
@@ -650,10 +658,10 @@ setTimeout(toonPrijs,4000);
  document.addEventListener('keydown',function(e){if(e.key==='Escape')zet(false)});
 })();
 </script><script>
-// Weekend (Nederlandse tijd): de oliemarkt is dicht, dus grijs, stil en "GESLOTEN".
+// Weekend of feestdag: de oliemarkt is dicht, dus grijs, stil en "GESLOTEN".
 (function(){
  var stip=document.querySelector('.livestip');
- function zet(){var dicht=/Sat|Sun/.test(new Date().toLocaleDateString('en-US',{timeZone:'Europe/Amsterdam',weekday:'short'}));stip.classList.toggle('dicht',dicht);stip.lastChild.textContent=dicht?'GESLOTEN':'LIVE'}
+ function zet(){var dicht=beursDicht();stip.classList.toggle('dicht',dicht);stip.lastChild.textContent=dicht?'GESLOTEN':'LIVE'}
  zet();setInterval(zet,60000);
 })();
 </script><span id="veeg-einde"></span>

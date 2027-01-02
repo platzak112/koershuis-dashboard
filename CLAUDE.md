@@ -53,7 +53,7 @@ Op mobiel (onder 900px): "hetkoershuis." bovenaan in het midden van scherm 1 (sc
 
 ## Indeling
 
-- **Kop**: geen ondertitel. "Marktmonitor · Olie/Goud/Bitcoin" staat op één lijn met Vernieuwen, met daaronder een rustig pulserend groen bolletje (ronde puls) en "LIVE". Gewone tekst: geen rand, achtergrond of knopuitstraling. Bij olie en goud zijn bolletje en tekst in het weekend grijs en stil, met "GESLOTEN" in plaats van "LIVE"; Bitcoin is altijd live.
+- **Kop**: geen ondertitel. "Marktmonitor · Olie/Goud/Bitcoin" staat op één lijn met Vernieuwen, met daaronder een rustig pulserend groen bolletje (ronde puls) en "LIVE". Gewone tekst: geen rand, achtergrond of knopuitstraling. Bij olie en goud zijn bolletje en tekst in het weekend en op beursfeestdagen (nieuwjaarsdag, Goede Vrijdag, eerste kerstdag; `beursDicht`, per jaar berekend) grijs en stil; de live koers wordt dan niet gebruikt en de laatste handelsdag blijft staan, met "GESLOTEN" in plaats van "LIVE"; Bitcoin is altijd live.
 - **Mobiel** (onder 900px), van boven naar beneden: Brent en WTI, sentiment, technische analyse (grafiek), sentiment vs prijs, agenda marktmomenten.
 - **Desktop** (900px en breder), twee kolommen:
   - links: Brent en WTI naast elkaar, één grafiek met de knop om te wisselen, sentiment vs prijs, agenda;
