@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T10:30+01:00",
+ "updated": "2027-01-02T11:00+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T21:25+01:00",
-   "score": 40,
-   "brent": 88.56,
-   "wti": 81.41
-  },
   {
    "t": "2026-12-23T21:29+01:00",
    "score": 40,
@@ -1200,6 +1194,12 @@
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T11:00+01:00",
+   "score": 77,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1804,23 +1804,13 @@
   "wti": 0.0
  },
  "last": {
-  "score": 75,
+  "score": 77,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-26T10:45+01:00",
-   "ronde": "2026-12-28T02:37+01:00",
-   "tekst": "Tankers passeren Straat van Hormuz op eerste dag van Amerikaanse blokkade, tonen gegevens",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDhQN2x1THE4VEhycTZKbWQ3RE9qeXVHZE9oVkkwWGhTeUNUZ1JxQ3ZtMTZFa3o5RW1HS2VUWGg0d0hrSFZQVjRTOUVrX004MWJKQkN5U0Q1SVZWM3NPVUl5N1pYYmNiYVdrRkFVRVFRYjZQQVZuSmwzOS1DNWk1U2pEc1R3dExFbW5CYVVlQURYY1ZhV0JOalNhYUUyZkZY?oc=5",
-   "bull": false,
-   "breaking": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-26T11:20+01:00",
    "ronde": "2026-12-27T15:06+01:00",
@@ -3305,6 +3295,16 @@
    "keus6": true
   },
   {
+   "t": "2027-01-02T09:22+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Amerikaans leger schort doorvaartsteun voor Hormuz op voor scheepvaartbedrijven, meldt Bloomberg News",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2027-01-02T09:45+01:00",
    "ronde": "2027-01-02T10:00+01:00",
    "tekst": "De Straat van Hormuz staat op het punt te worden afgesloten: De Verenigde Staten trekken de bescherming voor schepen in en ontmoedigen het oversteken van de straat",
@@ -3323,19 +3323,29 @@
    "bull": true,
    "breaking": true,
    "keus6": true
-  }
- ],
- "archief": [
+  },
   {
-   "t": "2026-12-26T10:45+01:00",
-   "ronde": "2026-12-28T02:37+01:00",
-   "tekst": "Tankers passeren Straat van Hormuz op eerste dag van Amerikaanse blokkade, tonen gegevens",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDhQN2x1THE4VEhycTZKbWQ3RE9qeXVHZE9oVkkwWGhTeUNUZ1JxQ3ZtMTZFa3o5RW1HS2VUWGg0d0hrSFZQVjRTOUVrX004MWJKQkN5U0Q1SVZWM3NPVUl5N1pYYmNiYVdrRkFVRVFRYjZQQVZuSmwzOS1DNWk1U2pEc1R3dExFbW5CYVVlQURYY1ZhV0JOalNhYUUyZkZY?oc=5",
-   "bull": false,
+   "t": "2027-01-02T10:44+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Olietankers vluchten uit Omaanse en Qatarese havens nu VS de beveiligingssteun voor Hormuz stopzet",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXZ5RU44Tk1EWHFQV010c2lCeXVpUjJDcjdjSFZaMktBSmxHMEU2SlpKNzdNU1duZ2RXdGplYTRQNndBQU1Rb0xBeWtZSk8xRkdqSGVDZ0dJOHM1d2lFclFCQ1VuaV9PdXAyUWhPSDEwem1lTHJva0g0VUtiaU5mTFRZSF9hbWt3eTBvVWROZUJidWZOcUNBNWctSQ?oc=5",
+   "bull": true,
    "breaking": true,
    "keus6": true
   },
+  {
+   "t": "2027-01-02T10:54+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Golf-energiescheepvaart verstoord doordat VS de doorvaartsteun voor Hormuz opschort en havens de operaties beperken",
+   "bron": "IraqiNews",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaWVmWlBTaVRPclQybnRfWVZjeUhzTk9sZVdDMDh4eldJRlZ5R3NTQlhzOFdNTTIzS2thbHNpQTI2ekhVVFBnRUJwa3hqQmprVjZXTHdoODNlVFNhSUdiYkRQeUlqTXNZbE9kUjJTczVQY3B1SzRVTUtXVndpWXpFNnZLS1M1dWU1bHB0UHhfV3VwZVN3OW5YanJzMlk3ZGNYRW00M2ZWSnY2dzV0TEdLUjlqWmR5THF5WWN5WTJoVDF0cW9OVmhHbGRqZ25SYXM?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  }
+ ],
+ "archief": [
   {
    "t": "2026-12-26T11:20+01:00",
    "ronde": "2026-12-27T15:06+01:00",
@@ -7670,6 +7680,16 @@
    "keus6": false
   },
   {
+   "t": "2027-01-02T09:22+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Amerikaans leger schort doorvaartsteun voor Hormuz op voor scheepvaartbedrijven, meldt Bloomberg News",
+   "bron": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2027-01-02T09:29+01:00",
    "ronde": "2027-01-02T10:00+01:00",
    "tekst": "Iraanse aanvallen stuwen olieprijzen hoger terwijl brandstofkosten uiteenlopen",
@@ -7707,6 +7727,44 @@
    "bull": true,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2027-01-02T10:28+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Eeuwige olie-futures stijgen enorm op cryptoplatform na aanvallen op Iran",
+   "bron": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-02T10:35+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Internationale olieprijzen stijgen met 7%... Brent-olie overschrijdt $90",
+   "bron": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4waWk3SkVLR1daTTZXLUdYVE1yX256cF9LRVhPZE9fZnlELVFOUWRRTDN4ZUhCc2dOT18ydWVOYUhXel9IV1pNN1NicWxNYU5OZjhpUTdtUXJrTkg1d2h1N0R3?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-02T10:44+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Olietankers vluchten uit Omaanse en Qatarese havens nu VS de beveiligingssteun voor Hormuz stopzet",
+   "bron": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXZ5RU44Tk1EWHFQV010c2lCeXVpUjJDcjdjSFZaMktBSmxHMEU2SlpKNzdNU1duZ2RXdGplYTRQNndBQU1Rb0xBeWtZSk8xRkdqSGVDZ0dJOHM1d2lFclFCQ1VuaV9PdXAyUWhPSDEwem1lTHJva0g0VUtiaU5mTFRZSF9hbWt3eTBvVWROZUJidWZOcUNBNWctSQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T10:54+01:00",
+   "ronde": "2027-01-02T11:00+01:00",
+   "tekst": "Golf-energiescheepvaart verstoord doordat VS de doorvaartsteun voor Hormuz opschort en havens de operaties beperken",
+   "bron": "IraqiNews",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaWVmWlBTaVRPclQybnRfWVZjeUhzTk9sZVdDMDh4eldJRlZ5R3NTQlhzOFdNTTIzS2thbHNpQTI2ekhVVFBnRUJwa3hqQmprVjZXTHdoODNlVFNhSUdiYkRQeUlqTXNZbE9kUjJTczVQY3B1SzRVTUtXVndpWXpFNnZLS1M1dWU1bHB0UHhfV3VwZVN3OW5YanJzMlk3ZGNYRW00M2ZWSnY2dzV0TEdLUjlqWmR5THF5WWN5WTJoVDF0cW9OVmhHbGRqZ25SYXM?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -18493,6 +18551,51 @@
    "nl": "Olieprijzen op $ 90 per vat, kunnen verder stijgen na aanvallen op Iran",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Gulf energy shipping disrupted as US suspends Hormuz transit support and ports restrict operations": {
+   "nl": "Golf-energiescheepvaart verstoord doordat VS de doorvaartsteun voor Hormuz opschort en havens de operaties beperken",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Tankers Flee Omani and Qatari Ports as US Halts Hormuz Security Support": {
+   "nl": "Olietankers vluchten uit Omaanse en Qatarese havens nu VS de beveiligingssteun voor Hormuz stopzet",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Set to Rise After Renewed U.S.-Israeli Strikes on Iran": {
+   "nl": "Olieprijzen gaan stijgen na vernieuwde Amerikaans-Israëlische aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "International oil prices surge 7%... Brent crude exceeds $90": {
+   "nl": "Internationale olieprijzen stijgen met 7%... Brent-olie overschrijdt $90",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran Threatens to Control Strait of Hormuz Following US-Israeli Reinvasion, Raising Oil Crisis Fears": {
+   "nl": "Iran dreigt Straat van Hormuz te controleren na Amerikaans-Israëlische herinval, wat vrees voor oliecrisis aanwakkert",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes": {
+   "nl": "Eeuwige olie-futures stijgen enorm op cryptoplatform na aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports": {
+   "nl": "Amerikaans leger schort doorvaartsteun voor Hormuz op voor scheepvaartbedrijven, meldt Bloomberg News",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Prices Jitter as US, Israel Resume Strikes on Iran; South Korean Government Weighs Reinstating Gasoline Price Cap Just One Day After Lifting It": {
+   "nl": "Olieprijzen nerveus nu VS en Israël aanvallen op Iran hervatten; Zuid-Koreaanse overheid overwegend of benzineprijsplafond terugkeert, slechts één dag na opheffing",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Bitcoin Plunges 4% as US, Israel Renew Strikes on Iran; Oil Tops $90, Setting Up 'Shockwave' at Monday's Open": {
+   "nl": "Bitcoin duikelt 4% nu VS en Israël aanvallen op Iran hervatten; olie overstijgt $90 en zorgt voor 'schokgolf' bij opening op maandag",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -18552,7 +18655,7 @@
    "wti": 80.87
   },
   "2027-01-02": {
-   "score": 75,
+   "score": 77,
    "brent": 90.33,
    "wti": 80.87
   }
