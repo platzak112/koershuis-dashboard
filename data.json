@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:01+01:00",
+ "updated": "2027-01-02T02:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1134,6 +1134,12 @@
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T02:30+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1738,7 +1744,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 75,
+  "score": 74,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
@@ -3215,6 +3221,16 @@
    "bron": "globaloilshock.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEdDajY2RmZMOGFhRDFQRFQ3NHRDU0tscFZZZl9RUW5LeHV2R0FfWUV0ZzFER0x2YUZFZnJQYTRXcFp6Sld4Q1AwMEtqcEdKbG9SSnp1WlhEMFpQRjR0RkdwN0prMDFFR1VLdFgtRVlVR0NrYjNyQUtUbjIxWTAxc0p2YVl2bV9yZm85RDdIaGdyV3JnRUhN?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T02:17+01:00",
+   "ronde": "2027-01-02T02:30+01:00",
+   "tekst": "Japan steunt olie-import om Straat van Hormuz te omzeilen onder nieuwe wet – premier",
+   "bron": "Trend News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LY21sa2ZuYVFXdHdfZGg2Z3d4UEktZnhqZzdSNGRRZks5NW81UnRFdGFGZFlnWW9tdHZzXzZCZDc2OTY2NDVIRkxzQ3V6V0Nj?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   }
@@ -7393,6 +7409,15 @@
    "breaking": true
   },
   {
+   "t": "2027-01-02T01:55+01:00",
+   "ronde": "2027-01-02T02:30+01:00",
+   "tekst": "Trump beveelt nieuwe ronde luchtaanvallen op Iran; Brent-olie stijgt met meer dan 5% in de handel na sluitingstijd",
+   "bron": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GcW11ZnZfSzN3VGlKV2ZZZmJGMjlBVndFY0ZiZDNvVGdjZUJobEJtV2pwZEFobWZVbHk4WWxLcnhCc0tQOVV3ampxaGNvZi1MQjVFQkNfN2hTeTRlT0lpT0VDbTkzbkdPWm9IQUpYOU44VnFZdXc?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
    "t": "2027-01-02T01:57+01:00",
    "ronde": "2027-01-02T02:01+01:00",
    "tekst": "Trump esaleert aanvallen op Iran, waardoor de olieprijzen stijgen",
@@ -7400,6 +7425,16 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGtMVDZ0b1FLLU9qaTFKaTE0NmFadWx1VDdIckNKaFd5VUU4MG91VWJzZVN4d0FUOHhZSnFnM0NoN1FmbzhGaHRRN25vTTRBNlRjOUF4aENvTHpKUW9DVkd2NnU1OFduVWZMbHh1dWFlaTVYVWplTlVOanVqY0xwREszODl4R1Q0dlpGS2FhNA?oc=5",
    "bull": true,
    "breaking": true
+  },
+  {
+   "t": "2027-01-02T02:17+01:00",
+   "ronde": "2027-01-02T02:30+01:00",
+   "tekst": "Japan steunt olie-import om Straat van Hormuz te omzeilen onder nieuwe wet – premier",
+   "bron": "Trend News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LY21sa2ZuYVFXdHdfZGg2Z3d4UEktZnhqZzdSNGRRZks5NW81UnRFdGFGZFlnWW9tdHZzXzZCZDc2OTY2NDVIRkxzQ3V6V0Nj?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -17661,6 +17696,41 @@
    "nl": "Landelijk dalen de benzineprijzen voor de 33ste opeenvolgende week",
    "r": "neerwaarts",
    "breaking": true
+  },
+  "Japan to support oil imports bypassing Strait of Hormuz under new law – PM": {
+   "nl": "Japan steunt olie-import om Straat van Hormuz te omzeilen onder nieuwe wet – premier",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Trump Orders New Round of Airstrikes on Iran; Brent Crude Jumps More Than 5% in After-Hours Trading": {
+   "nl": "Trump beveelt nieuwe ronde luchtaanvallen op Iran; Brent-olie stijgt met meer dan 5% in de handel na sluitingstijd",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Ohio gasoline taxes return at 12:00 a.m. Sunday after three month holiday ends": {
+   "nl": "Benzinebelasting in Ohio keert zondag om 00:00 uur terug na afloop van vakantie van drie maanden",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Weekend Brent (BRENT247) Live Price and Chart: Trade 24/7": {
+   "nl": "Weekend Brent (BRENT247) live prijs en grafiek: 24/7 handelen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "The Iran War Has Shattered Oil’s Price Compass: Bousso": {
+   "nl": "De oorlog met Iran heeft het prijskasfornoes van olie versplinterd: Bousso",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "CLYDE RUSSELL | China could rescue oil again in 2027, but Opec+ may not want it to": {
+   "nl": "CLYDE RUSSELL | China kan de olieprijs in 2027 mogelijk weer redden, maar OPEC+ wil dat misschien niet",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Strait Of Hormuz Is Not Just A Chokepoint, It Is A Weapon – OpEd": {
+   "nl": "Straat van Hormuz is niet zomaar een knelpunt, het is een wapen – Opinieartikel",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
@@ -17720,7 +17790,7 @@
    "wti": 80.87
   },
   "2027-01-02": {
-   "score": 75,
+   "score": 74,
    "brent": 90.33,
    "wti": 80.87
   }
