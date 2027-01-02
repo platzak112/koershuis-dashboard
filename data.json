@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T10:00+01:00",
+ "updated": "2027-01-02T10:30+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T21:17+01:00",
-   "score": 29,
-   "brent": 88.56,
-   "wti": 81.41
-  },
   {
    "t": "2026-12-23T21:25+01:00",
    "score": 40,
@@ -1197,6 +1191,12 @@
   },
   {
    "t": "2027-01-02T10:00+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T10:30+01:00",
    "score": 75,
    "brent": 90.33,
    "wti": 80.87
@@ -7697,6 +7697,16 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-02T10:16+01:00",
+   "ronde": "2027-01-02T10:30+01:00",
+   "tekst": "Hernieuwde aanvallen op Iran stuwen olieprijzen richting $ 100 per vat",
+   "bron": "www.businesstimes-bd.com",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uYlJQczZhOG13WDhJRVYyejhISGJXdTVTTGZRYmwzM3pTazRSZXYtZWV1X2pfOUt2M2N4TzZsTms2UlNZQ2V3N0NzVjBqeVF1WUVDc1ZfZTRyLWViUXN3V2hrOEpoT1VYVTJNVU0xWQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   }
  ],
  "interp": {
@@ -18456,6 +18466,31 @@
   },
   "Oil Rises Late, Settles Higher and With Weekly Gain on Iran-US Jitters": {
    "nl": "Olie stijgt laat, sluit hoger af en boekt wekelijkse winst door spanningen tussen Iran en de VS",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US oil prices jump nearly 8% in weekend trading as Iran war escalates": {
+   "nl": "Amerikaanse olieprijzen stijgen met bijna 8% in de weekendhandel nu oorlog met Iran escaleert",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Renewed Attacks on Iran Push Oil Prices Toward $100 a Barrel": {
+   "nl": "Hernieuwde aanvallen op Iran stuwen olieprijzen richting $ 100 per vat",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices may surge as US-Israel strikes on Iran fuel fears of Gulf supply disruption": {
+   "nl": "Olieprijzen kunnen sterk stijgen nu Amerikaans-Israëlische aanvallen op Iran vrees voor verstoring van aanvoer uit de Golf aanwakkeren",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US military halts security escort for vessels in Strait of Hormuz following strikes on Iran": {
+   "nl": "Amerikaanse leger staakt beveiligingsescortes voor schepen in Straat van Hormuz na aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil prices at $90 per barrel, may rise further following attacks on Iran": {
+   "nl": "Olieprijzen op $ 90 per vat, kunnen verder stijgen na aanvallen op Iran",
    "r": "opwaarts",
    "breaking": false
   }
