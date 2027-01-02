@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:59+01:00",
+ "updated": "2027-01-02T04:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1155,6 +1155,12 @@
   },
   {
    "t": "2027-01-02T03:59+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T04:00+01:00",
    "score": 73,
    "brent": 90.33,
    "wti": 80.87
@@ -7366,6 +7372,15 @@
    "tekst": "Olie raakt niveaus van voor de oorlog door stijgend aanbod in het Midden-Oosten",
    "bron": "EnergyNow.com",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0x2dW5mVTB6dmR1TU9yVGVfaGxUdHlBTU83NG1fVmVlaThzczFFSXJRb2l6MDJrOFc4bXJXWFNzRklySEg5eUp4bXBtbXRnUjk4NzV6THJWdUhiWkJfX3N1b0tLRU5DeHpfSUxzc09rY2dQeFU0ek16SDJObmpYYzZXY2VCMTdNdmg1N3A1VQ?oc=5",
+   "bull": false,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-01T15:29+01:00",
+   "ronde": "2027-01-02T04:00+01:00",
+   "tekst": "Olieprijzen dalen doordat bemiddelaars staakt-het-vuren tussen VS en Iran voorstellen",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDB0V3RDU2JhYnVtVXlzLUlZdXVMNTBuUHpYWGZRd044VXg3VjNqZWdXbExlM0d3cEFFa0tJbWxxV3puZjZIRHBmS0VQYWh2QlgwbFdKVUZwQTJHUW5vZW1xQnBaSXhtRkpxZVRUN1Z3dWpDRERQTmYtZzl4R0pIRW83eTc4ZGlXcFBHVFJKenlla0g4aDFEZlNHY1hxdUJ6QzhVYTBuSm1EQWo0V3VncjdZRQ?oc=5",
    "bull": false,
    "breaking": true
   },
@@ -17858,6 +17873,11 @@
    "nl": "Alle 10 Indiase zeevarenden veilig na droneaanval op olietanker nabij Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Oil slips for third straight session as rising supplies and US growth worries weigh, Reuters reports": {
+   "nl": "Olie daalt voor derde sessie op rij door stijgende voorraden en zorgen over Amerikaanse groei, meldt Reuters",
+   "r": "neerwaarts",
+   "breaking": false
   }
  },
  "dagen": {
