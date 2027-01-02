@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T08:01+01:00",
+ "updated": "2027-01-02T08:30+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T01:47+01:00",
-   "score": 71,
-   "brent": 91.31,
-   "wti": 84.28
-  },
   {
    "t": "2026-12-23T15:46+01:00",
    "score": 41,
@@ -1200,6 +1194,12 @@
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T08:30+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1811,16 +1811,6 @@
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-26T08:16+01:00",
-   "ronde": "2026-12-28T07:14+01:00",
-   "tekst": "China bevestigt aanval op olietanker in Straat van Hormuz eerder deze week",
-   "bron": "EnergyNow",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGFKWWFJSVk2OGdhZnVhRWo3OHA1azdxMjhtY1BZdEhxT190M3hvNm1FSUhBblVjTlFNemRmUVcxeUMxNDktUThYTHdBQzVTdlhDaDVLNTY4RWQ3ejdJTjJCWmdzbXJIeUEzeThaRWJhSzAtNUE4MmllbTgwRGVJYm5JZXBMUGlidmdybEhaZEw1Nm5qV0xFV0xDMnEwME9PMWVELUFn?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-26T10:45+01:00",
    "ronde": "2026-12-28T02:37+01:00",
@@ -3316,16 +3306,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-26T08:16+01:00",
-   "ronde": "2026-12-28T07:14+01:00",
-   "tekst": "China bevestigt aanval op olietanker in Straat van Hormuz eerder deze week",
-   "bron": "EnergyNow",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGFKWWFJSVk2OGdhZnVhRWo3OHA1azdxMjhtY1BZdEhxT190M3hvNm1FSUhBblVjTlFNemRmUVcxeUMxNDktUThYTHdBQzVTdlhDaDVLNTY4RWQ3ejdJTjJCWmdzbXJIeUEzeThaRWJhSzAtNUE4MmllbTgwRGVJYm5JZXBMUGlidmdybEhaZEw1Nm5qV0xFV0xDMnEwME9PMWVELUFn?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-26T10:45+01:00",
    "ronde": "2026-12-28T02:37+01:00",
@@ -7342,6 +7322,15 @@
    "keus6": true
   },
   {
+   "t": "2027-01-01T14:59+01:00",
+   "ronde": "2027-01-02T08:30+01:00",
+   "tekst": "Olie springt 7% tot boven 100 dollar voorafgaand aan Amerikaanse blokkade van Straat van Hormuz",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTZvWjJQdU5pdi1ONmtJTG5BX1dyNlBFV0tBX1AxZmQ1ekVWX2xlWlU2VVZCZFBBYTlYbXNDUTI5T0VYN1pNcjJ1RktkOHR1ZE1jSm1DUldDQ29HQ251WlZRQ28xckpXS1ZQc1ZSeklPY3VJc0JmYjlQUTBJUmQxNkNpMGx3U1lsWEZJMEtmTEwxcVUtWkc5N2thZjU?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
    "t": "2027-01-01T15:05+01:00",
    "ronde": "2027-01-01T16:00+01:00",
    "tekst": "Amerikaanse blokkade snijdt geldstroom af: olie-inkomsten Iran naar schatting naar nul voor het eerst, 43 miljoen vat gestrand in Perzische Golf",
@@ -7597,6 +7586,25 @@
    "tekst": "Olieprijs Vandaag: Brent $90,33, Iran Slaat Toe Voor Heropening",
    "bron": "FinanceFeeds",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3ZtQ1lBS1JmcGFKY3ZHWUYzWkEzYWt5czNmQ3BPV05fdjJreDE4MElxS3pQQmRLT3pBWHV0TndaRVFseFdWM2Y1dmRremV5SDlWQmUxV2ZuUzM3QzZCVi1jTHotVXBEZmN5R09ZNExYRlhZZjhiQkJuNm1PYUdfNnQzODlfLU1VZWV3R0NxSVUzTXE1X05Qd0hxQS1RUjZydDBfbXJqSkMyakxCY3NiUENR?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2027-01-02T07:54+01:00",
+   "ronde": "2027-01-02T08:30+01:00",
+   "tekst": "Olieprijzen staan voor nieuwe stijging nu oorlog in Iran escaleert, WTI springt bijna 8%",
+   "bron": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fOVFnNXVTZ0NIWncwUm9kc1RKTXhIOGhLMUl2VUMtWl9XdzJyY3NjNnB5Q2FoTjhKV1pJ?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-02T08:14+01:00",
+   "ronde": "2027-01-02T08:30+01:00",
+   "tekst": "Vernieuwde aanvallen op Iran zetten nieuwe opwaartse druk op olieprijzen",
+   "bron": "The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVpoOFRDY2JwNnVCdFZMaDltNFNySUJJNzk0SFZGMFdDZmJmajNaOXFlZFlXYmltajdEYlBLdlVlb0pDWUdFOGNvSUNMYUllQ0d4QjRkTHlJX0Jnb3AyUVI3YS1iUVlEcFlTYUpvYk9YbG5XbkJDQ0ZlZnlLY0Z4dGtqQ3VleE9BMjVpcmRUclpPVndSaFJSVldpTlhFVkpubWV6XzZ3TkJFOUJILWZoZnBVNXpLY1BMNmN3VERFUkV1RHcyM2c?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": false
@@ -18214,6 +18222,31 @@
   },
   "US oil prices surge 7.3% to $86.50 per barrel as Iran conflict escalates": {
    "nl": "Amerikaanse olieprijzen stijgen met 7,3% tot $86,50 per vat na escalatie van het Iran-conflict",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "🛢️ OIL PRICES FACE FRESH SURGE AS IRAN WAR ESCALATES, WTI JUMPS NEARLY 8% 🇮🇷 | FinSquawk": {
+   "nl": "Olieprijzen staan voor nieuwe stijging nu oorlog in Iran escaleert, WTI springt bijna 8%",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US-Israeli fresh strikes on Iran fuel fears of $100 oil | Daily Sabah": {
+   "nl": "Nieuwe Amerikaans-Israëlische aanvallen op Iran wakkeren vrees aan voor olie van 100 dollar",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Libya’s Oil Sales, Royalties And Taxes Exceed $33 Billion In 2026: 12 outlets compared": {
+   "nl": "Olieverkopen, royalty's en belastingen van Libië overschrijden 33 miljard dollar in 2026: 12 outlets vergeleken",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran Has Upended How Oil Is Shipped With Attacks on Tankers": {
+   "nl": "Iran heeft de manier waarop olie wordt verscheept op de kop gezet met aanvallen op tankers",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Jumps 7% to Above $100 Ahead of US Blockade on Strait of Hormuz": {
+   "nl": "Olie springt 7% tot boven 100 dollar voorafgaand aan Amerikaanse blokkade van Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
   }
