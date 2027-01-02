@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T08:30+01:00",
+ "updated": "2027-01-02T09:00+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T15:46+01:00",
-   "score": 41,
-   "brent": 88.14,
-   "wti": 81.12
-  },
   {
    "t": "2026-12-23T20:53+01:00",
    "score": 33,
@@ -1197,6 +1191,12 @@
   },
   {
    "t": "2027-01-02T08:30+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T09:00+01:00",
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
@@ -3295,11 +3295,11 @@
    "keus6": true
   },
   {
-   "t": "2027-01-02T06:25+01:00",
-   "ronde": "2027-01-02T07:30+01:00",
-   "tekst": "Iran zegt olieterminals in de Golf te zullen aanvallen als schepen na 17:00 uur aanmeren",
-   "bron": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxXbnE3LXB1WkRaYkRSbHZFaHA5WndaV2ItZzN5NW1TdDlVbmdoSE1FS3hqTVl6cnFtSmJrUzNjX1hNdE11Nm1vVGEwV28yQ1JhT1ZCbk82MU1Td2w4aXZFb3B5SVotcHdpdzJMTDIxVXFNTWZBeE11U2ltQVVUMWxHdU5DVGlIaW9aWTBvZS03T3ZaSzNhUDJBdTZTbC13ZUd3dkJrTzZ1Nk4xV01UeGxEamY?oc=5",
+   "t": "2027-01-02T08:57+01:00",
+   "ronde": "2027-01-02T09:00+01:00",
+   "tekst": "Iran verbiedt olietankers om aan te meren bij terminals in de Perzische Golf",
+   "bron": "CitiNewsroom.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVlkUlN4VlZzdGMtb2hGOUF1X2J3aFV4eUhDcDAxTFhHOFBRWGxNMnZpX1JnbmMydzJNYkhqNWZ5OUc4NHRGOTh4dDJDUFk1QTM0dnpqb196b0tsREhIQktmMUx3SzNfMHY5bThRMlRhLVowVWxsQ0ZTczBud3pNSFQ2WnR5T2RkZ0RpdHZZMU5lUEx3?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -7559,7 +7559,7 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxXbnE3LXB1WkRaYkRSbHZFaHA5WndaV2ItZzN5NW1TdDlVbmdoSE1FS3hqTVl6cnFtSmJrUzNjX1hNdE11Nm1vVGEwV28yQ1JhT1ZCbk82MU1Td2w4aXZFb3B5SVotcHdpdzJMTDIxVXFNTWZBeE11U2ltQVVUMWxHdU5DVGlIaW9aWTBvZS03T3ZaSzNhUDJBdTZTbC13ZUd3dkJrTzZ1Nk4xV01UeGxEamY?oc=5",
    "bull": true,
    "breaking": true,
-   "keus6": true
+   "keus6": false
   },
   {
    "t": "2027-01-02T06:31+01:00",
@@ -7608,6 +7608,16 @@
    "bull": true,
    "breaking": true,
    "keus6": false
+  },
+  {
+   "t": "2027-01-02T08:57+01:00",
+   "ronde": "2027-01-02T09:00+01:00",
+   "tekst": "Iran verbiedt olietankers om aan te meren bij terminals in de Perzische Golf",
+   "bron": "CitiNewsroom.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVlkUlN4VlZzdGMtb2hGOUF1X2J3aFV4eUhDcDAxTFhHOFBRWGxNMnZpX1JnbmMydzJNYkhqNWZ5OUc4NHRGOTh4dDJDUFk1QTM0dnpqb196b0tsREhIQktmMUx3SzNfMHY5bThRMlRhLVowVWxsQ0ZTczBud3pNSFQ2WnR5T2RkZ0RpdHZZMU5lUEx3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "interp": {
@@ -18249,6 +18259,36 @@
    "nl": "Olie springt 7% tot boven 100 dollar voorafgaand aan Amerikaanse blokkade van Straat van Hormuz",
    "r": "opwaarts",
    "breaking": true
+  },
+  "Iran bars oil tankers from docking at Gulf terminals": {
+   "nl": "Iran verbiedt olietankers om aan te meren bij terminals in de Perzische Golf",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "S. Korea weighs restoring gasoline price cap after Iran strikes": {
+   "nl": "Zuid-Korea overweegt herinvoering prijsplafond voor benzine na aanvallen Iran",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Government Reviews Reintroducing Gasoline Price Cap if Oil Prices Surge": {
+   "nl": "Overheid onderzoekt herinvoering prijsplafond benzine als olieprijzen stijgen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US oil rig count unchanged in week ending Dec. 30": {
+   "nl": "Amerikaans aantal olieruns ongewijzigd in de week eindigend op 30 december",
+   "r": "neutraal",
+   "breaking": true
+  },
+  "Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin": {
+   "nl": "Experts zeggen dat olieprijzen zullen stijgen na vernieuwde aanvallen Iran nu mondiale buffers slinkt",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks": {
+   "nl": "Prabowo van Indonesië brengt bezoek aan raffinaderij van Ambani voor brandstofoverleg",
+   "r": "neutraal",
+   "breaking": false
   }
  },
  "dagen": {
