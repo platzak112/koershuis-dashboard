@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:30+01:00",
+ "updated": "2027-01-02T05:00+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1167,6 +1167,12 @@
   },
   {
    "t": "2027-01-02T04:30+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T05:00+01:00",
    "score": 73,
    "brent": 90.33,
    "wti": 80.87
@@ -17887,6 +17893,31 @@
    "nl": "Nigeria herbevestigt produktiedoelstelling van 2 miljoen vat olie per dag voor 2027",
    "r": "neutraal",
    "breaking": false
+  },
+  "Can Trump tap the Strategic Petroleum Reserve again to lower gas prices? Yes, but it's at a 44-year low": {
+   "nl": "Kan Trump de strategische aardoliereserve opnieuw aanboren om de benzineprijzen te verlagen? Ja, maar deze staat op een dieptepunt in 44 jaar",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil Prices Surge After Reports Trump Weighs Renewed Strikes on Iran: 8 outlets compared": {
+   "nl": "Olieprijzen schieten omhoog na berichten dat Trump nieuwe aanvallen op Iran overwegen: 8 media vergeleken",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Bitcoin falls 4% after US-Israeli strikes on Iran as oil fears mount": {
+   "nl": "Bitcoin daalt 4% na Amerikaans-Israëlische aanvallen op Iran nu olievrees toeneemt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Gasoline Prices Fall for 33rd Week as Diesel Hits 1,700 Won Range": {
+   "nl": "Benzineprijzen dalen voor 33e week terwijl diesel de 1.700 won-grens bereikt",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Oil Prices Record Biggest Annual Gain In 5 Years, Fresh US Strikes On Iran Fuel Market Uncertainty": {
+   "nl": "Olieprijzen noteren grootste jaarwinst in 5 jaar, nieuwe Amerikaanse aanvallen op Iran voeden marktonzekerheid",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
