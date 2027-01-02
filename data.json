@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:30+01:00",
+ "updated": "2027-01-02T07:01+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1194,6 +1194,12 @@
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T07:01+01:00",
+   "score": 74,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1805,16 +1811,6 @@
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-26T06:52+01:00",
-   "ronde": "2026-12-28T07:14+01:00",
-   "tekst": "4 niet-conforme olietankers exploderen in Hormuz na mijninslagen",
-   "bron": "Mehr News Agency",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmphLTNwXzVXRTU0VUdiRmhwYVJsYTN1OWZSRWdxUHpldmxQS3BCcDA3a21wUUNzbXRQdEJWczB4ZUo3M3pNc3pRbTNITnpBMHRENHpDWHBDYTdpLVRWaHNVbTZwejhPMmdjY3JRRUczM1NHVWpMYjV0TU1YVzM4T0JtTWk3U1Z6cWQwTDBKNmFwUW9KRkloZ3hIakFzdw?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-26T08:16+01:00",
    "ronde": "2026-12-28T07:14+01:00",
@@ -3310,16 +3306,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-26T06:52+01:00",
-   "ronde": "2026-12-28T07:14+01:00",
-   "tekst": "4 niet-conforme olietankers exploderen in Hormuz na mijninslagen",
-   "bron": "Mehr News Agency",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmphLTNwXzVXRTU0VUdiRmhwYVJsYTN1OWZSRWdxUHpldmxQS3BCcDA3a21wUUNzbXRQdEJWczB4ZUo3M3pNc3pRbTNITnpBMHRENHpDWHBDYTdpLVRWaHNVbTZwejhPMmdjY3JRRUczM1NHVWpMYjV0TU1YVzM4T0JtTWk3U1Z6cWQwTDBKNmFwUW9KRkloZ3hIakFzdw?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
   {
    "t": "2026-12-26T08:16+01:00",
    "ronde": "2026-12-28T07:14+01:00",
@@ -18064,6 +18050,11 @@
   },
   "Brent Crude Oil MM Jan '27 Futures Price History": {
    "nl": "Prijsgeschiedenis van Brent Ruwe Olie MM jan '27 futures",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "The fragile Jenga tower keeping oil prices below $100 a barrel": {
+   "nl": "De kwetsbare Jenga-toren die de olieprijzen onder de 100 dollar per vat houdt",
    "r": "neutraal",
    "breaking": false
   }
