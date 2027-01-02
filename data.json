@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T09:00+01:00",
+ "updated": "2027-01-02T09:31+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T20:53+01:00",
-   "score": 33,
-   "brent": 88.48,
-   "wti": 81.31
-  },
   {
    "t": "2026-12-23T21:10+01:00",
    "score": 29,
@@ -1200,6 +1194,12 @@
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T09:31+01:00",
+   "score": 75,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1804,7 +1804,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 74,
+  "score": 75,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
@@ -3290,6 +3290,16 @@
    "tekst": "Olie nadert $100 nu de VS en Israël Iran aanvallen, wat de energietoeleveringsketens onder druk zet",
    "bron": "Seoul Economic Daily",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWS1IOVdnNnlHRkpnOC1KN0ppbkhua1J6ekRzRThvU2QtNmVzNkJiR2VHMnR4cDU3TE9tQTlhRGVZc2VheDVBQXc5Umh0dUxBMjY5dmpzR3lOOVQ2Sm1zUjQyZjFjVTI3MW9qMkdqR2hHU1hDcDN4dVhMVnFzdUJJWUNMN2ZTcDhONzZ1LVp0SEg1MlptVFoxLUszNA?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T08:44+01:00",
+   "ronde": "2027-01-02T09:31+01:00",
+   "tekst": "VS schort ondersteuning voor doorvoer door Straat van Hormuz op nu Iraans conflict opnieuw oplaait",
+   "bron": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -7341,6 +7351,16 @@
    "keus6": true
   },
   {
+   "t": "2027-01-01T15:08+01:00",
+   "ronde": "2027-01-02T09:31+01:00",
+   "tekst": "Olieprijzen bereiken laagste punt in een week nadat VS en Iran gevechten in het weekend pauzeren",
+   "bron": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXhIZThqMktHSUt2c0dtQkluNmw1c21Ud0FLV1doTjNCdzBwNk44N0lweXA0N3VOazR1Y1BfVzZiYVlKLU9mQ3hoT25ISDhMU1JSWmJmcnhEZ3Vwb0xPSTdQT3dVQWlOQ2h1RjltaW4wY2hObHh4SGRzV2MxdE9xUG01UkVJUXVmdWlNT1pienNqemVPX2FpcFlicWY2TDh1M2c?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2027-01-01T15:10+01:00",
    "ronde": "2027-01-01T18:01+01:00",
    "tekst": "Amerikaanse olievoorraden stijgen doordat raffinaderijen minder draaien en import toeneemt, aldus EIA",
@@ -7610,6 +7630,16 @@
    "keus6": false
   },
   {
+   "t": "2027-01-02T08:44+01:00",
+   "ronde": "2027-01-02T09:31+01:00",
+   "tekst": "VS schort ondersteuning voor doorvoer door Straat van Hormuz op nu Iraans conflict opnieuw oplaait",
+   "bron": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2027-01-02T08:57+01:00",
    "ronde": "2027-01-02T09:00+01:00",
    "tekst": "Iran verbiedt olietankers om aan te meren bij terminals in de Perzische Golf",
@@ -7618,6 +7648,16 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-02T09:09+01:00",
+   "ronde": "2027-01-02T09:31+01:00",
+   "tekst": "Amerikaanse ruwe olie stijgt bijna 8% doordat aanvallen van Iran de vrees over het aanbod nieuw leven inblazen",
+   "bron": "BW Businessworld",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVBTb1dIQXdzWjlEUWpudFlYem5uUENuTHkzT3VuWDR4RGR2OEVyRkxwYU1CeWRMbE9wR2pCWnEtNXotZ1ZyeGVYdG41WXRPT2FjQ01ZSkEtSU5vUU5CaGd0eUYyN3lmUFZ5aUM0ZjZIMEhrclJnUjZrN25ZaXVudGZsaEdEM3dRZFZtdHVyUXREUFZOeE5Na3AwWm9yZzBpcEFHbnVn?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   }
  ],
  "interp": {
@@ -18289,6 +18329,36 @@
    "nl": "Prabowo van Indonesië brengt bezoek aan raffinaderij van Ambani voor brandstofoverleg",
    "r": "neutraal",
    "breaking": false
+  },
+  "Government to Bring Back Gasoline Price Cap if Global Oil Prices Surge": {
+   "nl": "Overheid brengt benzineprijsplafond terug als wereldwijde olieprijzen stijgen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "US Crude Jumps Nearly 8% As Iran Strikes Revive Supply Fears": {
+   "nl": "Amerikaanse ruwe olie stijgt bijna 8% doordat aanvallen van Iran de vrees over het aanbod nieuw leven inblazen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US Suspends Hormuz Transit Support as Iran Conflict Reignites": {
+   "nl": "VS schort ondersteuning voor doorvoer door Straat van Hormuz op nu Iraans conflict opnieuw oplaait",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US-Israel renewed strikes on Iran may hit global energy market, pushing oil prices higher again: Chinese expert": {
+   "nl": "Vernieuwde Amerikaans-Israëlische aanvallen op Iran kunnen de wereldwijde energiemarkt raken en de olieprijzen weer hoger stuwen: Chinese expert",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil Prices Hit One-Week Low After US, Iran Pause Fighting Over Weekend": {
+   "nl": "Olieprijzen bereiken laagste punt in een week nadat VS en Iran gevechten in het weekend pauzeren",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz": {
+   "nl": "Iran beweert dat zeven olietankers zeemijnen hebben geraakt in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -18348,7 +18418,7 @@
    "wti": 80.87
   },
   "2027-01-02": {
-   "score": 74,
+   "score": 75,
    "brent": 90.33,
    "wti": 80.87
   }
