@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T11:00+01:00",
+ "updated": "2027-01-02T11:10+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T21:29+01:00",
-   "score": 40,
-   "brent": 88.6,
-   "wti": 81.49
-  },
   {
    "t": "2026-12-23T21:41+01:00",
    "score": 40,
@@ -1197,6 +1191,12 @@
   },
   {
    "t": "2027-01-02T11:00+01:00",
+   "score": 77,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T11:10+01:00",
    "score": 77,
    "brent": 90.33,
    "wti": 80.87
@@ -7621,6 +7621,16 @@
    "keus6": false
   },
   {
+   "t": "2027-01-02T07:17+01:00",
+   "ronde": "2027-01-02T11:10+01:00",
+   "tekst": "IRGC kondigt verbod aan op het aanmeren van alle olietankers in de Perzische Golf en de Golf van Oman",
+   "bron": "Washington Examiner",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFMzaDBJUFg1bnI2ck1HYWhWUVhZdTNLZm5hbGJPd1hxM2VQbEl5cUx0M0N0aUJCVzFkRVppNlgtM3dmNC1EeVpvekxHMnpabGxObGFvME8zOWtVZl82ZVpSYjNocVdOeVVYNGc5Tmh2QlJER0RZTjVEZVk3N3k3WjB0YXI0dDJhTlJUdzNpTDctbV9seUNYMUhsUl9xNDhyRnhWMzhfa2FlYVdiNmc2eG95V2dGVHZib2RnRVBzOEg2aEd2YldKMS1IOWZrSFkteEhwVzN4Y3ctYXR2THFDXw?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2027-01-02T07:54+01:00",
    "ronde": "2027-01-02T08:01+01:00",
    "tekst": "Olieprijs Vandaag: Brent $90,33, Iran Slaat Toe Voor Heropening",
@@ -7765,6 +7775,15 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-02T11:02+01:00",
+   "ronde": "2027-01-02T11:10+01:00",
+   "tekst": "Amerikaanse olieprijs stijgt fors nu aanvallen door Iran escaleren; NASDAQ 100 staat voor mogelijke correctie van 10.000 punten",
+   "bron": "Brave New Coin",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXdhWTRYa3NQbEtRTml4TTJWT2VibDMzLU56aWJaZEI1dmd1Yy1wWGxzZEQ1cVBQTUROTG1QUURINzY3MjNPYTZJcktNem5XdEl5Mlpodnl0bHJudEZ1dEpoSjFvZG00bG5ocHVKWkw4NVE3T0tFTUlnWVNfdVFqZVRlLXZ1Z0xldVVxX3JZRFVMSHNJQkxGUXZ1d0V2a0FwSmRzbFlYVWFnd2QyRm1mZm43S3RlV1ZUU0hvcDE0cEp0eDBLeTNNcnFtMmFuZFk?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -18594,6 +18613,26 @@
   },
   "Bitcoin Plunges 4% as US, Israel Renew Strikes on Iran; Oil Tops $90, Setting Up 'Shockwave' at Monday's Open": {
    "nl": "Bitcoin duikelt 4% nu VS en Israël aanvallen op Iran hervatten; olie overstijgt $90 en zorgt voor 'schokgolf' bij opening op maandag",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US Crude Oil Price Surges as Iran Strikes Escalate; NASDAQ 100 Faces Potential 10,000-Point Correction": {
+   "nl": "Amerikaanse olieprijs stijgt fors nu aanvallen door Iran escaleren; NASDAQ 100 staat voor mogelijke correctie van 10.000 punten",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Kospi to start year under pressure as renewed offensives in Middle East threaten to push oil prices up": {
+   "nl": "Kospi begint het jaar onder druk doordat hernieuwde offensieven in het Midden-Oosten de olieprijzen dreigen op te drijven",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Trump Threatens to ‘Obliterate’ Iran Energy if Tehran Hits Back at Gulf Oil": {
+   "nl": "Trump dreigt Iraanse energiesector 'met de grond gelijk te maken' als Teheran terugslaat op olie uit de Golf",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "IRGC announces prohibition on the docking of all oil tankers in Persian Gulf and Sea of Oman": {
+   "nl": "IRGC kondigt verbod aan op het aanmeren van alle olietankers in de Perzische Golf en de Golf van Oman",
    "r": "opwaarts",
    "breaking": true
   }

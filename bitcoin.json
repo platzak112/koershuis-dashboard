@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:02+01:00",
+ "updated": "2027-01-02T11:12+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -1002,6 +1002,12 @@
    "score": 40,
    "usd": 46911.59,
    "eur": 44567.42
+  },
+  {
+   "t": "2027-01-02T11:12+01:00",
+   "score": 40,
+   "usd": 46939.4,
+   "eur": 44593.09
   }
  ],
  "candles": [
@@ -1864,13 +1870,13 @@
    "o": 47337.44,
    "h": 47337.44,
    "l": 46574.41,
-   "c": 46911.59
+   "c": 46939.4
   }
  ],
  "last": {
   "score": 40,
-  "usd": 46911.59,
-  "eur": 44567.42,
+  "usd": 46939.4,
+  "eur": 44593.09,
   "usdSlot": 47345.85,
   "eurSlot": 44857.82
  },
@@ -3922,17 +3928,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-26T11:04+01:00",
-   "ronde": "2026-12-27T19:18+01:00",
-   "tekst": "Bitcoin ETF trekt vers kapitaal aan terwijl BTC wegzakt in een bearish signaal",
-   "bron": "TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFFWTXVfMVgzdHlNakl6Zm01X05YYUF2TnhYTjlTYWNnZEtRR1g3X3FmeFhNSXJ5REtOLUJqYzdRUTdLQm1Ld1hCai1SRmk5SGJpdkpDLWlsdW9nNWNZLXc5UHExVjhSa1hIY2hjY2JoUlR6dG15dkF0Z3o3QmVDdGxxWTItVHVYVTV2Qkltcjh0WW5rN1dSMXBfWkVvT20zNlc4OTAweUFabDRUNFB1UkZvcHU?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": false,
-   "keus": false
-  },
   {
    "t": "2026-12-26T11:36+01:00",
    "ronde": "2026-12-27T19:18+01:00",
@@ -8362,6 +8357,16 @@
    "bull": false,
    "breaking": true,
    "keus": true
+  },
+  {
+   "t": "2027-01-02T11:02+01:00",
+   "ronde": "2027-01-02T11:12+01:00",
+   "tekst": "Bitmax en Ionic Digital verkopen volledige Bitcoin-reserves voor 200 miljoen dollar",
+   "bron": "PrimeXBT",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGNqcWQtUHNsVjVjdmNBQ1FQdmRiY25TTjFEX2RtdHpld0U3S2J5OWp6dFhZcG12Zm1MMExFOUFWSDhPdjVxMWF4cXVocGxPVHdWY3BWYVdHQjlDeUNhZDVxNUliN2VIU3M1REY0cXNEaEFXcV85VktTZzFHajlwOVhoZTJxaFFhamxra3dfYU0xMVJGR0l1X0d6Yw?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": false
   }
  ],
  "interp": {
@@ -8373,15 +8378,27 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T07:32+01:00",
-  "wijziging": 7.3,
-  "halving": "2028-04-13T11:22+02:00"
+  "aanpassing": "2027-01-09T07:51+01:00",
+  "wijziging": 7.2,
+  "halving": "2028-04-13T11:32+02:00"
  },
  "tr2": {
-  "Bitcoin price on 2 Jan at 4:45 am ET Prediction & Odds - Bitcoin": {
-   "nl": "Bitcoin prijs op 2 jan om 4:45 am ET Voorspelling & Kansen - Bitcoin",
+  "BTC price range on Jan 2, 2027 at 6am EST Crypto Prediction Market": {
+   "nl": "BTC-prijsbereik op 2 januari 2027 om 06:00 uur EST op cryptovoorspellingsmarkt",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "BTC price at 6 AM EST on Jan 2, 2027": {
+   "nl": "BTC-prijs om 06:00 uur EST op 2 januari 2027",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitmax and Ionic Digital sell entire Bitcoin reserves for $200 million": {
+   "nl": "Bitmax en Ionic Digital verkopen volledige Bitcoin-reserves voor 200 miljoen dollar",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "Researcher Links Satoshi's First Bitcoin to 5-GPU Nvidia Rig": {
@@ -8420,12 +8437,6 @@
    "breaking": true,
    "v": 2
   },
-  "BTC price at 5 AM EST on Jan 2, 2027": {
-   "nl": "BTC-prijs om 05:00 uur EST op 2 januari 2027",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow": {
    "nl": "Bitcoin ETF's trekken $155,9 miljoen aan in de laatste week van 2026 na een uitstroom van $1,54 miljard in december",
    "r": "opwaarts",
@@ -8454,6 +8465,12 @@
    "nl": "Bitcoin daalt 4,3% doordat bodempatroon uit 2022 opnieuw opduikt",
    "r": "neerwaarts",
    "breaking": true,
+   "v": 2
+  },
+  "Bitcoin price Today at 3:25 am ET Prediction & Odds - Bitcoin": {
+   "nl": "Bitcoinprijs vandaag om 03:25 uur ET Voorspelling & Kansen - Bitcoin",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "U.S. spot Bitcoin ETFs drew $155.9 million in w...": {
@@ -8678,12 +8695,6 @@
    "breaking": false,
    "v": 2
   },
-  "Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes": {
-   "nl": "Bitcoin Vooruitzicht voor 2027: Cowen blikt terug op overwinningen en fouten in 2026",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper": {
    "nl": "Strategy betaalt $243 miljoen om wachten op herstel van Bitcoin goedkoper te maken",
    "r": "neutraal",
@@ -8774,6 +8785,12 @@
    "breaking": false,
    "v": 2
   },
+  "Brazil’s crypto transfer rule holds certain transfers over $10,000 for 24 hours": {
+   "nl": "Braziliaanse cryptotransactieregel houdt bepaalde overboekingen boven $ 10.000 24 uur vast",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
   "Spot ETF Flows: Bitcoin, Ether Out; Solana In": {
    "nl": "Spot ETF-stromen: Bitcoin, Ether uit; Solana in",
    "r": "neerwaarts",
@@ -8852,15 +8869,15 @@
    "breaking": false,
    "v": 2
   },
-  "Crypto News: Pepeto Announces Investments Growth While Bitcoin Price Prediction Moves After Iran Talks Collapse": {
-   "nl": "Crypto Nieuws: Pepeto kondigt investeringsgroei aan terwijl Bitcoin-prijsvoorspelling beweegt na mislukken Iraanse gesprekken",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
   "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows": {
    "nl": "Bitcoin begint 2027 onder de $50k terwijl ETF's recordbedrag van $7,29 miljard aan jaarlijkse uitstroom noteren",
    "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes": {
+   "nl": "Bitcoin Vooruitzicht voor 2027: Cowen blikt terug op overwinningen en fouten in 2026",
+   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -9038,12 +9055,6 @@
    "breaking": false,
    "v": 2
   },
-  "Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’": {
-   "nl": "Anthony Scaramucci ziet Bitcoin boven $80.000 in 2027, verwacht BTC quantum-upgrade tegen juni: 'Ik koop meer'",
-   "r": "opwaarts",
-   "breaking": false,
-   "v": 2
-  },
   "QR CME CF Bitcoin Reference Rate FDI Inv no Ext (QBTC11.SA) | Stock Price & Latest News": {
    "nl": "QR CME CF Bitcoin Reference Rate FDI Inv no Ext (QBTC11.SA) | Aandelenkoers & laatste nieuws",
    "r": "neutraal",
@@ -9062,12 +9073,6 @@
    "breaking": false,
    "v": 2
   },
-  "Brazil’s 24-hour hold on certain crypto transfers above $10,000 takes effect": {
-   "nl": "Braziliaanse wachttijd van 24 uur op bepaalde cryptotransfers boven $10.000 gaat in",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Starknet’s STRK Token Surges 49% as Bitcoin Mining Integration Proposal Raises New Hopes Amid Unlock Concerns": {
    "nl": "Starknet's STRK-token stijgt 49% nu voorstel voor integratie van Bitcoin-mining nieuwe hoop wekt te midden van zorgen over unlocks",
    "r": "neutraal",
@@ -9083,6 +9088,12 @@
   "VanEck Study Suggests Bitcoin Capitulation Could Offer Investors a Buying Opportunity, as China Goes After BTC Mining": {
    "nl": "VanEck-studie suggereert dat capitulatie van Bitcoin investeerders een koopkans kan bieden, nu China optreedt tegen BTC-mining",
    "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
+  "Bitcoin could hit $99K in 2027 if Fed and quantum risks ease: CryptoQuant": {
+   "nl": "Bitcoin zou in 2027 $ 99.000 kunnen bereiken als risico's rond de Fed en kwantum afnemen: CryptoQuant",
+   "r": "opwaarts",
    "breaking": false,
    "v": 2
   },
@@ -9118,12 +9129,6 @@
   },
   "Inflation didn't stop cash beating Bitcoin": {
    "nl": "Inflatie hield contant geld niet tegen om Bitcoin te verslaan",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037.": {
-   "nl": "Bitcoin heeft moeite om $50.000 vast te houden. Maar de 'Godfather of Crypto' zegt dat het $1 miljoen kan bereiken tegen 2037.",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -9257,12 +9262,6 @@
   "Bitcoin Pares Gains From Year-End Quantum Rally": {
    "nl": "Bitcoin levert winst in van eindejaars-kwantumrally",
    "r": "neerwaarts",
-   "breaking": false,
-   "v": 2
-  },
-  "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments": {
-   "nl": "CryptoQuant zegt dat bitcoinprijs $99.000 kan bereiken in 2027 afhankelijk van Fed en kwantumontwikkelingen",
-   "r": "neutraal",
    "breaking": false,
    "v": 2
   },
@@ -9683,8 +9682,8 @@
   },
   "2027-01-02": {
    "score": 40,
-   "usd": 46911.59,
-   "eur": 44567.42
+   "usd": 46939.4,
+   "eur": 44593.09
   }
  }
 }
