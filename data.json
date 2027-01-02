@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:00+01:00",
+ "updated": "2027-01-02T04:30+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1161,6 +1161,12 @@
   },
   {
    "t": "2027-01-02T04:00+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T04:30+01:00",
    "score": 73,
    "brent": 90.33,
    "wti": 80.87
@@ -3270,18 +3276,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-26T04:27+01:00",
-   "ronde": "2026-12-27T20:17+01:00",
-   "tekst": "Futures op ruwe olie kelderen ruim 3 procent tot Rs 7.842/vat",
-   "bron": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWRIcGRIU0FWUjFzSE1PZkRaanNreGtBbTBINmZreFVMc0ttUnEzTkxXNHBqa2RMWDRjbTlVcGU2ZkFjQThQZ0xVakh1U3JVbW1vLVZxZG1PSTFrSWdURGNpSF9FRDI2QXJVQkdMRkdCQm8yaXdhVHozdndnVGlxOVdERzF2M3hIZERV?oc=5",
-   "bull": false,
-   "breaking": true,
-   "zwaar": false,
-   "keus": false,
-   "keus2": false
-  },
   {
    "t": "2026-12-26T06:28+01:00",
    "ronde": "2026-12-28T07:14+01:00",
@@ -17877,6 +17871,21 @@
   "Oil slips for third straight session as rising supplies and US growth worries weigh, Reuters reports": {
    "nl": "Olie daalt voor derde sessie op rij door stijgende voorraden en zorgen over Amerikaanse groei, meldt Reuters",
    "r": "neerwaarts",
+   "breaking": false
+  },
+  "3 Oil And Gas Stocks With Cash Flow Leverage To Higher Crude Prices": {
+   "nl": "3 olie- en gasaandelen met kasstroomhefboom naar hogere olieprijzen",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Goldman Raises Q4 Oil Price Outlook on Lower OECD Stocks": {
+   "nl": "Goldman verhoogt verwachting voor olieprijs Q4 vanwege lagere OESO-voorraden",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Nigeria Reaffirms 2 Million Barrels Daily Oil Production Target For 2027": {
+   "nl": "Nigeria herbevestigt produktiedoelstelling van 2 miljoen vat olie per dag voor 2027",
+   "r": "neutraal",
    "breaking": false
   }
  },
