@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T14:00+01:00",
+ "updated": "2027-01-02T14:30+01:00",
  "hist": [
-  {
-   "t": "2026-12-24T07:49+01:00",
-   "score": 31,
-   "brent": 87.62,
-   "wti": 80.73
-  },
   {
    "t": "2026-12-24T15:43+01:00",
    "score": 50,
@@ -1197,6 +1191,12 @@
   },
   {
    "t": "2027-01-02T14:00+01:00",
+   "score": 78,
+   "brent": 90.33,
+   "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T14:30+01:00",
    "score": 78,
    "brent": 90.33,
    "wti": 80.87
@@ -3253,16 +3253,6 @@
    "keus6": true
   },
   {
-   "t": "2027-01-02T10:40+01:00",
-   "ronde": "2027-01-02T13:30+01:00",
-   "tekst": "VS trekt beveiliging voor olietankers in de Straat van Hormuz in en waarschuwt schepen voor doorvaart.",
-   "bron": "Erithazhal News",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlSUNMTVNiWk53b2Nvb05mWjFscTNBZnFTZkF4QWhTZ1VxY3drRmRDeDJjUllPZ0Vfc2lodjBCNTJyMGNqY29qcTdMQUJURmJIN05z?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
-  {
    "t": "2027-01-02T10:44+01:00",
    "ronde": "2027-01-02T11:00+01:00",
    "tekst": "Olietankers vluchten uit Omaanse en Qatarese havens nu VS de beveiligingssteun voor Hormuz stopzet",
@@ -3338,6 +3328,16 @@
    "tekst": "Olieprijzen schieten omhoog doordat QatarEnergy de havenactiviteiten opschort",
    "bron": "Howl.link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16R3BtOHlGTWI5Nk5iMGpPWXdzclJVUXhSQmlUc1E0Y3RFTXgweWdvMU9DOERERlVCblhN?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T13:49+01:00",
+   "ronde": "2027-01-02T14:30+01:00",
+   "tekst": "VS schort hulp op voor tankers die Straat van Hormuz passeren, melden bronnen",
+   "bron": "Antigua News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZm5TZ3QtVzRGRW10ei03Z0taUnkwRUVGZ2NXLWFmeHVFblhZeXgtYldYam9EX3ZMYjJNR0R1a2VTUTZabTlJNlFycG9Qc1ZqQWNYdlozdDVkQm51dGlHTU9heU5qUXNOXzB6VVF2anpQYzJ5SU9zVHNZT282cVhLb29sdEQta3BPTHotRQ?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -7706,7 +7706,7 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlSUNMTVNiWk53b2Nvb05mWjFscTNBZnFTZkF4QWhTZ1VxY3drRmRDeDJjUllPZ0Vfc2lodjBCNTJyMGNqY29qcTdMQUJURmJIN05z?oc=5",
    "bull": true,
    "breaking": true,
-   "keus6": true
+   "keus6": false
   },
   {
    "t": "2027-01-02T10:44+01:00",
@@ -7767,6 +7767,16 @@
    "keus6": true
   },
   {
+   "t": "2027-01-02T11:41+01:00",
+   "ronde": "2027-01-02T14:30+01:00",
+   "tekst": "Iran waarschuwt dat tankers worden aangevallen nu het de Straat van Hormuz blokkeert",
+   "bron": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUjZwRWJEWHJBSlJFZWlQTUxVeFNTSGlBT1ZaM2oybXpJa2dXX0V5ZTE5cnZxQ1ZsNVlzNmdheFVxVGhUaG5NSDhrNFhEbHhHQkw3dUtCV1dzWnJFWHNmT29OT1pMWXY0Q1JPMjZhdHJiUDhudW40LTB6Mm1vNGVJUkZPQ1Q?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
    "t": "2027-01-02T12:16+01:00",
    "ronde": "2027-01-02T12:30+01:00",
    "tekst": "Shafaq Nieuws..Amerikaanse ruwe olie stijgt bijna 8% in weekendhandel",
@@ -7812,6 +7822,16 @@
    "tekst": "Olieprijzen schieten omhoog doordat QatarEnergy de havenactiviteiten opschort",
    "bron": "Howl.link",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16R3BtOHlGTWI5Nk5iMGpPWXdzclJVUXhSQmlUc1E0Y3RFTXgweWdvMU9DOERERlVCblhN?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T13:49+01:00",
+   "ronde": "2027-01-02T14:30+01:00",
+   "tekst": "VS schort hulp op voor tankers die Straat van Hormuz passeren, melden bronnen",
+   "bron": "Antigua News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZm5TZ3QtVzRGRW10ei03Z0taUnkwRUVGZ2NXLWFmeHVFblhZeXgtYldYam9EX3ZMYjJNR0R1a2VTUTZabTlJNlFycG9Qc1ZqQWNYdlozdDVkQm51dGlHTU9heU5qUXNOXzB6VVF2anpQYzJ5SU9zVHNZT282cVhLb29sdEQta3BPTHotRQ?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -18835,6 +18855,56 @@
   "WTI Oil Price Contract Sets January 5 Settlement Criteria": {
    "nl": "WTI-olieprijscontract stelt afwikkelingscriteria vast voor 5 januari",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Oil at $100 and a new surge in gas station prices: how the US war with Iran could affect Ukrainian drivers": {
+   "nl": "Olie op $100 en een nieuwe stijging van de benzineprijzen: hoe de oorlog van de VS met Iran Oekraïnse automobilisten kan raken",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "What New Strikes on Iran Mean for Oil Prices When Markets Open Monday": {
+   "nl": "Wat nieuwe aanvallen op Iran betekenen voor de olieprijzen wanneer de markten maandag openen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Analysts estimate that oil could exceed $100 per barrel following the latest attacks by the US and Israel on Iran": {
+   "nl": "Analisten schatten dat olie de $100 per vat kan overschrijden na de laatste aanvallen van de VS en Israël op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Libya’s Oil Revenues Nearly Double to $30 Bn in 2026": {
+   "nl": "Libische olie-inkomsten bijna verdubbeld tot $30 miljard in 2026",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Oil prices may hit $100 as US-Israel strikes on Iran threaten Gulf supplies and raise fears of supply disruptions | Hindustan Times": {
+   "nl": "Olieprijzen kunnen $100 bereiken nu VS-Israël aanvallen op Iran de aanvoer uit de Golf bedreigen en angsten voor leveringsproblemen vergroten",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "US suspends help for tankers crossing Strait of Hormuz, reports say": {
+   "nl": "VS schort hulp op voor tankers die Straat van Hormuz passeren, melden bronnen",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil price seen surging towards $100 after US attacks on Iran": {
+   "nl": "Olieprijs zal naar verwachting stijgen richting $100 na Amerikaanse aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Iran Warns Tankers Will Be Attacked as It Blockades Strait of Hormuz": {
+   "nl": "Iran waarschuwt dat tankers worden aangevallen nu het de Straat van Hormuz blokkeert",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Middle East Conflict Escalates, Oil Prices Rise Again... Possible Surge After Markets Reopen on Jan. 4 (Roundup)": {
+   "nl": "Midden-Oosten conflict escaleert, olieprijzen stijgen opnieuw... Mogelijke stijging nadat markten heropenen op 4 jan (Overzicht)",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Oil prices face fresh upside risk after US-Israel strikes on Iran": {
+   "nl": "Olieprijzen worden geconfronteerd met nieuw opwaarts risico na VS-Israël aanvallen op Iran",
+   "r": "opwaarts",
    "breaking": false
   }
  },
