@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:30+01:00",
+ "updated": "2027-01-02T03:59+01:00",
  "hist": [
   {
    "t": "2026-12-22T21:44+01:00",
@@ -1152,6 +1152,12 @@
    "score": 74,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T03:59+01:00",
+   "score": 73,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1756,7 +1762,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 74,
+  "score": 73,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
@@ -3113,6 +3119,16 @@
    "bron": "marketscreener.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUFIMGlOc0lVTnJkck1ZUzhSc2VkRU00SWRVa3c0YkQyenVja3lzWmdxUUh3VHhnamY4SWRmN3JYZWZsdC1Wb1IxbnhNTkp3dkJJeExrMGV2Rk5ubDNpWTkwWlEtVlhPa0N4cGVKUTA0SlNSa1lta1NhbmowNy1DazVpRlN2Mlh1eUxwRC03ekZ0a2xiRDA1Ykd1bWV4Zi1UNWpjcQ?oc=5",
    "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-01T02:57+01:00",
+   "ronde": "2027-01-02T03:59+01:00",
+   "tekst": "Nu Hormuz gesloten is, omzeilt Saoedi-Arabië de straat en haalt doel van 7 miljoen vat",
+   "bron": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSG5Sb0N0VktqWlJKRnZOVERtenMzT09MdUctVXVKeTI0RjRudHNNYjlNa2gxUkR2STU2c1dPRDVQMHV5ZW04ekRENFdKQzVjTkdqa1pJcTVWNW1KTG41QWpUSkVxdTRqTWF0R1FDTmo1ZkFXVWFVV0dWalFoS1ViY1B6a01fTzlmMzRuYkphcmtWdnVOcVV4Ni1Vc21jUUt6dTBGTWdyREtWQjltMjE0emFxTXphMlpUU0RQOTZFajNkY25iSGc?oc=5",
+   "bull": false,
    "breaking": true,
    "keus6": true
   },
@@ -7100,6 +7116,16 @@
    "breaking": true
   },
   {
+   "t": "2027-01-01T02:57+01:00",
+   "ronde": "2027-01-02T03:59+01:00",
+   "tekst": "Nu Hormuz gesloten is, omzeilt Saoedi-Arabië de straat en haalt doel van 7 miljoen vat",
+   "bron": "Deccan Herald",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSG5Sb0N0VktqWlJKRnZOVERtenMzT09MdUctVXVKeTI0RjRudHNNYjlNa2gxUkR2STU2c1dPRDVQMHV5ZW04ekRENFdKQzVjTkdqa1pJcTVWNW1KTG41QWpUSkVxdTRqTWF0R1FDTmo1ZkFXVWFVV0dWalFoS1ViY1B6a01fTzlmMzRuYkphcmtWdnVOcVV4Ni1Vc21jUUt6dTBGTWdyREtWQjltMjE0emFxTXphMlpUU0RQOTZFajNkY25iSGc?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2027-01-01T04:06+01:00",
    "ronde": "2027-01-01T10:30+01:00",
    "tekst": "Iran beweert dat 7 olietankers mijnen hebben geraakt in de Straat van Hormuz",
@@ -7447,6 +7473,16 @@
    "bull": false,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-02T02:39+01:00",
+   "ronde": "2027-01-02T03:59+01:00",
+   "tekst": "Iran zegt dat 7 olietankers mijnen hebben geraakt en in brand zijn gevlogen in de Straat van Hormuz",
+   "bron": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYlN0djZ5NUh0UkVrX3VLYUNHZjdxbzJoNy1XVjNjZ3RDRkhwb1NrbFRXUVJNTlItT2xISkdFLVVHbUc3NXVOSTNlWGE3VVQ0RzFGTUhTR3JRMEkyWXJNMVViLUEyNGFWZTJDNC1FbUxMY1AtUlFOLWpfOHA0YnBDMEZobWNqYmVqOUhmTDZSS3Rzamd5SE9semtWaTZhUE13a2o2RE0tV05aQ0lVWUZsbFBaVk1hVGhmWFNpaGNFNG9zc0t4aHc?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
   },
   {
    "t": "2027-01-02T03:26+01:00",
@@ -17787,6 +17823,41 @@
    "nl": "Dalal Street begint 2027 zwak door stijgende olieprijzen en wereldwijde spanningen",
    "r": "opwaarts",
    "breaking": false
+  },
+  "Will gas prices go up after the new Iran strikes? Oil jumped 7% before they began, and markets reopen Sunday": {
+   "nl": "Gaan de benzineprijzen stijgen na de nieuwe aanvallen op Iran? Olie steeg 7% voordat ze begrepen, en markten openen zondag",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "Americans enter 2027 facing a costly double squeeze: oil near $90 and mortgage rates above 7%": {
+   "nl": "Amerikanen gaan 2027 in met een dure dubbele druk: olie rond de $90 en hypotheekrentes boven de 7%",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Korea monitors oil supply after US strikes on Iran": {
+   "nl": "Korea monitort olievoorziening na Amerikaanse aanvallen op Iran",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran says 7 oil tankers hit mines, caught fire in Strait of Hormuz": {
+   "nl": "Iran zegt dat 7 olietankers mijnen hebben geraakt en in brand zijn gevlogen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz": {
+   "nl": "2 Indiase zeelieden vermist nadat olietanker is aangevallen in de Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "With Hormuz closed, Saudi Arabia bypasses strait, hits 7 million barrel goal": {
+   "nl": "Nu Hormuz gesloten is, omzeilt Saoedi-Arabië de straat en haalt doel van 7 miljoen vat",
+   "r": "neerwaarts",
+   "breaking": true
+  },
+  "All 10 Indian Seafarers Safe After Drone Attack on Oil Tanker Near Strait of Hormuz": {
+   "nl": "Alle 10 Indiase zeevarenden veilig na droneaanval op olietanker nabij Straat van Hormuz",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -17846,7 +17917,7 @@
    "wti": 80.87
   },
   "2027-01-02": {
-   "score": 74,
+   "score": 73,
    "brent": 90.33,
    "wti": 80.87
   }
