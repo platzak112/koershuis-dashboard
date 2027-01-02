@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T11:10+01:00",
+ "updated": "2027-01-02T11:30+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T21:41+01:00",
-   "score": 40,
-   "brent": 88.53,
-   "wti": 81.43
-  },
   {
    "t": "2026-12-23T21:49+01:00",
    "score": 40,
@@ -1200,6 +1194,12 @@
    "score": 77,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T11:30+01:00",
+   "score": 77,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1811,19 +1811,6 @@
   "wtiSlot": 76.36
  },
  "items": [
-  {
-   "t": "2026-12-26T11:20+01:00",
-   "ronde": "2026-12-27T15:06+01:00",
-   "tekst": "Shafaq News..Derde olietanker geraakt door mijn ten oosten van Hormuz",
-   "bron": "شفق نيوز",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSFN1ek4yZENHWURlUzJwVXd1TEV4Rzl6TzVteXdrRzZQSFJxSkZBS0JXRXdrNFl1NC1Yek9sZnI2TFo2LXJjOGtNVTBoN0JqeFhmMGJqcXo2b2dYX0tnVm5WMktmdjBZX1FtcVd4eU9TaWFxQzNPM0J4RQ?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": false,
-   "keus6": true
-  },
   {
    "t": "2026-12-26T12:56+01:00",
    "ronde": "2026-12-27T11:49+01:00",
@@ -3346,31 +3333,6 @@
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-26T11:20+01:00",
-   "ronde": "2026-12-27T15:06+01:00",
-   "tekst": "Shafaq News..Derde olietanker geraakt door mijn ten oosten van Hormuz",
-   "bron": "شفق نيوز",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vSFN1ek4yZENHWURlUzJwVXd1TEV4Rzl6TzVteXdrRzZQSFJxSkZBS0JXRXdrNFl1NC1Yek9sZnI2TFo2LXJjOGtNVTBoN0JqeFhmMGJqcXo2b2dYX0tnVm5WMktmdjBZX1FtcVd4eU9TaWFxQzNPM0J4RQ?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": false,
-   "keus6": true
-  },
-  {
-   "t": "2026-12-26T11:25+01:00",
-   "ronde": "2026-12-27T19:17+01:00",
-   "tekst": "Olie op weg naar wekelijkse winst nadat VS dreigt met onbepaalde blokkade van Iran",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFFWQTQ0Y3ZLS0REc0EtYWZPU0pTSDFJcF94VENVOC1iRWRlclJWTWVRUXVqdkFtRnI3U241Y2hRYW5mWWphWkU2UzZJV182Vi1OZW55cEhjemh2RThMN3VJdlhiMlM2amtwa0lzcldkbUF1QVd0Mmo2bkdyOTE2WWpCc3BPSFNRMDNDaW5kYW9yR2JxM1c4MmJtSTNrSXg0ZXowYg?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true
-  },
   {
    "t": "2026-12-26T12:29+01:00",
    "ronde": "2026-12-27T11:40+01:00",
@@ -7782,6 +7744,15 @@
    "tekst": "Amerikaanse olieprijs stijgt fors nu aanvallen door Iran escaleren; NASDAQ 100 staat voor mogelijke correctie van 10.000 punten",
    "bron": "Brave New Coin",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXdhWTRYa3NQbEtRTml4TTJWT2VibDMzLU56aWJaZEI1dmd1Yy1wWGxzZEQ1cVBQTUROTG1QUURINzY3MjNPYTZJcktNem5XdEl5Mlpodnl0bHJudEZ1dEpoSjFvZG00bG5ocHVKWkw4NVE3T0tFTUlnWVNfdVFqZVRlLXZ1Z0xldVVxX3JZRFVMSHNJQkxGUXZ1d0V2a0FwSmRzbFlYVWFnd2QyRm1mZm43S3RlV1ZUU0hvcDE0cEp0eDBLeTNNcnFtMmFuZFk?oc=5",
+   "bull": true,
+   "breaking": true
+  },
+  {
+   "t": "2027-01-02T11:10+01:00",
+   "ronde": "2027-01-02T11:30+01:00",
+   "tekst": "Benzine en diesel worden duurder? Olieprijzen stijgen 8% na Amerikaans-Israëlische aanvallen op Iran",
+   "bron": "DNA India",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTh5eXdGWVFQUXJia3UyWmRIQTBBbThmVS16bTNRblM4RC1RcWFOeThKMUtEc2I4WngxMzBocG40LVQ4WDQ1Qm1TV0VEMmlfTi1scHdJak11Vy1aRFo2TS01VTI3bXFndjdJUUJ4aUtIcy0tN1VoUGJFUEJZY08ybTJUQVFrTDBDY0dScmViNDI3RDJxd1g5Vk9mVENlMWRUM1VKMWZuLUFGcWtlOFJkTnJzN0I0cW94Y3oxamM4LU5iQ2NnWEExUHZWQmhLZ9IB0wFBVV95cUxQNDRhaXVGWURGT3N1MVptRmVhQnpWTTdRdmtRRWw0bmJ1ME9Wd08xS3FfZTE5a3JjdUFEeTc4el96d2JaVE1NV1ZGZXZ5UXVFWWpjd1hWRnNyUjRRbXo1NmlyZk9INUl0bThvaTFWeEFvZ3lFeXhQNHNyMDE4bUNENWNjd1hBUjZDTGZsV01NVlIzU1JVVzVseHZNaXpMSWZvRWdIOTV0b1BKQWlJbTVORXgwVHhfMzRLTzZPQkVCaUJVMXlIU1lfLUJVRzdjM0Z5WC00?oc=5",
    "bull": true,
    "breaking": true
   }
@@ -18633,6 +18604,46 @@
   },
   "IRGC announces prohibition on the docking of all oil tankers in Persian Gulf and Sea of Oman": {
    "nl": "IRGC kondigt verbod aan op het aanmeren van alle olietankers in de Perzische Golf en de Golf van Oman",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Petrol, diesel to get costlier? Oil prices jump 8% after US-Israel strikes on Iran": {
+   "nl": "Benzine en diesel worden duurder? Olieprijzen stijgen 8% na Amerikaans-Israëlische aanvallen op Iran",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Belarus’ Leading Oil Company Sets 43-year Production Record": {
+   "nl": "Toonaangevend oliebedrijf van Wit-Rusland vestigt productieproductierecord in 43 jaar",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "3 Defense Stocks for Rising Oil Prices and Geopolitical Risk": {
+   "nl": "3 defensie-aandelen voor stijgende olieprijzen en geopolitiek risico",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Breaking: US, Israel launch new attacks against Iran, Crude Oil perps rally more than 8%": {
+   "nl": "Breaking: VS en Israël lanceren nieuwe aanvallen tegen Iran, ruwe olie futures stijgen meer dan 8%",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Iran warns of strikes on oil ports as US-Israel attacks intensify": {
+   "nl": "Iran waarschuwt voor aanvallen op oliehavens naarmate Amerikaans-Israëlische aanvallen intensiveren",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "3x Crude Oil ETF (OILY) Seasonal Returns Chart - Yahoo Finance": {
+   "nl": "Seizoensgebonden rendementsgrafiek van 3x Crude Oil ETF (OILY) - Yahoo Finance",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence": {
+   "nl": "OPEC+ verliest greep op oliemarkt in oorlog met Iran nu China invloed wint",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Iran announces the burning of two oil tankers in the Strait of Hormuz raising new concerns about supply": {
+   "nl": "Iran kondigt het in brand steken van twee olieerendementen aan in de Straat van Hormuz, wat nieuwe zorgen over de bevoorrading wekt",
    "r": "opwaarts",
    "breaking": true
   }

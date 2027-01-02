@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:12+01:00",
+ "updated": "2027-01-02T11:32+01:00",
  "hist": [
   {
    "t": "2026-12-27T15:08+01:00",
@@ -1008,6 +1008,12 @@
    "score": 40,
    "usd": 46939.4,
    "eur": 44593.09
+  },
+  {
+   "t": "2027-01-02T11:32+01:00",
+   "score": 40,
+   "usd": 47171.85,
+   "eur": 44827.47
   }
  ],
  "candles": [
@@ -1870,13 +1876,13 @@
    "o": 47337.44,
    "h": 47337.44,
    "l": 46574.41,
-   "c": 46939.4
+   "c": 47171.85
   }
  ],
  "last": {
   "score": 40,
-  "usd": 46939.4,
-  "eur": 44593.09,
+  "usd": 47171.85,
+  "eur": 44827.47,
   "usdSlot": 47345.85,
   "eurSlot": 44857.82
  },
@@ -8359,6 +8365,16 @@
    "keus": true
   },
   {
+   "t": "2027-01-02T10:37+01:00",
+   "ronde": "2027-01-02T11:32+01:00",
+   "tekst": "Bitcoin (BTC) daalt met $5K in 2 dagen, Zcash (ZEC) duikelt met dubbele cijfers: Weekendoverzicht",
+   "bron": "CryptoPotato",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVMxb1FzeHFEdzhRQ0hCNHUwN0h6Z3NQTGpUU1JwSlcyeHRwTUJYYmlYdFNfS3lfdUdkREdfYmd1SzRVakdtc2VfVmdicEhQcGliLXh3OGI2TTZXT0pjNUZlbk80WUw2V3ZYaWJfeFdhOER0Q0JxVHRKOHRUa2RjRG9jQ1NIQnRYNGV4QjhxbXZyREhqUHV4UVp5SFpJU2RFUTFCa2pQREs0TXRl?oc=5",
+   "bull": false,
+   "breaking": true,
+   "keus": false
+  },
+  {
    "t": "2027-01-02T11:02+01:00",
    "ronde": "2027-01-02T11:12+01:00",
    "tekst": "Bitmax en Ionic Digital verkopen volledige Bitcoin-reserves voor 200 miljoen dollar",
@@ -8378,11 +8394,17 @@
   "v": 2
  },
  "net": {
-  "aanpassing": "2027-01-09T07:51+01:00",
-  "wijziging": 7.2,
-  "halving": "2028-04-13T11:32+02:00"
+  "aanpassing": "2027-01-09T07:14+01:00",
+  "wijziging": 7.4,
+  "halving": "2028-04-13T11:12+02:00"
  },
  "tr2": {
+  "Amid New Pressures, Bitcoin Loses Its Mojo | The Wall Street Journal - newspaper": {
+   "nl": "Te midden van nieuwe druk verliest Bitcoin zijn magie | The Wall Street Journal - krant",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
   "BTC price range on Jan 2, 2027 at 6am EST Crypto Prediction Market": {
    "nl": "BTC-prijsbereik op 2 januari 2027 om 06:00 uur EST op cryptovoorspellingsmarkt",
    "r": "neutraal",
@@ -8423,6 +8445,12 @@
    "nl": "REGELGEVING | Ghana wil dat cryptoverliespercentages worden bekendgemaakt, maar stelt geen manier vast om ze te tellen",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Bitcoin (BTC) Plunges by $5K in 2 Days, Zcash (ZEC) Tanks by Double Digits: Weekend Watch": {
+   "nl": "Bitcoin (BTC) daalt met $5K in 2 dagen, Zcash (ZEC) duikelt met dubbele cijfers: Weekendoverzicht",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes": {
@@ -8749,12 +8777,6 @@
    "breaking": true,
    "v": 2
   },
-  "Bitcoin drops under $47,500 as reports point to a possible US attack on Iran": {
-   "nl": "Bitcoin daalt onder $47.500 nu rapporten wijzen op een mogelijke Amerikaanse aanval op Iran",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000": {
    "nl": "Elon Musks Grok voorspelt Dogecoin-prijs als Bitcoin $100.000 bereikt",
    "r": "neutraal",
@@ -8785,12 +8807,6 @@
    "breaking": false,
    "v": 2
   },
-  "Brazil’s crypto transfer rule holds certain transfers over $10,000 for 24 hours": {
-   "nl": "Braziliaanse cryptotransactieregel houdt bepaalde overboekingen boven $ 10.000 24 uur vast",
-   "r": "neerwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Spot ETF Flows: Bitcoin, Ether Out; Solana In": {
    "nl": "Spot ETF-stromen: Bitcoin, Ether uit; Solana in",
    "r": "neerwaarts",
@@ -8801,6 +8817,12 @@
    "nl": "Nieuwe gokregels van China onderwerpen cryptotransacties aan streng toezicht en geven banken de bevoegdheid diensten op te schorten",
    "r": "neerwaarts",
    "breaking": true,
+   "v": 2
+  },
+  "BTC Feb 2027 19.000 put (BTC270219P00019000) Seasonal Returns Chart - Yahoo Finance": {
+   "nl": "BTC feb 2027 19.000 put (BTC270219P00019000) Seizoensgebonden Rendementen Grafiek - Yahoo Finance",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "IRS Eases Withholding on Foreign Crypto Staking Rewards, Lifting Potential Payouts for Ether Staking ETF Investors": {
@@ -8839,10 +8861,10 @@
    "breaking": false,
    "v": 2
   },
-  "BTC Feb 2027 19.000 put (BTC270219P00019000) Stock Price, News, Quote & History": {
-   "nl": "BTC Feb 2027 19.000 put (BTC270219P00019000) Beurskoers, Nieuws, Koers & Historie",
-   "r": "neutraal",
-   "breaking": false,
+  "Ancient Bitcoin Wallets Wake After 17 Years: 43,000 BTC in Dormant Coins Moved in 2026": {
+   "nl": "Oude Bitcoin-wallets worden wakker na 17 jaar: 43.000 BTC aan slapende munten verplaatst in 2026",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "Bitcoin Price Prediction 2027: What Analysts Expect": {
@@ -8859,12 +8881,6 @@
   },
   "Bitcoin and Ethereum in January 2027: 4 Dates to Watch": {
    "nl": "Bitcoin en Ethereum in januari 2027: 4 data om in de gaten te houden",
-   "r": "neutraal",
-   "breaking": false,
-   "v": 2
-  },
-  "BTC Mar 2027 22.000 put (BTC270319P00022000) Seasonal Returns Chart - Yahoo Finance": {
-   "nl": "BTC Mrt 2027 22.000 put (BTC270319P00022000) Seizoensgebonden Rendementen Grafiek - Yahoo Finance",
    "r": "neutraal",
    "breaking": false,
    "v": 2
@@ -8939,6 +8955,12 @@
    "nl": "Moeilijkheidsgraad van Bitcoin-mining noteert eerste jaarlijkse daling ooit doordat AI-pivot herstel hashrate vertroebelt",
    "r": "neerwaarts",
    "breaking": true,
+   "v": 2
+  },
+  "Calamos Bitcoin 90 Series Structured Alt Protection ETF - July (CBXY) Seasonal returns chart": {
+   "nl": "Calamos Bitcoin 90 Series Structured Alt Protection ETF - juli (CBXY) Seizoensgebonden rendementen grafiek",
+   "r": "neutraal",
+   "breaking": false,
    "v": 2
   },
   "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces": {
@@ -9043,15 +9065,21 @@
    "breaking": true,
    "v": 2
   },
-  "El Salvador’s Bitcoin Reserve Grew, but Daily Buys Aren’t Proven": {
-   "nl": "De Bitcoin-reserve van El Salvador is gegroeid, maar dagelijkse aankopen zijn niet bewezen",
+  "2027 Crypto Outlook: Focus on Regulations": {
+   "nl": "Cryptovooruitzicht 2027: Focus op regelgeving",
    "r": "neutraal",
    "breaking": false,
    "v": 2
   },
-  "2027 Crypto Outlook: Focus on Regulations": {
-   "nl": "Cryptovooruitzicht 2027: Focus op regelgeving",
-   "r": "neutraal",
+  "Bitcoin pinned below $50k as 2027 heralds more rate pain": {
+   "nl": "Bitcoin blijft onder $50k hangen nu 2027 meer rentepijn aankondigt",
+   "r": "neerwaarts",
+   "breaking": false,
+   "v": 2
+  },
+  "Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’": {
+   "nl": "Anthony Scaramucci ziet Bitcoin boven $80.000 in 2027, verwacht BTC Quantum Upgrade tegen juni: 'Ik koopt meer'",
+   "r": "opwaarts",
    "breaking": false,
    "v": 2
   },
@@ -9071,6 +9099,12 @@
    "nl": "Bitcoin daalde 44% in 2026. Dit is wat een cryptowinter betekent voor Coinbase in 2027.",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Brazil’s 24-hour hold on certain crypto transfers above $10,000 takes effect": {
+   "nl": "De pauze van 24 uur in Brazilië voor bepaalde cryptotransacties boven $10.000 treedt in werking",
+   "r": "neerwaarts",
+   "breaking": true,
    "v": 2
   },
   "Starknet’s STRK Token Surges 49% as Bitcoin Mining Integration Proposal Raises New Hopes Amid Unlock Concerns": {
@@ -9137,6 +9171,12 @@
    "nl": "Bekijk de koers van 112038635, GBTC.K, OBTC.O in realtime (BTC.CB=,GBTC,OBTC)",
    "r": "neutraal",
    "breaking": false,
+   "v": 2
+  },
+  "Romania Gives Regulator Authority Over Crypto Service Providers": {
+   "nl": "Roemenië geeft toezichthouder bevoegdheid over cryptodienstverleners",
+   "r": "neutraal",
+   "breaking": true,
    "v": 2
   },
   "Bit Digital, TeraWulf Land New ‘Buy’ Ratings As Firms Look Past Bitcoin Mining": {
@@ -9313,6 +9353,12 @@
    "breaking": true,
    "v": 2
   },
+  "VanEck Bitcoin ETF (HODL) stock price, news, quote and history": {
+   "nl": "VanEck Bitcoin ETF (HODL) aandeelprijs, nieuws, koers en geschiedenis",
+   "r": "neutraal",
+   "breaking": false,
+   "v": 2
+  },
   "Bitcoin ETFs Take In $53M but Sit on $7.34B Outflow for 2026": {
    "nl": "Bitcoin ETF's halen $ 53M op maar zitten op een uitstroom van $ 7,34B voor 2026",
    "r": "opwaarts",
@@ -9457,12 +9503,6 @@
    "breaking": false,
    "v": 2
   },
-  "Iran Gives Central Bank Authority to Regulate Crypto Exchanges": {
-   "nl": "Iran geeft centrale bank autoriteit om crypto-exchanges te reguleren",
-   "r": "opwaarts",
-   "breaking": true,
-   "v": 2
-  },
   "Bitcoin Just Recovered Above $50,000. Here’s Why": {
    "nl": "Bitcoin net hersteld boven $50.000. Dit is waarom",
    "r": "opwaarts",
@@ -9513,6 +9553,12 @@
   },
   "India investigates CoinSwitch over $5 billion crypto transactions": {
    "nl": "India onderzoekt CoinSwitch vanwege cryptotransacties ter waarde van $5 miljard",
+   "r": "neerwaarts",
+   "breaking": true,
+   "v": 2
+  },
+  "Iran Puts Crypto Exchanges Under Central Bank Control, Orders Licensing": {
+   "nl": "Iran plaatst cryptobeurzen onder controle centrale bank en beveelt vergunningverlening",
    "r": "neerwaarts",
    "breaking": true,
    "v": 2
@@ -9682,8 +9728,8 @@
   },
   "2027-01-02": {
    "score": 40,
-   "usd": 46939.4,
-   "eur": 44593.09
+   "usd": 47171.85,
+   "eur": 44827.47
   }
  }
 }
