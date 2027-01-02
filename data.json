@@ -1,12 +1,6 @@
 {
- "updated": "2027-01-02T12:00+01:00",
+ "updated": "2027-01-02T12:30+01:00",
  "hist": [
-  {
-   "t": "2026-12-23T22:01+01:00",
-   "score": 40,
-   "brent": 88.5,
-   "wti": 81.38
-  },
   {
    "t": "2026-12-23T22:19+01:00",
    "score": 47,
@@ -1200,6 +1194,12 @@
    "score": 77,
    "brent": 90.33,
    "wti": 80.87
+  },
+  {
+   "t": "2027-01-02T12:30+01:00",
+   "score": 78,
+   "brent": 90.33,
+   "wti": 80.87
   }
  ],
  "candles": [
@@ -1804,7 +1804,7 @@
   "wti": 0.0
  },
  "last": {
-  "score": 77,
+  "score": 78,
   "brent": 90.33,
   "wti": 80.87,
   "brentSlot": 84.32,
@@ -3242,6 +3242,16 @@
    "keus6": true
   },
   {
+   "t": "2027-01-02T01:09+01:00",
+   "ronde": "2027-01-02T12:30+01:00",
+   "tekst": "Amerikaans leger schort steun aan Hormuz-scheepvaart op nu Iran dreigt met aanvallen op olieterminals in de Golf",
+   "bron": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHhiR0ZjNEtGSWxKclAzS1FyODR1VTFiQ3pCd1JFekRzeHpBSlgwcmFxekloZ3dweG45ZkRxUEFvNjJBbGE5Y1NUTDFoNzhJY3JiVkN0NUIyZUlLUjJfVmZacWN6cjlsRHdQT2Z6TVpQSVlXSWRoSFVxNjBhV0t6VWxXZ2lMNWN6bjJYMkY3ajloR0ItZW1TS3ByWGY4NFBvZTJ5LTdZeXBzRXl4clpmcUdSakswTi1kTzdqY1I2MndWNjQzVFE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2027-01-02T02:17+01:00",
    "ronde": "2027-01-02T02:30+01:00",
    "tekst": "Japan steunt olie-import om Straat van Hormuz te omzeilen onder nieuwe wet – premier",
@@ -3277,16 +3287,6 @@
    "tekst": "Iran verbiedt olietankers om aan te meren bij terminals in de Perzische Golf",
    "bron": "CitiNewsroom.com",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVlkUlN4VlZzdGMtb2hGOUF1X2J3aFV4eUhDcDAxTFhHOFBRWGxNMnZpX1JnbmMydzJNYkhqNWZ5OUc4NHRGOTh4dDJDUFk1QTM0dnpqb196b0tsREhIQktmMUx3SzNfMHY5bThRMlRhLVowVWxsQ0ZTczBud3pNSFQ2WnR5T2RkZ0RpdHZZMU5lUEx3?oc=5",
-   "bull": true,
-   "breaking": true,
-   "keus6": true
-  },
-  {
-   "t": "2027-01-02T09:22+01:00",
-   "ronde": "2027-01-02T11:00+01:00",
-   "tekst": "Amerikaans leger schort doorvaartsteun voor Hormuz op voor scheepvaartbedrijven, meldt Bloomberg News",
-   "bron": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -3340,21 +3340,29 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-02T12:16+01:00",
+   "ronde": "2027-01-02T12:30+01:00",
+   "tekst": "VS opschort steun voor schepen in Straat van Hormuz nu Iran-conflict de wereldwijde olievoorraden bedreigt",
+   "bron": "RBC-Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3VPbURyWVpmcU9yamhMenAyVVBOcFFFUjV0VkljQkVETy1CTnZ2ZmM0emFBVTdOTDV2a042NVJVWFJTNjR3MFE3XzZJMmRvQzZYWFZnTkh6dWN6QmZCc1pQLWV2VGF5VlRBTXpTZzFBRVVCZFk2UGNmaHVmZmNlR05xd0tZU29uODlxem1CaFk5OGpU?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T12:19+01:00",
+   "ronde": "2027-01-02T12:30+01:00",
+   "tekst": "VS en Israël hervatten aanvallen op Iran in het nieuwe jaar, wat de globale olievoorraad bedreigt",
+   "bron": "Pulse Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYTJpRDZRWDJ1THJqUkhIQkg3YjVQOFZKVlZ6eFZEY295R0FVdURxWXNaaG1nR1l4R1JRdnI3dmtVVDFnUEZmQjNXeWdCVXEwVVBrXzRoVkFhTWJ1d2lZdzYtQjZYWkp3UTdkdTdqc3hVbXlIaXhuTkFkMWdBS0lfZjdieWlwYWlQdDYwc3h5b0Q?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
   }
  ],
  "archief": [
-  {
-   "t": "2026-12-26T12:29+01:00",
-   "ronde": "2026-12-27T11:40+01:00",
-   "tekst": "Olie wint bijna 3% na abrupt einde van Russisch-Oekraïense gesprekken",
-   "bron": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWtYZERTUXQtdlZ5Z0tDa3NCMEFGcjdYZ09lMmROMy1RdWlCZnhrUnN5MVdmNWxFVGZIZEJSLW1hcFdYdXgxT0I3bkRMMlJ4SnNJSkptRnJFSkZzUHlLR3VVZ0VyTTY5RWlfVVpZdXhrcXFMTmNnak54Q01JbXlNaFNBRndacmVjNGMtTW9YS0xfN2E5?oc=5",
-   "bull": true,
-   "breaking": true,
-   "zwaar": true,
-   "keus": true,
-   "keus2": true
-  },
   {
    "t": "2026-12-26T12:56+01:00",
    "ronde": "2026-12-27T11:49+01:00",
@@ -7458,6 +7466,16 @@
    "keus6": true
   },
   {
+   "t": "2027-01-02T01:09+01:00",
+   "ronde": "2027-01-02T12:30+01:00",
+   "tekst": "Amerikaans leger schort steun aan Hormuz-scheepvaart op nu Iran dreigt met aanvallen op olieterminals in de Golf",
+   "bron": "Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHhiR0ZjNEtGSWxKclAzS1FyODR1VTFiQ3pCd1JFekRzeHpBSlgwcmFxekloZ3dweG45ZkRxUEFvNjJBbGE5Y1NUTDFoNzhJY3JiVkN0NUIyZUlLUjJfVmZacWN6cjlsRHdQT2Z6TVpQSVlXSWRoSFVxNjBhV0t6VWxXZ2lMNWN6bjJYMkY3ajloR0ItZW1TS3ByWGY4NFBvZTJ5LTdZeXBzRXl4clpmcUdSakswTi1kTzdqY1I2MndWNjQzVFE?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
    "t": "2027-01-02T01:40+01:00",
    "ronde": "2027-01-02T02:01+01:00",
    "tekst": "Landelijk dalen de benzineprijzen voor de 33ste opeenvolgende week",
@@ -7669,7 +7687,7 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
    "bull": true,
    "breaking": true,
-   "keus6": true
+   "keus6": false
   },
   {
    "t": "2027-01-02T09:29+01:00",
@@ -7772,6 +7790,36 @@
    "tekst": "Irak schort laden van ruwe olie op bij platform nabij olieterminal Basra",
    "bron": "IraqiNews",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2lVS3RwVi1JSE5IamNtR29sSHgweFliMDEtUDUzdERNSWEwUHJacjF5T1RCalY2Z1FxTkUxNTZyUXBMN01uTWxHMHZpTk5uWXBGcU5wRDBnMGtTd0RGUko5YjZuNkFFd19IWlM2RWNSS1FZSm9PQnU4NGxReWdSU0NhWUt1LUVNMW1LdkIxMGJaVEQ5dm5qUWpGNUt1cHFNb0JOeHR3?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T12:16+01:00",
+   "ronde": "2027-01-02T12:30+01:00",
+   "tekst": "Shafaq Nieuws..Amerikaanse ruwe olie stijgt bijna 8% in weekendhandel",
+   "bron": "شفق نيوز",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EeHZ6UVVNVFVoOWFJR0NYVUt3dTRld0FRdmdBM1ZjOUJ1YWQxZGZhcklLaTA2NmMwZUJxWklpQmdxSDZHMVJpdzJvTVVkVGdsVXBMdFBWc0V2Q040TTFVMmJaUjl6U2xpX1hHTDZwdV8wSGdKbFFmaGdaTVQ?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": false
+  },
+  {
+   "t": "2027-01-02T12:16+01:00",
+   "ronde": "2027-01-02T12:30+01:00",
+   "tekst": "VS opschort steun voor schepen in Straat van Hormuz nu Iran-conflict de wereldwijde olievoorraden bedreigt",
+   "bron": "RBC-Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3VPbURyWVpmcU9yamhMenAyVVBOcFFFUjV0VkljQkVETy1CTnZ2ZmM0emFBVTdOTDV2a042NVJVWFJTNjR3MFE3XzZJMmRvQzZYWFZnTkh6dWN6QmZCc1pQLWV2VGF5VlRBTXpTZzFBRVVCZFk2UGNmaHVmZmNlR05xd0tZU29uODlxem1CaFk5OGpU?oc=5",
+   "bull": true,
+   "breaking": true,
+   "keus6": true
+  },
+  {
+   "t": "2027-01-02T12:19+01:00",
+   "ronde": "2027-01-02T12:30+01:00",
+   "tekst": "VS en Israël hervatten aanvallen op Iran in het nieuwe jaar, wat de globale olievoorraad bedreigt",
+   "bron": "Pulse Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYTJpRDZRWDJ1THJqUkhIQkg3YjVQOFZKVlZ6eFZEY295R0FVdURxWXNaaG1nR1l4R1JRdnI3dmtVVDFnUEZmQjNXeWdCVXEwVVBrXzRoVkFhTWJ1d2lZdzYtQjZYWkp3UTdkdTdqc3hVbXlIaXhuTkFkMWdBS0lfZjdieWlwYWlQdDYwc3h5b0Q?oc=5",
    "bull": true,
    "breaking": true,
    "keus6": true
@@ -18696,6 +18744,31 @@
    "nl": "Zuid-Korea overwogen om maximumprijs voor benzine opnieuw in te stellen als olieprijzen stijgen",
    "r": "neutraal",
    "breaking": false
+  },
+  "US and Israel resume attacks on Iran in the new year, threatening global oil supply": {
+   "nl": "VS en Israël hervatten aanvallen op Iran in het nieuwe jaar, wat de globale olievoorraad bedreigt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Shafaq News..US crude jumps nearly 8% in weekend trading": {
+   "nl": "Shafaq Nieuws..Amerikaanse ruwe olie stijgt bijna 8% in weekendhandel",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "US suspends support for ships in Strait of Hormuz as Iran conflict threatens global oil supplies": {
+   "nl": "VS opschort steun voor schepen in Straat van Hormuz nu Iran-conflict de wereldwijde olievoorraden bedreigt",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Oil Could Hit $100 a Barrel as Iran Strikes Freeze Hormuz Shipping": {
+   "nl": "Olie kan $100 per vat bereiken naarmate Iraanse aanvallen de scheepvaart in Hormuz bevriezen",
+   "r": "opwaarts",
+   "breaking": false
+  },
+  "U.S military suspends Hormuz shipping support as Iran threatens Gulf oil terminals": {
+   "nl": "Amerikaans leger schort steun aan Hormuz-scheepvaart op nu Iran dreigt met aanvallen op olieterminals in de Golf",
+   "r": "opwaarts",
+   "breaking": true
   }
  },
  "dagen": {
@@ -18755,7 +18828,7 @@
    "wti": 80.87
   },
   "2027-01-02": {
-   "score": 77,
+   "score": 78,
    "brent": 90.33,
    "wti": 80.87
   }
