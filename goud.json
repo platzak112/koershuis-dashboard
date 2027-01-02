@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:32+01:00",
+ "updated": "2027-01-02T08:07+01:00",
  "hist": [
   {
    "t": "2026-12-30T10:38+01:00",
@@ -780,6 +780,12 @@
    "score": 52,
    "usd": 3596.7,
    "eur": 3394.03
+  },
+  {
+   "t": "2027-01-02T08:07+01:00",
+   "score": 52,
+   "usd": 3596.7,
+   "eur": 3394.03
   }
  ],
  "candles": [
@@ -1429,7 +1435,7 @@
    ],
    [
     16.13,
-    -0.55
+    -1.3
    ]
   ]
  },
@@ -3123,6 +3129,15 @@
    "bull": true,
    "breaking": true,
    "keus6": true
+  },
+  {
+   "t": "2027-01-02T07:53+01:00",
+   "ronde": "2027-01-02T08:07+01:00",
+   "tekst": "Goudprijs vandaag $3.579: Iran valt aan voor opening op zondag",
+   "bron": "FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkxyZjVaZ21SLVRpdURFdDFxTUhxYUV4Zi0yZzFIX2tsNEVHMjVZbDJ4UUZNQXpfZFljY0hqMThNdzlJT0VWNVIwdUh3aDF6dWxxemh5QmRRVDh4ZGRaOGs4R21GRXR6MHhwVUtCc2JsS2dScDhITHFnUER4UE9SSE5jMmE5ekstTmtEMDdVWkdYazZUV19Lck5QQjdQRGtjdzNpYzdidWpaY2xuZVphWkJFaVZYQ2hNcWVR?oc=5",
+   "bull": true,
+   "breaking": true
   }
  ],
  "interp": {
@@ -3134,6 +3149,26 @@
   "v": 2
  },
  "tr2": {
+  "Gold rate today in Bengaluru on 2 January: Check 24K, 22K and 18K prices per 10 grams and weekly trend for gold buyers": {
+   "nl": "Goudkoers vandaag in Bengaluru op 2 januari: Bekijk de prijzen van 24k, 22k en 18k per 10 gram en de wekelijkse trend voor goudkopers",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Price Today $3,579: Iran Strikes Before Sunday Open": {
+   "nl": "Goudprijs vandaag $3.579: Iran valt aan voor opening op zondag",
+   "r": "opwaarts",
+   "breaking": true
+  },
+  "Gold fell 17% last year in biggest drop in 13 years, but banks see a rebound this year": {
+   "nl": "Goud daalde vorig jaar met 17% in grootste daling in 13 jaar, maar banken zien dit jaar een herstel",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold prices gain": {
+   "nl": "Goudprijzen stijgen",
+   "r": "opwaarts",
+   "breaking": false
+  },
   "Gold, silver start 2027 on firm note amid renewed buying": {
    "nl": "Goud en zilver beginnen 2027 sterk te midden van vernieuwde koopinteresse",
    "r": "opwaarts",
@@ -3144,8 +3179,13 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold rate today in Vijayawada, January 2, 2027: Check 22K, 24K and 18K gold prices": {
-   "nl": "Goudprijs vandaag in Vijayawada, 2 januari 2027: Controleer 22K, 24K en 18K goudprijzen",
+  "Gold Price Weekly Review: Fed Outlook Weighs on Bullion": {
+   "nl": "Wekelijks overzicht goudprijs: Vooruitzicht Fed drukt op edelmetaal",
+   "r": "neerwaarts",
+   "breaking": false
+  },
+  "Gold prices today (January 2nd): Temporarily calm during the holiday.": {
+   "nl": "Goudprijzen vandaag (2 januari): Tijdelijk rustig tijdens de feestdagen.",
    "r": "neutraal",
    "breaking": false
   },
@@ -3154,14 +3194,24 @@
    "r": "neerwaarts",
    "breaking": false
   },
+  "Gold rate in Odisha cities today, 02 Jan surges: Check gold prices of 22K, 24K, 18K": {
+   "nl": "Goudkoers in steden in Odisha vandaag, 2 jan gestegen: Bekijk goudprijzen van 22k, 24k, 18k",
+   "r": "opwaarts",
+   "breaking": false
+  },
   "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More": {
    "nl": "VS-Iran oorlog: Zwakke roepie, oorlogspremie? Waarom goud in India meer zou kunnen kosten",
    "r": "opwaarts",
    "breaking": false
   },
-  "Gold Rate Today in Jagatsinghpur (02 Jan 2027)": {
-   "nl": "Goudprijs vandaag in Jagatsinghpur (02 jan 2027)",
+  "Gold rate today (January 2, 2027): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq": {
+   "nl": "Goudkoers vandaag (2 januari 2027): Bekijk prijzen van 24k, 22k, 20k en 18k sieradengoud van IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers en Tanishq",
    "r": "neutraal",
+   "breaking": false
+  },
+  "Iran Strikes Put Gold Prices Under Pressure as Markets Reopen": {
+   "nl": "Aanvallen Iran zetten goudprijzen onder druk bij heropening markten",
+   "r": "neerwaarts",
    "breaking": false
   },
   "Iran Strikes Test Gold Safe Haven Demand": {
@@ -3186,6 +3236,11 @@
   },
   "Buy Gold Now Or Wait? What The Latest Iran Strikes Could Mean For Your Wallet": {
    "nl": "Nu goud kopen of wachten? Wat de laatste aanvallen van Iran kunnen betekenen voor uw portemonnee",
+   "r": "neutraal",
+   "breaking": false
+  },
+  "Gold Rate Today: Check City-Wise Prices In Telangana, Karnataka, Tamil Nadu, Andhra Pradesh, Kerala": {
+   "nl": "Goudkoers vandaag: Bekijk stadsspecifieke prijzen in Telangana, Karnataka, Tamil Nadu, Andhra Pradesh, Kerala",
    "r": "neutraal",
    "breaking": false
   },
@@ -3219,14 +3274,19 @@
    "r": "neutraal",
    "breaking": false
   },
-  "Gold Rate Today in Amravati (02 Jan 2027)": {
-   "nl": "Goudprijs vandaag in Amravati (02 jan 2027)",
+  "Gold Rate Today in Dahod (02 Jan 2027)": {
+   "nl": "Goudkoers vandaag in Dahod (02 jan 2027)",
    "r": "neutraal",
    "breaking": false
   },
   "Gold rises Rs1,600/tola on the first day of 2027": {
    "nl": "Goud stijgt met Rs 1.600/tola op de eerste dag van 2027",
    "r": "opwaarts",
+   "breaking": false
+  },
+  "Harvest Premium Yield Gold ETF - Class A Units (HPYG.TO) Seasonal Returns Chart": {
+   "nl": "Seizoensrendementen grafiek van Harvest Premium Yield Gold ETF - Class A Units (HPYG.TO)",
+   "r": "neutraal",
    "breaking": false
   },
   "Gold fell 18% in 2026 as a stronger dollar and rising U.S. rates weighed on prices.": {
@@ -3369,11 +3429,6 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "3x Gold ETF (GLDU) Seasonal Returns Chart - Yahoo Finance": {
-   "nl": "3x Gold ETF (GLDU) Seizoensgebonden Rendementen Grafiek - Yahoo Finance",
-   "r": "neutraal",
-   "breaking": false
-  },
   "BMO Asset Management Inc - BMO Gold Bullion ETF (USD Units) (ZGLD) Fundamental & Financial Data": {
    "nl": "BMO Asset Management Inc - BMO Gold Bullion ETF (USD Units) (ZGLD) Fundamentele & Financiële Gegevens",
    "r": "neutraal",
@@ -3399,9 +3454,9 @@
    "r": "neerwaarts",
    "breaking": false
   },
-  "Gold Price Forecast 2027: $3,420 Decides Between $4,050 and $3,125": {
-   "nl": "Goudprijsverwachting 2027: $3.420 beslist tussen $4.050 en $3.125",
-   "r": "neutraal",
+  "Egyptian Savers Rethink Gold as Prices Slide, Bullion Fees Rise": {
+   "nl": "Egyptische spaarders heroverwegen goud nu prijzen dalen en toeslagen voor edelmetaal stijgen",
+   "r": "neerwaarts",
    "breaking": false
   },
   "Firm global cues bolster bullion": {
@@ -3586,11 +3641,6 @@
   },
   "Gold Price Today on December 31, 2026": {
    "nl": "Goudprijs vandaag op 31 december 2026",
-   "r": "neutraal",
-   "breaking": false
-  },
-  "Kriti Kharbanda backs MMTC-PAMP's 24K wearable gold push": {
-   "nl": "Kriti Kharbanda steunt MMTC-PAMP's 24K draagbare goudinitiatief",
    "r": "neutraal",
    "breaking": false
   },
@@ -3937,11 +3987,6 @@
   "Gold Fields Ltd (G1FI34.SA) | Stock Price & Latest News": {
    "nl": "Gold Fields Ltd (G1FI34.SA) | Aandeelkoers & Laatste Nieuws",
    "r": "neutraal",
-   "breaking": false
-  },
-  "Gold Slips As Strong Dollar And Fed Rate Hike Bets Weigh On Bullion Prices By Kedia Advisory": {
-   "nl": "Goud daalt doordat een sterke dollar en weddenschappen op renteverhogingen door de Fed de edelmetaalprijzen drukken volgens Kedia Advisory",
-   "r": "neerwaarts",
    "breaking": false
   },
   "Gold Price Outlook Weakens as Fed Minutes Point to More Rate Hikes": {
